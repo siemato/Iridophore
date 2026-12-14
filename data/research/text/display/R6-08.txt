@@ -1,0 +1,188 @@
+    ICC Specifications — International Color Consortium
+
+            International Color Consortium
+            Making color seamless between devices and documents
+
+                   Member Login
+
+         Light
+
+         Dark
+
+         Auto
+
+          About the ICC
+
+            About the ICC
+            Join the ICC
+            Participate
+            Member List
+            Working Groups
+
+          Profile Specifications
+
+            ICC Profile Specification
+            iccMAX Profile Specification
+
+          Registry
+
+            Characterization Data Registry
+            3-Component Encoding Registry
+            Colorimetry Data
+            Tag Signatures Registry
+            Type Signatures Registry
+            iccMAX Signatures Registry
+            Profile Registry
+            Metadata Registry
+
+          Resources
+
+            Profile Viewing & Testing
+            Profiles
+            Profile Tools
+
+          Information
+
+            Technical Notes
+            White Papers
+            Information on Colour Management
+            Frequently Asked Questions
+
+          Events
+
+        ICC Specifications
+
+    Introduction
+
+The ICC specification defines the file format for profiles that connect between colour encodings.
+
+The first version was published in 1994, and the most recent in 2022 (version 4.4).
+
+The ICC specification was first published as an ISO specification (ISO 15076-1) in 2005. The ISO versions are intended to be functionally identical to the corresponding ICC version. ISO 15076-1:2025 is based on ICC.1:2022 but introduced some editorial changes, which have been reflected in the current version of ICC.1:2022.
+
+In 2016 ICC introduced an advanced colour management architecture and profile specification, known as iccMAX, designed for emerging needs that could not be handled by the v4 ICC specification.
+The iccMAX specification was published as ISO 20677 in 2019.ICC continues to maintain both ICC and iccMAX specifications, and works to update them as needed to address changing colour management requirements.
+
+The essential features of the ICC specifications are:
+
+    ICC Specification
+
+From 2001, the ICC specification is known as v4. The v4 specification introduced a number of important changes that reduced ambiguity in previous versions and added important functionality.
+
+Versions published prior to 2001 are known as v2. V2 profiles are still widely used, especially in legacy applications, and a v4 system is able to process a v2 profile.
+
+Third-party specifications that refer to ICC profiles now all cite a v4 version, in some cases referring to a particular dated version of the ICC or ISO 15076-1 specification.
+
+    Current version: Specification ICC.1:2022 (Profile version 4.4.0.0)  Image technology colour management - Architecture, profile format, and data structure
+
+More information on the v4 ICC specification is available here
+
+    iccMAX Specification
+
+Many requests for extensions to the ICC v4 specification required significant changes to the colour management architecture, such as support for spectral data and for modified Profile Connection Spaces. Rather than publish extensions, requiring implementors to make a series of major changes to a well-established code base, it was decided to develop an alternate architecture which encompassed all the envisaged changes. A key feature of iccMAX is that only those features required for a given application need to be implemented. ICS documents provide a means of defining such sub-sets of the specification.
+
+    Current version: Specification ICC.2:2023 (iccMAX) Image technology colour management - Extensions to architecture, profile format, and data structure
+
+    More information about iccMAX is available on the iccMAX page.
+
+    Which specification should I use?
+
+The current ICC v4 specification should be the first choice in almost all cases. It is widely supported in software, operating systems and devices including displays, printers, cameras, projectors and scanners. Application areas such as graphic arts, digital photography and displays have relied on the ICC profile from its inception.
+
+Outside of these traditional application areas some users may have colour management needs that cannot be satisfied with ICC v4. These include connecting via spectral or material channels, or a different colorimetry from the ICC PCS. Additionally, it is envisaged that in some situations the basic matrices, curves and LUTs available in ICC will be insufficient (for example where it is desired to encode a more complex functional transform). An example is in packaging, where complex surface reflectances require additional processing beyond simple colorimetry. In such cases users can consider the use of an iccMAX profile, preferably with the support of an Interoperability Conformance Specification
+
+           LIVE TOPICS
+
+    HDR
+    ICC Amendment: Addition of HDR Profiles sub-class
+    Amendment to CICP tag for HDR
+    ICC Amendment: Headroom Adaptive Gain Curve
+    New HDR metadata tags registered
+    ICC working group on HDR
+
+    iccMAX
+    New document on material adjustment transforms
+    ICC tech note on embedding an iccMAX profile in a v4 profile
+    Interoperability Conformance Specifications approved
+    New version of iccMAX published
+    Tech note on partial adaptation
+    iccMAX published as ISO 20677
+    iccMAX specification and resources
+    iccMAX: a new colour management paradigm (video)
+
+    Security
+    Goals for profile assessment
+    Profile security
+    Android lock screen bug
+
+    ICC
+    Spectral metadata tag
+    Documentation of private tags
+    New ICC officers elected
+    IP policy
+    New ICC specification (v4.4) published
+    Why join ICC?
+
+    Profiles
+    Minimizing the size of output profiles
+    PRMG-based exchange profile for digital print
+    Profiling tools
+    ICC Profile Registry
+    sRGB profiles
+    What is an ICC Profile?
+
+    Colorimetry
+    Colorimetry data
+    White paper on weighting functions
+    ICC tech note on tristimulus calculation
+
+    Research and scholarship
+    Scholarship fund
+    ICC Research Portal
+    Dr Danny Rich
+
+    Miscellaneous
+    Display calibration
+    What is FOGRA39?
+    Consistent colour appearance
+    Colour gamut analysis
+
+           UPCOMING EVENTS
+
+  ICC HDR and Spectral Imaging Experts' Day
+  ICC Meetings Schedule
+
+           Developer Tools
+
+The iccDEV project provides an open source set of libraries and tools that allow for the interaction, manipulation, and application of ICC based color management profiles based on the ICC profile specification and iccMAX profile specification.
+
+ iccDEV is available on GitHub
+
+              About the ICC
+
+                About the ICC
+                Join the ICC
+                Participate
+                Member List
+                Working Groups
+
+              Information
+
+                ICC Specifications
+                Profile Format Introduction
+                Technical Notes
+                White Papers
+                Frequently Asked Questions
+
+              Developer Tools
+
+                   iccDEV
+
+                   Report a Website Issue
+
+                Copyright ©
+                INTERNATIONAL COLOR CONSORTIUM
+
+                Privacy
+                Terms of Service
+                IP Policy

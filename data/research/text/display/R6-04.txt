@@ -1,0 +1,275 @@
+Hybrid Log-Gamma and Displayed Light
+Part of the HDR-TV series. Last updated February 2026.
+
+Introduction
+In production, broadcast, transmission and at home viewing, High Dynamic Range (HDR) media is
+maturing, with BBC R&D being heavily involved in its development, implementation and production
+workflows worldwide. Most of our past and present HDR research can be found here, where the
+goal of this technology is to provide viewers and professionals with a wider range of colours and
+increased dynamic range (difference between the darkest black, and the brightest white) than ever
+achieved before.
+HDR display technology is improving, and viewers are starting to see more of the benefits of HDR,
+blurring the divide between professional and consumer environments. As HDR pictures become the
+norm and begin to find their way into more people’s lives, a detailed understanding of HDR
+technology is important for the industry looking to implement it and can be interesting for the
+consumer using it too.
+HDR media has been standardised by a United Nations specialised agency, The International
+Telecommunication Union (ITU), which defines picture parameters for use in international
+programme exchange and production of HDR content in Recommendation ITU-R BT.2100-3 [1] using
+two different systems:
+•
+
+Perceptual Quantization (PQ),
+
+•
+
+Hybrid Log-Gamma (HLG).
+
+The HLG system was developed through a partnership between the Japanese broadcaster NHK and
+the BBC. It is a relative system that adapts to the display device’s peak luminance. PQ, developed by
+Dolby®, is an absolute system with a peak luminance of 10,000 cd m-2. Although these HDR
+representations are different, it is possible to convert between the two, mathematically, and the
+conversion method is described in ITU-R BT.2408 [2] using a bridge point of 1000 cd m-2. These HDR
+methods both use mathematical transfer functions to map the signal values to the required light
+output on a display, which will be explained in the upcoming sections.
+
+© BBC 2026. All rights reserved.
+
+HDR Mathematical Transfer Functions
+Electro-Optical Transfer Function (EOTF)
+An EOTF is a transfer function for converting a non-linear video input signal into the linear light
+output of a display. These output signals are measured in units of candelas per metre squared
+(cd m-2). The conversion is typically carried out in the display, with the two “flavours” of HDR each
+having their own unique EOTF to convert input signals to display light.
+PQ uses a single EOTF where each non-linear input signal level directly translates to a specific output
+display light value. The luminance output range of a PQ system reaches from a minimum of 0 cd m-2
+to a maximum of 10,000 cd m-2. The full PQ EOTF is explained in greater detail BT.2100-3 [1] in Table
+4, where a non-linear input signal of RGB (1,1,1) will, in a capable display, result in the maximum PQ
+output displayed luminance.
+HLG uses a variable EOTF (described in greater detail BT.2100-3 [1] in Table 5), which is scaled to the
+luminance range of the target display, and adjusted to take account of eye adaptation. This means
+that the maximum HLG non-linear signal (1,1,1) always translates to the nominal display peak
+luminance with all other non-linear input signal levels translating to an output display light value less
+than this display peak luminance. For example, in HLG, the display’s “reference white” (a signal
+commonly used for video monitoring) is specified as 75% of the signal range in BT.2048-8 [2]. For
+HLG at 1000 cd m-2 it will be displayed at 203 cd m-2, but due to the relative nature of HLG, reference
+white (along with all other HLG input signals) luminance will vary. Some example reference white
+values calculated with a surround luminance of 5 cd m-2 are shown in Table 1, below.
+Display Peak Luminance (cd m-2)
+1000
+800
+600
+400
+
+Output reference white (cd m-2)
+203
+171
+137
+100
+
+Table 1: Example reference white luminance values, calculated using the second gamma formula in Rec. ITU-R BT.2100-3,
+Note 5f [1]. Background to the gamma formula is provided in [3].
+
+For PQ, reference white is specified as ~58% of the input signal range and will always be displayed at
+203 cd m-2 on a reference PQ display.
+The Opto-Optical Transfer Function
+The Opto-Optical transfer function (OOTF) in an HDR system maps scene linear light to display light.
+In displays, their light output is not proportional to the light falling on the camera from the scene,
+which means displays can compensate for differences in perception caused by a different eye
+adaptation state. The way PQ and HLG do this conversion differs. The PQ OOTF is a constituent part
+of its Opto-Electrical transfer function (OETF), a function that maps scene light to non-linear PQ
+© BBC 2026. All rights reserved.
+
+signal, whereas the HLG OOTF is a standalone function and uses a “system gamma” to map scene
+light to display light based on the target display’s peak luminance. The system gamma is specified in
+BT.2100-3 [1] Table 5, Notes 5e–5g, and ensures subjective similarity between different peak
+luminance displays. In addition, subjective experiments presented in BT.2390-11 [4] show how the
+system gamma should also be varied for different ambient lighting conditions. Therefore, the system
+gamma in the HLG OOTF can be changed to ensure perceptually consistent images for displays of
+differing luminance, viewed in varied ambient lighting conditions.
+Having documented how these HDR approaches translate input signals into displayed light, to best
+compare these approaches, it’s necessary to understand how we see this displayed light by exploring
+how the human visual system (HVS) works.
+
+The Human Visual System
+The Human Visual System (HVS) is highly complex. Here we describe some of the key principles
+relevant to the development of HLG. The HVS is made up of the eyes, the connecting pathways to the
+visual cortex (the part of the brain that processes all the visual information) and some other parts of
+the brain. The main sensory organ in this system, the eye, is where light enters and is focused on the
+retina. In the retina, there are two light sensitive photoreceptor cell types that are relevant for
+television viewing: cones and rods, that combine to allow humans to perceive light levels as low as 106 cd m-2 and up to 108 cd m-2 as described by Banterle and others [5, p.7] [6, p. 7], but these levels
+describe the extremes of the range from complete dark adaptation to a level that would cause damage
+to the retina. For practical purposes, the visible range can be considered closer to 10-3 cd m2 to 105 cd
+m2 [6, p. 7]. However, people can typically only see detail in scenes that vary by approximately 1:104
+at a given adaptation level [7]. This means that in a scene with a maximum luminance of 1000 cd m-2,
+the human eye would only be able to simultaneously observe a minimum luminance of 0.1 cd m-2 (see
+Figure 1). This range is known as the contrast range. Any detail in a scene that exists outside of this
+range will not be simultaneously observable and will therefore be lost.
+
+© BBC 2026. All rights reserved.
+
+Simult
+
+105 5cd/m
+cd/m2 2
+10
+
+103 3cd/m
+cd/m2 2
+10
+Simulta
+
+Simultaneou
+s dynamic
+range
+
+10-1-1cd/m
+cd/m2 2
+10
+Simult
+10-3-3cd/m
+cd/m2 2
+10
+Simult
+
+Figure 1: Approximate practical dynamic Range of the human eye, with an example contrast range shown between 10 3 cd
+m-2 and 10-1 cd m-2
+
+As a result, an HDR representation will be able to fully encompass the simultaneous dynamic range of
+the eye if it is capable of concurrently displaying a maximum and minimum signal that varies by a
+factor of 10000. Both PQ and HLG can meet this requirement.
+Colour Vision
+As mentioned previously, our eyes observe a scene using cones and rods, but, in the most simplistic
+terms, see colour through three light-sensitive photoreceptor cone cells within the eye that are finely
+tuned to different regions of the visible spectrum (see Figure 2). Due to the spectral sensitivities of
+these three cones, there is only a finite range of colours that the eye can see. Advancements in display
+technology look to bridge the gap between what we can see in the real world using these cones, and
+what we can reproduce on a display. Whilst current displays cannot reproduce all of the chrominance
+(colours) or luminance (brightness) that we can observe with our eyes, it is possible to show the
+chrominance and luminance the display is capable of reproducing as a volume in a 3-dimensional
+colour space.
+
+© BBC 2026. All rights reserved.
+
+Figure 2: CIE 2006 LMS cone fundamentals for two-degree field size in terms of energy [8]
+
+HDR Colour Volumes
+A colour volume is an illustration of the range of colours and brightness levels available in a specific
+colour representation. Due to the different EOTFs employed by PQ and HLG, it is expected that they
+will have different colour volumes. In addition, the PQ colour volume will be fixed but the HLG colour
+volume will depend on the target display peak luminance. These colour volumes can give a helpful
+indication of differences between systems. However, they should not be used for precise quantitative
+comparisons, as the colour system that you use can influence how they appear, and no existing colour
+system accounts for all the nuances of human perception.
+A construct of all the visible colours was obtained by experimental analysis of the HVS and formed the
+CIE 1931 xyY colour representation. The colour system used for HDR television, known as Rec 2020,
+has three colour primaries (red, green and blue) that exist within this xyY colour representation, with
+the xy values of these primaries defined in BT.2020-2 [9]. These xy coordinates form a 2D colour
+triangle in chrominance, where the addition of a luminance component allows a 3D colour
+representation of HDR systems. As both HDR approaches can fully represent a visible contrast range
+of the human eye it is possible to determine two different plots for colour volume for an HDR system:
+the total colour volume (see Figure 3), and a subset of this, a visible contrast range within the colour
+volume (see Figure 4 and Figure 5), based on the HVS being adapted to a specific maximum luminance.
+© BBC 2026. All rights reserved.
+
+Figure 3: The PQ colour volume, which reaches up to 10,000 cd m-2 (left) and HLG colour volume for a peak display
+luminance of 1000 cd m-2 (right) in xyY colour representation.
+
+Figure 4 and Figure 5 show that both the PQ and HLG HDR systems can display many different visible
+contrast ranges of the human visual system. PQ uses a large signal container to encompass many
+contrast ranges, whilst HLG uses system gamma to adapt its displayed light output to match a visible
+contrast range. This means that both implementations are fully capable of matching the luminance
+acuity of the HVS when it is adapted to several maximum luminance levels. However, changes must
+be made to any PQ signal with luminance values that are greater than a target display’s peak
+luminance.
+It should be noted that, to produce a display colour volume like the one shown on the left of Figure 3,
+a display capable of a peak luminance of 10,000 cd m-2 along with the appropriate colour primaries is
+required. There is, however, no current commercially available display that can replicate a peak
+luminance of 10,000 cd m-2, and research suggests [10] that such a high peak luminance would not be
+desirable.
+
+© BBC 2026. All rights reserved.
+
+Figure 4: Example visible contrast ranges of the HVS with peak luminance values of 1000 cd m -2 to 6000 cd m-2, within the
+total colour volume of PQ. The visible contrast range occupies a different part of the PQ colour volume in each plot.
+
+Figure 5: Example visible contrast ranges of the HVS with peak luminance values of 1000 cd m -2 to 6000 cd m-2, within the
+total colour volume of HLG, which also varies with peak display luminance. The visible contrast range occupies the same
+part of the HLG colour volume in each plot.
+
+© BBC 2026. All rights reserved.
+
+Displays and Connected Devices
+The absolute nature of the PQ EOTF means that many manufacturers/display reviewers typically show
+an achromatic ramp of a reference PQ signal alongside the PQ EOTF of the display. This essentially
+shows how faithfully a display represents luminance in a PQ system. Deviations from this curve would
+in theory be variations from the reference and can be used to infer the accuracy of a display. As there
+are no devices that can reach the maximum luminance in PQ, signals that exist outside of the display’s
+capabilities need adapting, typically done through some sort of tone mapping (compressing the
+luminance). In the simplest case, luminance values outside of the display’s capabilities can be clipped
+to the display’s peak luminance, as shown in Figure 6. Many more sophisticated approaches to tone
+mapping exist, such as the EETF proposed in Annex 5 of BT.2408-8 [2], but there is no single approach
+for this tone mapping, making the result unpredictable.
+
+Figure 6: PQ Display Light ramp for reference conditions and an example display.
+
+Due to the relative nature of HLG, and its peak luminance being scaled to the peak luminance of the
+display, no tone mapping is required in correctly implemented HLG. Examples of the varied shapes of
+HLG EOTFs are shown in Figure 7.
+
+© BBC 2026. All rights reserved.
+
+Figure 7: HLG EOTFs for displays with peak luminance of 800 to 4000 cd m -2
+
+Therefore, for any non-linear HLG input, a display of peak luminance of 1000 cd m-2 will have a
+different luminance output compared to a display of differing peak luminance. However, the system
+gamma in HLG (that varies based on display peak luminance and display surround brightness) allows
+the video to appear subjectively similar, due to the relationship between HLG system gamma
+correction and changes in perception due to eye adaptation for different peak luminance displays and
+surround illuminations. This corrected appearance on an HLG display is also completely predictable
+because there is no additional tone mapping required.
+
+© BBC 2026. All rights reserved.
+
+Concluding Remarks
+In a display, if its peak luminance is used in the implementation of the HLG EOTF, a perceptually similar
+picture across all devices can be achieved when using HLG. Moreover, given the knowledge of the
+display peak luminance used in the HLG EOTF, the output values expected from this display can be
+accurately calculated.
+Furthermore, if devices are connected to a display, their “flavour” of HDR will decide how it is
+displayed. If the device uses PQ signalling, unless connected to a 10,000 cd m-2 display, some tone
+mapping will be required either in the peripheral device (if it knows the display capabilities) or in the
+display. When the connected device uses an HLG non-linear output signal, the signal would be
+subjectively similar across the full range of display luminance levels on the market today, without the
+need for any tone mapping in the device or the display. Therefore, using HLG is great for numerous
+displays and viewing conditions without the need for any tone mapping.
+
+References
+1. Recommendation ITU-R BT.2100-3, Image Parameter values for high dynamic range television
+for use in production and international programme exchange, 02/2025
+2. Report ITU-R BT.2048-8, Suggested guidance for operational practices in high dynamic range
+television production, 11/2024
+3. Borer T, Display of High Dynamic Range Images Under Varying Viewing Conditions, BBC R&D
+White Paper 369, British Broadcasting Corporation, 12/2019.
+https://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP369.pdf
+4. Report ITU-R BT.2390-11, High dynamic range television for production and international
+programme exchange, 03/2023
+5. Banterle, F., Artusi, A., Debattista, K. and Chalmers, A., Advanced High Dynamic Range Imaging:
+Theory and Practice, 2011.
+6. Van den Branden Lambrecht, C. J. (editor), Vision Models and Applications to Image and Video
+Processing. Kluwer Academic Publishers, 2001
+7. Kunkel, T. and Reinhard, E, 2010. A reassessment of the simultaneous dynamic range of the
+human visual system. In Proceedings of the 7th Symposium on Applied Perception in Graphics
+and Visualization (APGV '10), Association for Computing Machinery, New York, NY, USA, 17–24,
+2010 https://doi.org/10.1145/1836248.1836251
+8. CIE 2006, CIE 2006 LMS cone fundamentals for 2° field size in terms of energy, International
+Commission on Illumination (CIE), Vienna, Austria, DOI: 10.25039/CIE.DS.tijidesg
+9. Recommendation ITU-R BT.2020-2, Parameter values for ultra-high-definition television systems
+for production and international programme exchange, 10/2015
+10. Boitard, R., Smith, M., Zink, M., Damberg, G., and Ballestad, A., Using High Dynamic Range Home
+Master Statistics to Predict Dynamic Range Requirement for Cinema, SMPTE 2018 Annual
+Technical Conference & Exhibition, Los Angeles, CA, USA.
+
+© BBC 2026. All rights reserved.
+
+

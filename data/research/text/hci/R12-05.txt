@@ -1,0 +1,2789 @@
+Accessible Color Sequences for Data Visualization
+
+Skip to main content
+
+Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub
+Submit in GitHub
+
+Why HTML?
+
+Report Issue
+
+Back to Abstract
+
+Download PDF
+
+Contents
+
+Reading mode
+
+Colour theme
+
+Abstract.
+
+1 Introduction
+
+2 Related Work
+
+3 Generating Color Sets
+
+3.1 Additional accessibility constraints
+
+3.2 Random Set Creation
+
+4 Color-sequence Survey
+
+5 Modeling Aesthetic Preference
+
+6 Results
+
+6.1 Performance of Model
+
+6.2 Validation of Model
+
+6.3 Final Color Sets
+
+6.4 Final Color Sequences
+
+7 Discussion
+
+8 Comparison with Existing Color Sequences
+
+9 Conclusions
+
+References
+
+A Survey Introduction and Directions
+
+B Creating a Maximally-distant Sequence
+
+C Marker-lightness Analysis
+
+D Color-naming Model
+
+License: arXiv.org perpetual non-exclusive license
+
+arXiv:2107.02270v3 [cs.GR] 29 Feb 2024
+
+Accessible Color Sequences for Data Visualization
+
+CCS: Human-centered computing Empirical studies in visualizationCCS: Human-centered computing Accessibility design and evaluation methodsCCS: Computing methodologies Discrete space search
+
+Matthew A. Petroff
+
+Affiliation: Johns Hopkins University, Department of Physics & Astronomy, 3400 N Charles St, Baltimore, Maryland, 21218, USA
+
+Affiliation: Harvard & Smithsonian, Center for Astrophysics, 60 Garden St, Cambridge, Massachusetts, 02138, USA
+
+email: mpetroff@cfa.harvard.edu
+
+Abstract.
+
+Color sequences, ordered sets of colors for data visualization, that balance aesthetics with accessibility considerations are presented. In order to model aesthetic preference, data were collected with an online survey, and the results were used to train a machine-learning model. To ensure accessibility, this model was combined with minimum-perceptual-distance constraints, including for simulated color-vision deficiencies, as well as with minimum-lightness-distance constraints for grayscale printing, maximum-lightness constraints for maintaining contrast with a white background, and scores from a color-saliency model for ease of use of the colors in verbal and written descriptions. Optimal color sequences containing six, eight, and ten colors were generated using the data-driven aesthetic-preference model and accessibility constraints. Due to the balance of aesthetics and accessibility considerations, the resulting color sequences can serve as reasonable defaults in data-plotting codes, e.g., for use in scatter plots and line plots.
+
+Keywords:
+color, scientific visualization, color-vision deficiency, crowdsourcing
+
+1. Introduction
+
+With the rise of electronic publishing starting in the 1990s, scientific visualization, in particular data plotting in scientific publications, switched from primarily using only black and white to primarily using color to represent variables and data. Although these new colorful plots are arguably more aesthetically pleasing, additional problems were introduced due to the somewhat-arbitrary choice of colors. In the case of continuous variables, these shortcomings have been addressed with the introduction of perceptually-uniform colormaps such as viridis (van der Walt and Smith, 2015) and parula (Eddins, 2014), which have begun to replace the use of severely-flawed rainbow colormaps such as jet (Moler, 2015),11
+1
+
+Note that even improved rainbow colormaps such as turbo (Mikhailov, 2019) are not accessible for individuals with color-vision deficiencies. a subject on which much has been written (Rogowitz and Treinish, 1998; Light and Bartlein, 2004; Crameri et al., 2020). The cividis colormap goes one step further, explicitly optimizing for both individuals with normal color vision and those with color-vision deficiencies (Nuñez et al., 2018).
+
+Although there are no reliable global estimates, the prevalence of color-vision deficiencies is as high as 8% in certain sub-populations (Birch, 2012). Human color vision works through the use of long (L), medium (M), and short (S) wavelength color receptors, known as cones, which are sensitive to spectra perceived as red, green, and blue, respectively. Color-vision deficiencies, also commonly known as colorblindness, arise when one—or more—of these cones is either missing or has an altered spectral response. The most common types of color-vision deficiencies are deuteranomaly and protanomaly, which result from altered M and L cones, respectively. The complete lack of M or L cones, respectively known as deuteranopia and protanopia, is also somewhat common. Collectively, these four deficiencies are sometimes referred to as “red–green colorblindness,” since they affect the cones responsible for perceiving red or green, although red and green are not commonly confused with each other (Lillo et al., 2013); instead, any color that contains the affected primary color is affected, e.g., protanopes have issues differentiating between blue and purple, since the red that is added to blue to form purple is not perceived. These common color-vision deficiencies are primarily hereditary. As they are caused by recessive genes linked to the X chromosome, they primarily affect men (Neitz and Neitz, 2011). Altered S cone response and the lack of S cones are known as tritanomaly and tritanopia, respectively, but these conditions are much less common, as is monochromacy, the complete lack of color vision (Sharpe et al., 1999).
+
+While colormaps for plotting continuous variables have been improved in recent years based on research into perceptual uniformity, color sequences---ordered sets of colors used for categorical plotting,22
+2
+
+The phrase color cycles is also used to refer to such sequences, since plotting codes will cyclically reuse colors in the sequence when the number of items to be plotted exceeds the number of colors in the sequence. e.g., line plots and scatter plots—have not received similar attention. These colors—or tones, as defined by Bertin (1983)—are utilized as a retinal variable to plot distinct components in the same visualization. Particular color sequences have previously been proposed (Brewer et al., 2003; Okabe and Ito, 2008), but they have been created based on a designer’s preferences instead of using data-driven derivations. In this paper, the term color set is used to refer to a set of colors when their order does not matter, while the term color sequence is used when the order does matter. Despite the prevalence of color-vision deficiencies, the default color sequences used in many plotting codes are not accessible to individuals without normal color vision. As a society, we have recognized the need to include individuals with atypical needs through reasonable accessibility accommodations, e.g., curb cuts and closed captioning, and that such accommodations often benefit individuals beyond those that the accommodations were intended to help (Blackwell, 2016); there is a need for data-visualization practitioners to make similar accommodations for common color-vision deficiencies.33
+3
+
+Alternative data presentation methods for use by individuals for whom careful color choice is not enough of an accommodation are also important, but they are beyond the scope of the present work.
+
+In designing an accessible (unordered) color set to be used for general-purpose categorical plotting, cf. for continuous colormaps Bujack et al. (2018), the following aspects should be considered:
+
+•
+
+A minimum perceptual distance between set colors, including for individuals with color-vision deficiencies, should be enforced to ensure accessibility.
+
+•
+
+A minimum lightness distance between set colors should be enforced to aid with legibility in grayscale printing or display and to aid with accessibility.
+
+•
+
+Very light and very dark colors should be avoided for accessibility and visual weight reasons.
+
+•
+
+Colors that are aesthetically pleasing to a broad audience should be chosen.
+
+•
+
+Colors that can be unambiguously named should be favored, to facilitate verbal and written descriptions.
+
+When these colors are used in an ordered color sequence, additional aspects should be taken into account:
+
+•
+
+An ordering that is aesthetically pleasing to a broad audience should be used.
+
+•
+
+Since colors at the end of the sequence will not be used when the number of categories to plot is smaller than the number of colors in the sequence, the colors toward the beginning of the sequence should have larger perceptual and lightness distances between them, to aid with accessibility, and should avoid reusing the same basic color term where possible, to help avoid ambiguity in verbal and written descriptions.
+
+As some of these considerations conflict with each other, a balance between them needs to be found, but many of the individual considerations can and will be approached separately. The final result will not be ideal from an aesthetics perspective nor from an accessibility perspective; it aims to be a compromise that accommodates individuals with common color-vision deficiencies while still being palatable to those with typical color vision and being reasonably aesthetically pleasing in a general sense. By accommodating accessibility aspects, the result will also benefit those with normal color vision when plots are viewed in less-than-ideal display conditions, e.g., on washed-out projection screens.
+
+The accessibility concerns can be addressed through technical means by enforcing a minimum distance between colors in a perceptually-uniform color space and by using color-vision-deficiency simulations to also enforce the minimum distance for various color-vision deficiencies. However, a color sequence should also be aesthetically pleasing, to make it easier on the eyes and to encourage adoption of it, which is a matter of personal preference that cannot be directly accounted for with color-perception calculations. To address this, random accessible color sequences were generated and then presented as part of an online survey in an attempt to crowdsource data on aesthetic preference. The results of this survey were then used to train a machine-learning model to quantify aesthetic preference, which was in turn used to rank the randomly-generated color sequences in concert with accessibility constraints in order to select the ones that were both aesthetically pleasing and accessible, including to individuals with color-vision deficiencies.
+
+The remainder of this paper is organized as follows. We start by discussing related work in Section 2, before moving on to cover a procedure for generating random accessible color sets in Section 3. Next, we discuss a color-sequence survey that was used to collect aesthetic-preference data in Section 4, a model constructed using the data in Section 5, and results from the model and other color-sequence-accessibility constraints in Section 6. Finally, we provide a discussion of the results in Section 7, before making a comparison to existing color sequences in Section 8 and concluding in Section 9.
+
+2. Related Work
+
+Previous work on color sets for visualization can primarily be categorized as designer color sequences, tools for creating custom color sets, and procedures for producing fixed color sequences that are optimal by a particular metric. There is also literature on adapting colors to a particular visualization, such as by using semantically-meaningful colors (Setlur and Stone, 2016) or by accounting for feature adjacency or overlap (Lu et al., 2021; Yuan et al., 2022), but such work will not be considered here further, since the goal of the present work is to devise generally-applicable color sequences, although both Lu et al. (2021) and Yuan et al. (2022) are notable for applying machine learning techniques. The most well-known work in the designer category is the ColorBrewer tool (Brewer et al., 2003), which presents a series of hand-crafted color sequences of various types, which were designed by an expert, primarily for use with visualizing data on a map. Also in this category are Okabe and Ito (2008) and Tol (2021), which present color sequences that were hand-crafted to maintain accessibility for color-vision-deficient individuals, and Zeileis et al. (2009), which presents a procedure for constructing color sequences.
+
+Two notable examples in the category of tools for creating custom color sets are the I Want Hue tool (Jacomy, 2013), which uses a rule-based approach for guiding custom color set creation, and the Colorgorical tool (Gramazio et al., 2017), which combines a set of adjustable parameters with some degree of stochasticity to generate custom color sets that attempt to be both aesthetically-pleasing and accessible. Earlier rule-based tools include those described in Bergman et al. (1995), Healey (1996), Meier et al. (2004) and Hu et al. (2012), the latter two of which are not specifically targeted at data visualization. Other tools not specifically targeted at data visualization are those of O’Donovan et al. (2011) and Mellado et al. (2017). In O’Donovan et al. (2011), the authors developed an aesthetic-preference model based on color themes published in two different online communities for graphic designers to share such themes as well as survey data; they then used this model to develop tools for optimizing an input color sequence, for extracting a color sequence from an image, and for suggesting additional colors to extend a partial color sequence. In Mellado et al. (2017), a framework for interactive optimization of existing palettes is presented.
+
+Finally, a significant example of optimizing to a metric is Glasbey et al. (2007), which alternatively used sequential search or simulated annealing to create color sequences that maximized the distance between colors in the CIELAB color space. Previously, Campadelli et al. (1999) had used a graph-based algorithm to find a color set that maximized the distance between colors in the CIELUV color space but with a more limited set of input colors. Earlier work with a similar goal—but published prior to the development of perceptually-uniform color spaces—is that of Kelly (1965). Both Troiano et al. (2008) and Yanagida et al. (2014) presented algorithms for modifying existing color sequences to improve their accessibility to color-vision-deficient individuals.
+
+Unfortunately, much of this previous work has generally not considered accessibility for color-vision-deficient individuals, although some work beyond visualization, such as choosing palettes for web design (Tigwell et al., 2017), has done so. Additionally, the existing data-driven approaches have generally not attempted to simultaneously account for both aesthetic preference and accessibility.
+
+3. Generating Color Sets
+
+In order to create accessible color sets, a minimum perceptual distance between colors must be enforced. The perceptual distance between two colors is calculated by determining the Euclidean distance between the two colors, Δ​E′\Delta E^{\prime}, in the CAM02-UCS perceptually-uniform color space (Fairchild, 2013; Luo and Li, 2013). This color space was designed such that a Euclidean distance of one between two color coordinates corresponds to an equal perceptual color difference throughout the color space for individuals with normal color vision. Note that observing conditions affect color perception, so the color-difference distance that corresponds to a just-noticeable difference depends on the observing conditions, including the size of the colored regions (Szafir, 2018). Regardless of the just-noticeable-difference color distance, larger distances correspond to easier-to-differentiate colors, up to a point (Carter and Silverstein, 2010), and these easier-to-differentiate colors are more accessible.
+
+In order to account for color-vision deficiencies, the method presented by Machado et al. (2009) is used to simulate the appearance of colors for color-vision-deficient individuals,44
+4
+
+The method presented in Machado et al. (2009) does not specify how its simulation matrices should be applied to RGB colors. This was noted by Harding et al. (2020), which also notes that the figures in Machado et al. (2009) were created by applying the simulation matrices to gamma-encoded sRGB values. Here, we apply the matrices to linear sRGB values, as was also done by Nuñez et al. (2018) and Harding et al. (2020). and CAM02-UCS is then used to calculate and enforce a minimum perceptual distance for the transformed colors, with separate simulations performed for protanopia, deuteranopia, and tritanopia. The method presented in Machado et al. (2009) allows for simulating both dichromacy, the complete lack of one cone, and various severities of anomalous trichromacy, the shift in spectral response of a cone. The method was chosen due to this support of anomalous trichromacy, as well as since the method is physiologically-motivated and since the authors validated it to some degree with experimental data. Additionally, the same simulation and perceptual-distance calculation techniques were used in Nuñez et al. (2018) for creating the cividis colormap, except Nuñez et al. (2018) did not consider tritanopia. More specifically, we define the distance metric Δ​Ecvd\Delta E_{\text{cvd}} for colors c1c_{1} and c2c_{2} as
+
+(1)
+
+Δ​Ecvd​(c1,c2)=mins∈sev.⁡min⁡{Δ​E′​[c1,c2]Δ​E′​[deuts​(c1),deuts​(c2)]Δ​E′​[prots​(c1),prots​(c2)]Δ​E′​[trits​(c1),trits​(c2)]},\Delta E_{\text{cvd}}(c_{1},c_{2})=\min_{s\in\text{sev.}}\min\begin{Bmatrix}\Delta E^{\prime}[c_{1},c_{2}]\\
+\Delta E^{\prime}[\text{deut}_{s}(c_{1}),\text{deut}_{s}(c_{2})]\\
+\Delta E^{\prime}[\text{prot}_{s}(c_{1}),\text{prot}_{s}(c_{2})]\\
+\Delta E^{\prime}[\text{trit}_{s}(c_{1}),\text{trit}_{s}(c_{2})]\end{Bmatrix},
+
+where Δ​E′\Delta E^{\prime} is the CAM02-UCS color distance and deuts\text{deut}_{s}, prots\text{prot}_{s}, and trits\text{trit}_{s} are the color-vision-deficiency simulation results of Machado et al. (2009) for severity ss for deuteranomaly, protanomaly, and tritanomaly, respectively. Unless otherwise noted, all integer severities are included, {1​…​100}\{1\ldots 100\}.
+In addition, a minimum lightness distance, Δ​J′\Delta J^{\prime}, is enforced to maintain accessibility for individuals with monochromacy and for accommodating grayscale printing. While calculations are performed using CAM02-UCS, colors are defined using 8-bit integer sRGB colors.
+
+3.1. Additional accessibility constraints
+
+Additional accessibility aspects also need to be considered, specifically maximum lightness and compatibility with grayscale printing. A maximum lightness value needs to be set to maintain sufficient contrast with a white background. While no minimum-contrast standards exist for visualizations, such standards do exist for text, specifically the W3C Web Content Accessibility Guidelines 2.1 standard (Kirkpatrick et al., 2018), but these guidelines are not a good fit for visualizations.55
+5
+
+The guidelines also define color contrast in terms of the (linear) sRGB color space, which is not perceptually uniform. As only two colors need to be considered for text content—the text color and the background color—much-stricter contrast guidelines can be used. Thus, following these guidelines, even those meant for large heading text, eliminates the use of most lighter colors. With fewer possibilities, the resulting color set must have a smaller minimum perceptual distance, which is problematic.
+
+Fortunately, experimental data on how lightness affects plot readability has been collected, specifically by Smart and Szafir (2019), whose authors conducted an experiment where two scatter-plot markers of the same color and size but potentially of different shapes were presented along with gray distractor markers to research-survey respondents. The respondents were asked to answer as quickly and accurately as possible, and response times and accuracy were recorded, for markers of various CIELAB lightness, L∗L^{*}.66
+6
+
+CIELAB lightness, L∗L^{*}, is approximately equivalent to CAM02-UCS lightness, J′J^{\prime}. In their analysis, the authors considered how lightness affects accuracy, finding that it decreased for L∗>92L^{*}>92. While only the use of extremely-light colors affected accuracy, darker—but still light—colors may also make it difficult to discern marker shape and thus negatively affect the readability of a scatter plot; very dark and very light colors are generally poor choices for data visualization (Tufte, 1990). The authors of Smart and Szafir (2019) published their raw data, allowing for a reanalysis of it in terms of how lightness affects response time; this reanalysis is described in Appendix C. It found that for 0.25°-size markers, response time increased for L∗>84.6L^{*}>84.6. As this value should be used as a minimum requirement and since color sets with fewer colors allow for more flexibility, stronger restrictions with increased readability can be placed on color sets with fewer colors.
+
+Although the primary use-case for the color sequences being discussed here is use with emissive color-capable digital display devices, grayscale is a valid alternative display mode that still needs to be considered. Grayscale printing or display is handled by the lightness-difference restriction for monochromacy. Color printing was not specifically considered, since the printable gamut depends on the printing process and paper and thus results in much variability in appearance; however, the grayscale considerations also apply to color printing, so this omission is not a significant issue.
+
+A final consideration for accessibility is the interaction between color perception and language, but unlike the previously-discussed color- and lightness-distance considerations, the interaction with language is a softer constraint, which mostly affects communication about color. Thus, it will only be used as part of the ranking criteria used to generate the final results, so discussion of this is aspect is postponed to the discussion of the final results in Sections 6.3 and 6.4.
+
+3.2. Random Set Creation
+
+In order to randomly generate accessible color sets, a rejection-sampling-based method is used. This process is agnostic to the exact minimum perceptual distance, and different constraints will be used when differently-sized color sets are desired, since a larger minimum perceptual distance can be enforced when fewer colors are needed. Since sRGB to CAM02-UCS conversions are computationally expensive, but the ∼\sim16.8 million possible 8-bit sRGB colors easily fit in memory, the CAM02-UCS colors are precomputed for every possible color, both for normal color vision and for the three types of dichromacy.
+
+To generate a color set, a starting color is chosen at random. Then, each possible color is checked to see if it is far enough away in both lightness and perceptual distance, both for normal color vision and for color-vision deficiencies, at the maximum color-vision deficiency severity, dichromacy, i.e., Δ​Ecvd\Delta E_{\text{cvd}} is calculated for only a single severity, 100. Of these remaining colors, one is chosen at random using rejection sampling in the CAM02-UCS color space. The process is then repeated until the color set contains the desired number of colors or no colors matching the distance criteria remain in the sRGB gamut. Checking each possible color prior to rejection sampling is done as this method is guaranteed to complete in finite time—unlike rejection sampling alone—since rejection sampling is not performed when there are no remaining candidate colors. After the color set is generated, it is checked at intermediate levels of color-vision-deficiency severity to ensure that the minimum-perceptual-distance requirement is met there as well, i.e., Δ​Ecvd\Delta E_{\text{cvd}} is calculated with severities {1​…​100}\{1\ldots 100\}. If the distance requirement is not met, the color set is thrown out. Checking a coarse color-vision-deficiency interval during set generation was tried but removed, since the performance penalty outweighed the gains from having to try again fewer times.
+
+With this method in place, it is now possible to randomly generate color sets of various sizes that meet various minimum-perceptual-distance and minimum-lightness-distance requirements. Color sets containing six, eight, and ten colors were generated using this method, with minimum perceptual distances of 20, 18, and 16, respectively. The minimum perceptual distance constraints were chosen as a compromise between maximizing accessibility and allowing for an expanded range of different color sets in order to allow for more leeway for aesthetic preference. The choice of the constraints was informed by an analysis that created a maximally-distant color sequence via a sequential-search-algorithm method, which is described in Appendix B.
+
+Two groups of color sets were generated, with 10k of each size for each group. The first used a minimum lightness distance of 2 for all three set sizes and a lightness range of J′∈[40,90]J^{\prime}\in[40,90], where J′J^{\prime} is the CAM02-UCS lightness value, truncating the gamut to ∼\sim13.1 million colors. These values were chosen to eliminate sets with egregiously-bad accessibility but not excessively constrain the sets. The maximum minimum-perceptual distances among the generated sets of color sets were 24.3, 20.2, and 18.0 for the configurations with six, eight, and ten colors, respectively.
+
+For the second group of color sets, tighter constraints were used. Based on the previously-mentioned lightness analysis, which favored L∗<84.6L^{*}<84.6, the minimum color distances for each set length are also used for minimum lightness distance from the white background for this group of color sets, with lightness ranges of J′∈[40,80]J^{\prime}\in[40,80], J′∈[40,82]J^{\prime}\in[40,82], and J′∈[40,84]J^{\prime}\in[40,84] used for color sets of length six, eight, and ten, respectively. For improved accessibility in grayscale, the minimum lightness difference was increased to allow a maximum of three additional colors in the lightness range, resulting in a minimum Δ​J′\Delta J^{\prime} of 5.0, 4.2, and 3.6 for sets of six, eight, and ten colors, respectively. With these additional restrictions, an additional group of color sets were generated. The maximum minimum-perceptual distances among these new sets of color sets were 23.6, 19.6, and 16.9 for the configurations with six, eight, and ten colors, respectively.
+
+The first group of color sets, with the looser constraints, were used for the aesthetic preference survey described in the next section, while the second group of colors sets, with the tighter constraints, were used for the final results, described in Section 6.3.77
+7
+
+Due to a bug in the original version of the color-set-generation code that caused out-of-gamut colors to be wrapped into the sRGB gamut, the rejection sampling done for the first group of sets was not done strictly in CAM02-UCS. This bug was identified and fixed before the second group of sets were generated. As the second group of color sets were drawn from a gamut that is a subset of the original gamut, any modeling of the aesthetics of the first group can be used without extrapolation on the second group. In retrospect, it likely would have been better to have used the second, tighter set of constraints for the aesthetic preference survey as well, but the author had a naive hope that the survey would receive significantly more responses than it did, such that the looser constraints would have made the results more-generally useful.
+
+4. Color-sequence Survey
+
+While one could take an ontological approach to modeling aesthetic preference by trying to define a set of rules that make a pleasing color sequence, as is done by I Want Hue (Jacomy, 2013), such a method is error-prone and substantially biased toward the personal preferences of the drafter of the rules. Instead of using ontologies, an alternative approach that is gaining traction in many fields is to infer a pattern from a large dataset using machine-learning techniques. This is the approach pursued here.
+
+To this end, an online color-sequence survey was created.88
+8
+
+While active, the survey was accessible at: https://colorcyclesurvey.mpetroff.net/ After presenting the user with an introduction, a color-vision-deficiency questionnaire, and directions and after obtaining consent for the data collection, the primary survey started. The introduction and directions are reproduced in Appendix A. In it, the user was presented with two of the color sets described in the previous section and was asked to choose the one that was, in the user’s opinion, more aesthetically pleasing as a gestalt. Then, four random orderings of the chosen set were displayed, and the user again made a selection to taste. This basic process was then repeated again and again, with sets of either six or eight colors; there was no fixed end point. When the survey was first deployed, sets with ten colors were also presented, although this option was removed after a short period of time to increase the number of responses for the other two set sizes. For the choice of color set, each set was presented ordered by hue angle, since this makes the two sets easier to compare than if they were randomly ordered (or ordered by RGB values). Only two sets were presented to make for an easier choice. Additionally, a line-plot or scatter-plot rendering was shown with each color set when screen space was available, i.e., not on mobile devices. The line thicknesses and marker sizes were randomly varied. A screenshot of the survey page is shown in Figure 1.
+
+Figure 1. Color survey sets interface. The survey respondent was presented with two separate color sets and asked to choose the more pleasing set; after this step, four possible orderings were presented, and the respondent was asked to choose the most pleasing ordering. The plot rendering was randomly changed between a line plot and a scatter plot, and different line thicknesses and marker sizes were used. The rendering was not shown on smaller screens and was not shown when picking orderings.Screenshot of color survey sets interfaceA screenshot showing the color survey sets interface is presented. It shows two boxes, each with a selection button. Each box contains eight colored boxes and a line plot with eight lines of the same colors; these colors represent the colors in a specific color set. In the top right corner, there is a running count of the number of responses the user has provided.
+
+For the choice of ordering, four orders were presented, since multiple orderings are easier to compare than multiple sets, since the colors are all the same. Asking the user to order the colors to taste, instead of presenting possible orderings, was considered, but it was decided that while such an approach yields more information per response, it takes much longer and requires more effort, so each user would likely respond many fewer times. Thus, the simpler approach of presenting four possible ordering was taken.
+
+The survey operated for approximately two years, from December 2018 through December 2020. It was promoted in user communities, primarily that of Matplotlib / Python, and was also linked to from banners on the author’s personal website99
+9
+
+https://mpetroff.net/ and that of the Pannellum panorama viewer (Petroff, 2019). Participation was entirely voluntary, and no compensation was offered. The survey collected ∼\sim22k responses from ∼\sim2.2k user sessions. More specifically, there were 10 347 six-color, 10 371 eight-color, and 1705 ten-color responses recorded. For 5.5% of the user sessions, the respondent self-identified as having some form of color-vision deficiency. Based on partial IP addresses, the countries, in decreasing order, with the largest number of user sessions were the United States, Germany, the United Kingdom, and Japan;1010
+10
+
+The 2019-12-24 release of the MaxMind GeoLite2 Country geolocation database was used to map partial IP addresses to countries. these four countries accounted for just over half of the user sessions.
+
+5. Modeling Aesthetic Preference
+
+In order to create a quantified measure of aesthetic preference, models must be constructed such that they can rank sets of color sets or color sequences, and model parameters must be able to be inferred from the pairwise responses collected using the previously-discussed survey. Ideally, these models should take a single color set or color sequence as an input and produce a continuous numerical output score, since this results in a simplified ranking process when compared to a model that takes two inputs and produces a binary-preference output. Additionally, a single model that works for a range of different color set or sequence sizes would be preferred, since it could be generalized to additional sizes. This would make it necessary to have only two models, one for scoring color sets and one for scoring color sequences for a given color set. To this end, a model was designed using an artificial-neural-network technique. Artificial neural networks consist of a set of units connected with trainable weights and nonlinear transformations and, given a sufficient number of parameters, can be used to approximate arbitrary functions (Russell and Norvig, 2010).
+
+To meet the requirement that the model can be trained using pairwise data while still producing a continuous numerical output score, a conjoined network architecture (Bromley et al., 1993) was chosen. In such an architecture, the outputs of two identical copies of a network with shared weights are connected together for the training process, in this case with a subtraction operation. Each copy takes one input from the training pair, and the result of the subtraction operation joining the outputs of the two copies is used to train the model using a binary-cross-entropy loss function. This effectively trains each copy to produce a score for its input. Once the training process is complete, the joining operation is removed, and a single copy is used with a single input to produce an output score.
+
+To allow a single model to be used with different input sizes, the model was designed to use a hybrid convolutional architecture. The individual colors in a color set or sequence are passed to the network as CAM02-UCS coordinates, divided by 100 for normalization. Each color is then passed through two dense, fully-connected network layers, each with five nodes. The weights for these layers are shared between each input color, so the number of input colors does not affect the number of weights in this portion of the network. These layers can be thought of as a way of learning an optimal encoding for the input colors. The outputs of the fully-connected layers are then passed through a set of three depthwise-separable convolution layers, with five, three, and one output channels, respectively; a kernel size of 5 is used, and the inputs are zero-padded before the kernel is applied such that the output shape is identical to the input shape. As these layers perform convolutions, they again do not depend on the number of input colors. Both the fully-connected layers and the convolution layers are each followed by an exponential linear unit (ELU) non-linear activation function (Clevert et al., 2016). The output of the final convolution layer is averaged and then passed through a sigmoid activation function, producing an output score. This is repeated for the second half of the conjoined network, and the two scores are differenced and passed through a final sigmoid activation function. A graphical overview of this architecture, which contains 167 trainable parameters, is presented in Figure 2.
+
+Input Color ( J′J^{\prime}, a′a^{\prime}, b′b^{\prime} )DenseDenseConcatenateSep. Conv. 1DSep. Conv. 1DSep. Conv. 1DReduce MeanDifferencePrediction OutputTraining Output5555N×5N\times 5N×5N\times 5N×3N\times 3N×1N\times 111First copy is subtractedfrom second copy11ELUELUELUELUELUSigmoidSigmoidNN copiesOne copy per color in setWeights are sharedbetween copiesTwo conjoined copies used during trainingOne copy used for predictionsWeights are shared between copies
+Figure 2. Artificial-neural-network architecture overview. Shading denotes nodes with trainable parameters, and the numbers next to nodes denote their output dimensions. The 1D separable convolutions use a kernel of size 5, and the inputs are zero-padded before the kernel is applied such that the output shape is identical to the input shape. For the set model, the input colors were ordered along one of the three CAM02-UCS axes, and a separate copy of the model was independently trained for each ordering; the outputs of the three copies were then averaged. For the sequence model, the input colors were ordered per the sequence ordering.Graphical representation of artificial-neural-network architectureA graphical representation of the artificial-neural-network architecture described in the text is shown. At the top of the figure, a box contains an "input color" node, followed by a "dense" node with the numeral 5 next to it, an "ELU" node, a "dense" node with the numeral 5 next to it, and an "ELU" node. The box is labeled to indicate that there are N copies of it, that there is one copy per color in the color set, and that weights are shared between copies. The box is followed by a "Concatenate" node labeled with "N x 5", a "Sep. Conv. 1D" node labeled "N x 5", an "ELU" node, a "Sep. Conv. 1D" node labeled "N x 3", an "ELU" node, a "Sep. Conv. 1D" node labeled "N x 1", an "ELU" node, a "Reduce Mean" node with the numeral 1 next to it, and a "Sigmoid" node. Next to the "Sigmoid" node is an arrow pointing to a "Prediction Output" label. The previously-mentioned nodes are all contained in a box labeled to indicate that there are two conjoined copies used during training, that there is one copy used for predictions, and that weights are shared between copies. The box is followed by a "Difference" node with the numeral 1 next to it and labeled to indicate that the first copy is subtracted from the second copy. This node is followed by a "Sigmoid" node, which is followed by an arrow pointing to a "Training Output" label.
+
+The same model architecture is used for handling both the set data, where ordering does not matter, and the sequence data, where the ordering does matter. However, separate model instances are used. For the sequence data, there is one obvious choice for ordering the input data, the original sequence order, so this is what is used. The choice of ordering for the set data is not as straightforward. In the end, three orderings were used, corresponding to the set colors sorted along the three CAM02-UCS axes. A separate model instance was independently trained using each ordering on the same data, and the resulting output scores are averaged. This method was used as it was found to produce better results than using any of the axes individually or by ordering the colors based on hue angle.1111
+11
+
+When the data were ordered by hue angle, the padding for the convolution layers was modified to cyclically wrap to avoid boundary effects. The three-model ensemble has a total of 501 trainable parameters.
+
+Ideally, the number of pairwise responses would greatly exceed the number of color sets with which to train the model. However, the number of responses is roughly equal to the number of color sets, and the response data have significant variance given that aesthetic preference is subjective and not always clear. Thus, care must be taken to maximize the amount of information extracted from the survey data while preventing overfitting of the model and minimizing the effect of the data split and initialization values on the training process. To this end, bootstrap aggregation (Breiman, 1996), i.e., bagging, was used to train a homogeneous ensemble of 100 models in parallel. For each model, training data were randomly drawn from the responses with replacement, creating 100 distinct training sets while still using all of the available data and allowing for overfitting to be checked for; each training set had a number of entries equal to 80% of the total number of survey responses for sets containing six colors. For each model, a test set was created using the responses not used in the training set. The outputs of the ensemble are averaged to produce the final output score. Data with six colors and with eight colors were used simultaneously during training but were treated separately when creating the training and test splits. Data with ten colors were not used.
+
+The model ensembles were each trained, in a deterministic manner, for 120 epochs using the RMSprop optimization algorithm (Tieleman and Hinton, 2012) with a learning rate of 0.01 and a batch size of 1024; L2 activity regularization was applied to all parameters with a value of 0.0001. Two separate model ensembles were trained, one for color sets and one for color sequences. In the case of color sequences, each response was converted from being a pick of the best of four possible orderings into three pairwise responses, i.e., the preferred ordering paired with each of the three worse orderings.
+
+6. Results
+
+6.1. Performance of Model
+
+On the train set, the final set model achieved accuracies of 58.7% and 58.0% for the six-color and eight-color data, respectively. On the test set, it achieved accuracies of 57.8% and 57.0% for the six-color and eight-color data, respectively. The overall accuracies on the entire dataset were 58.2% and 57.5% for the six-color and eight-color data, respectively.1212
+12
+
+This is not quite the same as the weighted average of the train- and test-set accuracies due to the stochastic nature of bagging.
+
+The final sequence model achieved train-set accuracies of 55.7% and 55.8% for the six-color and eight-color data, respectively. On the test set, it achieved accuracies of 54.3% and 54.7% respectively. The overall accuracies on the entire dataset were 55.0% and 55.3% for the six-color and eight-color data, respectively.
+
+As previously mentioned, sets with ten colors in them were presented as part of the color-sequence survey originally but were removed fairly early into the survey period, resulting in many fewer responses. As the training procedure required equal numbers of sets or sequences of different sizes, the ten-color data were excluded during training. However, this presented an opportunity for validating the model. After the model was finalized and its design, hyperparameter selection, and training were finished, the set and sequence models were evaluated on the ten-color data. With these data, the set model achieved an accuracy of 57.5%, identical to that achieved for the eight-color data. The sequence model achieved an accuracy of 54.7%.
+
+6.2. Validation of Model
+
+As a cross-check on the machine-learning-derived color-set model, it was compared to a linear model based on summary statistics. The minimum, mean, and maximum of the chroma1313
+13
+
+Chroma is a measure of colorfulness and is related to—but not identical to—saturation. and lightness values of each color set were used. Best-fit model parameters were inferred using a least-squares regression on the entirety of the survey data, where the differences between the summary statistics for the two sets in each response pair were regressed against the binary preference value. This simple model had accuracies of 53.9%, 54.8%, and 54.6% for the six-color, eight-color, and ten-color sets, respectively, which are significantly1414
+14
+
+p≪0.01p\ll 0.01, p≪0.01p\ll 0.01, and p≈0.046p\approx 0.046 for the six-color, eight-color, and ten-color sets, respectively, based on a one-sided, two-sample ZZ test (Zou et al., 2003). less than the accuracies of the machine-learning model. Based on the linear model, the three most-significant summary statistics were, starting with the most significant, mean chroma, maximum chroma, and maximum lightness; higher mean chroma, lower maximum chroma, and lower maximum lightness values were the preferred trends for these summary statistics.
+
+An additional comparison was made with the pair-preference model used as a proxy for color-set aesthetic preference in Gramazio et al. (2017) and based on data collected by Schloss and Palmer (2010). This model scores color pairs using a linear-regression model based on coolness, hue similarity, and lightness contrast. To extend the pair-preference scores to a full color set, pair scores are calculated for each possible color pair in the set. In Gramazio et al. (2017), the color-set score was determined by using the minimum preference score of all the pairs. When applied to the color-set survey data collected in the present study, this method was found to offer little to no predictive power, with accuracies of 49.8%, 49.2%, and 50.1% for the six-color, eight-color, and ten-color sets, respectively. Calculating and using the mean of the pair-preference scores instead of the minimum, however, resulted in accuracies of 52.4%, 52.7%, and 54.4% for the six-color, eight-color, and ten-color sets, respectively.
+
+Finally, a verification survey was also used. The original color-sequence survey was modified to operate in a fully-deterministic manner, such that the same color sets were shown in the same order every time and such that the color sets used for the ordering questions were also deterministic instead of being the user’s chosen color sets. Each user was asked to answer 100 question pairs, where the second 50 pairs were identical to the first 50 pairs. By asking the same questions to each user, the consistency between different individuals can be evaluated, and by asking each user the same questions twice, the internal consistency of individuals can be evaluated. Seven users completed this verification survey, for a total of 700 response pairs.
+
+For color sets, the average internal consistency for users was 63%, and the average consistency between a given user and the mode of the other users’ responses was 58%.1515
+15
+
+The mode was calculated separately for each individual user with that user’s responses excluded to avoid bias. A given response was considered half correct if the mode was a tie. On these data, the machine-learning model correctly predicted the individual responses 59% of the time and correctly predicted the most common response 70% of the time. For sequences, the average internal consistency for users was 43%, and the average consistency between a given user and the mode of the other users’ responses was 31%.1616
+16
+
+If the mode was a tie and the response matched one of the tied answers, the response was considered fractionally correct, based on the number of tied answers. Note that there were four choices for the sequence questions, so the expected consistency for random responses would be 25% instead of 50%. On these data, the machine-learning model correctly predicted the individual responses 32% of the time and correctly predicted the most common response 37% of the time. With the caveat of the limited sample size, these data show that the machine-learning model performs similarly to a single individual in its ability to predict the responses of other individuals, and its accuracy improves when predicting the most common response, as the response data are noisy. Given that the sequence data have a larger discrepancy between the internal consistency for users and the inter-user consistency than the set data, this suggests that the sequence data are inherently noisier, which could explain the lower accuracy of the machine-learning model on the sequence data.
+
+6.3. Final Color Sets
+
+As mentioned in Section 3.2, a second group of color sets with tighter accessibility constraints were also generated, and the remainder of this paper will focus on those sets. These sets were each scored using the trained neural-network color-set model, resulting in score ranges of [0.29, 0.96], [0.28, 0.95], [0.29, 0.93], for six, eight, and ten colors, respectively.
+
+One last consideration to take into account is the interaction between color perception and language, since the easier a color is to name, the easier it is to refer to the color in a verbal or written description (Stone, 2003). The authors of Heer and Stone (2012) developed a probabilistic naming model for English based on several million crowdsourced color value–name pairs from the xkcd color survey (Munroe, 2010). In addition to naming given color values, this model can also produce color-saliency scores, which quantify the degree to which a color value can be uniquely named. A prototypical example of a commonly-used color name should have a high color-saliency score, while a color value that is on the transition between two commonly-used color names, e.g., halfway between pink and purple, should have a low color-saliency score. However, the existing model uses 153 color names, far more than the ∼\sim30 distinct names commonly used by untrained subjects (Derefeldt and Swartling, 1995) or the 27 categorically-distinct regions of categorically-similar colors shown to be contained in the sRGB gamut (Griffin and Mylonas, 2019), and no attempt to merge color synonyms was made in its construction. As the existence of rarely-used color names or alternative color names does not affect the nameability of a color value in the same way that being on the transition between two commonly-used color names does, the large number of color names and lack of synonym merging negatively affects that usefulness of the existing model’s color-saliency metric. To remedy these shortcomings, the model was modified to merge color synonyms and remove rarely-used color names based on the Hellinger distance (Le Cam and Yang, 2000) between color-name probability distributions, a process that is described in Appendix D. The revised model was then used to score each of the previously-generated color sets, resulting in score ranges of [0.29, 0.76], [0.32, 0.71], [0.34, 0.69], for six, eight, and ten colors, respectively.
+
+The color-saliency scores were found not to correlate with the neural-network color-set scores. Final color-set scores were calculated by multiplicatively combining the neural-network color-set scores with the color-saliency scores, and the highest-scoring color sets with six, eight, and ten colors by this metric were selected as the final result. The ten highest-scored and ten lowest-scored color sets with six, eight, and ten colors by this metric are shown in Figure 3.
+
+Rank
+Six Colors
+Eight Colors
+Ten Colors
+
+1
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+2
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+3
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+4
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+5
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+6
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+7
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+8
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+10
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9991
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9992
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9993
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9994
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9995
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9996
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9997
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9998
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+9999
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+10000
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+max⁡(min⁡Δ​EcvdCLOSE\max(\min\Delta E_{\text{cvd}})
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare■\blacksquare
+
+Figure 3. Best and worst color sets. The ten highest-scored and ten lowest-scored color sets with six, eight, and ten colors, per the metric described in the text, are shown, starting with the set with the best score. Also shown is the color set, of the 10k randomly generated, with the maximum minimum-perceptual distance for each set length. Each color set is ordered by hue angle; ordering data were only collected for the “better” set in the survey, so the ordering model is less constained for the “worst” sets, so it is not used in this comparison.Visualization of best and worst color setsThe color sets described in the caption are shown, each represented by a set of small squares colored with the colors in the set.
+
+6.4. Final Color Sequences
+
+All possible orderings of each of the highest-rated sets were then scored with the trained neural-network color-sequence model, resulting in score ranges of [0.29, 0.90], [0.28, 0.96], [0.29, 0.90], for the six-, eight-, and ten-color sets, respectively. This produced color sequences containing six, eight, and ten colors, which are each deemed to be near-optimal in an aesthetic sense by the neural-network models, given the accessibility restrictions used to generate them. However, there are additional aspects that should be considered to improve accessibility in the case when not all of the colors in the sequences are used. When only a subset of the colors are used, these colors should ideally be chosen to have a larger minimum perceptual distance, including for color-vision deficiencies; have a larger minimum lightness distance, for grayscale display or printing; and be darker, to improve contrast with a white background. To this end, a sequence-accessibility metric is constructed as
+
+(2)
+
+scoreaccessibility=1N−1​∑i=2Nminj∈[1,i)⁡Δ​Ecvd​(i,j)​Δ​J′​(i,j),\text{score}_{\text{accessibility}}=\frac{1}{N-1}\sum_{i=2}^{N}\min_{j\in[1,i)}\Delta E_{\text{cvd}}(i,j)\Delta J^{\prime}(i,j),
+
+where NN is the number of colors in the sequence, Δ​Ecvd​(i,j)\Delta E_{\text{cvd}}(i,j) is the perceptual distance—as defined by Equation (1)—between the iith and jjth colors of the sequence, and Δ​J′​(i,j)\Delta J^{\prime}(i,j) is the lightness distance between the iith and jjth colors of the sequence. This metric accounts for the perceptual-distance and lightness-distance considerations, preferring orderings where there are larger distances between colors earlier in the sequence. Before the metric is applied, white is added as the first color in the sequence, which causes orderings with darker colors toward the beginning of the sequence to be preferred.
+
+An additional consideration comes from linguistic effects on color perception. The seminal work of Berlin and Kay (1969) identified eleven basic color terms, single-word terms that unambiguously refer to part of the color gamut. Since these terms are unambiguous, the use of color values that are all described by unique basic color terms makes it easier to refer to such values in written or verbal descriptions, when compared to color values that are described by the same basic color term. Additionally, previous research has shown that categorically-distinct colors can be discriminated between more rapidly than colors in the same category, even if the color pairs have the same perceptual distance (Winawer et al., 2007; Witzel and Gegenfurtner, 2015). However, color pairs in the same category are generally preferred aesthetically (Schloss and Palmer, 2010), but as the primary purpose of data plots is to convey information, the improved accessibility is chosen over the potential for improved aesthetics. To account for these effects, the probabilistic naming model described in Appendix D is applied to the colors in the color sets, and each color is assigned its most-probable basic color term. This information is then used to eliminate all orderings where a basic color term is repeated prior to all unique basic color terms in the color set being used.
+
+Finally, the sequence machine-learning scores and sequence accessibility scores need to be combined. Since the first color in the sequence is the most important for aesthetic reasons, only the remaining orderings that start with the same color as that of the highest-ranked sequence per the machine-learning model are considered. After this data cut and the previous data cut with regard to repeated basic color terms, there are 48, 288, and 23 040 orderings remaining for the highest-scoring six-color, eight-color, and ten-color sets, respectively. The remaining orderings had sequence accessibility score ranges of [382, 490], [579, 736], [240, 358], for the six-, eight-, and ten-color sets, respectively. The machine-learning scores and accessibility scores are then combined multiplicatively, and the highest-scoring color sequences with six, eight, and ten colors by this metric were selected as the final results, which are shown in Table 1.
+
+Table 1. Final Color Sequences for Six, Eight, and Ten Colors
+
+Six Colors
+Eight Colors
+
+R
+G
+B
+min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}
+
+R
+G
+B
+min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}
+
+blue ■\blacksquare
+87
+144
+252
+100.0
+blue ■\blacksquare
+24
+69
+251
+100.0
+
+orange ■\blacksquare
+248
+156
+32
+57.1
+orange ■\blacksquare
+255
+94
+2
+66.9
+
+red ■\blacksquare
+228
+37
+54
+21.3
+red ■\blacksquare
+201
+31
+22
+18.2
+
+purple ■\blacksquare
+150
+74
+139
+21.3
+purple ■\blacksquare
+200
+73
+169
+18.1
+
+gray ■\blacksquare
+156
+156
+161
+21.3
+gray ■\blacksquare
+173
+173
+125
+18.1
+
+purple ■\blacksquare
+122
+33
+221
+20.5
+light blue ■\blacksquare
+134
+200
+221
+18.1
+
+blue ■\blacksquare
+87
+141
+255
+18.1
+
+gray ■\blacksquare
+101
+99
+100
+18.1
+
+Ten Colors
+
+R
+G
+B
+min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}
+
+blue ■\blacksquare
+63
+144
+218
+100.0
+
+orange ■\blacksquare
+255
+169
+14
+56.8
+
+red ■\blacksquare
+189
+31
+1
+33.4
+
+gray ■\blacksquare
+148
+164
+162
+22.3
+
+purple ■\blacksquare
+131
+45
+182
+18.3
+
+brown ■\blacksquare
+169
+107
+89
+16.4
+
+orange ■\blacksquare
+231
+99
+0
+16.3
+
+tan ■\blacksquare
+185
+172
+112
+16.1
+
+gray ■\blacksquare
+113
+117
+129
+16.1
+
+light blue ■\blacksquare
+146
+218
+221
+16.1
+
+Note: The sequences are ordered from top to bottom, and sRGB values [0,255][0,255] are given. The names shown are the most-probable names based on the color-naming model described in Appendix D. The minimum perceptual distances, min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}, take into account color-vision-deficiency simulations.
+
+7. Discussion
+
+For the final results, all three color sequences start with blue, which is not surprising given that many existing color sequences start with blue and since blue is often a preferred color (Palmer and Schloss, 2010). Similarly, it is not surprising that the linear model, which was used as a cross-check, found that higher mean chroma but lower maximum chroma was preferred; existing advice suggests that more-saturated colors are preferable to a point (Palmer and Schloss, 2010), but this should not be overdone to the point that the colors become gaudy (Tufte, 1990). Finally, the lack of correlation between the aesthetic-preference and color-saliency scores is consistent with the findings of Gramazio et al. (2017).
+
+The various aesthetic and accessibility constraints considered in the above analysis are in some cases competing, so a balance had to be found. For example, maximizing lightness difference for grayscale display directly competes with the limiting of the lightness bounds, which was done both to avoid overemphasizing certain plotted features and to maximize contrast with a white background. The restrictions are also use-case dependent; while very-light colors are not acceptable for line plots or scatter plots, they could be fine when used to indicate areas on a map, particularly if boundaries are drawn in another color. As the goal was to make the resulting color sequences as generally-applicable as possible, the more conservative limits were chosen.
+
+However, other considerations do not compete, so they can be more easily combined. The lack of correlation between aesthetic preference and color saliency is an example of this. While higher color saliency is not a factor in aesthetic preference, it does make it easier to name the colors in the sequence, which, in turn, makes it easier to describe them in written or verbal communication. However, since color saliency is language dependent (Kim et al., 2019), the use of this metric biases the results toward the use of color in the English language. While this might make the results less general, the aesthetic-preference score is arguably already biased toward English, since the survey used to collect the data behind it was conducted in English. Furthermore, the lack of correlation found between aesthetic preference and color saliency suggests any effect along these lines is minor and thus not a significant concern.
+
+Although various accessibility aspects are considered here, including for color-vision deficiencies, color—particularly hue—should still not be used as the sole means of communicating information, when it can be avoided. On data plots, line and marker styles should be varied when feasible, to give an additional factor by which to differentiate separate categories. Furthermore, these additional factors should also be used in written and verbal references to these features, such as in figure captions. While color-vision-deficient individuals have particular difficulty with assigning names to colors, a color-only description is equally useless to anyone viewing a data plot in grayscale. Providing a visual example to go with a written reference, similar to what is generally done in plot legends, is also helpful but still does not replace the need to use an additional factor to describe the referenced features.
+
+8. Comparison with Existing Color Sequences
+
+The Δ​Ecvd\Delta E_{\text{cvd}} color distance metric defined in Section 3 and used to ensure the accessibility of the color sequences developed in the present work can also be used to compare the accessibility of the new color sequences with the accessibility of existing color sequences, particularly those that are the default in commonly-used plotting codes. Since many commonly-used color sequences were, unfortunately, not developed with considerations for color-vision deficiencies in mind, their distinguishability for typical trichromats can also be scored using the standard CAM02-UCS color distance, Δ​E′\Delta E^{\prime}.
+
+Table 2 makes such a comparison to a variety of existing color sequences. For sequences that contain more than ten colors, only the first ten colors are considered here. The defaults from Microsoft Excel,1717
+17
+
+2019 v2110, https://www.microsoft.com/ LibreOffice Calc,1818
+18
+
+v7.2, https://www.libreoffice.org/ Google Sheets,1919
+19
+
+Accessed 2021-11-21, https://www.google.com/sheets/about/ MATLAB,2020
+20
+
+R2021b, https://www.mathworks.com/products/matlab.html Mathematica,2121
+21
+
+v12.0, https://www.wolfram.com/mathematica/ and R2222
+22
+
+v4.1.2, https://www.r-project.org/ are evaluated. Also compared are three sequences that originated from Tableau Software:2323
+23
+
+https://www.tableau.com/ the “Category 10” sequence, which was formerly the default in Tableau and is presently the default in a variety of other plotting codes, such as the Matplotlib Python library (Hunter, 2007); the ‘‘Tableau Color Blind’’ sequence; and the ‘‘Tableau 10’’ sequence, which has been the default in Tableau since version 10.2424
+24
+
+https://www.tableau.com/about/blog/2016/7/colors-upgrade-tableau-10-56782 Other sequences from plotting codes are the ‘‘Seaborn Deep’’ sequence, which is the default in the Seaborn Python library;2525
+25
+
+v0.11.2, https://seaborn.pydata.org/ the ‘‘Seaborn Colorblind’’ sequence, which is also from the Seaborn library; the default sequence from the Plots.jl Julia library;2626
+26
+
+v1.24.3, https://docs.juliaplots.org/ and the default sequence from Plotly Express.2727
+27
+
+v5.4.0, https://github.com/plotly/plotly.py The remaining sequences are the sequence published by Okabe and Ito (2008) and the “Bright” sequence published by Tol (2021), which both aimed to account for color-vision deficiencies; the ColorBrewer “Set 1” sequence (Brewer et al., 2003);2828
+28
+
+https://colorbrewer2.org/ and the ‘‘batlowS’’ sequence.2929
+29
+
+https://doi.org/10.5281/zenodo.5501399
+
+From the results in Table 2, it is clear that many widely-used color sequences are not accessible to individuals with color-vision deficiencies. Color sequences developed with accessibility for color-vision deficiencies in mind, e.g., the Okabe and Ito, ‘‘Tableau Color Blind,’’ and R sequences,3030
+30
+
+https://developer.r-project.org/Blog/public/2019/11/21/a-new-palette-for-r/ generally performed better, although this is not universally true, since the “Seaborn Colorblind” sequence exhibits poor accessibility after only a few colors. While the “Tol Bright” sequence—designed with deuteranopia and protanopia in mind—did not perform particularly well on the Δ​Ecvd\Delta E_{\text{cvd}} metric, it did perform well for the two types of color-vision deficiency it was designed for, which are both far more common than tritanopia; this is unlike the other sequences that performed poorly on the Δ​Ecvd\Delta E_{\text{cvd}} metric, which also performed poorly for deuteranopia and protanopia. As far as plotting code defaults go, R and Microsoft Excel fared the best, while Matplotlib—as well as the other plotting codes that use the “Category 10” sequence by default—and Mathematica fared the worst, with Seaborn and Plots.jl not faring much better.
+
+Table 2. Color Sequences Comparison
+
+This Work 6
+This Work 8
+This Work 10
+ColorBrewer Set 1
+batlowS
+
+J′∈[41.3,76.4]J^{\prime}\in[41.3,76.4]
+J′∈[40.2,78.5]J^{\prime}\in[40.2,78.5]
+J′∈[41.3,83.7]J^{\prime}\in[41.3,83.7]
+J′∈[49.1,97.5]J^{\prime}\in[49.1,97.5]
+J′∈[14.4,89.6]J^{\prime}\in[14.4,89.6]
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+
+■\blacksquare
+64.5
+57.1
+■\blacksquare
+78.0
+66.9
+■\blacksquare
+64.2
+56.8
+■\blacksquare
+65.0
+44.7
+■\blacksquare
+78.4
+72.4
+
+■\blacksquare
+34.5
+21.3
+■\blacksquare
+20.0
+18.2
+■\blacksquare
+41.4
+33.4
+■\blacksquare
+45.9
+11.4
+■\blacksquare
+50.2
+35.6
+
+■\blacksquare
+32.1
+21.3
+■\blacksquare
+20.0
+18.1
+■\blacksquare
+26.6
+22.3
+■\blacksquare
+33.1
+4.7
+■\blacksquare
+31.4
+23.8
+
+■\blacksquare
+28.8
+21.3
+■\blacksquare
+20.0
+18.1
+■\blacksquare
+26.6
+18.3
+■\blacksquare
+25.3
+4.7
+■\blacksquare
+29.4
+16.8
+
+■\blacksquare
+23.9
+20.5
+■\blacksquare
+20.0
+18.1
+■\blacksquare
+22.8
+16.4
+■\blacksquare
+25.3
+4.7
+■\blacksquare
+14.0
+9.0
+
+■\blacksquare
+20.0
+18.1
+■\blacksquare
+19.7
+16.3
+■\blacksquare
+20.6
+3.5
+■\blacksquare
+14.0
+9.0
+
+■\blacksquare
+20.0
+18.1
+■\blacksquare
+19.2
+16.1
+■\blacksquare
+20.6
+3.5
+■\blacksquare
+14.0
+9.0
+
+■\blacksquare
+18.7
+16.1
+■\blacksquare
+20.6
+3.5
+■\blacksquare
+14.0
+8.4
+
+■\blacksquare
+18.7
+16.1
+
+■\blacksquare
+7.5
+5.1
+
+Microsoft Excel
+LibreOffice Calc
+Google Sheets
+Mathematica
+Plots.jl
+
+J′∈[31.1,82.9]J^{\prime}\in[31.1,82.9]
+J′∈[25.1,88.4]J^{\prime}\in[25.1,88.4]
+J′∈[57.7,87.7]J^{\prime}\in[57.7,87.7]
+J′∈[54.4,84.2]J^{\prime}\in[54.4,84.2]
+J′∈[61.3,65.7]J^{\prime}\in[61.3,65.7]
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+
+■\blacksquare
+54.7
+44.4
+■\blacksquare
+73.0
+52.0
+■\blacksquare
+64.8
+50.4
+■\blacksquare
+54.2
+46.9
+■\blacksquare
+60.8
+48.5
+
+■\blacksquare
+29.1
+23.6
+■\blacksquare
+42.7
+23.8
+■\blacksquare
+39.7
+24.2
+■\blacksquare
+21.9
+2.1
+■\blacksquare
+45.3
+7.2
+
+■\blacksquare
+19.4
+14.9
+■\blacksquare
+35.6
+8.0
+■\blacksquare
+38.0
+7.8
+■\blacksquare
+21.8
+2.1
+■\blacksquare
+36.7
+7.2
+
+■\blacksquare
+14.0
+12.8
+■\blacksquare
+35.6
+8.0
+■\blacksquare
+15.5
+7.8
+■\blacksquare
+13.2
+1.1
+■\blacksquare
+24.3
+5.1
+
+■\blacksquare
+14.0
+4.1
+■\blacksquare
+35.6
+8.0
+■\blacksquare
+15.5
+7.8
+■\blacksquare
+12.7
+1.1
+■\blacksquare
+22.7
+5.1
+
+■\blacksquare
+14.0
+4.1
+■\blacksquare
+35.6
+5.1
+■\blacksquare
+14.5
+6.6
+■\blacksquare
+11.1
+1.1
+■\blacksquare
+20.1
+3.8
+
+■\blacksquare
+14.0
+4.1
+■\blacksquare
+16.7
+4.7
+■\blacksquare
+14.5
+6.6
+■\blacksquare
+11.1
+1.1
+■\blacksquare
+10.0
+1.1
+
+■\blacksquare
+14.0
+4.1
+■\blacksquare
+16.7
+4.7
+■\blacksquare
+6.8
+6.0
+■\blacksquare
+11.1
+1.1
+■\blacksquare
+10.0
+1.1
+
+■\blacksquare
+14.0
+4.1
+■\blacksquare
+16.7
+3.3
+■\blacksquare
+6.8
+5.4
+■\blacksquare
+9.0
+1.1
+■\blacksquare
+9.0
+1.1
+
+Plotly
+Seaborn Deep
+Tableau 10
+Category 10
+MATLAB
+
+J′∈[54.3,87.6]J^{\prime}\in[54.3,87.6]
+J′∈[49.4,78.2]J^{\prime}\in[49.4,78.2]
+J′∈[51.2,84.7]J^{\prime}\in[51.2,84.7]
+J′∈[45.8,76.8]J^{\prime}\in[45.8,76.8]
+J′∈[38.4,79.3]J^{\prime}\in[38.4,79.3]
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+
+■\blacksquare
+61.9
+52.5
+■\blacksquare
+51.4
+42.4
+■\blacksquare
+56.5
+48.5
+■\blacksquare
+65.7
+54.1
+■\blacksquare
+63.5
+49.7
+
+■\blacksquare
+52.3
+19.3
+■\blacksquare
+37.2
+5.3
+■\blacksquare
+23.4
+13.7
+■\blacksquare
+46.8
+3.4
+■\blacksquare
+30.7
+20.7
+
+■\blacksquare
+18.3
+1.0
+■\blacksquare
+19.4
+5.3
+■\blacksquare
+23.4
+13.7
+■\blacksquare
+26.1
+3.4
+■\blacksquare
+30.7
+10.0
+
+■\blacksquare
+18.3
+1.0
+■\blacksquare
+14.1
+2.4
+■\blacksquare
+23.4
+0.8
+■\blacksquare
+26.1
+2.0
+■\blacksquare
+25.6
+7.7
+
+■\blacksquare
+18.3
+1.0
+■\blacksquare
+14.1
+2.4
+■\blacksquare
+19.3
+0.8
+■\blacksquare
+23.7
+2.0
+■\blacksquare
+25.6
+7.7
+
+■\blacksquare
+17.1
+1.0
+■\blacksquare
+14.1
+2.4
+■\blacksquare
+19.3
+0.8
+■\blacksquare
+22.9
+2.0
+■\blacksquare
+23.3
+7.7
+
+■\blacksquare
+17.1
+1.0
+■\blacksquare
+13.1
+2.4
+■\blacksquare
+19.3
+0.8
+■\blacksquare
+20.2
+2.0
+
+■\blacksquare
+17.1
+1.0
+■\blacksquare
+13.1
+2.4
+■\blacksquare
+19.3
+0.8
+■\blacksquare
+20.2
+2.0
+
+■\blacksquare
+15.4
+1.0
+■\blacksquare
+13.1
+2.4
+■\blacksquare
+19.3
+0.8
+■\blacksquare
+20.2
+2.0
+
+R
+Seaborn Colorblind
+Tableau Color Blind
+Okabe and Ito
+Tol Bright
+
+J′∈[0.0,84.8]J^{\prime}\in[0.0,84.8]
+J′∈[47.1,89.6]J^{\prime}\in[47.1,89.6]
+J′∈[42.3,85.1]J^{\prime}\in[42.3,85.1]
+J′∈[0.0,90.7]J^{\prime}\in[0.0,90.7]
+J′∈[46.4,78.4]J^{\prime}\in[46.4,78.4]
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+min\min
+min\min
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+Δ​E′\Delta E^{\prime}
+Δ​Ecvd\Delta E_{\text{cvd}}
+
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+■\blacksquare
+100.0
+100.0
+
+■\blacksquare
+68.3
+50.4
+■\blacksquare
+62.4
+55.8
+■\blacksquare
+66.1
+54.0
+■\blacksquare
+80.8
+77.2
+■\blacksquare
+51.3
+25.0
+
+■\blacksquare
+59.1
+17.7
+■\blacksquare
+34.2
+12.8
+■\blacksquare
+32.2
+27.9
+■\blacksquare
+56.8
+49.3
+■\blacksquare
+41.2
+7.4
+
+■\blacksquare
+53.0
+17.7
+■\blacksquare
+16.3
+10.6
+■\blacksquare
+18.4
+16.8
+■\blacksquare
+31.5
+13.8
+■\blacksquare
+34.3
+7.4
+
+■\blacksquare
+30.0
+12.7
+■\blacksquare
+16.3
+9.9
+■\blacksquare
+16.7
+12.1
+■\blacksquare
+20.8
+13.8
+■\blacksquare
+29.9
+7.4
+
+■\blacksquare
+24.8
+8.3
+■\blacksquare
+13.0
+5.8
+■\blacksquare
+16.7
+12.1
+■\blacksquare
+20.8
+13.1
+■\blacksquare
+23.7
+7.4
+
+■\blacksquare
+24.8
+8.3
+■\blacksquare
+13.0
+5.8
+■\blacksquare
+14.9
+12.1
+■\blacksquare
+20.8
+13.1
+■\blacksquare
+23.4
+7.4
+
+■\blacksquare
+24.8
+8.3
+■\blacksquare
+13.0
+5.8
+■\blacksquare
+13.2
+11.6
+■\blacksquare
+20.8
+11.0
+
+■\blacksquare
+13.0
+5.8
+■\blacksquare
+13.2
+11.6
+
+■\blacksquare
+13.0
+5.8
+■\blacksquare
+11.2
+8.3
+
+Note: Minimum perceptual distance values ≤\leq 12 are set in bold purple text to indicate potential distinguishability issues.
+
+9. Conclusions
+
+In this work, color sequences that balance aesthetics and accessibility were developed using a data-driven approach. Using a survey, data on color-sequence aesthetic preference was collected via crowdsourcing, and these data were used to construct machine-learning aesthetic-preference models. Optimal color sequences were then constructed by combining these aesthetic-preference models with accessibility constraints that address color-vision deficiencies, grayscale printing, minimum contrast with the background, and color saliency. As these are competing constraints, there is no correct answer as to how they should be combined. However, this work aimed to find a balance between aesthetics and various accessibility considerations, such that the resulting color sequences can serve as reasonable defaults in plotting codes, which is why there is only one “final” result for each sequence length. In such plotting codes, colors are typically used starting with the first color in the sequence, and the same colors are typically used regardless of the number of items being plotted; while the data being plotted do not have ordinality, only a subset of the colors are used if only a few items are plotted, starting with colors are the start of the sequence, which is why the order of the color sequences matters. The comparison to a collection of existing color sequences shows how the newly-developed color sequences have vastly-improved color-vision-deficiency accessibility over many commonly-used color sequences. The survey data collected, the machine-learning aesthetic-preference models, and the code used to conduct the analysis and produce the results described in this paper have been made available (Petroff, 2024).
+
+Acknowledgments
+
+The author thanks the thousands of individuals who responded to the color-sequence survey, without whom these results would not exist. This work was made possible thanks to the Colorspacious (Smith et al., 2018), Matplotlib (Hunter, 2007), Numba (Lam et al., 2015), NumPy (Harris et al., 2020), Scikit-learn (Pedregosa et al., 2011), SciPy (Virtanen et al., 2020), and TensorFlow (Abadi et al., 2016) libraries.
+
+References
+
+Abadi et al. (2016)
+
+Martín Abadi,
+Ashish Agarwal, Paul Barham,
+Eugene Brevdo, Zhifeng Chen,
+Craig Citro, Greg S. Corrado,
+Andy Davis, Jeffrey Dean,
+Matthieu Devin, Sanjay Ghemawat,
+Ian Goodfellow, Andrew Harp,
+Geoffrey Irving, Michael Isard,
+Yangqing Jia, Rafal Jozefowicz,
+Lukasz Kaiser, Manjunath Kudlur,
+Josh Levenberg, Dan Mane,
+Rajat Monga, Sherry Moore,
+Derek Murray, Chris Olah,
+Mike Schuster, Jonathon Shlens,
+Benoit Steiner, Ilya Sutskever,
+Kunal Talwar, Paul Tucker,
+Vincent Vanhoucke, Vijay Vasudevan,
+Fernanda Viegas, Oriol Vinyals,
+Pete Warden, Martin Wattenberg,
+Martin Wicke, Yuan Yu, and
+Xiaoqiang Zheng. 2016.
+
+TensorFlow: Large-Scale Machine Learning on
+Heterogeneous Distributed Systems.
+
+arXiv e-prints (March
+2016).
+
+arXiv:1603.04467 [cs.DC]
+
+Bergman et al. (1995)
+
+L. D. Bergman, B. E.
+Rogowitz, and L. A. Treinish.
+1995.
+
+A rule-based tool for assisting colormap
+selection. In Proc. 6th IEEE Vis. Conf.
+(VISUALIZATION ’95). IEEE,
+Atlanta, Georgia, 118–125.
+
+https://doi.org/10.1109/visual.1995.480803
+
+Berlin and Kay (1969)
+
+Brent Berlin and Paul
+Kay. 1969.
+
+Basic Color Terms: Their Universality and
+Evolution.
+
+University of California Press,
+Berkeley / Los Angeles.
+
+Bertin (1983)
+
+Jacques Bertin.
+1983.
+
+Semiology of Graphics.
+
+University of Wisconsin Press,
+Madison, Wisconsin.
+
+Birch (2012)
+
+Jennifer Birch.
+2012.
+
+Worldwide prevalence of red-green color
+deficiency.
+
+J. Opt. Soc. Am. A 29,
+3 (Feb. 2012),
+313–320.
+
+https://doi.org/10.1364/josaa.29.000313
+
+Blackwell (2016)
+
+Angela Glover Blackwell.
+2016.
+
+The Curb-Cut Effect.
+
+Stanford Soc. Innov. Rev.
+15, 1 (2016),
+28–33.
+
+https://doi.org/10.48558/yvms-cc96
+
+Breiman (1996)
+
+Leo Breiman.
+1996.
+
+Bagging predictors.
+
+Mach. Learn. 24,
+2 (Aug. 1996),
+123–140.
+
+https://doi.org/10.1007/bf00058655
+
+Brewer et al. (2003)
+
+Cynthia A. Brewer,
+Geoffrey W. Hatchard, and Mark A.
+Harrower. 2003.
+
+ColorBrewer in Print: A Catalog of Color Schemes
+for Maps.
+
+Cartogr. Geogr. Inf. Sci.
+30, 1 (Jan.
+2003), 5–32.
+
+https://doi.org/10.1559/152304003100010929
+
+Bromley et al. (1993)
+
+Jane Bromley, Isabelle
+Guyon, Yann LeCun, Eduard Säckinger,
+and Roopak Shah. 1993.
+
+Signature Verification Using a ‘Siamese’ Time
+Delay Neural Network. In Proc. 6th Int. Conf.
+Neural Information Processing Systems (Denver, Colorado)
+(NIPS ’93). Morgan Kaufmann
+Publishers Inc., San Francisco, California,
+737–744.
+
+Bujack et al. (2018)
+
+Roxana Bujack, Terece L.
+Turton, Francesca Samsel, Colin Ware,
+David H. Rogers, and James Ahrens.
+2018.
+
+The Good, the Bad, and the Ugly: A Theoretical
+Framework for the Assessment of Continuous Colormaps.
+
+IEEE Trans. Vis. Comput. Graph.
+24, 1 (Jan.
+2018), 923–933.
+
+https://doi.org/10.1109/tvcg.2017.2743978
+
+Campadelli et al. (1999)
+
+Paola Campadelli, Roberto
+Posenato, and Raimondo Schettini.
+1999.
+
+An algorithm for the selection of high-contrast
+color sets.
+
+Color Res. Appl. 24,
+2 (April 1999),
+132–138.
+
+https://doi.org/10.1002/(sici)1520-6378(199904)24:2<132::aid-col8>3.0.co;2-b
+
+Carter and Silverstein (2010)
+
+Robert C. Carter and
+Louis D. Silverstein. 2010.
+
+Size matters: Improved color-difference
+estimation for small visual targets.
+
+J. Soc. Inf. Disp. 18,
+1 (Jan. 2010),
+17–28.
+
+https://doi.org/10.1889/jsid18.1.17
+
+Clevert et al. (2016)
+
+Djork-Arné Clevert,
+Thomas Unterthiner, and Sepp
+Hochreiter. 2016.
+
+Fast and Accurate Deep Network Learning by
+Exponential Linear Units (ELUs). In Proc. 4th Int.
+Conf. Learning Representations (San Juan, Puerto Rico)
+(ICLR ’16),
+Yoshua Bengio and Yann
+LeCun (Eds.).
+
+arXiv:1511.07289 [cs.LG]
+
+Crameri et al. (2020)
+
+Fabio Crameri, Grace E.
+Shephard, and Philip J. Heron.
+2020.
+
+The misuse of colour in science communication.
+
+Nat. Commun. 11,
+1 (Oct. 2020),
+5444.
+
+https://doi.org/10.1038/s41467-020-19160-7
+
+Derefeldt and Swartling (1995)
+
+Gunilla Derefeldt and
+Tiina Swartling. 1995.
+
+Colour concept retrieval by free colour naming.
+Identification of up to 30 colours without training.
+
+Displays 16,
+2 (Jan. 1995),
+69–77.
+
+https://doi.org/10.1016/0141-9382(95)91176-3
+
+Eddins (2014)
+
+Steve Eddins.
+2014.
+
+A New Colormap for MATLAB — Part 1 —
+Introduction.
+
+https://blogs.mathworks.com/steve/2014/10/13/a-new-colormap-for-matlab-part-1-introduction/
+
+Fairchild (2013)
+
+Mark D. Fairchild.
+2013.
+
+Color Appearance Models
+(3rd ed.).
+
+Wiley, Chichester, West
+Sussex.
+
+Glasbey et al. (2007)
+
+Chris Glasbey, Gerie
+van der Heijden, Vivian F. K. Toh, and
+Alision Gray. 2007.
+
+Colour displays for categorical images.
+
+Color Res. Appl. 32,
+4 (2007), 304–309.
+
+https://doi.org/10.1002/col.20327
+
+Gramazio et al. (2017)
+
+Connor C. Gramazio,
+David H. Laidlaw, and Karen B.
+Schloss. 2017.
+
+Colorgorical: Creating discriminable and preferable
+color palettes for information visualization.
+
+IEEE Trans. Vis. Comput. Graph.
+23, 1 (Jan.
+2017), 521–530.
+
+https://doi.org/10.1109/tvcg.2016.2598918
+
+Griffin and Mylonas (2019)
+
+Lewis D. Griffin and
+Dimitris Mylonas. 2019.
+
+Categorical colour geometry.
+
+PLOS ONE 14,
+5 (May 2019),
+e0216296.
+
+https://doi.org/10.1371/journal.pone.0216296
+
+Harding et al. (2020)
+
+Thomas H. Harding, Jon
+Vogl, Kharananda Sharma, and Juan
+Colon-Cruz. 2020.
+
+An Analytical Evaluation of Unmanned
+Aircraft System Warning Signals as Processed by a Model of Color
+Deficiencies.
+
+USAARL Report No. 2020-10.
+United States Army Aeromedical Research Laboratory.
+
+https://apps.dtic.mil/sti/pdfs/AD1094561.pdf
+
+Harris et al. (2020)
+
+Charles R. Harris,
+K. Jarrod Millman, Stéfan J. van der
+Walt, Ralf Gommers, Pauli Virtanen,
+David Cournapeau, Eric Wieser,
+Julian Taylor, Sebastian Berg,
+Nathaniel J. Smith, Robert Kern,
+Matti Picus, Stephan Hoyer,
+Marten H. van Kerkwijk, Matthew Brett,
+Allan Haldane, Jaime Fernández del
+Río, Mark Wiebe, Pearu Peterson,
+Pierre Gérard-Marchant, Kevin
+Sheppard, Tyler Reddy, Warren Weckesser,
+Hameer Abbasi, Christoph Gohlke, and
+Travis E. Oliphant. 2020.
+
+Array programming with NumPy.
+
+Nature 585,
+7825 (Sept. 2020),
+357–362.
+
+https://doi.org/10.1038/s41586-020-2649-2
+arXiv:2006.10256 [cs.MS]
+
+Healey (1996)
+
+C. G. Healey.
+1996.
+
+Choosing effective colours for data visualization.
+In Proc. 7th IEEE Vis. Conf.
+(VIS ’96). IEEE,
+San Francisco, California, 263–270.
+
+https://doi.org/10.1109/visual.1996.568118
+
+Heer and Stone (2012)
+
+Jeffrey Heer and Maureen
+Stone. 2012.
+
+Color naming models for color selection, image
+editing and palette design. In Proc. SIGCHI Conf.
+Human Factors in Computing Systems (Austin, Texas)
+(CHI ’12). ACM Press,
+New York, 1007–1016.
+
+https://doi.org/10.1145/2207676.2208547
+
+Hu et al. (2012)
+
+Guosheng Hu, Zhigeng Pan,
+Mingmin Zhang, De Chen,
+Wenzhen Yang, and Jian Chen.
+2012.
+
+An interactive method for generating harmonious
+color schemes.
+
+Color Res. Appl. 39,
+1 (Aug. 2012),
+70–78.
+
+https://doi.org/10.1002/col.21762
+
+Hunter (2007)
+
+John D. Hunter.
+2007.
+
+Matplotlib: A 2D Graphics Environment.
+
+IEEE Comput. Sci. Eng.
+9, 3 (2007),
+90–95.
+
+https://doi.org/10.1109/mcse.2007.55
+
+Jacomy (2013)
+
+Mathieu Jacomy.
+2013.
+
+I Want Hue.
+
+https://medialab.github.io/iwanthue/
+
+Kelly (1965)
+
+Kenneth L. Kelly.
+1965.
+
+Twenty-Two Colors of Maximum Contrast.
+
+Color Eng. 3,
+6 (Dec. 1965),
+26–27.
+
+Kim et al. (2019)
+
+Younghoon Kim, Kyle
+Thayer, Gabriella Silva Gorsky, and
+Jeffrey Heer. 2019.
+
+Color Names Across Languages: Salient Colors and
+Term Translation in Multilingual Color Naming Models. In
+EuroVis 2019 - Short Papers (Porto, Portugal),
+Jimmy Johansson, Filip
+Sadlo, and G. Elisabeta Marai (Eds.).
+The Eurographics Association, Geneva,
+Switzerland, 31–35.
+
+https://doi.org/10.2312/evs.20191166
+
+Kirkpatrick et al. (2018)
+
+Andrew Kirkpatrick,
+Joshue O Connor, Alastair Campbell, and
+Michael Cooper. 2018.
+
+Web Content Accessibility Guidelines
+(WCAG) 2.1.
+
+W3C Recommendation. W3C.
+
+https://www.w3.org/TR/2018/REC-WCAG21-20180605/
+
+Lam et al. (2015)
+
+Siu Kwan Lam, Antoine
+Pitrou, and Stanley Seibert.
+2015.
+
+Numba: a LLVM-based Python JIT compiler. In
+Proc. 2nd Workshop LLVM Compiler Infrastructure in
+HPC (Austin, Texas) (LLVM ’15).
+ACM Press, New York, Article
+7, 6 pages.
+
+https://doi.org/10.1145/2833157.2833162
+
+Le Cam and Yang (2000)
+
+Lucien Le Cam and
+Grace Lo Yang. 2000.
+
+Asymptotics in Statistics
+(2nd ed.).
+
+Springer, New York.
+
+https://doi.org/10.1007/978-1-4612-1166-2
+
+Light and Bartlein (2004)
+
+Adam Light and
+Patrick J. Bartlein. 2004.
+
+The end of the rainbow? Color schemes for improved
+data graphics.
+
+Eos 85,
+40 (2004), 385–391.
+
+https://doi.org/10.1029/2004eo400002
+
+Lillo et al. (2013)
+
+Julio Lillo, Humberto
+Moreira, Leticia Álvaro, and Ian
+Davies. 2013.
+
+Use of basic color terms by red-green dichromats:
+1. General description.
+
+Color Res. Appl. 39,
+4 (March 2013),
+360–371.
+
+https://doi.org/10.1002/col.21803
+
+Lu et al. (2021)
+
+Kecheng Lu, Mi Feng,
+Xin Chen, Michael Sedlmair,
+Oliver Deussen, Dani Lischinski,
+Zhanglin Cheng, and Yunhai Wang.
+2021.
+
+Palettailor: Discriminable Colorization for
+Categorical Data.
+
+IEEE Trans. Vis. Comput. Graph.
+27, 2 (Feb.
+2021), 475–484.
+
+https://doi.org/10.1109/tvcg.2020.3030406
+arXiv:2009.02969 [cs.GR]
+
+Luo and Li (2013)
+
+Ming Ronnier Luo and
+Changjun Li. 2013.
+
+CIECAM02 and Its Recent Developments.
+
+In Advanced Color Image Processing and
+Analysis, Christine Fernandez-Maloigne
+(Ed.). Springer, New York,
+19–58.
+
+https://doi.org/10.1007/978-1-4419-6190-7_2
+
+Machado et al. (2009)
+
+Gustavo M. Machado,
+Manuel M. Oliveira, and Leandro A. F.
+Fernandes. 2009.
+
+A Physiologically-based Model for Simulation of
+Color Vision Deficiency.
+
+IEEE Trans. Vis. Comput. Graph.
+15, 6 (Nov.
+2009), 1291–1298.
+
+https://doi.org/10.1109/tvcg.2009.113
+
+Meier et al. (2004)
+
+Barbara J. Meier,
+Anne Morgan Spalter, and David B.
+Karelitz. 2004.
+
+Interactive color palette tools.
+
+IEEE Comput. Graph. Appl.
+24, 3 (May
+2004), 64–72.
+
+https://doi.org/10.1109/mcg.2004.1297012
+
+Mellado et al. (2017)
+
+Nicolas Mellado, David
+Vanderhaeghe, Charlotte Hoarau, Sidonie
+Christophe, Mathieu Brédif, and
+Loic Barthe. 2017.
+
+Constrained palette-space exploration.
+
+ACM Trans. Graph. 36,
+4 (July 2017),
+1–14.
+
+https://doi.org/10.1145/3072959.3073650
+
+Mikhailov (2019)
+
+Anton Mikhailov.
+2019.
+
+Turbo, An Improved Rainbow Colormap for
+Visualization.
+
+https://ai.googleblog.com/2019/08/turbo-improved-rainbow-colormap-for.html
+
+Moler (2015)
+
+Cleve Moler.
+2015.
+
+Origins of Colormaps.
+
+https://blogs.mathworks.com/cleve/2015/02/02/origins-of-colormaps/
+
+Munroe (2010)
+
+Randall Munroe.
+2010.
+
+Color Survey Results.
+
+https://blog.xkcd.com/2010/05/03/color-survey-results/
+
+Neitz and Neitz (2011)
+
+Jay Neitz and Maureen
+Neitz. 2011.
+
+The genetics of normal and defective color vision.
+
+Vision Res. 51,
+7 (April 2011),
+633–651.
+
+https://doi.org/10.1016/j.visres.2010.12.002
+
+Nuñez et al. (2018)
+
+Jamie R. Nuñez,
+Christopher R. Anderton, and Ryan S.
+Renslow. 2018.
+
+Optimizing colormaps with consideration for color
+vision deficiency to enable accurate interpretation of scientific data.
+
+PLOS ONE 13,
+7 (Aug. 2018),
+e0199239.
+
+https://doi.org/10.1371/journal.pone.0199239
+arXiv:1712.01662 [cs.CV]
+
+O’Donovan et al. (2011)
+
+Peter O’Donovan, Aseem
+Agarwala, and Aaron Hertzmann.
+2011.
+
+Color compatibility from large datasets.
+
+ACM Trans. Graph. 30,
+4, Article 63 (July
+2011), 12 pages.
+
+https://doi.org/10.1145/1964921.1964958
+
+Okabe and Ito (2008)
+
+Masataka Okabe and Kei
+Ito. 2008.
+
+Color Universal Design.
+
+https://jfly.uni-koeln.de/color/
+
+Palmer and Schloss (2010)
+
+Stephen E. Palmer and
+Karen B. Schloss. 2010.
+
+An ecological valence theory of human color
+preference.
+
+Proc. Natl. Acad. Sci. U.S.A.
+107, 19 (April
+2010), 8877–8882.
+
+https://doi.org/10.1073/pnas.0906172107
+
+Pedregosa et al. (2011)
+
+Fabian Pedregosa, Gaël
+Varoquaux, Alexandre Gramfort, Vincent
+Michel, Bertrand Thirion, Olivier
+Grisel, Mathieu Blondel, Peter
+Prettenhofer, Ron Weiss, Vincent
+Dubourg, Jake Vanderplas, Alexandre
+Passos, David Cournapeau, Matthieu
+Brucher, Matthieu Perrot, and Édouard
+Duchesnay. 2011.
+
+Scikit-learn: Machine Learning in Python.
+
+J. Mach. Learn. Res. 12
+(2011), 2825–2830.
+
+https://jmlr.org/papers/v12/pedregosa11a.html
+
+Petroff (2019)
+
+Matthew A. Petroff.
+2019.
+
+Pannellum: a lightweight web-based panorama
+viewer.
+
+J. Open Source Softw. 4,
+40 (Aug. 2019),
+1628.
+
+https://doi.org/10.21105/joss.01628
+
+Petroff (2024)
+
+Matthew A. Petroff.
+2024.
+
+Creating accessible color cycles for data
+visualization.
+
+https://doi.org/10.5281/zenodo.10465818
+
+Rogowitz and Treinish (1998)
+
+Bernice E. Rogowitz and
+Lloyd A. Treinish. 1998.
+
+Data visualization: the end of the rainbow.
+
+IEEE Spectr. 35,
+12 (Dec. 1998),
+52–59.
+
+https://doi.org/10.1109/6.736450
+
+Russell and Norvig (2010)
+
+Stuart J. Russell and
+Peter Norvig. 2010.
+
+Artificial Intelligence: A Modern Approach
+(3rd ed.).
+
+Prentice Hall, Upper Saddle
+River.
+
+Schloss and Palmer (2010)
+
+Karen B. Schloss and
+Stephen E. Palmer. 2010.
+
+Aesthetic response to color combinations:
+preference, harmony, and similarity.
+
+Atten. Percept. Psychophys.
+73, 2 (Nov.
+2010), 551–571.
+
+https://doi.org/10.3758/s13414-010-0027-0
+
+Setlur and Stone (2016)
+
+Vidya Setlur and
+Maureen C. Stone. 2016.
+
+A Linguistic Approach to Categorical Color
+Assignment for Data Visualization.
+
+IEEE Trans. Vis. Comput. Graph.
+22, 1 (Jan.
+2016), 698–707.
+
+https://doi.org/10.1109/tvcg.2015.2467471
+
+Sharpe et al. (1999)
+
+Lindsay T. Sharpe, Andrew
+Stockman, Herbert Jägle, and Jeremy
+Nathans. 1999.
+
+Opsin genes, cone photopigments, color vision, and
+color blindness.
+
+In Color Vision: From Genes to
+Perception, Karl R. Gegenfurtner and
+Lindsay T. Sharpe (Eds.). Cambridge
+University Press, Cambridge, Chapter 1,
+3–52.
+
+Smart and Szafir (2019)
+
+Stephen Smart and
+Danielle Albers Szafir. 2019.
+
+Measuring the Separability of Shape, Size, and
+Color in Scatterplots. In Proc. 2019 CHI Conf.
+Human Factors in Computing Systems (CHI ’19).
+ACM Press, New York,
+14 pages.
+
+https://doi.org/10.1145/3290605.3300899
+
+Smith et al. (2018)
+
+Nathaniel J. Smith,
+Richard Futrell, and Stéfan van der
+Walt. 2018.
+
+Colorspacious.
+
+https://doi.org/10.5281/zenodo.1214904
+
+Stone (2003)
+
+Maureen C. Stone.
+2003.
+
+A Field Guide to Digital Color.
+
+A. K. Peters, Natick,
+Massachusetts.
+
+https://doi.org/10.1201/b12887
+
+Szafir (2018)
+
+Danielle Albers Szafir.
+2018.
+
+Modeling Color Difference for Visualization
+Design.
+
+IEEE Trans. Vis. Comput. Graph.
+24, 1 (Jan.
+2018), 392–401.
+
+https://doi.org/10.1109/tvcg.2017.2744359
+
+Tieleman and Hinton (2012)
+
+Tijmen Tieleman and
+Geoffrey Hinton. 2012.
+
+Lecture 6e: rmsprop: Divide the gradient by a running
+average of its recent magnitude.
+
+Coursera: Neural Networks for Machine
+Learning.
+
+https://www.cs.toronto.edu/~tijmen/csc321/slides/lecture_slides_lec6.pdf
+
+Tigwell et al. (2017)
+
+Garreth W. Tigwell,
+David R. Flatla, and Neil D.
+Archibald. 2017.
+
+ACE: A Colour Palette Design Tool for Balancing
+Aesthetics and Accessibility.
+
+ACM Trans. Access. Comput.
+9, 2 (Jan.
+2017), 1–32.
+
+https://doi.org/10.1145/3014588
+
+Tol (2021)
+
+Paul Tol. 2021.
+
+Colour Schemes.
+
+Technical Report SRON/EPS/TN/09-002.
+SRON Netherlands Institute for Space Research.
+
+https://personal.sron.nl/~pault/data/colourschemes.pdf
+
+Issue 3.2.
+
+Troiano et al. (2008)
+
+Luigi Troiano, Cosimo
+Birtolo, and Maria Miranda.
+2008.
+
+Adapting palettes to color vision deficiencies by
+genetic algorithm. In Proc. 10th Ann. Conf.
+Genetic and Evolutionary Computation (Atlanta, Georgia)
+(GECCO ’08). ACM Press,
+New York, 1065–1072.
+
+https://doi.org/10.1145/1389095.1389291
+
+Tufte (1990)
+
+Edward R. Tufte.
+1990.
+
+Envisioning Information.
+
+Graphics Press, Cheshire,
+Connecticut.
+
+van der Walt and Smith (2015)
+
+Stéfan van der Walt and
+Nathaniel Smith. 2015.
+
+Matplotlib colormaps.
+
+https://bids.github.io/colormap/
+
+Virtanen et al. (2020)
+
+Pauli Virtanen, Ralf
+Gommers, Travis E. Oliphant, Matt
+Haberland, Tyler Reddy, David
+Cournapeau, Evgeni Burovski, Pearu
+Peterson, Warren Weckesser, Jonathan
+Bright, Stéfan J. van der Walt,
+Matthew Brett, Joshua Wilson,
+K. Jarrod Millman, Nikolay Mayorov,
+Andrew R. J. Nelson, Eric Jones,
+Robert Kern, Eric Larson,
+C. J. Carey, İlhan Polat,
+Yu Feng, Eric W. Moore,
+Jake VanderPlas, Denis Laxalde,
+Josef Perktold, Robert Cimrman,
+Ian Henriksen, E. A. Quintero,
+Charles R. Harris, Anne M. Archibald,
+Antônio H. Ribeiro, Fabian
+Pedregosa, and Paul van Mulbregt.
+2020.
+
+SciPy 1.0: Fundamental algorithms for scientific
+computing in Python.
+
+Nat. Methods 17,
+3 (Feb. 2020),
+261–272.
+
+https://doi.org/10.1038/s41592-019-0686-2
+arXiv:1907.10121 [cs.MS]
+
+Winawer et al. (2007)
+
+Jonathan Winawer, Nathan
+Witthoft, Michael C. Frank, Lisa Wu,
+Alex R. Wade, and Lera Boroditsky.
+2007.
+
+Russian blues reveal effects of language on color
+discrimination.
+
+Proc. Natl. Acad. Sci. U.S.A.
+104, 19 (April
+2007), 7780–7785.
+
+https://doi.org/10.1073/pnas.0701644104
+
+Witzel and Gegenfurtner (2015)
+
+Christoph Witzel and
+Karl R. Gegenfurtner. 2015.
+
+Categorical facilitation with equally discriminable
+colors.
+
+J. Vision 15,
+8 (June 2015),
+22.
+
+https://doi.org/10.1167/15.8.22
+
+Yanagida et al. (2014)
+
+Takuto Yanagida, Katsunori
+Okajima, and Hidenori Mimura.
+2014.
+
+Color scheme adjustment by fuzzy constraint
+satisfaction for color vision deficiencies.
+
+Color Res. Appl. 40,
+5 (Sept. 2014),
+446–464.
+
+https://doi.org/10.1002/col.21913
+
+Yuan et al. (2022)
+
+Lin-Ping Yuan, Ziqi Zhou,
+Jian Zhao, Yiqiu Guo,
+Fan Du, and Huamin Qu.
+2022.
+
+InfoColorizer: Interactive Recommendation of Color
+Palettes for Infographics.
+
+IEEE Trans. Vis. Comput. Graph.
+28, 12 (Dec.
+2022), 4252–4266.
+
+https://doi.org/10.1109/tvcg.2021.3085327
+arXiv:2102.02041 [cs.HC]
+
+Zeileis et al. (2009)
+
+Achim Zeileis, Kurt
+Hornik, and Paul Murrell.
+2009.
+
+Escaping RGBland: Selecting colors for
+statistical graphics.
+
+Comput. Stat. Data Anal.
+53, 9 (July
+2009), 3259–3270.
+
+https://doi.org/10.1016/j.csda.2008.11.033
+
+Zou et al. (2003)
+
+Kelly H. Zou, Julia R.
+Fielding, Stuart G. Silverman, and
+Clare M. C. Tempany. 2003.
+
+Hypothesis Testing I: Proportions.
+
+Radiology 226,
+3 (March 2003),
+609–613.
+
+https://doi.org/10.1148/radiol.2263011500
+
+Appendix A Survey Introduction and Directions
+
+The survey was introduced to the respondant as follows:
+
+A color cycle is an ordered set of colors used for plotting categorical
+data for visualization. Unfortunately, most existing color cycles are
+not colorblind-friendly. This is an issue since a significant fraction
+of those viewing a particular plot may be colorblind, especially in
+fields with diversity shortcomings. The technical aspect of this can be
+resolved by enforcing minimum perceptual distances between colors, both
+for normal color vision and for various types of simulated
+color vision deficiencies.
+
+However, this leaves the aesthetic aspect, which is where
+this survey comes in. The goal of this survey is to crowd-source the
+information needed to generate aesthetically pleasing color cycles that
+are also colorblind-friendly. Randomly generated color sets and cycles,
+which have a minimum perceptual distance enforced between colors, are
+presented for the user to choose the most pleasing one. These data will
+then be used to train a model to generate aesthetically pleasing color
+cycles. Additionally, once anonymized, the collected data will be
+released under a permissive license.
+
+The survey directions were presented as follows:
+
+If you are running software to change your display’s color temperature, e.g.,
+f.lux, Night Shift, or Redshift, please turn it off before continuing.
+
+Each iteration of this survey consists of two steps:
+
+First, you’ll be presented with two color sets, which are ordered by hue.
+Choose the colors you prefer (not the order).
+
+A
+B
+C
+D
+or
+E
+F
+G
+H
+
+Then, you’ll be presented with four different permutations of the set you
+chose. Choose the order you prefer (the colors are the same).
+
+1
+2
+3
+4
+or
+4
+2
+1
+3
+or
+3
+1
+4
+2
+or
+2
+3
+1
+4
+
+Remember, the first few colors are the most important, since they will be used
+more often, e.g., a plot with only two elements would only use the first two
+colors in a given color cycle.
+
+This process will repeat ad infinitum (well, until you stop). If you make a
+mistake, keep going; your browser’s back button will not work.
+
+Appendix B Creating a Maximally-distant Sequence
+
+As an alternative to allowing for aesthetic preference, a color sequence can instead be constructed in a manner that maximizes perceptual distance. Two such methods were proposed in Glasbey et al. (2007), one that used a sequential search algorithm starting with white as the first color and one that used simulated annealing, both operating in the CIELAB color space. CIELAB was an early attempt to create a perceptually-uniform color space (Fairchild, 2013), which has been surpassed in accuracy by multiple more-recent color spaces including CAM02-UCS (Luo and Li, 2013). However, neither method took into account color-vision deficiencies, although the possibility of extending the methods to do so was discussed.
+
+Here, we extend the sequential-search-algorithm method to use the perceptual-distance metric mentioned in Section 3, Δ​Ecvd\Delta E_{\text{cvd}}. Additionally, we optionally allow the lightness range used to be restricted, although white is still included as the first color, regardless of the maximum allowed lightness. Two color sequences were generated using this method, one without lightness restrictions and one with a lightness restriction of J′∈[40,90]J^{\prime}\in[40,90], where J′J^{\prime} is the CAM02-UCS lightness parameter. These sequences are shown in Table 3, along with the minimum perceptual distance between colors after each color is sequentially added to the sequence. These minimum distances informed the minimum distances used in Section 3.2. Note that color sequences with higher minimum perceptual distances than those in Table 3 can be found, since the simulated-annealing method of Glasbey et al. (2007) found a sequence of 11 colors with a minimum perceptual distance ∼\sim10% higher than that of the sequence found by the corresponding sequential search algorithm.
+
+Table 3. Maximally-distant Color Sequences
+
+J′∈[0,100]J^{\prime}\in[0,100]
+J′∈[40,90]J^{\prime}\in[40,90]
+
+R
+G
+B
+min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}
+
+R
+G
+B
+min⁡Δ​Ecvd\min\Delta E_{\text{cvd}}
+
+■\blacksquare
+0
+0
+0
+100.0
+■\blacksquare
+0
+69
+254
+67.8
+
+■\blacksquare
+41
+101
+255
+59.4
+■\blacksquare
+156
+58
+0
+61.8
+
+■\blacksquare
+163
+99
+0
+54.0
+■\blacksquare
+144
+142
+158
+37.5
+
+■\blacksquare
+72
+72
+84
+33.1
+■\blacksquare
+255
+161
+0
+36.1
+
+■\blacksquare
+1
+247
+0
+32.8
+■\blacksquare
+108
+75
+125
+24.2
+
+■\blacksquare
+156
+155
+173
+32.2
+■\blacksquare
+170
+205
+255
+23.5
+
+■\blacksquare
+0
+0
+165
+28.8
+■\blacksquare
+89
+144
+255
+22.6
+
+■\blacksquare
+94
+32
+0
+26.7
+■\blacksquare
+255
+24
+90
+21.3
+
+■\blacksquare
+222
+187
+164
+21.0
+■\blacksquare
+211
+186
+175
+20.6
+
+■\blacksquare
+85
+124
+103
+20.6
+■\blacksquare
+37
+255
+130
+15.4
+
+Note: The maximally-distant color sequences were constructed using the sequential method of Glasbey et al. (2007) extended to use CAM02-UCS and color-vision-deficiency simulations. The left half is the result when no lightness restriction is included, while the right half is the result when lightness is restricted to J′∈[40,90]J^{\prime}\in[40,90].
+
+Appendix C Marker-lightness Analysis
+
+Experiment two of Smart and Szafir (2019) examined how different colors and marker sizes affect the ability to discern different marker shapes on a scatter plot. Scatter plots with L∗=50L^{*}=50 gray markers as distractors were shown with two colored markers, which were either the same shape or different shapes. The experiment used a binary-forced-choice design where the research subject was asked whether or not the two colored markers were identical, with instructions to complete the task as quickly and accurately as possible. The authors’ analysis considered how changing the marker size and color affected accuracy and concluded that there was no significant effect except for decreased accuracy for markers with L∗>92L^{*}>92.
+
+The authors of Smart and Szafir (2019) kindly published their raw data, allowing for reanalysis. Here, the response time is considered instead of the accuracy. Even if two markers can be accurately told apart, the response time should increase when doing so is difficult. Only responses with the smallest marker size used in the experiments, 0.25°, are considered to look at the worst-case scenario; only correct responses are used. Furthermore, responses with response times less than half a second or more than ten seconds are excluded. The results of this analysis are shown in Figure 4. Response time significantly increased above the 2.5 s mean response time for L∗>84.6L^{*}>84.6, suggesting that only colors with lightness less than this threshold should be used in scatter plots to maintain readability. It also decreased somewhat for some of the darker markers, except for L∗=50L^{*}=50, which had increased response time. The fact that the distractors in the experiment were also of L∗=50L^{*}=50 is a reasonable explanation for the increased response time for the L∗=50L^{*}=50 markers.
+
+Results plot for marker lightness analysis
+
+Figure 4. Effect of scatter-plot marker lightness on response time. The average response time in milliseconds is shown for markers of various L∗L^{*}, with error bars denoting the standard error. The horizontal gray band shows the overall mean, with a 1-σ\sigma confidence interval. The data show that the use of colors with L∗>84.6L^{*}>84.6 should be avoided to maintain scatter-plot readability.Results plot for marker lightness analysisA scatter plot with L* lightness on the x-axis and average response time in milliseconds on the y-axis is shown; it includes error bars. Also shown is a narrow horizontal gray band at around 2500 milliseconds. The scatter points at lightness 50, 88.5, 92.3, and 96.2 are significantly above the gray band, and the points at lightness 53.8 and 61.5 are below it. The points at lightness 50 and 96.2 have the largest error bars.
+
+Appendix D Color-naming Model
+
+Using several million crowdsourced color value–name pairs from the xkcd color survey (Munroe, 2010), the authors of Heer and Stone (2012) developed a probabilistic naming model for English, which can be used to assign names to color values and to produce color-saliency scores. The saliency scores are meant to quantify the degree to which a color value can be uniquely named, which is a proxy for how easily a color value can be named. However, the construction of the model did not account for color synonyms, and the model uses far more color names than are commonly used. Since the existence of synonymous or rarely-used color names does not negatively affect the nameability of a color value to nearly the same degree that being partway between two commonly-used color names does, the model’s lack of synonym merging and the inclusion of rarely-used color names degrades the usefulness of the model’s saliency metric for determining how easily a color value can be named. Additionally, the lack of synonym merging can lead to sub-optimal color names for color values near the transition of two color names when multiple synonymous color names are used; for example, the model will use the term “blue” for lighter shades of blue than most people would, since while the combination of “light blue” and “sky blue” contains the majority of the probability for these color values, “blue” has a higher probability than either of the other two terms has individually.
+
+The first step in improving the model is to identify and merge synonymous color names. Identifying the most-commonly-used color names as a function of color-gamut volume serves as a starting point for this process. The model discretizes the CIELAB color gamut into 8325 voxels and constructs a color-term count matrix, TT, with a row for each voxel and a column for each color name. Thus, the set of most-commonly-used color names is constructed by calculating the most-probable color name for each voxel and using the color names that are the most-probable name for at least one voxel, resulting in a set of 33 names. Then, the distances between the probability distributions of each of these color names and the probability distributions of each of the other 152 color names in the model are calculated using the Hellinger distance (Le Cam and Yang, 2000), defined as
+
+(3)
+
+Dh​(w,v)=1−∑cp⁡(w|c)​p​(v|c),D_{h}(w,v)=\sqrt{1-\sum_{c}\sqrt{p(w|c)p(v|c)}},
+
+with a summation over all color values cc in the discretized CIELAB color gamut and where ww and vv are color names and p⁡(w|c)p(w|c) is the probability of color name ww for color value cc. Two color names are considered synonyms if the Hellinger distance between their probability distributions is less than 0.25, and the color names are merged by summing together the corresponding columns in the color-term count matrix. When synonyms were merged, the name most commonly provided by the survey respondents was used for the combined data.3131
+31
+
+This was not necessarily the same as the name that was the preferred name for the largest number of voxels.
+
+Next, rarely-used color names were eliminated from the model. To accomplish this, all color names that were not the most-probable name for at least one voxel or not merged with such a name were eliminated by dropping the corresponding columns from the model matrix. The revised model was then used to again find the most-probable color name for each voxel. The numbers of voxels where each of the eleven basic color terms identified by Berlin and Kay (1969) was the most-probable color name were tabulated, and “white” was found to be the term with the lowest voxel count; as noted in Heer and Stone (2012), this is likely because the xkcd color survey presented the color swatches to be named on a white background. Color names with a voxel count fewer than that of “white” were also eliminated by the previously-described method, leaving 28 color names in the final model. This number agrees well with previous estimates of 30 distinct color names used by untrained subjects (Derefeldt and Swartling, 1995) and of the sRGB gamut containing 27 categorically-distinct regions of categorically-similar colors (Griffin and Mylonas, 2019). The color names in the final model, including synonyms, are shown in Table 4.
+
+Table 4. Color-naming-model Names
+
+Name
+Synonym(s)
+
+green
+
+blue
+
+purple
+violet
+
+red
+
+pink
+
+yellow
+
+orange
+
+brown
+
+teal
+turquoise, blue-green
+
+light blue
+sky blue
+
+gray
+
+lime green
+lime
+
+magenta
+fuchsia
+
+light green
+
+cyan
+aqua
+
+dark blue
+navy blue*
+
+dark green
+forest green
+
+olive
+
+lavender
+light purple, lilac
+
+black
+
+tan
+
+yellow-green
+green-yellow, chartreuse
+
+maroon
+burgundy
+
+salmon
+
+peach
+
+beige
+
+mustard
+gold, dark yellow, mustard yellow
+
+white
+
+Note: The names in the left column are the 28 names remaining after the model of Heer and Stone (2012) was post-processed to merge synonyms and remove rarely-used names. The right column shows names that were determined to be synonymous to the corresponding names in the left column.
+
+* As part of the data pre-processing performed in Heer and Stone (2012), all instances of “navy” were converted to “navy blue,” so both terms should be considered synonyms.
+
+With the revised naming model, the color-saliency metric needs to be renormalized. As is done in Heer and Stone (2012), saliency is defined in terms of negative entropy (HH),
+
+(4)
+
+saliency​(c)=−H⁡(p⁡(W|c))=∑w∈Wp⁡(w|c)​log⁡p⁡(w|c),\text{saliency}(c)=-H(p(W|c))=\sum_{w\in W}p(w|c)\log p(w|c),
+
+where p⁡(W|c)p(W|c) is the conditional probability of the name of a particular color value cc, where p⁡(w|c)p(w|c) is the probability of a given color name ww for a given color value cc, and where the summation is over all color names in the model. The saliency is calculated for all voxels in the revised model, giving a saliency range of approximately −3.158-3.158 to 00; the minimum and maximum saliency values are then used to normalize the saliency metric to [0,1][0,1].
+
+With the revised model, linear interpolation in the CIELAB color space, instead of binning, is used to calculate color names and saliencies. Colors are named by interpolating the probabilities of each color name separately and using the interpolated probabilities to determine the most-probable name. For saliencies, the voxel saliency values are directly interpolated.
+
+Experimental support, please
+view the build logs
+for errors. Generated by
+
+L
+A
+T
+E
+
+xml
+
+.
+
+Instructions for reporting errors
+
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+
+Click the "Report Issue" (
+
+) button, located in the page header.
+
+Tip: You can select the relevant text first, to include it in your report.
+
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

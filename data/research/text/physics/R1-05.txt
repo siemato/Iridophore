@@ -1,0 +1,695 @@
+https://doi.org/10.2352/CIC.2024.32.1.3
+©2024 Society for Imaging Science and Technology
+
+CIE Colour Matching Functions and Cone Fundamentals:
+Problems and Modifications
+Cheng Gao 1, Kaida Xiao 2*, Mike Pointer 2 and Changjun Li 1,2
+1 University of Science and Technology Liaoning, Anshan, China
+2 University of Leeds, Leeds, United Kingdom
+* Correspondence email: k.xiao1@leeds.ac.uk
+
+Abstract
+CIE colorimetry based on colour matching functions has been
+successfully applied in various industrial applications. In the past it
+was generally accepted that the chromaticity diagram based on
+either 1931 or 1964 colour matching functions (CMFs), contains all
+the chromaticity coordinates of stimuli, which means the domain (𝛺)
+enclosed by the spectrum locus and the purple line is convex. Also
+based on the chromaticity diagram, the Helmholtz coordinates
+(dominant wavelength and excitation purity) can be defined. In this
+paper, these properties of chromaticity coordinates based on CIE
+1931, CIE 1964, CIE 2006 2- and 10-degree cone fundamentals
+(CFs) and cone fundamentals-based CMFs are evaluated. It is found
+that the domain 𝛺 does not contain the chromaticity coordinates of
+all stimuli, and spectral chromaticity coordinates do not distribute
+in the wavelength order along the spectrum locus, which results in
+no way to determine the Helmholtz coordinates for certain stimuli.
+Finally modified CIE 1931 CMFs, CIE 1964 CMFs, and CFs and
+CMFs based on CFs, are derived.
+
+Introduction
+The CIE colorimetric system [1] was established in 1931. The
+most important space in the system is the space of tristimulus values
+(TSV) defined in terms of colour matching functions (CMFs) 𝑥̅ (𝜆),
+𝑦̅(𝜆) and 𝑧̅(𝜆) by:
+𝑏
+
+𝑋 = 𝑘 ∫𝑎 𝐸(𝜆)𝑅(𝜆)𝑥̅ (𝜆)𝑑𝜆
+𝑏
+
+𝑏
+
+𝑌 = 𝑘 ∫𝑎 𝐸(𝜆)𝑅(𝜆)𝑦̅(𝜆)𝑑𝜆 , with 𝑘 = 100 ∫𝑎 𝐸(𝜆)𝑦̅(𝜆)𝑑𝜆 (1)
+𝑏
+{ 𝑍 = 𝑘 ∫𝑎 𝐸(𝜆)𝑅(𝜆)𝑧̅(𝜆)𝑑𝜆
+
+Here, 𝑎 = 360 nm and 𝑏 = 830 nm [1,2], 𝑅(𝜆) is the reflectance
+of the stimulus, and 𝐸(𝜆) is the relative spectral power distribution
+of the illuminant. The earliest set of CMFs is the CIE 1931 CMFs
+which were derived based on two experimental investigations,
+conducted by W. D. Wright [3] and J. Guild [4] respectively. For
+easy recognition of the hue and saturation or chroma of the given
+stimulus, chromaticity coordinates [1] are defined as:
+𝑋
+𝑥=
+𝑋+𝑌+𝑍
+𝑋
+(2)
+𝑦=
+𝑋+𝑌+𝑍
+𝑋
+{𝑧 = 𝑋 + 𝑌 + 𝑍
+Since 𝑥 + 𝑦 + 𝑧 = 1 , normally only the 𝑥 and 𝑦 chromaticity
+coordinates are quoted. A plot of 𝑦 against 𝑥 is called a
+chromaticity diagram. Note that, CMFs 𝑥̅ (𝜆), 𝑦̅(𝜆) and 𝑧̅(𝜆) are
+TSVs of monochromatic stimuli, hence chromaticity coordinate
+𝑥(𝜆) and 𝑦(𝜆) can be similarly defined, and they are called spectral
+chromaticity coordinates (SCCs). The curve obtained by
+
+8
+
+connecting the spectral chromaticity points in wavelength order is
+known as the spectrum locus [5-8]. Figure 1 shows the CIE 1931
+chromaticity diagram, the curve boundary (dotted curve) is the CIE
+1931 spectrum locus. The line linking the two ends of the spectrum
+locus is the purple line [5,6]. Note that here “two ends of the
+spectrum locus” means SCCs at 360 nm and 830 nm respectively.
+
+Figure 1. The CIE 1931 (𝑥(𝜆), 𝑦(𝜆)) chromaticity diagram. Open circle, solid
+circle, hexagon and pentagram symbols are SCCs at 360 nm, 830 nm, 404 nm
+and 829 nm respectively. The line linking the SCC at 360 nm and the SCC at
+830 nm is the purple line (magenta). 𝑃𝑊 (*) is the chromaticity coordinate of the
+CIE D65 illuminant , 𝑃𝐴 (▪) 𝑃𝐵 (▼) respectively are the chromaticity coordinates
+for given samples A and B. Sample 𝐴 has dominant wavelength 𝜆𝑑 = 550 nm
+and 𝐵 has a complementary wavelength 𝜆𝑐 = 495 nm. The symbol (▲)
+indicates the intersection point with chromaticity coordinate denoted by 𝑃𝐷 of
+the purple line and the line going through the points 𝑃𝑊 and 𝑃𝐵 .
+
+Note that in the latest edition of the International Lighting
+Vocabulary [9], one can find that ” the purple boundary is a line in
+a chromaticity diagram, or the plane surface in a tristimulus space,
+that represents additive mixtures of monochromatic stimuli of
+wavelengths approximately 380 nm and 780 nm”, which we believe
+is linked to the visible range between 380nm and 780nm.
+Firstly, let Ω be the domain or area enclosed by the spectrum
+locus and purple line. Thus, it is to be expected that Ω should contain
+chromaticity points of all stimuli, which means Ω should contain all
+CIE colours.
+Next, we note that, because all the integrands involved have no
+analytical expression, CIE [1] recommends the integrations in Eq.
+(1) can be replaced by summations with wavelength steps at 1 nm
+intervals. Thus, if we let
+𝜑(𝜆) = 𝑘𝐸(𝜆)𝑅(𝜆)
+(3)
+and
+𝑠(𝜆) = 𝑥̅ (𝜆) + 𝑦̅(𝜆) + 𝑧̅(𝜆)
+(4)
+then for any stimulus, its chromaticity coordinates 𝑥 and 𝑦 can be
+expressed as
+
+2024 Society for Imaging Science and Technology
+
+𝑏
+
+𝑥=∑
+
+𝛼(𝜆)𝑥(𝜆)
+𝜆=𝑎
+𝑏
+
+(5)
+𝑦 = ∑ 𝛼(𝜆)𝑦(𝜆)
+{
+𝜆=𝑎
+In the above equation (5), 𝑥(𝜆) and 𝑦(𝜆) are SCCs at wavelength
+𝜆 and 𝛼(𝜆) is given by
+𝜑(𝜆)𝑠(𝜆)
+𝛼(𝜆) = 𝑏
+(6)
+∑𝜆=𝑎 𝜑(𝜆)𝑠(𝜆)
+Note that summations in Eqs. (5) and (6) are for wavelength 𝜆
+from 𝑎 to 𝑏 with step interval being 1 nm. Thus, we have
+𝑏
+
+∑ 𝛼(𝜆) = 1, and 𝛼(𝜆) ≥ 0
+𝜆=𝑎
+
+(7)
+
+Hence, from Eqs. (5)-(7) we can say for any stimulus, its
+chromaticity coordinates (𝑥, 𝑦)𝑇 are the convex combination [10] of
+the SCCs (𝑥(𝜆), 𝑦(𝜆))𝑇 . Here, the superscript 𝑇 denotes the
+transpose of a vector or matrix.
+Since we expect (𝑥, 𝑦)𝑇 for all CIE colours to be inside the
+domain Ω, the CMFs should have the following property:
+Property I: Any convex combination of the SCC (𝑥(𝜆), 𝑦(𝜆))𝑇
+derived from the CMFs should locate inside or on the boundary of
+the domain Ω.
+Note that if the CMFs satisfy Property I, then the domain Ω is
+convex (the line linking any two points on the spectrum locus is
+inside the domain Ω). This property is widely admitted in the colour
+and vision community such as in the book by Hunt and Pointer [6,
+page 43] and the book edited by McDonald [7, page 107], but, to our
+knowledge, an evaluation of this property, for the given set of CMFs
+has not been reported in the literature.
+Another property related to the chromaticity diagram relates to
+the hue and saturation of a given stimulus under a viewing condition
+combination. Let 𝑃𝐴 = (𝑥, 𝑦)𝑇 and 𝑃𝑊 = (𝑥𝑊 , 𝑦𝑊 )𝑇 be
+chromaticity points for a stimulus A and the illuminant respectively.
+And let the line linking 𝑃𝑊 and 𝑃𝐴 intersect the spectrum locus at
+𝑃𝜆 = (𝑥(𝜆), 𝑦(𝜆))𝑇 as shown in Figure 1, where 𝑃𝑊 is the
+chromaticity coordinates of CIE illuminant D65, SCCs at 360 nm
+and 830 nm are labelled with an open circle and a solid circle
+respectively. The chromaticity point 𝑃𝐴 is a convex combination of
+the chromaticity points 𝑃𝑊 and 𝑃𝜆 , which is considered as the
+monochromatic stimulus (𝑃𝜆 ) mixed additively with the specified
+achromatic stimulus (𝑃𝑊 ). The corresponding wavelength 𝜆 of the
+monochromatic stimulus is known as the dominant wavelength of
+the given stimulus and is denoted as 𝜆𝑑 . Let 𝑑(𝑃𝑊 , 𝑃𝐴 ) denote the
+distance between 𝑃𝑊 and 𝑃𝐴 , then the ratio 𝑑(𝑃𝑊 , 𝑃)/𝑑(𝑃𝑊 , 𝑃𝜆 ) is
+the excitation purity 𝑝𝑒 . As an approximation [5,8], dominant
+wavelength 𝜆𝑑 expresses the hue and excitation purity 𝑝𝑒 the
+saturation of the given stimulus. 𝜆𝑑 and 𝑝𝑒 are also known as
+Helmholtz coordinates [5].
+The stimulus B labelled with chromaticity coordinates denoted by
+𝑃𝐵 in Figure 1 has an associated complementary wavelength 𝜆𝑐 =
+495 nm. And the ratio 𝑑(𝑃495 , 𝑃𝐵 )/𝑑(𝑃495 , 𝑃𝐷 ) is the excitation
+purity for stimulus B.
+Note that, for calculating the dominant (or complementary)
+wavelengths and the excitation purity we tacitly assume the given
+CMFs have the following property II:
+Property II: The line starting at the chromaticity point 𝑃𝑊
+intersects the spectrum locus at a single wavelength.
+That the CMFs, or the chromaticity diagram derived from the
+CMFs, obeys Property II is important, otherwise a given stimulus
+may have more than one dominant wavelength, which would not be
+acceptable. Thus, Property II means that the SCCs must distribute
+
+32nd Color and Imaging Conference Final Program and Proceedings
+
+on the spectrum locus strictly in wavelength order from the open
+circle position to the solid circle position shown in Figure 1.
+Next, we want to evaluate the traditional CIE 1931 and 1964
+CMFs, the new CIE 2006 cone fundamental (CF) based 2- and 10degree CMFs, and the CIE 2- and 10- degree cone fundamentals
+[11,12] to see if they satisfy the above two properties.
+
+Problems with all CIE Colour Matching
+Functions and Cone Fundamentals
+It was found that not all CIE CMFs and CFs do not satisfy the above
+properties. For example, Figure 2 shows the enlarged shorter (a) and
+longer (b) wavelength ranges of the chromaticity diagram shown in
+Figure 1. First, from Figure 2(a), it can be understood that the
+chromaticity diagram shown in Figure 1 is not convex. Thus CIE
+1931 CMFs, or the chromaticity diagram derived from them does
+not satisfy Property I. Second, from Figure 2(b), it can be seen the
+SCCs do not distribute in wavelength order. Note that the purple line
+(solid magenta) linking the SCC with 𝜆 = 830 nm which does not
+locate at the end of spectrum locus, which means that the domain Ω
+does not include all CIE colours. Note also that the SCC with 𝜆 =
+827 nm locates above the SCC with 𝜆 = 830 nm along the
+spectrum locus, and the SCC with 𝜆 = 829 nm locates at the end of
+the spectrum locus. Also, the SCC with 𝜆 = 761 nm and SCC with
+𝜆 = 830 nm nearly overlap. The SCCs in the part of spectrum locus
+between the SCC with 𝜆 = 830 nm and the SCC with 𝜆 = 829 nm
+do not distribute in wavelength increasing order, which shows the
+chromaticity diagram shown in Figure 1 does not satisfy Property II.
+
+(a)
+
+(b)
+
+Figure 2. Enlargements of the shorter (a) and longer (b) wavelength ranges of
+the chromaticity diagram shown in Figure 1.
+
+Figure 3. Chromaticity diagram (𝑥𝐶𝐹,10 (𝜆), 𝑦𝐶𝐹,10 (𝜆)) based on the CIE 2006 10degree CFs. All symbols, curves and lines have the same meanings as those
+in Figure 1.
+
+Figures 1 and 2 demonstrate the problems for the chromaticity
+diagram derived from CIE 1931 CMFs. In addition, it was found all
+CIE CMFs, cone fundamentals (CFs), and CMFs based on CFs have
+similar problems. Figure 3 shows the 𝑥𝑦 chromaticity diagram
+derived from CIE 2006 10-degree CFs where the chromaticity scales
+
+9
+
+are represented by 𝑥𝐶𝐹,10 (𝜆) and 𝑦𝐶𝐹,10 (𝜆). Here, subscripts CF and
+10 denote cone fundamental and 10-degree respectively. All
+symbols, curves and lines have the same meanings as those in Figure
+1. However, in this case, the hexagonal symbol is for SCC at 410
+nm, the open circle is SCC at 390 nm and the solid pentagram
+symbol is for SCC at 703 nm. The solid circle is the SCC at 830 nm.
+Thus, the purple (magenta) line links the solid and open circles.
+Again, the SCC at 830 nm does not locate at the end of spectrum
+locus. Hence the domain Ω does not contain all CIE colours.
+Figure 4 shows the enlarged parts around the shorter (a) and
+longer (b) wavelength ranges of the chromaticity diagram shown in
+Figure 3. Figure 4(a) shows clearly the domain Ω is not convex.
+Notice again in Figure 4(b), the solid pentagram is the SCC at
+703 nm, the solid circle is the SCC at 830 nm, and the solid circle is
+located between the SCC at 646 nm and the SCC at 647 nm. Thus,
+SCCs between 647 nm and 703 nm, and SCCs from 703 nm to 830
+nm overlap. Furthermore, the purple line links the solid circle rather
+than solid pentagram. All these facts cause problems with sample B.
+It can have a complementary wavelength 𝜆𝑐 = 486 nm since the
+dotted red line intersects with purple line at the upper solid triangle
+with a chromaticity denoted by 𝑃𝐷 . But it can also have two
+dominant wavelengths since the dotted red line intersects with the
+spectrum locus in the SCCs with shorter and longer wavelength
+overlaping range. Hence, the dominant wavelength is not unique.
+Figures 1-4 show the chromaticity diagrams derived from 𝑥̅ (𝜆),
+̅ (𝜆) , 𝑚
+𝑦̅(𝜆) and 𝑧̅(𝜆) and from the 𝑙10
+̅ 10 (𝜆) and 𝑠̅10 (𝜆) , do not
+satisfy the two properties discussed above. In fact, the problems
+exist for an 𝑥𝑦 chromaticity diagram derived from other CMFs and
+CFs. Furthermore, similar problems exist for other chromaticity
+diagrams such as 𝑢𝑣, 𝑢′𝑣′, and MacLeod–Boynton Chromaticity
+Diagram [11,12].
+
+(a)
+
+(b)
+
+Figure 4. Enlarged parts around the shorter (a) and longer (b) wavelength
+ranges of the chromaticity diagram shown in Figure 3.
+
+(a)
+
+(b)
+
+Figure 5. (a) Spectral Chromaticity Coordinates 𝑥𝐶𝐹,10 (𝜆) (black) and 𝑦𝐶𝐹,10 (𝜆)
+(blue) based on CIE 2006 10-degree CF versus wavelength (horizontal axis),
+solid pentagram symbol corresponds to wavelength at 703nm; (b) The enlarged
+part of Figure 5(a) for shorter wavelength range.
+
+Modifications to all CIE CMFs and CFs
+Though CIE CMFs have been used for many years, the above
+discussion show they are not perfect in theory. In addition, for CIE
+
+10
+
+2006 2- and 10-degree CFs，and for CMFs based on CFs, which
+are defined between 390 nm and 830 nm, further extensions down
+to 360nm are necessary. Thus, the question to asked is can they be
+modified so that they satisfy the two properties? We will use the
+̅ (𝜆), 𝑚
+𝑙10
+̅ 10 (𝜆) and 𝑠̅10 (𝜆) CFs as an example to illustrate the cause
+of the problems. Figure 5(a) shows the SCC 𝑥𝐶𝐹,10 (𝜆) (black) and
+𝑦𝐶𝐹,10 (𝜆) (blue) based on the CIE 2006 10-degree CF, plotted
+versus wavelength (horizontal axis), and Figure 5(b) shows the
+enlarged part of Figure 5(a) for the shorter wavelength range. The
+pentagram symbols correspond to a wavelength at 703 nm. It can be
+seen that 𝑦𝐶𝐹,10 (𝜆) peaks at approximately 510 nm, and it has been
+found that the assumed maximum of 𝑦𝐶𝐹,10 (𝜆) is at 511 nm. Thus,
+we can assume that the top of the spectrum locus (see Figure 3)
+occurs at 511 nm. Figure 3 also shows there is no problem for the
+spectrum locus in the middle wavelength range, for example
+between 425 nm and 703 nm and, in this middle wavelength range,
+it can be seen from Figure 5(a) that, 1) 𝑦𝐶𝐹,10 (𝜆) decreases
+monotonically when the wavelength either increases or decreases
+from 511 nm until a shorter wavelength of 425 nm and a longer
+wavelength of 703 nm; 2) 𝑥𝐶𝐹,10 (𝜆) increases monotonically from
+425 nm to 703 nm.
+Figure 4(a) shows that the problem for the spectrum locus occurs
+in the shorter wavelength range. In this wavelength range, the
+spectrum locus assumes its minimum at a wavelength of 410 nm
+labelled with the solid hexagon symbol, where 𝑦𝐶𝐹,10 (𝜆) assumes
+its minimum value (see Figure 5(b)). And between 410 nm and
+390 nm 𝑦𝐶𝐹,10 (𝜆) has a second peak, Figure 5(b). It is this second
+peak in 𝑦𝐶𝐹,10 (𝜆) that causes the problem between 410 nm and
+390 nm. Furthermore, from Figure 5(b), it can be seen that 𝑥𝐶𝐹,10 (𝜆)
+assumes its minimum at wavelength 423 nm, and between 423 nm
+and 390 nm 𝑥𝐶𝐹,10 (𝜆) also has a second peak, which causes the nonconvex problem shown in Figure 4(a).
+Figures 4(b) and 5(a) show that the SCCs with shorter and longer
+wavelengths cause the overlap problem for the spectrum locus in the
+wavelength range from 646 nm to 830 nm. Figure 5(a) clearly shows
+xCF,10 (λ) increases monotonically with the increasing wavelength
+from, for example, 430 nm to 703 nm. It can be seen that xCF,10 (λ)
+peaks at a wavelength of 703 nm, labelled with a pentagram symbol,
+and yCF,10 (λ) assumes its local minimum at a wavelength 703 nm
+labelled with a pentagram symbol, which cause the SCCs with
+shorter and longer wavelengths to overlap in this wavelength range,
+i.e., the SCCs distributes in wavelength in increasing order from
+647 nm downward to 703 nm, as shown in Figures 5(a) and 4(b),
+then from 703 nm upwards to 830 nm.
+Based on the above observations, we can establish some
+̅ (𝜆), 𝑚
+principles for modifying 𝑙10
+̅ 10 (𝜆) and 𝑠̅10 (𝜆).
+̅
+1): Change 𝑙10 (𝜆), 𝑚
+̅ 10 (𝜆) and 𝑠̅10 (𝜆) as little as possible;
+2): Let 𝑥𝐶𝐹,10 (𝜆) have one trough at a wavelength of 423 nm
+and, when 𝜆 is away from 423 nm, let 𝑥𝐶𝐹,10 (𝜆)
+increase monotonically;
+3): Let 𝑦𝐶𝐹,10 (𝜆) have one peak at 511 nm and one trough at
+410 nm, 𝑦𝐶𝐹,10 (𝜆) then should vary monotonically
+when 𝜆 is between 360 nm and 410 nm, or between
+410 nm and 511 nm, or between 511 nm and 830 nm.
+For other CIE CMFs and CF, similar principles can be established
+based on similar observations.
+Based on the above principles we have established a nonlinear
+constrained optimization problem and by the use of numerical
+solutions we have successfully described modifications to the CIE
+1931 and 1964 CMFs, and modifications and extensions to the CIE
+
+2024 Society for Imaging Science and Technology
+
+2006 2- and 10-degree CFs and CMFs based on CFs. All the
+modified versions use a capital M in front of the original notions.
+̅ (𝜆) is the modification to 𝑙10
+̅ (𝜆), and 𝑀𝑥̅ (𝜆) is
+For example, 𝑀𝑙10
+the modification to 𝑥̅ (𝜆) etc.
+
+Comparisons between original and modified
+CIE CMFs and CFs
+Figure 6(a) shows the original 𝑥̅ (𝜆), 𝑦̅(𝜆) and 𝑧̅(𝜆) with solid
+curves and modified 𝑀𝑥̅ (𝜆), 𝑀𝑦̅(𝜆) and 𝑀𝑧̅(𝜆) with dotted curves.
+Figure 7 shows the enlarged shorter (a) and longer (b) wavelength
+ranges of the chromaticity diagram derived from the modified
+𝑀𝑥̅ (𝜆), 𝑀𝑦̅(𝜆) and 𝑀𝑧̅(𝜆). Comparing with Figure 2, it can be seen
+that the convex property in the shorter wavelength range is satisfied
+(Figure 7(a)) and SCCs with wavelengths in the wavelength range
+from 699 nm to 830 nm (see Figure 7(b)) have no overlapping
+problem.
+
+(a)
+
+(b)
+
+Figure 6. Original and modified CIE 1931 CMFs (a) and CIE 10-degree CFs (b)
+CMFs versus wavelength (horizontal axis)
+
+(a)
+
+(b)
+
+Figure 7. Enlargement of the the shorter (a) and longer (b) wavelength ranges
+of the chromaticity diagram derived from the 𝑀𝑥̅ (𝜆), 𝑀𝑦̅(𝜆) and 𝑀𝑧̅(𝜆)
+
+̅ (𝜆), 𝑚
+Figure 6(b) shows the original 𝑙10
+̅ 10 (𝜆) and 𝑠̅10 (𝜆) with
+̅ (𝜆), 𝑀𝑚
+solid curves and modified 𝑀𝑙10
+̅ 10 (𝜆) and 𝑀𝑠̅10 (𝜆) with
+dotted curves. Figure 8 shows the enlarged shorter (a) and longer (b)
+wavelength ranges of the chromaticity diagram derived from
+̅ (𝜆), 𝑀𝑚
+𝑀𝑙10
+̅ 10 (𝜆) and 𝑀𝑠̅10 (𝜆). Again, comparing with Figure 4,
+̅ (𝜆),
+it can be seen that the chromaticity diagram derived from 𝑀𝑙10
+𝑀𝑚
+̅ 10 (𝜆) and 𝑀𝑠̅10 (𝜆) is convex in the shorter wavelength range
+(see Figure 8(a)) and has no SCCs with shorter and longer
+wavelengths overlapping in the wavelength range from 698 nm to
+830 nm (see Figure 8(b)).
+
+(a)
+
+(b)
+
+Figure 8. Enlargement of the the shorter (a) and longer (b) wavelength ranges
+̅ (𝜆), 𝑀𝑚
+of the chromaticity diagram derived from the 𝑀𝑙10
+̅ 10 (𝜆) and 𝑀𝑠̅10 (𝜆)
+
+32nd Color and Imaging Conference Final Program and Proceedings
+
+Table 1. Wavelength ranges where the modified and original CIE
+CMFs and CFs are the same.
+
+1931
+CMFs
+1964
+CMFs
+2° CFs
+10° CFs
+CMFs
+based on
+2° CFs
+CMFs
+based on
+10° CFs
+
+𝑥̅ (𝜆) or 𝑙 ̅(𝜆)
+(424nm,
+699nm)
+(419nm,
+700nm)
+(410nm,
+700nm)
+(410nm,
+698nm)
+
+𝑦̅(𝜆) or 𝑚
+̅ (𝜆)
+(424nm,
+699nm)
+(419nm,
+700nm)
+(410nm,
+700nm)
+(410nm,
+698nm)
+
+𝑧̅(𝜆) or 𝑠̅(𝜆)
+(424nm,
+830 nm)
+(419nm,
+830 nm)
+(410nm,
+830 nm)
+(410nm,
+830 nm)
+
+(410nm,
+700nm)
+
+(410nm,
+700nm)
+
+(410nm,
+830 nm)
+
+(410nm,
+698nm)
+
+(410nm,
+698nm)
+
+(410nm,
+830 nm)
+
+Figure 6 shows the solid and dotted curves are not overlapping
+for the longer wavelength range. In fact, for the shorter wavelength
+range the solid and dotted curves also have differences. However,
+these differences cannot be seen at this scale. Table 1 lists the
+wavelength ranges where the original and modified CMFs have no
+differences. Furthermore, the original CIE 2- and 10-degree CFs,
+and CMFs based CFs are defined between 390 nm and 830 nm. The
+modified versions are extended to the range from 360nm to 830nm.
+Table 2. Maximum, average, and median CIELAB colour differences
+between original and modified CMFs and CFs evaluated using the
+1269 1 nm reflectance data measured from Munsell colour chips.
+
+Maximum
+
+Average
+
+Median
+
+1931 CMF
+
+0.003
+
+0.001
+
+0.001
+
+1964 CMF
+
+0.004
+
+0.001
+
+0.001
+
+2006 2-degree CF
+
+0.020
+
+0.007
+
+0.007
+
+2006 10-degree CF
+
+0.018
+
+0.007
+
+0.007
+
+2006 2-degree CMF
+
+0.020
+
+0.007
+
+0.007
+
+2006 10-degree CMF
+
+0.018
+
+0.007
+
+0.007
+
+Next we want to evaluate the colour differences when we use the
+original and modified CMFs and CFs to compute XYZ or LMS for
+given colour samples. To this end, we consider the 1269 1 nm
+reflectance data between 360 nm and 830 nm at 1 nm intervals
+measured from Munsell colour chips used for testing various
+methods for computing tristimulus values [13]. We use the CIE D65
+spectral power distribution, and the CIELAB colour difference for
+the evaluation. Table 2 lists the maximum, average and median
+CIELAB colour differences. It can be seen that for 1931 and 1964
+CMFs, the maximum colour differences are 0.003 and 0.004
+CIELAB units respectively, while the average and median are
+approximately 0.001 CIELAB units. For the 2006 CFs and CMFs,
+we only consider the wavelength range between 390 nm and 830 nm.
+Furthermore, for evaluating the difference between 𝐿𝑀𝑆𝑜 computed
+using the original CF and 𝐿𝑀𝑆𝑚 computed using modified CF, we
+transform 𝐿𝑀𝑆𝑜 and 𝐿𝑀𝑆𝑚 to 𝑋𝑌𝑍𝑜 and 𝑋𝑌𝑍𝑚 using the
+associated transformation matrix [12], then the CIELAB colour
+difference between 𝑋𝑌𝑍𝑜 and 𝑋𝑌𝑍𝑚 to represent the colour
+difference between 𝐿𝑀𝑆𝑜 and 𝐿𝑀𝑆𝑚 . It can be seen that the
+maximum colour differences for the CIE CFs and CMFs is
+
+11
+
+approximately up to 0.02 CIELAB units and average and median
+CIELAB colour differences are approximately up to 0.007 CIELAB
+units.
+
+[7]
+
+R. McDonald, Colour Physics for Industry, Second edition, Society of
+Dyers and Colourists, Bradford, England, (1997).
+
+[8]
+
+N. Ohta and A.R. Ronertson, Colotimetry: fundamentals and
+applications, Wiley (2005).
+
+Conclusions
+
+[9]
+
+CIE S 017/E:2020, INTERNATIONAL LIGHTING
+VOCABULARY, second edition, Vienna, CIE (2020).
+
+CIE colorimetry based on colour matching functions has been
+successfully applied in various industrial applications. In the past it
+was generally accepted that the chromaticity diagram based on
+either 1931 or 1964 colour matching functions (CMF), contains all
+the chromaticity coordinates of stimuli, which means the domain (Ω)
+enclosed by the spectrum locus and purple line is convex. Also,
+based on a chromaticity diagram, the Helmholtz coordinates
+(dominant wavelength and excitation purity) can be defined. In this
+paper, the above properties of chromaticity coordinates based on
+CIE 1931, 1964, CIE 2006 2- and 10-degree cone fundamentals (CF)
+and cone fundamentals-based CMFs were evaluated. It was found
+that the domain Ω does not contain all the chromaticity coordinates
+of stimuli and spectral chromaticity coordinates do not distribute in
+wavelength order along the spectrum locus in the longer wavelength
+range, which results in errors in the determination of the Helmholtz
+coordinates for certain stimuli. Furthermore, modified CIE 1931,
+1964 CMFs, CFs and CMFs based on CFs were derived. The
+modified 2- and 10-degree CFs and CMFs based on CFs were also
+extended down to 360 nm from original 390 nm. Finally,
+comparisons between the original and modified CMFs and CFs were
+considered. The differences between the original and modified data
+occur in the shorter and longer wavelength ranges (see Table 1).
+Using the 1269 reflectance functions measured from Munsell colour
+chips, and CIE D65 illuminant, for the testing it was found that the
+maximum colour differences (see Table 2) are 0.003, 0.004, 0.02,
+0.02, 0.02, 0.02 CIELAB units between the original and modified
+CIE 1931, 1964 CMFs; 2°, 10° CFs; and 2°, 10° CMFs based on 2° ,
+10° CFs respectively.
+The 𝑉(𝜆) function peaks at 550 nm and decreases monotonically
+when 𝜆 is away from 550 nm and is nearly zero when 𝜆 is smaller
+than 400 nm or larger than 700 nm. Hence, visual signals were very
+weak when conducting visual experiments involving colour
+matching in the shorter and longer wavelength ranges. Thus,
+uncertainty at two ends of the wavelength range may cause the
+colour matching functions to not satisfy the two properties. The
+findings of this paper improve the CIE system of colorimetry and
+are important in the establishment of a system of colorimetry based
+on CIE cone fundamentals.
+
+[10] R.T. Rockafellar, Convex Analysis, Princeton Mathematical Series,
+vol. 28, Princeton University Press, Princeton, N.J., pg. 11–12 (1970).
+[11] CIE Publication 170-1: 2006 Fundamental Chromaticity Diagram
+with Physiological Axes -Part 1: Definition of CIE 2006 Cone
+Fundamentals, Vienna, CIE (2006).
+[12] CIE Publication 170-2: 2015 Fundamental Chromaticity Diagram
+with Physiological Axes- Part 2: Spectral Luminous Efficiency
+Functions and Chromaticity Diagrams, Vienna, CIE (2015).
+[13] C.J. Li, M.R. Luo, M. Melgosa, M.R. Pointer, Testing the Accuracy
+of Methods for the Computation of CIE Tristimulus Values Using
+Weighting Tables, Color Res Appl 2016, 41(2): 125-142 (2016).
+
+Author Biography
+Cheng Gao received his BS (2015) in software engineering, MS
+(2018) and PhD (2023) in colour and imaging science from University of
+Science and Technology Liaoning China. Now he is a lecture in computer
+science of the same university. His research interests are colour science
+and imaging applications.
+Kaida Xiao received his BS (1999) in computer science, MS (2000)
+and PhD (2007) in colour and imaging institute from University of Derby.
+Now he is an Associate Professor in Color and Imaging Science in the
+School of Design, University of Leeds, UK. He is the director of Division 1,
+CIE. His research interests are 3D color image reproduction and image
+quality enhancement.
+
+References
+[1]
+
+CIE 15:2018, Colorimetry, Vienna, CIE (2018).
+
+[2]
+
+ISO/CIE 11664-1:2019(E) Colorimetry — Part 1: CIE standard
+colorimetric observers (2019).
+
+[3]
+
+W.D. Wright, A re-determination of the trichromatic coefficients of
+the spectral colours, Trans. Opt. Soc. Lond., 30, 141–164 (1928–29).
+
+[4]
+
+J. Guild, The colorimetric properties of the spectrum, Phil. Trans.
+Roy. Soc. Lond., Ser. A, 230, 149–187 (1931).
+
+[5]
+
+R.S. Berns, Billmeyer and Satzman’s Principles of Color Technology,
+Third edition, Wiley (2000).
+
+[6]
+
+R.W.G. Hunt and M.R. Pointer, Measuring colour, Fourth edition,
+Wiley (2011).
+
+12
+
+2024 Society for Imaging Science and Technology
+
+

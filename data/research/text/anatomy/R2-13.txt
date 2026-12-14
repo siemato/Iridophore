@@ -1,0 +1,407 @@
+Macular Pigment and Its Contribution to Vision - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+Nutrients
+. 2013 May 29;5(6):1962–1969. doi: 10.3390/nu5061962
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+Macular Pigment and Its Contribution to Vision
+
+Ekaterina Loskutova
+Ekaterina Loskutova
+
+1 Macular Pigment Research Group, Department of Chemical and Life Sciences, Waterford Institute of Technology, Waterford, Ireland; E-Mails: jmnolan@wit.ie (J.N.); sbeatty@wit.ie (S.B.)
+
+Find articles by Ekaterina Loskutova
+
+1, * , John Nolan
+John Nolan
+
+1 Macular Pigment Research Group, Department of Chemical and Life Sciences, Waterford Institute of Technology, Waterford, Ireland; E-Mails: jmnolan@wit.ie (J.N.); sbeatty@wit.ie (S.B.)
+
+2 Institute of Vision Research, Whitfield Clinic, Waterford, Ireland
+
+Find articles by John Nolan
+
+1, 2 , Alan Howard
+Alan Howard
+
+3 Howard Foundation, Downing College, Cambridge University, Cambridge, CB22 5LA, UK; E-Mail: alan.howard@howard-foundation.com
+
+Find articles by Alan Howard
+
+3 , Stephen Beatty
+Stephen Beatty
+
+1 Macular Pigment Research Group, Department of Chemical and Life Sciences, Waterford Institute of Technology, Waterford, Ireland; E-Mails: jmnolan@wit.ie (J.N.); sbeatty@wit.ie (S.B.)
+
+2 Institute of Vision Research, Whitfield Clinic, Waterford, Ireland
+
+Find articles by Stephen Beatty
+
+1, 2
+
+Author information
+
+Article notes
+
+Copyright and License information
+
+1 Macular Pigment Research Group, Department of Chemical and Life Sciences, Waterford Institute of Technology, Waterford, Ireland; E-Mails: jmnolan@wit.ie (J.N.); sbeatty@wit.ie (S.B.)
+
+2 Institute of Vision Research, Whitfield Clinic, Waterford, Ireland
+
+3 Howard Foundation, Downing College, Cambridge University, Cambridge, CB22 5LA, UK; E-Mail: alan.howard@howard-foundation.com
+
+* Author to whom correspondence should be addressed; E-Mail: kate@ivr.ie ; Tel.: +353-51-306261.
+
+Received 2013 Mar 26; Revised 2013 Apr 26; Accepted 2013 May 15; Collection date 2013 Jun.
+
+© 2013 by the authors; licensee MDPI, Basel, Switzerland.
+
+This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution license ( http://creativecommons.org/licenses/by/3.0/ ).
+
+PMC Copyright notice
+
+PMCID: PMC3725486 PMID: 23760061
+
+Abstract
+
+Three dietary carotenoids, lutein (L), zeaxanthin (Z) and meso-zeaxanthin (MZ) accumulate at the central retina (macula), where they are collectively referred to as macular pigment (MP). MP’s pre-receptoral absorption of blue light and consequential attenuation of the effects of chromatic aberration and light scatter are important for optimal visual function. Furthermore, antioxidant activity of MP’s constituent carotenoids and the same blue light-filtering properties underlie the rationale for its putative protective role for age-related macular degeneration (AMD). Supplementation with L, Z and MZ augments MP and enhances visual performance in diseased and non-diseased eyes, and may reduce risk of AMD development and/or progression.
+
+Keywords: lutein, zeaxanthin, meso-zeaxanthin, visual performance, macular pigment
+1. Introduction
+
+Vision is a process by which images of the external world can be interpreted by the seeing part of the brain. The retina facilitates transformation of light into an electrical signal and is an integral part of the visual system.
+
+The posterior pole of the retina is known as the macula. The central part of the macula, the fovea, is only about 2 mm in diameter, but has the highest concentration of light-sensitive cone photoreceptor cells, and is responsible for detailed central and color vision. The macula houses three carotenoid pigments, lutein (L), zeaxanthin (Z) and meso-zeaxanthin (MZ), which are collectively referred to as macular pigment (MP).
+
+In humans, L and Z are entirely of dietary origin, and are found in eggs and many types of brightly colored fruits and vegetables typical of a western diet [ 1 ]. The presence of MZ in foodstuffs is currently under investigation, but MZ is known to be produced in the macula following isomerization of retinal L [ 2 ].
+
+Of the 42 dietary carotenoids, 14 are absorbed and used by the human body, yet only L, Z and MZ are found at the macula [ 3 ]. The preferential accumulation of L, Z and MZ at the site of sharpest vision is thought to be the result of an uptake mechanism that has evolved in response to the functional needs of the tissue (macula). MP optimizes visual performance in non-diseased eyes because of its pre-receptoral absorption of blue light and consequential attenuation of chromatic aberration and the adverse impact of light scatter (“veiling luminance”). As a result, and because of the known inter-individual variability of MP levels, optimal visual performance in non-diseased eyes is dependent upon optimal MP levels and a peaked spatial profile of this pigment. Furthermore, MP may also protect against age-related macular degeneration (AMD) because of the same blue light-filtering properties and because of the anti-inflammatory and antioxidant activities of MP’s constituent carotenoids [ 4 , 5 ].
+2. Measures of Visual Function
+
+Vision is a complex process, which includes resolving power, discernment of objects against a contrasting background (contrast sensitivity, or CS), depth perception, color discrimination, movement recognition, amongst other facilities. No single test reflects all of these parameters of visual function, but there are a number of techniques to assess different aspects of visual performance. The most widely used means of testing vision is known as visual acuity (VA), which measures spatial resolving power of the visual system at a 100% contrast. “Normal” VA is deemed to be the ability to discriminate symbols that are 1 arc minute apart. VA is primarily a function of the cones, a type of retinal photoreceptor cell that is also responsible for color vision, and which reaches peak density at the fovea (the central macula). It is important to note that the resolving power of the eye does not describe the ability to discern the foreground from the background within the field of view.
+
+CS is a measure of the visual system’s ability to distinguish objects of dissimilar luminance, and is measured, and varies substantially, for different target sizes. CS relates directly to how well a person can perform tasks of everyday life, such as identifying faces, driving or reading [ 6 ]. CS declines with increasing age, and is a more sensitive indicator of visual dysfunction attributable to retinal disease than is VA [ 7 ]. In other words, measures of CS are more reflective of overall visual performance than is VA, in non-diseased and in diseased eyes.
+3. The Process of Vision
+
+The process of vision involves a metabolic response to a physical stimulus. Before the brain can construct an image, light entering the eye needs to be “bent”, or refracted, by the optical system in order to be focused on the retina, where it will be transformed into nerve signals, and transmitted to the visual processing center in the occipital cortex for ultimate perception of the stimulus.
+
+3.1. The Optical System of the Eye
+
+The optical system comprises the cornea, the iris and the lens, and is responsible for filtration, refraction and regulation of light intensity. First, light is incident upon the cornea, which filters out ultraviolet (UV) light, and this structure accounts for most of the eye’s refractive power. The amount of light passing through the lens is regulated by the pupil. Visible light is then further refracted by the lens, allowing a clear and sharp image to be formed on the retina in an emmetropic eye (emmetropia is the state of vision where an object at infinity is in sharp focus when the crystalline lens is in a neutral or relaxed state).
+3.2. Optical Limitations: Glare, Chromatic Aberration, and Light Scatter
+
+Several optical limitations of the visual system can adversely impact upon the quality of vision in the normal eye. It is likely that the ability to accumulate MP at the macula has evolved in order to attenuate the impact of some of these optical imperfections on image quality [ 8 ].
+
+3.2.1. Chromatic Aberration
+
+Visible light is spectrally composed of differing wavelengths, from short (blue) to long (red). These wavelengths are refracted by the optical medias to different degrees, with the blue light being refracted substantially more and, therefore, being defocused at the retina. This phenomenon is known as chromatic aberration (CA), and is visually perceived as a bluish blur at the edge of a viewed object, and can substantially and adversely affect the quality of vision, and is reflected in reduced CS [ 9 ].
+3.2.2. Light Scatter
+
+Particles suspended in the atmosphere and structures within the eye scatter light incident upon them. The lens and cornea cause 70% and 30% of light scattered by the eye, respectively, with the aqueous and vitreous contributions to light scatter being minimal. Importantly, blue light is scattered more than other wavelengths, and the resulting scattered blue light superimposes a bluish “veil” over the retinal image, referred to as veiling luminance [ 10 ]. Veiling luminance reduces image contrast and visibility, thereby impairing vision [ 11 ].
+3.2.3. Glare
+
+Glare is yet another factor which can impair visual performance. There are two types of glare: discomfort glare and disability glare [ 11 ]. Discomfort glare is caused by distracting and/or uncomfortable intense light sources, and results in an instinctive desire to squint or look away from the light source. Disability glare, on the other hand, is caused by light scatter and consequential veiling luminance, and impairs visual performance, but is unassociated with discomfort.
+
+In summary, visible blue light is deleterious to the quality of the optical image formed at the retina, because shorter wavelengths are scattered more than other wavelengths, thereby resulting in glare disability and veiling luminance, and also because these short blue wavelengths are more defocused at the retina than other wavelengths, thereby causing chromatic aberration. Further, there are no blue-sensitive cones in the foveola, and blue visible light is therefore solely deleterious to high frequency spatial vision.
+3.3. Visual Benefits of MP
+
+Optically, MP is a blue light filter, with maximum absorption circa 460 nm, and screens out deleterious short-wavelength light. It has been shown that MPOD is positively related to the heterochromatic contrast thresholds (obtained by presenting the target with contrast grating stimulus on a blue, 460 nm, background), likely because MP’s preferential absorption of blue surround increases target detectability [ 12 ]. Under natural conditions, objects are often presented on short-wavelength background, such as blue sky and green leaves, meaning that the filtering properties of MP may be important for real-life vision.
+
+MP’s pre-receptoral filtration of blue light is believed to reduce the adverse impact of glare disability, light scatter and chromatic aberration, thereby optimizing CS [ 13 , 14 , 15 ]. It follows, therefore, that augmentation of MP would result in enhanced CS and improved glare disability. Indeed, as shown by clinical trials, this can be achieved by supplementation with a formulation containing the macular carotenoids [ 16 , 17 , 18 ]. Of interest, in a study by Loughman et al. , best visual outcomes were seen when the formulation contained all three of MP’s constituent carotenoids (MZ, L and Z in a (mg) ratio of 10:10:2) [ 18 ].
+
+However, the visual benefits of MP are not restricted to the effects of its optical properties, reflected in a growing body of evidence that the macular carotenoids may have a favorable effect on neuronal processing [ 19 , 20 ]. These carotenoids have been shown to improve communication through cell-to-cell channels, modulate the dynamic instability of microtubules (structural units of neurons), and prevent degradation of synaptic vesicle proteins [ 21 , 22 , 23 ].
+
+Rubin et al. have investigated the effects of supplementation with carotenoids (L, Z, lycopene and β-carotene) on plasma levels of these compounds, incidence of prematurity complications, levels of a biomarker of inflammation (C-reactive protein) and electroretinography (ERG) outcomes in preterm infants compared to human milk-fed term infants [ 24 ]. Supplementation with carotenoids increased plasma concentrations of these compounds into the range observed for term infants. Moreover, infants who received supplementation showed a significantly greater sensitivity response in rod photoreceptors than infants in the control group, suggesting that carotenoids have an initiative effect on rod function and, thereby, positively affect retinal development in infancy. As discussed by the authors, the proposed mechanism probably involves the same light-absorbing, antioxidant and anti-inflammatory activities of the macular carotenoids that have already been alluded to. Interestingly, levels of the biomarker of inflammation were lower following supplementation, and approximated those of the term infants. This finding is consistent with other reports on the anti-inflammatory properties of the macular carotenoids [ 4 , 5 ].
+
+Indeed, Hammond et al. have shown that MP is positively related to a dynamic measure of visual performance, termed critical fusion frequency (CFF) thresholds, which is believed to also reflect post-receptoral processes [ 19 ]. In a further study by Renzi et al. , these findings were confirmed and expanded upon by measuring the more complete temporal contrast sensitivity function (TCSF) [ 20 ]. In this latter study, MPOD was found to be positively related to CFF thresholds and to TCSF, suggesting that MP may be important for central visual processing.
+3.4. Neurophysiology of Vision
+
+The process of phototransduction in the retina is essential for vision. Two types of photoreceptors, known as rods and cones, share responsibility for conversion of light into a neural signal. Phototransduction takes place in photoreceptor outer segment membranes, which are organized in stacks. Photopigments within these membranes consist of a light-absorbing chromophore, retinal, and a protein moiety, opsin. When activated by incident light, retinal undergoes photoisomerisation and converts from the 11- cis to the all- trans form, thus initiating a signal transduction cascade [ 25 ].
+
+The photoreceptors are located in the outer layers of the neurosensory retina, which means that they are facing away from incident light. The explanation for this inverted design is that photoreceptors need to be in close contact with the retinal pigment epithelium (RPE), which plays an essential role in sustaining the visual phototransduction cycle.
+
+The RPE supplies photoreceptors with nutrients, and constantly restores the chromophore from the all- trans to 11- cis configuration, thereby ensuring regeneration of the visual pigment [ 26 ]. RPE also recycles shed photoreceptor outer segments, and other metabolic waste. In fact, the metabolism and resultant photo-oxidative damage in the photoreceptor cells is so high that the outer segments must completely renew themselves every 10 days [ 27 ].
+
+Disease of the Retina
+
+With the highest metabolic activity in the mammalian world and associated high oxygen consumption, the retina, a tissue rich in readily oxidizable polyunsaturated fatty acids (PUFAs), is an ideal environment for the production of, and damage by, reactive oxygen intermediates (ROIs) [ 28 ]. Exposure to light, especially high energy short-wavelength light, and the presence of photosensitizers (chromophores), further increase production of ROIs in this tissue [ 29 , 30 ]. Oxidative stress resulting from excessive production of ROIs, and consequential inflammation, are important in the pathogenesis of AMD [ 31 ].
+3.5. Protective Role of MP for AMD
+
+MP’s pre-receptoral filtration of blue light at the macula (where photoreceptors reach their peak concentration) is believed to protect the vulnerable central retina from oxidative injury by limiting light-induced generation of ROIs [ 32 ]. MP’s constituent carotenoids also contribute to the antioxidant defense system through their capacity to quench singlet oxygen and scavenge free radicals [ 33 ]. Moreover, these compounds may also attenuate the deleterious effects of chronic inflammation in the macular region [ 4 , 5 ].
+
+Accordingly, it is biologically plausible that MP protects against AMD, and supplementation with the macular carotenoids could represent a strategy of preventing and/or delaying the onset of AMD or retarding progression of this disease [ 34 ].
+4. Conclusion
+
+There is firm evidence that MP is necessary for optimal visual function. Indeed, supplementation with MP’s constituent carotenoids can enhance visual performance in non-diseased and diseased eyes, with best results following supplementation with all three of MP’s constituent carotenoids (MZ, L and Z in a (mg) ratio of 10:10:2). Finally, there is a biologically plausible rationale whereby MP’s optical and antioxidant properties may reduce risk of AMD development and/or progression (as recently shown by AREDS2) [ 35 ].
+Acknowledgments
+
+Grant support was provided by The Howard Foundation, Cambridge, CB22 5LA, UK.
+Conflict of Interest
+
+John M. Nolan and Stephen Beatty do consultancy work for nutraceutical companies, in a personal capacity, and as directors of Nutrasight Consultancy Limited. Alan Howard is a trustee of the Howard Foundation and in this capacity receives no financial remuneration.
+References
+
+1. Sommerburg O., Keunen J.E.E., Bird A.C., van Kuijk F.J.G.M. Fruits and vegetables that are sources for lutein and zeaxanthin: The macular pigment in human eyes. Br. J. Ophthalmol. 1998;82:907–910. doi: 10.1136/bjo.82.8.907. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+2. Bone R.A., Landrum J.T., Hime G.W., Cains A., Zamor J. Stereochemistry of the Human Macular Carotenoids. Investig. Ophthalmol. Vis. Sci. 1993;34:2033–2040. [ PubMed ] [ Google Scholar ]
+
+3. Khachik F., Beecher G.R., Goli M.B. Separation, identification and quantification of carotenoids in fruits, vegetables and human plasma by high performance liquid chromatography. Pure Appl. Chem. 1991;63:71–80. doi: 10.1351/pac199163010071. [ DOI ] [ Google Scholar ]
+
+4. Van Herpen-Broekmans W.M., Klopping-Ketelaars I.A., Bots M.L., Kluft C., Princen H., Hendriks H.F., Tijburg L.B., van P.G., Kardinaal A.F. Serum carotenoids and vitamins in relation to markers of endothelial function and inflammation. Eur. J. Epidemiol. 2004;19:915–921. doi: 10.1007/s10654-004-5760-z. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+5. Kijlstra A., Tian Y., Kelly E.R., Berendschot T.T. Lutein: More than just a filter for blue light. Prog. Retin. Eye Res. 2012;31:303–315. doi: 10.1016/j.preteyeres.2012.03.002. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+6. Owsley C., Sloane M.E. Contrast sensitivity, acuity, and the perception of “real-world” targets. Br. J. Ophthalmol. 1987;71:791–796. doi: 10.1136/bjo.71.10.791. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+7. Marmor M.F. Contrast sensitivity and retinal disease. Ann. Ophthalmol. 1981;13:1069–1071. [ PubMed ] [ Google Scholar ]
+
+8. Walls G.L., Judd H.D. The intra-ocular colour-filters of vertebrates. Br. J. Ophthalmol. 1933;17:705–725. doi: 10.1136/bjo.17.12.705. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+9. Charalampidou S., Nolan J., Loughman J., Stack J., Higgins G., Cassidy L., Beatty S. Psychophysical impact and optical and morphological characteristics of symptomatic non-advanced cataract. Eye (Lond.) 2011;25:1147–1154. doi: 10.1038/eye.2011.123. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+10. Wooten B.R., Hammond B.R. Macular pigment: Influences on visual acuity and visibility. Prog. Retin. Eye Res. 2002;21:225–240. doi: 10.1016/s1350-9462(02)00003-4. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+11. Mainster M.A., Turner P.L. Glare’s causes, consequences, and clinical challenges after a century of ophthalmic study. Am. J. Ophthalmol. 2012;153:587–593. doi: 10.1016/j.ajo.2012.01.008. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+12. Renzi L.M., Hammond B.R. The effect of macular pigment on heterochromatic luminance contrast. Exp. Eye Res. 2010;91:896–900. doi: 10.1016/j.exer.2010.09.015. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+13. Stringham J.M., Hammond B.R. Macular pigment and visual performance under glare conditions. Optom. Vis. Sci. 2008;85:82–88. doi: 10.1097/OPX.0b013e318162266e. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+14. Hammond B.R., Jr., Wooten B.R., Engles M., Wong J.C. The influence of filtering by the macular carotenoids on contrast sensitivity measured under simulated blue haze conditions. Vis. Res. 2012:58–62. doi: 10.1016/j.visres.2012.04.019. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+15. Bone R.A., Landrum J.T., Cains A. Optical-density spectra of the macular pigment in vivo and in vitro. Vis. Res. 1992;32:105–110. doi: 10.1016/0042-6989(92)90118-3. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+16. Yao Y., Qiu Q.H., Wu X.W., Cai Z.Y., Xu S., Liang X.Q. Lutein supplementation improves visual performance in Chinese drivers: 1-year randomized, double-blind, placebo-controlled study. Nutrition. 2013 doi: 10.1016/j.nut.2012.10.017. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+17. Murray I.J., Makridaki M., van der Veen R.L., Carden D., Parry N.R., Berendschot T.T. Lutein supplementation over a one year period in early AMD might have a mild beneficial effect on visual acuity; the CLEAR study. Invest. Ophthalmol. Vis. Sci. 2013 doi: 10.1167/iovs.12-10715. in press. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+18. Loughman J., Nolan J.M., Howard A.N., Connolly E., Meagher K., Beatty S. The impact of macular pigment augmentation on visual performance using different carotenoid formulations. Invest. Ophthalmol. Vis. Sci. 2012;53:7871–7880. doi: 10.1167/iovs.12-10690. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+19. Hammond B.R., Jr., Wooten B.R. CFF thresholds: Relation to macular pigment optical density. Ophthalmic Physiol. Opt. 2005;25:315–319. doi: 10.1111/j.1475-1313.2005.00271.x. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+20. Renzi L.M., Hammond B.R., Jr. The relation between the macular carotenoids, lutein and zeaxanthin, and temporal vision. Ophthalmic Physiol. Opt. 2010;30:351–357. doi: 10.1111/j.1475-1313.2010.00720.x. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+21. Ozawa Y., Sasaki M., Takahashi N., Kamoshita M., Miyake S., Tsubota K. Neuroprotective effects of lutein in the retina. Curr. Pharm. Des. 2012;18:51–56. doi: 10.2174/138161212798919101. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+22. Stahl W., Sies H. Effects of carotenoids and retinoids on gap junctional communication. Biofactors. 2001;15:95–98. doi: 10.1002/biof.5520150209. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+23. Crabtree D.V., Ojima I., Geng X., Adler A.J. Tubulins in the primate retina: Evidence that xanthophylls may be endogenous ligands for the paclitaxel-binding site. Bioorg. Med. Chem. 2001;9:1967–1976. doi: 10.1016/S0968-0896(01)00103-1. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+24. Rubin L.P., Chan G.M., Barrett-Reis B.M., Fulton A.B., Hansen R.M., Ashmeade T.L., Oliver J.S., Mackey A.D., Dimmit R.A., Hartmann E.E., et al. Effect of carotenoid supplementation on plasma carotenoids, inflammation and visual development in preterm infants. J. Perinatol. 2012;32:418–424. doi: 10.1038/jp.2011.87. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+25. Saari J.C. Vitamin A metabolism in rod and cone visual cycles. Annu. Rev. Nutr. 2012;32:125–445. doi: 10.1146/annurev-nutr-071811-150748. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+26. Strauss O. The retinal pigment epithelium in visual function. Physiol. Rev. 2005;85:845–881. doi: 10.1152/physrev.00021.2004. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+27. Kwok M.C., Holopainen J.M., Molday L.L., Foster L.J., Molday R.S. Proteomics of photoreceptor outer segments identifies a subset of SNARE and Rab proteins implicated in membrane vesicle trafficking and fusion. Mol. Cell. Proteomics. 2008;7:1053–1066. doi: 10.1074/mcp.M700571-MCP200. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+28. Beatty S., Koh H.H., Henson D., Boulton M. The role of oxidative stress in the pathogenesis of age-related macular degeneration. Surv. Ophthalmol. 2000;45:115–134. doi: 10.1016/S0039-6257(00)00140-5. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+29. Rozanowska M., Jarvis-Evans J., Korytowski W., Boulton M.E., Burke J.M., Sarna T. Blue light-induced reactivity of retinal age pigment. In vitro generation of oxygen-reactive species. J. Biol. Chem. 1995;270:18825–18830. doi: 10.1074/jbc.270.32.18825. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+30. Rozanowska M., Wessels J., Boulton M., Burke J.M., Rodgers M.A., Truscott T.G., Sarna T. Blue light-induced singlet oxygen generation by retinal lipofuscin in non-polar media. Free Radic. Biol. Med. 1998;24:1107–1112. doi: 10.1016/S0891-5849(97)00395-X. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+31. Hollyfield J.G., Bonilha V.L., Rayborn M.E., Yang X., Shadrach K.G., Lu L., Ufret R.L., Salomon R.G., Perez V.L. Oxidative damage-induced inflammation initiates age-related macular degeneration. Nat. Med. 2008;14:194–198. doi: 10.1038/nm1709. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+32. Kirschfeld K. Carotenoid pigments: Their possible role in protecting against photooxidation in eyes and photoreceptor cells. Proc. R. Soc. Lond. B Biol. Sci. 1982;216:71–85. doi: 10.1098/rspb.1982.0061. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+33. Khachik F., Bernstein P.S., Garland D.L. Identification of lutein and zeaxanthin oxidation products in human and monkey retinas. Investig. Ophthalmol. Vis. Sci. 1997;38:1802–1811. [ PubMed ] [ Google Scholar ]
+
+34. Sabour-Pickett S., Nolan J.M., Loughman J., Beatty S. A review of the evidence germane to the putative protective role of the macular carotenoids for age-related macular degeneration. Mol. Nutr. Food Res. 2011:270–286. doi: 10.1002/mnfr.201100219. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+35. Age-Related Eye Disease Study 2 Research Group. Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: the Age-Related Eye Disease Study 2 (AREDS2) randomized clinical trial. JAMA. 2013;309:2005–2015. doi: 10.1001/jama.2013.4997. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Articles from Nutrients are provided here courtesy of Multidisciplinary Digital Publishing Institute (MDPI)
+
+ACTIONS
+
+View on publisher site
+
+PDF (274.0 KB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

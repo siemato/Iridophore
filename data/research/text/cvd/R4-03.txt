@@ -1,0 +1,807 @@
+An Integrative Review for Clinical Evaluation of Color Vision: The Right Test for the Right Disease - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+J Curr Ophthalmol
+. 2025 Sep 18;36(4):355–364. doi: 10.4103/joco.joco_276_23
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+An Integrative Review for Clinical Evaluation of Color Vision: The Right Test for the Right Disease
+
+Marcelo Fernandes Costa
+
+Marcelo Fernandes Costa
+
+1Laboratory of Clinical Psychophysics and Electrophysiology of Vision, Department of Experimental Psychology, Institute of Psychology, University of São Paulo, São Paulo, SP, Brasil
+
+2Nucleus for Applied Neuroscience, University of São Paulo, São Paulo, SP, Brasil
+
+Find articles by Marcelo Fernandes Costa
+
+1,2,✉, Leonardo Dutra Henriques
+
+Leonardo Dutra Henriques
+
+1Laboratory of Clinical Psychophysics and Electrophysiology of Vision, Department of Experimental Psychology, Institute of Psychology, University of São Paulo, São Paulo, SP, Brasil
+
+Find articles by Leonardo Dutra Henriques
+
+1, Givago Silva Souza
+
+Givago Silva Souza
+
+3Núcleus for Tropical Medicine, Laboratory of Tropical Neurology, Federal University of Pará, Belém, Pará, Brasil
+
+Find articles by Givago Silva Souza
+
+3
+
+Author information
+
+Article notes
+
+Copyright and License information
+
+1Laboratory of Clinical Psychophysics and Electrophysiology of Vision, Department of Experimental Psychology, Institute of Psychology, University of São Paulo, São Paulo, SP, Brasil
+
+2Nucleus for Applied Neuroscience, University of São Paulo, São Paulo, SP, Brasil
+
+3Núcleus for Tropical Medicine, Laboratory of Tropical Neurology, Federal University of Pará, Belém, Pará, Brasil
+
+✉
+Address for correspondence: Marcelo Fernandes Costa, Department of Experimental Psychology, Institute of Psychology, University of São Paulo, Av. Prof. Mello Moraes, 1721, São Paulo, SP, Brasil, 05508-030. E-mail: costamf@usp.br
+
+Received 2023 Dec 6; Revised 2024 Dec 19; Accepted 2025 Jan 20; Collection date 2024 Oct-Dec.
+
+Copyright: © 2025 Journal of Current Ophthalmology
+
+This is an open access journal, and articles are distributed under the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License, which allows others to remix, tweak, and build upon the work non-commercially, as long as appropriate credit is given and the new creations are licensed under the identical terms.
+
+PMC Copyright notice
+
+PMCID: PMC12487792  PMID: 41041026
+
+Abstract
+
+Purpose:
+
+To present an integrative review of the different color vision tests, their construction specificities, and their applications in ophthalmological and neurological diseases.
+
+Methods:
+
+The literature was searched using the online databases such as PubMed, Scopus, Web of Science, and PsycInfo. The inclusion criteria included English studies, which focused on color measurement or evaluation for clinical diagnosis, involving group comparisons of congenital or acquired color deficiencies and healthy controls, participants over the age of 18 years, and published after 1970.
+
+Results:
+
+We provide detailed descriptions of traditional and new computerized color vision tests including the test background, the prioritized level of processing, considerations regarding whether the test is more retinal or cortical tuned, if the task/skill measured is detection, discrimination or performance in color manipulation, and when to apply the respective tests.
+
+Conclusion:
+
+The findings highlight the strong potential of color perception assessment in identifying early retinal changes and marking the progression of diseases, sometimes in subclinical conditions, in various ophthalmological and neurological conditions.
+
+Keywords: Color blindness, Color perception, Diagnostic tests, Neurological diseases, Ophthalmic diseases
+
+INTRODUCTION
+
+The retina is a signal transducer system, in which light energy information is transformed into electrochemical information about the spatial location of light, spatial contrast between adjacent areas of the retina, direction, and orientation of spatial visual stimuli, static and dynamic aspects of light, as well as the spectral characteristics of light.1 All this information is processed in the retina and sent to the cortex to be the building blocks of visual perception.2
+
+Our color perception is composed of three different perceptual dimensions that are representations of physical dimensions, such as (1) hue, which represents the tint, (2) saturation, which corresponds to the level of white mixture in the color, and (3) brightness, which is related to the luminous intensity of the color.3 Thus, different color tests measure one or more of these dimensions, according to their composition, technology, and task to be performed. The anomaloscope, for example, is a measure of chromatic hue discrimination of the mixture of long (red) and green (medium) wavelengths compared to a medium–long wavelength light (yellow).4 The Cambridge Color Test (CCT), in turn, measures a chromaticity detection threshold, a color unit composed of hue and saturation, in relation to another reference chromaticity, usually the color white.5,6
+
+Although ophthalmology historically uses visual acuity as a measure of the patient’s visual function, other aspects of the visual experience, such as colors, textures, or depth, are often left without being clinically evaluated. Concerning color vision, only when there is a complaint about difficulty identifying colors is there a referral for a more specific assessment. For decades, color perception assessments have demonstrated potential for diagnosing subclinical visual reduction, such as in diabetes melitus,7,8,9,10 glaucoma,11,12,13,14,15,16 and retinal intoxication by metallic mercury,17,18,19,20,21 in addition to knowing that color vision also contributes to the functional understanding of neurological diseases such as Parkinson’s disease,22,23,24,25 multiple sclerosis with and without optic neuropathy,6,26,27 and Alzheimer’s disease.28,29,30,31,32
+
+In addition to the known contribution to the functional diagnosis of diseases and monitoring of therapeutic effects, there is little literature exploring the unique characteristics of color vision assessment instruments, which have different application purposes and diagnostic specificities.33 Not knowing the different types of assessments, their methodologies, and their potential clinical contribution, little use is made of those important assessment tools in clinical practice.
+
+An integrative review was considered since the aim of this research method is to gain an in-depth understanding of a given specification based on previous studies. Thus, we bring to this review article a succinct presentation of how much visual science has strengthened the understanding and representation of color vision, in the diversity of tests and their functional purposes, which have placed these visual tests at the level of those with high sensitivity diagnostic potential for diseases, retinal and cerebral. Based on robust scientific literature, we present which tests exist and for what purposes they should be applied, ending with the systematization of their potential to inform about the functional physiology of vision. Furthermore, we hypothesize for which groups of patients there is full evidence of diagnostic and functional benefits with assessment color vision clinic using specific tests reducing uncertainties of practical recommendations.
+
+The color information
+
+The eye is a signal-transducing organ, in which light energy is transformed into a neural information code with different functional characteristics and which is sent to various regions of the thalamus and brain stem.34,35 Among these characteristics is the differential processing of the spectral components of light, based on the different sensitivity to photon absorption of cone-type photoreceptors for different regions of the light spectrum.36 In essence, photoreceptors are unable to signal the spectral origin of the light they capture within their spectrum, only the amount of quanta captured, which is known as the “Principle of Univariance”.37 The extraction of the spectral component from these different regions of the spectrum is then carried out by the second- and third-order neurons of the retina and, of main importance, are ganglion cells morphologically typified as dwarfs and bistratified ganglion cells [Figure 1].38 In this way, the chromatic signal that leaves the retina is based on a chromatic opponency signal spatially organized in center periphery.
+
+Figure 1.
+
+Open in a new tab
+
+On the left we have a representation of the light spectrum between 400 nm and 700 nm, and a representation of the relative absorbance curve of a hypothetical photoreceptor, above a table that shows an example of metameric response between different wavelengths. In the right part we observe the post-receptoral arrangement in receptive fields of center-periphery antagonism, processing the information coming from the different cones L, M, and S, to create the physiological channels of chromatic opposition cone L– cone M and cone S– (cone L + cone M)
+
+In the visual cortex, in addition to the region marked by cytochrome oxidase in layers 2/3 of V1 (a region also known as “blobs”), chromatic information goes to V2, where it interacts with spatial information, being the probable origin of first order39 chromatic contrast. Then, the chromatic and chromatic/spatial information goes to V4. In this cortical area, the fundamental characteristic is that the chromatic representation is bidirectionally balanced.40 At least up to V1, there is a signal asymmetry in the S cone channel– (L cone + M cone). This implies that up to this stage of chromatic processing, we have receptive fields of S-ON and (L + M)-OFF polarity.36 In V4, we have symmetrical responses both toward blue and toward yellow, suggesting an important modification of the chromatic signal, for another model that compensates responses from this chromatic pathway.41
+
+This theoretical basis on the basic mechanisms of color vision is essential for understanding the differences between exams to evaluate color vision and also for understanding the different clinical pictures of color vision defects in the most varied ophthalmological and neurological diseases.
+
+Color vision deficits
+
+Congenital color vision deficiency (CVD) affects approximately 8% of males and 0.5% of females. Normal color vision requires the health of all three types of cone photoreceptors. Congenital CVD occurs when there is a loss of function in any type of cone photopigment.42 The most prevalent form is linked to the X chromosome and inherited as an X-linked recessive trait. It is characterized by the difficulty to discriminate between red and green color spectrum and is associated with the absence of either the long (L) or medium (M) wavelength-sensitive cone functions.43
+
+Acquired CVD, resulting from ocular or visual pathway disease, is known as acquired CVD. A recent review on the epidemiology of CVD suggested that acquired forms may affect between 5% and 15% of the population. However, it is essential to note that this claim relies primarily on level IV evidence, indicating expert opinion, rather than extensive surveys.44
+
+Verriest’s classification of acquired CVD45 is widely accepted and based on a retrospective analysis of 544 eyes from 476 patients who underwent various color vision tests. The classification includes:
+
+Type I acquired CVD: This involves a deficiency in the M-L mechanism (“red-green”) with a shift in peak spectral sensitivity to shorter wavelengths
+
+Type II acquired CVD: This is an M-L mechanism deficiency but with relative preservation of the spectral sensitivity function
+
+Type III acquired CVD: This is an acquired S-mechanism (“blue-yellow”) deficiency, possibly accompanied by a shift in peak spectral sensitivity to shorter wavelengths
+
+Type IV Ill-defined/not classifiable: This category is for cases that do not clearly fit into the defined types or are difficult to classify.
+
+Color measurement principles
+
+Human color vision can discriminate about 32 million colors, considering changes in hue, brightness, and saturation. There are approximately 16 million colors in a high-fidelity color system.46 Thus, a color image could contain more than a hundred colors even by dramatic quantization.3
+
+The goals of color space quantization include (1) diminishing the dimension of the color histogram to minimize storage needs and enhance the speed of similarity measurement and (2) devising a relatively compact set of representative color bins from the entire color space to serve as a reference color set for histogram computation. To align with the human perception of similarity, where perceptually similar colors are anticipated to reside in the same quantized color bin, the quantization process should be executed in a perceptually uniform color space.46 Many color models (spaces) have been designed to facilitate the color specification.47 The key issue being considered in selection of a color space is the perceptual uniform property of that color space.
+
+The spectral primary system RGB. The RGB color space functions in a three-dimensional (3D) realm with axes for red (R), green (G), and blue (B), each ranging from 0 to 255 (256 levels).3,47 It is widely used and popular.
+
+Perceptual color space HLS or HSV. Another prevalent color space in computer graphics is HLS or HSV, which stands for hue (H), lightness (L), and saturation (S) or value (V).3 RGB coordinates can be smoothly converted to HSV or HLS, despite the nonlinear nature of the conversion. These spaces are chosen for their practicality. In HLS or HSV, hue indicates the wavelength of the color, saturation measures purity, and value or lightness represents intensity.
+
+Munsell space and C.I.E. L⁄a⁄b⁄ space. Munsell and C.I.E. L⁄a⁄b⁄ spaces are also noteworthy. Munsell is a color-order space that organizes standard colors in a 3D setup of hue (H), value (V), and chroma (C), offering a perceptually uniform spacing of colors. C.I.E. L⁄a⁄b⁄ space quantifies the Munsell color space and is chosen for its perceptual uniformity, making it user-friendly for human perception.48 When color adjustments are needed, components like hue, saturation, or lightness can be altered.
+
+Mathematical transformation to Munsell. The mathematical transformation to Munsell (MTM) space is preferred over traditional spaces like RGB because it exhibits superior perceptual uniformity. Experiments by Miyahara et al.49 suggested that MTM provides more desirable HVC data than other transforming methods, including the conventional C.I.E.L⁄a⁄b⁄ method.
+
+METHODS
+
+The literature was searched using the online databases PubMed, Scopus, Web of Science, and PsycInfo. The indices of the proceedings of the International Research Group on Colour Vision Deficiencies were also checked via Springerlink. Search terms included “color(our) vision,” “color(our) perception,” or “chromatic sensitivity” coupled with the following: “test(ing),” “evaluation”, and “measurement”. To be included in this review, articles had to meet the following criteria: Written in English; color measurement or evaluation for clinical diagnosis, group comparisons of congenital or acquired color deficiencies and healthy controls, and participants over age 18. We included empirical papers only published after 1970. Case studies were excluded.
+
+The clinical tests
+
+We present the different clinical exams available on the market for evaluating color vision, organized based on the prioritized level of processing and based on the type of task/skill being measured. There was no patient assessment; therefore, there was no need for informed consent for this study.
+
+RESULTS
+
+We briefly present the construction characteristics, procedures, and application for the main color vision tests found in the literature. There are a wide variety of color tests that are developed for different purposes, including tests to screen for dyschromatopsia. We did not include such tests in this review, considering that our purpose is to measure changes in color vision that occur due to diseases. Therefore, instruments such as Lantern color test50,51 and methods using eye-tracking52 were left out of this review.
+
+Rayleigh equation
+
+The matching principal evaluation is based on the Rayleigh equation and on metameric matching principles.3 The equation is obtained by mixing monochromatic 670 nm and 546 nm light to match with light of 589 nm.
+
+Anomaloscope
+
+Description
+
+The instrument is considered the gold standard for diagnosing congenital color vision defects related to the L and M cones. It allows a quantitative assessment of two functional markers, the subjective equality point and the amplitude of equality, providing a quantitative classification of the color defect.4 However, it is a test that requires good collaboration and takes approximately 30 min per eye to complete the assessment.
+
+Prioritized processing level
+
+Retina, specifically L cones and M cones.
+
+Task/skill measured
+
+Detection of a chromatic difference between a yellow color from a monochromatic filter, with variability in the perception of yellow composed of the chromatic sum of green and red filters.
+
+Application
+
+Diagnosis of congenital color defect due to absence of opsin (protanopia and deuteranopia) or alteration of opsin structure (protanomaly and deuteranomaly). Quantitative measure of subjective equivalence point and equivalence range. Easy identification of the type of defect and precise quantification of its severity.
+
+Pseudoisochromatics
+
+Discrimination tests could be based in pseudoisochromatic principles.
+
+Ishihara color plates (Kanehara Shuppan Co. Ltd., Tokyo, Japan)
+
+Description
+
+Presents 24 boards with stimuli defined by a pseudoisochromatic strategy, in which circles of different sizes and luminance with a chromatic difference between the figure and the background.53 The first eight plates show whether color vision is normal. The other plates are used to determine the type of defect and its severity on a categorical scale of three levels, mild, moderate, and severe.
+
+Prioritized processing level
+
+Retina, specifically L cones and M cones, but requires symbolic identification of numbers, requiring processing of areas such as V4 and ventral visual areas such as Word Visual Form Area.
+
+Task/ability measured
+
+Perceptual sensitivity for discrimination between figure and background. The figure is made up of numbers that must be identified.
+
+Application
+
+Requires specific lighting. Diagnosis of congenital color defect due to absence of opsin (protanopia and deuteranopia) or alteration of opsin structure (protanomaly and deuteranomaly). Sensitivity is for moderate or higher defects and the defect severity level is in only 3 classification categories.
+
+American Optical Hardy, Randy and Rittler (American Optical Company, New York, USA)
+
+Description
+
+Similar to the Ishihara test but detects congenital and acquired defects. It presents 20 boards with stimuli defined by a pseudoisochromatic strategy, in which circles of different sizes and luminance with a chromatic difference between the figure and the background.54 The first six plates show whether color vision is normal. The remaining 14 plates are used to determine the type of protan, deutan, or tritan defect, and its severity on a 3-level categorical scale, mild, moderate, and severe.
+
+Prioritized processing level
+
+Retina, specifically L cones and M cones, but requires symbolic identification of geometric figures requiring processing of areas such as V3 and V4.
+
+Task/ability measured
+
+Perceptual sensitivity for discrimination between figure and background. The figure is made up of numbers that must be identified.
+
+Application
+
+Requires specific lighting. Diagnosis of congenital and acquired color defect. The sensitivity is for moderate or higher defects and the level of severity of the defect is in only 3 classification categories, classifying it as a screening test.
+
+Cambridge Colour Test (Cambridge Research Systems, Rochester, UK)
+
+Description
+
+Computerized test that uses stimuli in a pseudoisochromatic format and the letter “C” of Landolt as the target.55 Two testing protocols. Trivector screening protocol, as the name suggests, measures discrimination thresholds between figure and background in three axes of chromatic confusion: protan, deutan, and tritan. Complete Ellipses protocol measures MacAdam ellipses around specific points in the color space, allowing not only the classification of the defect but also the quantification of the level of severity of the loss, if any. An adaptive psychophysical routine that allows rapid testing measures the threshold. Trivector lasts approximately 5 min per eye and the complete Ellipses protocol, around 20 min per eye.
+
+Prioritized processing level
+
+Retina, L cones, M cones, and S cones, but requires symbolic identification of position, requiring processing of areas such as V3, V4, and V5.
+
+Task/ability measured
+
+Sensory sensitivity by measuring position discrimination thresholds of the Landolt “C” opening.
+
+Application
+
+Used for diagnosis of congenital and acquired color vision defects. The Trivector protocol, despite being a quick assessment, has good sensitivity and specificity. The Ellipses protocol allows a high degree of identification of defect types, as well as their classification in a quantitative and highly accurate manner. Excellent performance in monitoring the evolution of color vision during disease evolution, as well as measures of subsequent sequelae.
+
+Tests based on ordering tasks
+
+The subject’s task was to order the discs in a gradual progression in color considering a fix refence color.
+
+Farnsworth-Munsell 100 hue (FMH100) (Pantone LLC, Carlstadt, USA)
+
+Description
+
+An instrument for evaluating performance in color ordering. Its 85 pieces with color surfaces based on the Munsell perceptual color space allow a quantitative and graphical assessment of the ability to order colors covering spectral and nonspectral colors with moderate saturation.56 The difference between each color piece is above the threshold of two perceptual units (minimally perceptible difference). After observing the stones for 1 min, the stones are shuffled on a table with a dark surface. The measurement requires free time to make position adjustments between the stones. It lasts, on average, 20 min per eye.
+
+Prioritized processing level: Visual cortex V2, V4 and V5 h, as this is a color surface ordering task.
+
+Task/skill measured
+
+Spatial ordering ability based only on the surface chromatic information of small parts.
+
+Application
+
+Requires specific lighting. It is primarily used to assess skills to deal with chromatic stimuli in spatial ordering tasks. It is therefore very useful for performance assessments with functional/occupational colors. The ability to diagnose color vision defects is low and has little sensitivity compared to the anomaloscope; it only detects moderate or higher defects.
+
+Farnsworth 15 h (D15) (Pantone LLC, Carlstadt, USA)
+
+Description
+
+A reduced version of the Farnsworth-Munsell 100 hue, a screening instrument for evaluating color ordering performance. Contains 15 pieces with spectral and nonspectral colored surfaces.57,58 The difference between each color piece is above the threshold of six perceptual units. After observing the stones for 1 min, the caps are shuffled on a table with a dark surface. The measurement requires free time to make position adjustments between the caps. It lasts, on average, 15 min per eye.
+
+Prioritize processing level
+
+Visual cortex V2, V4, and V5 h, as this is a color surface ordering task.
+
+Task/skill measured
+
+Spatial ordering ability based only on the surface chromatic information of small parts.
+
+Application
+
+Requires specific lighting. It is very useful for performance assessments of functional/occupational colors. Used for functional and occupational purposes to screen for moderate and severe color vision defects. Used in conjunction with the Lanthony D15d for diagnosing acquired defects. Color vision detects diagnostic capacity is low and has little sensitivity compared to the anomaloscope, it only detects moderate or higher degree defects.
+
+Lanthony (D15d) (Luneau, Paris, France)
+
+Description
+
+Version containing desaturated colors, with a lot of white, of the colors present in Farnsworth D15. Contains 15 pieces with spectral and nonspectral colored surfaces. The difference between each color piece is above the threshold of six perceptual units.59 After observing the stones for 1 min, the stones are shuffled on a table with a dark surface. The measurement requires free time to make position adjustments between the stones. It lasts, on average, 15 min per eye.
+
+Prioritized processing level
+
+Visual cortex V2, V4, and V5 h, as this is a color surface ordering task.
+
+Task/skill measured
+
+Spatial ordering ability based only on the surface chromatic information of small parts.
+
+Application
+
+Requires specific lighting. They are used in conjunction with the Farnsworth D15 for diagnosing acquired defects. It has great sensitivity to detect early acquired color vision defects, as well as to monitor the evolution of diseases.
+
+These are color vision tests that are often used for clinical evaluation and are commercially available. There is a much wider variety of color vision measurements, based on other principles and specific assessments as Sahlgren’s saturation test,60 City University Test,61 Medmont C-100 color test,62 Berson plate test,63 and color perimetry with short wavelength automated perimetry.64 Electrophysiological measurements such as electroretinograms and visual evoked potentials can also assess color vision.65 However, the need for specific monitors, calibration of emitters and gamma correction, the design of specific stimuli, and other technical specificities do not yet allow for their clinical availability. In Table 1, we present a summary of the tests described.
+
+Table 1.
+
+Summary of tests, their characteristics, and application purposes
+
+Color vision test
+Acronym
+Processing level
+Task
+Application
+
+Anomaloscope
+-
+Retina
+Color matching
+Diagnosis of congenital color blindness
+
+Ishihara color plates
+Ishihara
+Retina
+Figure-ground discrimination
+Diagnosis of congenital color blindness
+
+AO-HRR
+AO-HRR
+Retina
+Figure-ground discrimination
+Diagnosis of congenital and acquired color blindness
+
+FMH100
+FMH100
+Cortical processing
+Color spatial ordering
+Ability in chromatic tasks; limited diagnosis
+
+Farnsworth D15
+D15
+Cortical processing
+Color spatial ordering
+Ability in chromatic tasks; screening test for color blindness
+
+Lanthony D15 desatuated
+D15d
+Cortical processing
+Color spatial ordering
+Ability in chromatic tasks; diagnostic test for acquired defects
+
+CCT
+CCT
+Retina
+Chromaticity discrimination threshold
+Diagnosis of congenital and acquired color blindness
+
+Open in a new tab
+
+CCT: Cambridge Colour Test, AO-HRR: American Optical Hard, Randy and Rittler, FMH100: Farnsworth-Munsell 100 hue
+
+RESULTS PER DISEASES
+
+Congenital dyschromatopsias
+
+Congenital dyschromatopsia is a genetic condition in which alterations in the X chromosome lead to the absence of expression of one of the opsins, expressed in the L cone or the M cone. When amino acid exchange alterations occur instead of deletions, there is a shift in the sensitivity curve of one of these cones, leading to a reduction in the distance of the sensitivity peak between the cones and, therefore, a reduction in color discrimination.
+
+The vast majority of color vision tests were developed to diagnose congenital dyschromatopsias. According to Birch studies, the gold standard method is the anomaloscope.43,66 However, in its absence, the diagnosis must be made by applying at least two methods. Conventionally, the Ishihara color test is the most widely used and, regardless of its version, containing more or less pseudoisochromatic plates, it has established itself as the main screening test for color vision defects. Something similar occurs with the American Optical HRR.54,67 Once the possibility of a color vision defect is detected in these tests, another test such as the Farnsworth D15 or Farnsworth 100 hue must be applied.68 If confirmed, the diagnosis is established.
+
+More recently, computerized methods have shown similar results in identifying congenital color vision defects. Methods such as the CCT69 and the Color Assessment and Diagnosis (CAD)70 are the main examples.
+
+Glaucoma
+
+Few studies psychophysically analyze color vision in patients with glaucoma. Using FMH100, they observed no significant changes in the color vision of patients with high-pressure glaucoma, nor patients with open-angle glaucoma.13 They used the D15 and D15d tests in patients with glaucoma, classified as early defect and moderate defect, based on perimetric parameters. Both the groups already showed changes in color vision at D15d, suggesting that the test allows for very early detection of retinal damage.71
+
+Thresholds drawing a MacAdam ellipse, similar to the procedure used by CCT, found changes for both the green-red axis and the blue-yellow axis.11 However, the changes are earlier and more intense in the green-red axis when compared to the changes in the blue-yellow axis and precede the achromatic changes obtained in automated perimetry. The result was corroborated by the work of Miguel Castelo-Branco and collaborators,72 who found significant changes in the green-red and blue-yellow thresholds in the Trivector protocol and the Ellipses protocol of the CCT, in patients diagnosed with hypertensive glaucoma, but without changes perimeters.
+
+Diabetic retinopathy
+
+Studies evaluated patients with type 2 diabetes mellitus without clinical signs of diabetic retinopathy and absence of retinal angiographic changes using CCT and D15d.10,73 They found changes for both the green-red and blue-yellow defects in both methodologies. However, CCT showed greater sensitivity for the early detection of color defects when compared to D15d.10 Other studies corroborate our findings, suggesting D15d as the preferred test for clinical evaluation of patients with diabetes mellitus.59
+
+A recent study using Lanthony D15d shows that, compared with subjects with normal fasting glucose, the prevalence of acquired color vision impairment was higher among patients with type 2 diabetes without diabetic retinopathy, but not in subjects with impaired fasting glucose.74 Thus, the acquired impairment of color vision may be attributed to another pathogenic mechanism associated with diabetic retinopathy.
+
+Studies using FMH100 found differences only between controls and diabetics, however, no differences between patients with and without diabetic retinopathy75 or in those patients in whom diabetic retinopathy is already established.75,76 The fact that the Farnsworth test uses a saturated color ordering task and a distance of two subjective units means it has low sensitivity to identify subtle defects.
+
+Aged-related macular degeneration
+
+Few studies on age-related macular degeneration (AMD) evaluate color function, which is at least curious, since the disease is macular, where the cones are concentrated. A study by Bowman, published in 1980,77 used FMH100 and D15 in patients with AMD with few signs and in patients with advanced signs. The FMH100 ordering score was significantly higher, indicating worse efficiency in ordering colors, diffusely, without a specific axis of confusion, only in patients with advanced signs of the disease. The results for D15 were like those for FMH100.
+
+A recent study used a methodology similar to CCT and found changes in color discrimination for both the green-red and blue-yellow axes in AMD patients, with mild but significantly worse results for the blue-yellow axis.78
+
+Multiple sclerosis
+
+The ophthalmologic involvement of multiple sclerosis has a wide diversity of abnormalities. All parts of the visual sensory system, including the retina, optic nerve, chiasm, postchiasmatic pathways, and visual sensory and perceptual cortices and their connections to other brain areas, may be affected.79 We carried out a study using CCT in patients with 6 months of disease remission, in which we identified that regardless of whether they had optic neuritis or not during the active phase of the disease, there is impairment of color vision.6 Our findings show that for both the groups of patients, the defects are diffuse, without a specific chromatic axis of involvement, and are corroborated by other studies.80 Another study using the D15d test correlated diffuse changes in color vision with a reduction in the fiber layer of the optic nerve analyzed by optical coherence tomography.27
+
+Parkinson’s disease
+
+Changes in color vision have already been reported in patients with Parkinson’s disease, with a reduction in retinal dopaminergic pathways and the visual pathway being suggested, its main etiology.81,82 D15d showed good sensitivity in detecting tritan color vision defects in patients with Parkinson’s disease at the onset of motor symptoms.23
+
+The FMH100 test showed a moderate to low sensitivity for early detection of changes since only patients with mild cognitive impairment demonstrated significant changes in color ordering.22 Ishihara failed to detect color changes in 50% of patients with Parkinson’s disease and essential tremor, considered by the authors to have low sensitivity for this population, and corroborated by another study that found no relationship between color vision and anatomical reduction degenerative disease of the substantia nigra, due to the low sensitivity of the FMH100 test.83
+
+Neurotoxicity
+
+The use of color vision tests is already well established as part of ophthalmological workup in cases of neurotoxicity. Several studies using different methodologies, such as CCT and D15, have successfully found reductions in chromatic discrimination and both tests have demonstrated great potential for diagnosis and therapeutic monitoring in this class of diseases. Both methodologies were sensitive to identifying diffuse changes in the color vision of workers occupationally exposed to mercury vapor,8,21 even in the absence of biological indicators such as metallic mercury in urine or hair. Amazonian riverside dwellers exposed to organic mercury through their diet have also had color vision losses identified using FM100 h and D15.83,84,85,86
+
+A study on retinal neurotoxicity found diffuse color vision defects only in patients with more than 3 years of tamoxifen use and with an average of 36 g,87 therefore not being sensitive to early detection of retinal effects. Another retinotoxic drug that generates a diffuse reduction in color discrimination is hydroxychloroquine. CCT and D15d have good sensitivity for detecting early defects, while AO-HRR and FMH100 only detect them in patients with greater changes.8,88,89
+
+Decreased color vision was identified after exposure to organic solvents through CCT, FMH100, and D15d.90,91 A diffuse loss of color vision was identified and exposure time to organic solvents was associated with losses in green-red color vision.
+
+DISCUSSION
+
+The different color vision tests provide a broad contribution to the functional assessment of different groups of patients, of which ophthalmological diseases and retinal changes generate negative impacts. Different color vision tests have demonstrated sensitivity, in addition to identifying functional changes, the possibility of being used as an instrument for monitoring the evolution of the disease and the treatments implemented.
+
+Congenital CVD results from genetic disorders affecting the cone photopigments, genes regulating the expression of these photopigments, or genes encoding proteins involved in the phototransduction cascade, such as cone guanylate cyclase, GNAT2, and cone phosphodiesterase (PDE) subunits, including PDE6C and PDE6H.92 It can also arise from mutations in genes coding for the α-or β-subunits of cone cyclic guanosine monophosphate-gated cation channels.
+
+To congenital dyschromatopsia the anomaloscope is the gold standard test, since it allows the identification of the type of defect, that is, whether there is an absence or alterations in the functions of the L cone or the M cone. The positive aspects include the precise quantification of the subjective chromatic equivalence point and the amplitude of chromatic tolerance.43 Different degrees of normal color vision (normal, weak, and deviated), as well as different degrees of anomalous trichromacy and dichromacy are performed by highly precise quantification. However, the measurement with the anomaloscope requires a lot of patience, as it is a highly precise instrument. There is a need to frequently readapt the eyes to white, which leads to an increase in the measurement time to around 45 min.
+
+Acquired CVD has garnered significantly less attention compared to congenital CVD, which affects up to 8% of males and 0.5% of females.93 Typically, acquired CVD impacts S-cone mediated discrimination, with recent epidemiological surveys indicating that cases involving the S-mechanism outnumber those affecting the M-L mechanism by at least a 2:1 ratio. Several hypotheses have been proposed to explain the apparent “vulnerability” of the S-mechanism. In certain disease states, Verriest’s type III defects may arise from various individual or combined mechanisms.
+
+Evidence of S-cone-mediated color impairment is the main evidence in diseases such as glaucoma, type 2 diabetes mellitus, hydroxychloroquine and tamoxifen toxicity, and systemic heavy metal poisoning. Therefore, color tests such as Farnsworth D15, Lanthony D15d, and AO-HRR are the most sensitive for this type of diagnosis.10,85 Diseases such as AMD, retinal detachment, LHON, central serous retinopathy, dominant optic atrophy, and others affect color perception by both the S-cone and the L and M cones.67 Therefore, tests such as CCT, CAD, and even D15 and D15d are the most indicated.
+
+An overview of color testing
+
+The best color vision test at the moment is the CCT, but its value is significantly higher than other tests. The use of the chromaticity diagram associated with an adaptive staircase psychophysical procedure, which modifies the presentation of the next stimulus based on the patient’s response history, allows for a dynamic variation of hue and saturation. Therefore, there is a great advantage over other tests in the high sensitivity diagnosis of both congenital and acquired defects. Its superiority in classifying and quantifying the defect is like that of the anomaloscope for congenital defects and proves to be superior for acquired defects when compared to D15d.
+
+Considering a second class of tests with excellent sensitivity for acquired defects, whether due to optical or retinal diseases, are the Farnsworth D15 and Lanthony D15d ordering tests. The combined use of D15 and D15d allows for high-quality coverage for congenital and acquired defects. The Farnsworth D15 allows the identification of congenital color vision disorders, as well as the identification of defects acquired to an advanced degree of disease severity. The high level of color desaturation presented by D15d makes it very sensitive for detecting subtle changes in acquired defects and as demonstrated in some studies in our review, allowing the identification of defects even at a subclinical stage, mainly in glaucoma, type 2 diabetes, and neurotoxicity. retinal. The Farnsworth 100 hue test is a great test for evaluating functional and occupational aspects of color vision, being the test of choice to be applied to pilots, drivers, and quality control workers, among others.13 Ishihara for congenital diagnosis and AO-HRR for congenital and acquired diseases have significant value for screening purposes and should be associated with another of these tests to confirm the diagnosis of color vision impairment.
+
+The measurement of color pairing using the Rayleigh equation is still the gold standard for identifying and quantifying birth defects. The anomaloscope allows the identification of anomalous dyschromatopsia and trichromacy for genetic alterations of the L and M cones. The version of the anomaloscope for measuring S cone defects does not present the robustness of the version for red-green.
+
+New tests and evaluation methodologies are developed regularly and at different levels and approaches to color processing. Minor examples include electroretinography work by silencing antagonistic responses and response separation by temporal frequency,57,58,59 by chromatic evoked visual potential,60 and by psychophysical measurements using symmetric model color space to study color constancy61 and binocular color processing on surfaces.62
+
+We conclude this work by reinforcing the need for ophthalmologists, orthoptists, and other visual science professionals who deal with visual rehabilitation to employ color vision assessments in their clinical routine. As demonstrated, there is great potential for subclinical diagnosis of various retinal and neurological diseases, in addition to contributing to the monitoring of treatments in a functional and highly sensitive manner.
+
+Conflicts of interest
+
+There are no conflicts of interest.
+
+Acknowledgment
+
+The authors would like to thank the students of the Extension Course in Vision Neurosciences: Fundamentals and Rehabilitation at the University of São Paulo, for the questions and discussions that inspired this manuscript.
+
+Funding Statement
+
+FAPESP - Thematic Grant (2014/26818-2) to MFC, and CNPq - Human, Social and Social Applied Sciences (404603/2013-0) to MFC.
+
+REFERENCES
+
+1.Mollon JD, Regan BC, Bowmaker JK. What is the function of the cone-rich rim of the retina? Eye (Lond) 1998;12:548–52. doi: 10.1038/eye.1998.144. [DOI] [PubMed] [Google Scholar]
+
+2.Baccus SA, Meister M. Retina versus cortex; contrast adaptation in parallel visual pathways. Neuron. 2004;42:5–7. doi: 10.1016/s0896-6273(04)00187-4. [DOI] [PubMed] [Google Scholar]
+
+3.Boynton RM. Theory of color vision. J Opt Soc Am. 1960;50:929–44. [Google Scholar]
+
+4.Neitz M, Carroll J, Renner A, Knau H, Werner JS, Neitz J. Variety of genotypes in males diagnosed as dichromatic on a conventional clinical anomaloscope. Vis Neurosci. 2004;21:205–16. doi: 10.1017/s0952523804213293. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+5.Goulart PR, Bandeira ML, Tsubota D, Oiwa NN, Costa MF, Ventura DF. A computer-controlled color vision test for children based on the Cambridge Colour Test. Vis Neurosci. 2008;25:445–50. doi: 10.1017/S0952523808080589. [DOI] [PubMed] [Google Scholar]
+
+6.Moura AL, Teixeira RA, Oiwa NN, Costa MF, Feitosa-Santana C, Callegaro D, et al. Chromatic discrimination losses in multiple sclerosis patients with and without optic neuritis using the Cambridge Colour Test. Vis Neurosci. 2008;25:463–8. doi: 10.1017/S0952523808080437. [DOI] [PubMed] [Google Scholar]
+
+7.Davies N, Morland A. Extent of foveal tritanopia in diabetes mellitus. Br J Ophthalmol. 2003;87:742–6. doi: 10.1136/bjo.87.6.742. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+8.Feitosa-Santana C, Bimler DL, Paramei GV, Oiwa NN, Barboni MT, Costa MF, et al. Color-space distortions following long-term occupational exposure to mercury vapor. Ophthalmic Physiol Opt. 2010;30:724–30. doi: 10.1111/j.1475-1313.2010.00764.x. [DOI] [PubMed] [Google Scholar]
+
+9.Maddess T. Blue-yellow deficits in diabetes. Clin Exp Ophthalmol. 2004;32:556. doi: 10.1111/j.1442-9071.2004.00883.x. [DOI] [PubMed] [Google Scholar]
+
+10.Feitosa-Santana C, Paramei GV, Nishi M, Gualtieri M, Costa MF, Ventura DF. Color vision impairment in type 2 diabetes assessed by the D-15d test and the Cambridge Colour Test. Ophthalmic Physiol Opt. 2010;30:717–23. doi: 10.1111/j.1475-1313.2010.00776.x. [DOI] [PubMed] [Google Scholar]
+
+11.Alvarez SL, Pierce GE, Vingrys AJ, Benes SC, Weber PA, King-Smith PE. Comparison of red-green, blue-yellow and achromatic losses in glaucoma. Vision Res. 1997;37:2295–301. doi: 10.1016/s0042-6989(97)00033-3. [DOI] [PubMed] [Google Scholar]
+
+12.Bessler P, Klee S, Kellner U, Haueisen J. Silent substitution stimulation of S-cone pathway and L- and M-cone pathway in glaucoma. Invest Ophthalmol Vis Sci. 2010;51:319–26. doi: 10.1167/iovs.09-3467. [DOI] [PubMed] [Google Scholar]
+
+13.Budde WM, Jünemann A, Korth M. Color axis evaluation of the farnsworth munsell 100-hue test in primary open-angle glaucoma and normal-pressure glaucoma. Graefes Arch Clin Exp Ophthalmol. 1996;234(Suppl 1):S180–6. doi: 10.1007/BF02343069. [DOI] [PubMed] [Google Scholar]
+
+14.Kogure S, Chiba T, Saito S, Iijima H, Tsukahara S. Predicting glaucomatous sensitivity loss using perimetric color saturation test. Jpn J Ophthalmol. 2003;47:537–42. doi: 10.1016/j.jjo.2003.08.007. [DOI] [PubMed] [Google Scholar]
+
+15.Pearson P, Swanson WH, Fellman RL. Chromatic and achromatic defects in patients with progressing glaucoma. Vision Res. 2001;41:1215–27. doi: 10.1016/s0042-6989(00)00311-4. [DOI] [PubMed] [Google Scholar]
+
+16.Porciatti V, Di Bartolo E, Nardi N, Fiorentini A. Responses to chromatic and luminance contrast in glaucoma: A psychophysical and electrophysiological study. Vision Res. 1997;37:1975–87. doi: 10.1016/s0042-6989(97)00018-7. [DOI] [PubMed] [Google Scholar]
+
+17.Barboni MT, Feitosa-Santana C, Zachi EC, Lago M, Teixeira RA, Taub A, et al. Preliminary findings on the effects of occupational exposure to mercury vapor below safety levels on visual and neuropsychological functions. J Occup Environ Med. 2009;51:1403–12. doi: 10.1097/JOM.0b013e3181bca9ea. [DOI] [PubMed] [Google Scholar]
+
+18.Canto-Pereira LH, Lago M, Costa MF, Rodrigues AR, Saito CA, Silveira LC, et al. Visual impairment on dentists related to occupational mercury exposure. Environ Toxicol Pharmacol. 2005;19:517–22. doi: 10.1016/j.etap.2004.12.015. [DOI] [PubMed] [Google Scholar]
+
+19.Cavalleri A, Gobba F. Reversible color vision loss in occupational exposure to metallic mercury. Environ Res. 1998;77:173–7. doi: 10.1006/enrs.1997.3814. [DOI] [PubMed] [Google Scholar]
+
+20.Feitosa-Santana C, Costa MF, Lago M, Ventura DF. Long-term loss of color vision after exposure to mercury vapor. Braz J Med Biol Res. 2007;40:409–14. doi: 10.1590/s0100-879x2007000300017. [DOI] [PubMed] [Google Scholar]
+
+21.Ventura DF, Simões AL, Tomaz S, Costa MF, Lago M, Costa MT, et al. Colour vision and contrast sensitivity losses of mercury intoxicated industry workers in Brazil. Environ Toxicol Pharmacol. 2005;19:523–9. doi: 10.1016/j.etap.2004.12.016. [DOI] [PubMed] [Google Scholar]
+
+22.Bertrand JA, Bedetti C, Postuma RB, Monchi O, Génier Marchand D, Jubault T, et al. Color discrimination deficits in Parkinson’s disease are related to cognitive impairment and white-matter alterations. Mov Disord. 2012;27:1781–8. doi: 10.1002/mds.25272. [DOI] [PubMed] [Google Scholar]
+
+23.Birch J, Kolle RU, Kunkel M, Paulus W, Upadhyay P. Acquired colour deficiency in patients with Parkinson’s disease. Vision Res. 1998;38:3421–6. doi: 10.1016/s0042-6989(97)00398-2. [DOI] [PubMed] [Google Scholar]
+
+24.Guo L, Normando EM, Shah PA, De Groef L, Cordeiro MF. Oculo-visual abnormalities in Parkinson’s disease: Possible value as biomarkers. Mov Disord. 2018;33:1390–406. doi: 10.1002/mds.27454. [DOI] [PubMed] [Google Scholar]
+
+25.Regan BC, Freudenthaler N, Kolle R, Mollon JD, Paulus W. Colour discrimination thresholds in Parkinson’s disease: Results obtained with a rapid computer-controlled colour vision test. Vision Res. 1998;38:3427–31. doi: 10.1016/s0042-6989(97)00402-1. [DOI] [PubMed] [Google Scholar]
+
+26.Anssari N, Vosoughi R, Mullen K, Mansouri B. Selective colour vision deficits in multiple sclerosis at different temporal stages. Neuroophthalmology. 2020;44:16–23. doi: 10.1080/01658107.2019.1615960. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+27.Villoslada P, Cuneo A, Gelfand J, Hauser SL, Green A. Color vision is strongly associated with retinal thinning in multiple sclerosis. Mult Scler. 2012;18:991–9. doi: 10.1177/1352458511431972. [DOI] [PubMed] [Google Scholar]
+
+28.Moreno-Martínez FJ, Rodríguez-Rojo IC. On colour, category effects, and Alzheimer’s disease: A critical review of studies and further longitudinal evidence. Behav Neurol. 2015;2015:960725. doi: 10.1155/2015/960725. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+29.Pache M, Smeets CH, Gasio PF, Savaskan E, Flammer J, Wirz-Justice A, et al. Colour vision deficiencies in Alzheimer’s disease. Age Ageing. 2003;32:422–6. doi: 10.1093/ageing/32.4.422. [DOI] [PubMed] [Google Scholar]
+
+30.Salamone G, Di Lorenzo C, Mosti S, Lupo F, Cravello L, Palmer K, et al. Color discrimination performance in patients with Alzheimer’s disease. Dement Geriatr Cogn Disord. 2009;27:501–7. doi: 10.1159/000218366. [DOI] [PubMed] [Google Scholar]
+
+31.Wijk H, Berg S, Sivik L, Steen B. Colour discrimination, colour naming and colour preferences among individuals with Alzheimer’s disease. Int J Geriatr Psychiatry. 1999;14:1000–5. [PubMed] [Google Scholar]
+
+32.Wood S, Mortel KF, Hiscock M, Breitmeyer BG, Caroselli JS. Adaptive and maladaptive utilization of color cues by patients with mild to moderate Alzheimer’s disease. Arch Clin Neuropsychol. 1997;12:483–9. [PubMed] [Google Scholar]
+
+33.Dain SJ. Clinical colour vision tests. Clin Exp Optom. 2004;87:276–93. doi: 10.1111/j.1444-0938.2004.tb05057.x. [DOI] [PubMed] [Google Scholar]
+
+34.Stein BE, Stanford TR, Godwin DW, McHaffie JG. The Superior Colliculus and Visual Thalamus. In: Pfaff DW, Volkow ND, Rubenstein JL, editors. Neuroscience in the 21st Century. Springer, Cham: 2022. [Google Scholar]
+
+35.Martin PR. Colour through the thalamus. Clin Exp Optom. 2004;87:249–57. doi: 10.1111/j.1444-0938.2004.tb05055.x. [DOI] [PubMed] [Google Scholar]
+
+36.Lee BB. Paths to colour in the retina. Clin Exp Optom. 2004;87:239–48. doi: 10.1111/j.1444-0938.2004.tb05054.x. [DOI] [PubMed] [Google Scholar]
+
+37.Ware C. Color consequences for univariate maps: Theory, experiments, and principles. IEEE Comput Graph Appl. 1988;8:41–9. [Google Scholar]
+
+38.Lee BB. Receptive field structure in the primate retina. Vision Res. 1996;36:631–44. doi: 10.1016/0042-6989(95)00167-0. [DOI] [PubMed] [Google Scholar]
+
+39.Wang Q, Luo L, Wang J, Luan G. Color perception matches selectivity in human early visual cortex. Brain Stimul. 2020;13:253–5. doi: 10.1016/j.brs.2019.09.002. [DOI] [PubMed] [Google Scholar]
+
+40.Vladusich T, Broerse J. Color constancy and the functional significance of McCollough effects. Neural Netw. 2002;15:775–809. doi: 10.1016/s0893-6080(02)00085-0. [DOI] [PubMed] [Google Scholar]
+
+41.Van Es JJ, Vladusich T, Cornelissen FW. Local and relational judgements of surface colour: Constancy indices and discrimination performance. Spat Vis. 2007;20:139–54. doi: 10.1163/156856807779369733. [DOI] [PubMed] [Google Scholar]
+
+42.Ilhan C, Sekeroglu MA, Doguizi S, Yilmazbas P. Contrast sensitivity of patients with congenital color vision deficiency. Int Ophthalmol. 2019;39:797–801. doi: 10.1007/s10792-018-0881-7. [DOI] [PubMed] [Google Scholar]
+
+43.Birch J. Jordan Hill, Oxford, UK: Buttenworth-Heinemann; 2001. Diagnosis of Defective Colour Vision. [Google Scholar]
+
+44.Simunovic MP. Acquired color vision deficiency. Surv Ophthalmol. 2016;61:132–55. doi: 10.1016/j.survophthal.2015.11.004. [DOI] [PubMed] [Google Scholar]
+
+45.Verriest G. Further studies on acquired deficiency of color discrimination. J Opt Soc Am. 1963;53:185–95. doi: 10.1364/josa.53.000185. [DOI] [PubMed] [Google Scholar]
+
+46.Mollon JD. Color vision. Annu Rev Psychol. 1982;33:41–85. doi: 10.1146/annurev.ps.33.020182.000353. [DOI] [PubMed] [Google Scholar]
+
+47.Cole GR, Hine T, McIlhagga W. Detection mechanisms in L-, M-, and S-cone contrast space. J Opt Soc Am A. 1993;10:38–51. doi: 10.1364/josaa.10.000038. [DOI] [PubMed] [Google Scholar]
+
+48.Kim DH. The ULAB colour space. Color Res Appl. 2015;40:17–29. [Google Scholar]
+
+49.Miyahara E, Szewczyk E, McCartin J, Caldwell K. Individual differences of unique hue loci and their relation to color preferences. Color Res Appl. 2004;29:285–91. [Google Scholar]
+
+50.Hovis JK, Oliphant D. A lantern color vision test for the rail industry. Am J Ind Med. 2000;38:681–96. doi: 10.1002/1097-0274(200012)38:6<681::aid-ajim8>3.0.co;2-4. [DOI] [PubMed] [Google Scholar]
+
+51.Hovis JK, Oliphant D. Validity of the Holmes-Wright lantern as a color vision test for the rail industry. Vision Res. 1998;38:3487–91. doi: 10.1016/s0042-6989(98)00054-6. [DOI] [PubMed] [Google Scholar]
+
+52.Kooiker MJ, Pel JJ, van der Steen-Kant SP, van der Steen J. A method to quantify visual information processing in children using eye tracking. J Vis Exp. 2016:54031. doi: 10.3791/54031. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+53.Birch J. Efficiency of the Ishihara test for identifying red-green colour deficiency. Ophthalmic Physiol Opt. 1997;17:403–8. [PubMed] [Google Scholar]
+
+54.Cole BL, Lian KY, Lakkis C. The new Richmond HRR pseudoisochromatic test for colour vision is better than the Ishihara test. Clin Exp Optom. 2006;89:73–80. doi: 10.1111/j.1444-0938.2006.00015.x. [DOI] [PubMed] [Google Scholar]
+
+55.Miyahara E, Pokorny J, Smith VC, Szewczyk E, McCartin J, Caldwell K, et al. Computerized color-vision test based upon postreceptoral channel sensitivities. Vis Neurosci. 2004;21:465–9. doi: 10.1017/s0952523804213177. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+56.Mantyjarvi M. Normal test scores in the Farnsworth-Munsell 100 hue test. Doc Ophthalmol. 2001;102:73–80. doi: 10.1023/a:1017553532092. [DOI] [PubMed] [Google Scholar]
+
+57.Hovis JK, Ramaswamy S, Anderson M. Repeatability indices for the Farnsworth D-15 test. Vis Neurosci. 2004;21:449–53. doi: 10.1017/s0952523804213402. [DOI] [PubMed] [Google Scholar]
+
+58.Ng JS, Liem SC. Can the Farnsworth D15 color vision test be defeated through practice? Optom Vis Sci. 2018;95:452–6. doi: 10.1097/OPX.0000000000001218. [DOI] [PubMed] [Google Scholar]
+
+59.Giusti C. Lanthony 15-Hue desaturated test for screening of early color vision defects in uncomplicated juvenile diabetes. Jpn J Ophthalmol. 2001;45:607–11. doi: 10.1016/s0021-5155(01)00413-0. [DOI] [PubMed] [Google Scholar]
+
+60.Lindblom B, Wikholm M, Frisén L. Sahlgren’s saturation test for acquired dyschromatopsia: Increased lightness enhances sensitivity. Graefes Arch Clin Exp Ophthalmol. 1988;226:447–8. doi: 10.1007/BF02170006. [DOI] [PubMed] [Google Scholar]
+
+61.Birch J. Clinical use of the City University Test. Ophthalmic Physiol Opt. (2nd) 1997;17:466–72. [PubMed] [Google Scholar]
+
+62.Harris RW, Cole BL. Diagnosing protan heterozygosity using the medmont C-100 colour vision test. Clin Exp Optom. 2005;88:240–7. doi: 10.1111/j.1444-0938.2005.tb06702.x. [DOI] [PubMed] [Google Scholar]
+
+63.Jameson KA. On the role of culture in color naming: Remarks on the articles of paramei, kay, roberson, and hardin on the topic of cognition, culture, and color experience. Cross Cult Res. 2005;39:88–106. [Google Scholar]
+
+64.Mojon DS, Zulauf M. Normal values of short-wavelength automated perimetry. Ophthalmologica. 2003;217:260–4. doi: 10.1159/000070632. [DOI] [PubMed] [Google Scholar]
+
+65.Porciatti V, Sartucci F. Normative data for onset VEPs to red-green and blue-yellow chromatic contrast. Clin Neurophysiol. 1999;110:772–81. doi: 10.1016/s1388-2457(99)00007-3. [DOI] [PubMed] [Google Scholar]
+
+66.Birch J, McKeever LM. Survey of the accuracy of new pseudoisochromatic plates. Ophthalmic Physiol Opt. 1993;13:35–40. doi: 10.1111/j.1475-1313.1993.tb00423.x. [DOI] [PubMed] [Google Scholar]
+
+67.Bailey JE, Neitz M, Tait DM, Neitz J. Evaluation of an updated HRR color vision test. Vis Neurosci. 2004;21:431–6. doi: 10.1017/s0952523804213463. [DOI] [PubMed] [Google Scholar]
+
+68.Ramaswamy S, Hovis JK. Ability of the D-15 panel tests and HRR pseudoisochromatic plates to predict performance in naming VDT colors. Vis Neurosci. 2004;21:455–60. doi: 10.1017/s095252380421313x. [DOI] [PubMed] [Google Scholar]
+
+69.Ventura DF, Silveira LC, Rodrigues AR, Souza GS, Bonci DMO, Mirella G, et al. Preliminary norms for the Cambridge Colour Test. In: Mollon JD, Pokorny J, Knoblauch K, editors. Normal and Defective Colour Vision. 1st. New York: Oxford University Press Inc; 2003. pp. 331–9. [Google Scholar]
+
+70.Barbur JL, Rodriguez-Carmona M. Colour vision requirements in visually demanding occupations. Br Med Bull. 2017;122:51–77. doi: 10.1093/bmb/ldx007. [DOI] [PubMed] [Google Scholar]
+
+71.Bambo MP, Ferrandez B, Güerri N, Fuertes I, Cameo B, Polo V, et al. Evaluation of contrast sensitivity, chromatic vision, and reading ability in patients with primary open angle glaucoma. J Ophthalmol. 2016;2016:7074016. doi: 10.1155/2016/7074016. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+72.Castelo-Branco M, Faria P, Forjaz V, Kozak LR, Azevedo H. Simultaneous comparison of relative damage to chromatic pathways in ocular hypertension and glaucoma: Correlation with clinical measures. Invest Ophthalmol Vis Sci. 2004;45:499–505. doi: 10.1167/iovs.03-0815. [DOI] [PubMed] [Google Scholar]
+
+73.Gualtieri M, Feitosa-Santana C, Lago M, Nishi M, Ventura DF. Early visual changes in diabetic patients with no retinopathy measured by color discrimination and electroretinography. Psychol Neurosci. 2013;6:227–34. [Google Scholar]
+
+74.Shoji T, Sakurai Y, Sato H, Chihara E, Takeuchi M. Do type 2 diabetes patients without diabetic retinopathy or subjects with impaired fasting glucose have impaired colour vision? The okubo color study report. Diabet Med. 2011;28:865–71. doi: 10.1111/j.1464-5491.2011.03290.x. [DOI] [PubMed] [Google Scholar]
+
+75.Andrade LC, Souza GS, Lacerda EM, Nazima MT, Rodrigues AR, Otero LM, et al. Influence of retinopathy on the achromatic and chromatic vision of patients with type 2 diabetes. BMC Ophthalmol. 2014;14:104. doi: 10.1186/1471-2415-14-104. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+76.Gella L, Raman R, Kulothungan V, Pal SS, Ganesan S, Srinivasan S, et al. Color vision abnormalities in type II diabetes: Sankara nethralaya diabetic retinopathy epidemiology and molecular genetics study II report no 2. Indian J Ophthalmol. 2017;65:989–94. doi: 10.4103/ijo.IJO_601_16. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+77.Bowman KJ. The clinical assessment of colour discrimination in senile macular degeneration. Acta Ophthalmol (Copenh) 1980;58:337–46. doi: 10.1111/j.1755-3768.1980.tb05732.x. [DOI] [PubMed] [Google Scholar]
+
+78.O’Neill-Biba M, Sivaprasad S, Rodriguez-Carmona M, Wolf JE, Barbur JL. Loss of chromatic sensitivity in AMD and diabetes: A comparative study. Ophthalmic Physiol Opt. 2010;30:705–16. doi: 10.1111/j.1475-1313.2010.00775.x. [DOI] [PubMed] [Google Scholar]
+
+79.Cunha JP, Moura-Coelho N, Proença RP, Dias-Santos A, Ferreira J, Louro C, et al. Alzheimer’s disease: A review of its visual system neuropathology. Optical coherence tomography-a potential role as a study tool in vivo. Graefes Arch Clin Exp Ophthalmol. 2016;254:2079–92. doi: 10.1007/s00417-016-3430-y. [DOI] [PubMed] [Google Scholar]
+
+80.Jackson TL, Ong GL, Ripley LG. Orientational contrast sensitivity and chromatic contrast thresholds in multiple sclerosis. Am J Ophthalmol. 2004;137:283–6. doi: 10.1016/j.ajo.2003.08.032. [DOI] [PubMed] [Google Scholar]
+
+81.Archibald NK, Clarke MP, Mosimann UP, Burn DJ. Visual symptoms in Parkinson’s disease and Parkinson’s disease dementia. Mov Disord. 2011;26:2387–95. doi: 10.1002/mds.23891. [DOI] [PubMed] [Google Scholar]
+
+82.Archibald NK, Clarke MP, Mosimann UP, Burn DJ. The retina in Parkinson’s disease. Brain. 2009;132:1128–45. doi: 10.1093/brain/awp068. [DOI] [PubMed] [Google Scholar]
+
+83.Müller T, Kuhn W, Büttner T, Eising E, Coenen H, Haas M, et al. Colour vision abnormalities do not correlate with dopaminergic nigrostriatal degeneration in Parkinson’s disease. J Neurol. 1998;245:659–64. doi: 10.1007/s004150050263. [DOI] [PubMed] [Google Scholar]
+
+84.Dos Santos Freitas J, da Costa Brito Lacerda EM, da Silva Martins IC, Rodrigues D, Jr., Bonci DM, Cortes MI, et al. Cross-sectional study to assess the association of color vision with mercury hair concentration in children from Brazilian Amazonian riverine communities. Neurotoxicology. 2018;65:60–7. doi: 10.1016/j.neuro.2018.02.006. [DOI] [PubMed] [Google Scholar]
+
+85.Gobba F, Cavalleri A. Color vision impairment in workers exposed to neurotoxic chemicals. Neurotoxicology. 2003;24:693–702. doi: 10.1016/S0161-813X(03)00037-8. [DOI] [PubMed] [Google Scholar]
+
+86.Urban P, Gobba F, Nerudová J, Lukás E, Cábelková Z, Cikrt M. Color discrimination impairment in workers exposed to mercury vapor. Neurotoxicology. 2003;24:711–6. doi: 10.1016/S0161-813X(03)00036-6. [DOI] [PubMed] [Google Scholar]
+
+87.Salomão SR, Watanabe SE, Berezovsky A, Motono M. Multifocal electroretinography, color discrimination and ocular toxicity in tamoxifen use. Curr Eye Res. 2007;32:345–52. doi: 10.1080/02713680701229638. [DOI] [PubMed] [Google Scholar]
+
+88.Mavrikakis I, Sfikakis PP, Mavrikakis E, Rougas K, Nikolaou A, Kostopoulos C, et al. The incidence of irreversible retinal toxicity in patients treated with hydroxychloroquine: A reappraisal. Ophthalmology. 2003;110:1321–6. doi: 10.1016/S0161-6420(03)00409-3. [DOI] [PubMed] [Google Scholar]
+
+89.Ventura DF, Silveira LC, Nishi M, Costa MF, Gualtieri M, dos Santos RM, et al. Color vision loss in patients treated with chloroquine. Arq Bras Oftalmol. 2003;66:9–15. [Google Scholar]
+
+90.Lacerda EM, Lima MG, Rodrigues AR, Teixeira CE, de Lima LJ, Ventura DF, et al. Psychophysical evaluation of achromatic and chromatic vision of workers chronically exposed to organic solvents. J Environ Public Health. 2012;2012:784390. doi: 10.1155/2012/784390. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+91.Costa TL, Barboni MT, Moura AL, Bonci DM, Gualtieri M, de Lima Silveira LC, et al. Long-term occupational exposure to organic solvents affects color vision, contrast sensitivity and visual fields. PLoS One. 2012;7:e42961. doi: 10.1371/journal.pone.0042961. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+92.Weitz CJ, Miyake Y, Shinzato K, Montag E, Zrenner E, Went LN, et al. Human tritanopia associated with two amino acid substitutions in the blue-sensitive opsin. Am J Hum Genet. 1992;50:498–507. [PMC free article] [PubMed] [Google Scholar]
+
+93.Shin YJ, Park KH, Hwang JM, Wee WR, Lee JH. A new color vision test to differentiate congenital and acquired color vision defects. Ophthalmology. 2007;114:1341–7. doi: 10.1016/j.ophtha.2006.10.030. [DOI] [PubMed] [Google Scholar]
+
+Articles from Journal of Current Ophthalmology are provided here courtesy of Wolters Kluwer -- Medknow Publications
+
+ACTIONS
+
+View on publisher site
+
+PDF (696.3 KB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

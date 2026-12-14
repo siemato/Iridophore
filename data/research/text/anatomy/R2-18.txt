@@ -1,0 +1,668 @@
+Vision through Healthy Aging Eyes - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+Vision (Basel)
+. 2021 Sep 30;5(4):46. doi: 10.3390/vision5040046
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+Vision through Healthy Aging Eyes
+
+Nir Erdinest
+
+Nir Erdinest
+
+1Department of Ophthalmology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel; nir.erdinest@mail.huji.ac.il (N.E.); itayl@hadassah.org.il (I.L.); nadav.levinger@gmail.com (N.L.)
+
+Find articles by Nir Erdinest
+
+1, Naomi London
+
+Naomi London
+
+2Even Israel 5, Jerusalem 94228, Israel
+
+Find articles by Naomi London
+
+2,*, Itay Lavy
+
+Itay Lavy
+
+1Department of Ophthalmology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel; nir.erdinest@mail.huji.ac.il (N.E.); itayl@hadassah.org.il (I.L.); nadav.levinger@gmail.com (N.L.)
+
+Find articles by Itay Lavy
+
+1, Yair Morad
+
+Yair Morad
+
+3Assaf Harofeh Medical Center, Department of Ophthalmology, Zerifin 70300, Israel; yair.morad@gmail.com
+
+Find articles by Yair Morad
+
+3, Nadav Levinger
+
+Nadav Levinger
+
+1Department of Ophthalmology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel; nir.erdinest@mail.huji.ac.il (N.E.); itayl@hadassah.org.il (I.L.); nadav.levinger@gmail.com (N.L.)
+
+4Enaim Refractive Surgery Center, Department of Ophthalmology, Jerusalem 94383, Israel
+
+Find articles by Nadav Levinger
+
+1,4
+
+Author information
+
+Article notes
+
+Copyright and License information
+
+1Department of Ophthalmology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel; nir.erdinest@mail.huji.ac.il (N.E.); itayl@hadassah.org.il (I.L.); nadav.levinger@gmail.com (N.L.)
+
+2Even Israel 5, Jerusalem 94228, Israel
+
+3Assaf Harofeh Medical Center, Department of Ophthalmology, Zerifin 70300, Israel; yair.morad@gmail.com
+
+4Enaim Refractive Surgery Center, Department of Ophthalmology, Jerusalem 94383, Israel
+
+*
+Correspondence: imnl4u@gmail.com; Tel.: +972-545-406-646
+
+Received 2021 Jul 23; Accepted 2021 Sep 23; Collection date 2021 Dec.
+
+© 2021 by the authors.
+
+Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).
+
+PMC Copyright notice
+
+PMCID: PMC8544709  PMID: 34698313
+
+Abstract
+
+As life expectancy grows, so too will the number of people adversely affected by age. Although it is acknowledged that many conditions and diseases are associated with age, this mini-review will present a current update of the various visual changes that generally occur in healthy individuals disregarding the possible effects of illness. These alterations influence how the world is perceived and in turn can affect efficiency or the ability to perform ordinary daily tasks such as driving or reading. The most common physical developments include a decreased pupil size and retinal luminance as well as changes both in intercellular and intracellular connections within the retina along the pathway to the visual cortex and within the visual cortex. The quantity and the physical location of retinal cells including photoreceptors, ganglion and bipolar retinal cells are modified. The clarity of intraocular organs, such as the intraocular lens, decreases. These all result in common visual manifestations that include reduced visual acuity, dry eyes, motility changes, a contraction of the visual field, presbyopia, reduced contrast sensitivity, slow dark adaptation, recovery from glare, variation in color vision and a decreased visual processing speed. Highlighting these prevalent issues as well as current and possible future innovations will assist providers to formulate treatments and thereby conserve maximum independence and mobility in the modern mature population.
+
+Keywords: aging, vision, visual acuity, visual fields, contrast sensitivity, dry eye
+
+1. Introduction
+
+Many significant visual changes can occur as humans mature. The predominant visual changes include a decreased visual acuity and binocular function, dry eyes, ocular motility changes, a contraction of the visual fields, presbyopia, a decreased contrast sensitivity and dark adaptation, delayed glare recovery, changes in color vision and a decreased visual processing speed [1,2,3]. The most prevalent physical developments include a decrease in the pupil size and retinal luminance as well as changes both in intercellular and intracellular connections within the retina along the pathway to the cortex and within the visual cortex [4,5,6,7,8]. Alterations also occur in both the quantity and physical location of various cells such as photoreceptors, ganglion and bipolar retinal cells as well as a decrease in the clarity of intraocular organs—as happens, for example, in the intraocular lens [1,3]. People are invariably affected differently due to genetics along with environmental factors such as diet and physical and mental activities. A decline in visual abilities potentially influences the quality of life and may impact on the performance of common everyday tasks such as reading, computer work, driving, maneuvering through a crowded or unfamiliar environment, locating desired objects among clutter and even walking, which potentially causes falling [3,9].
+
+A few processes cannot be interrupted but several developments can be reversed or at least slowed using early prevention with a single process or a combination of external resources such as optical devices, pharmacological treatments or training. Recognizing the hypothesis that the visual system is both affected and affects other systems in the body, the objective in the following review is not to provide a comprehensive overview of the entire field of vision and aging but to consider the most common visually related changes that occur in healthy individuals, disregarding the effects of ocular diseases even if those diseases are associated with age. The contemporary and developing mature population engages in highly demanding modern-day activities, such as computer and cellphone use, and expects to maintain their active lifestyles as long as possible. Identifying the various age-related impairments, the mechanisms underlying these changes and how they impact current everyday activities can help caregivers appropriately address and guide their patients to preserve maximum independence and mobility (Figure 1).
+
+Figure 1.
+
+Open in a new tab
+
+Primary physiological changes during aging and their clinical manifestations. SRNVM: subretinal neovascular membrane; IOP: intraocular pressure; HA: hyaluronic acid.
+
+2. Visual Acuity
+
+When discussing visual acuity, we need to differentiate between observing static objects versus dynamic visual acuity, which is observing moving objects. In the past, research had shown that a deterioration in static visual acuity began from an age as young 50 but newer studies have revealed that visual acuity generally remains relatively stable at least until the age of 65 [2,8]. It is important to mention that these newer studies finding that acuity endures until a later age addressed and eliminated the effects of glare and low contrast [2,10]. It was further noted that visual acuity was affected by the number of digits per line, how crowded the rows were and whether the subject had a time limit to respond [11,12]. It has been suggested that a reduced acuity at a younger age may possibly be partially a result of these aforementioned interferences not been acknowledged and removed [13,14,15]. As the density of the cone photoreceptors, which are responsible for visual acuity, is relatively stable throughout life, it is postulated that the decrease is connected with the change in the number of retinal ganglion cells and bipolar cells or the connections between them [6,7,8,16,17,18,19]. Binocular visual summation is the acuity when both eyes are open and it is almost always superior to monocular acuity [20,21]. This appears to be a result of cortical processing of the information collected from the two eyes. Binocular summation advantage (or lack thereof) is more apparent when testing in a low contrast environment as opposed to high contrast situations [20,21]. An age-related decline, occurring noticeably at around age 40 and then at around age 60, is attributed to neuronal cell loss and increased neural variability, most likely higher than the primary visual cortex (which is known as area V1) [22,23,24,25,26].
+
+Dynamic visual acuity is the ability to detect objects when they are in motion. This becomes increasingly difficult as people age, more so under low illumination or high glare conditions [27,28,29]. Researchers are attempting to quantify this decline, but as there is no accepted method of evaluating or units to measure this type of acuity, it is difficult to give a specific value and properly express the deterioration [30,31]. Multiple components affect the perception of motion and several have been shown to be more affected by age such as a higher threshold of the minimum contrast and speed needed to determine the direction of motion as well as the surround suppression of motion. Discriminating a desired target weakens in the central vision (translating to more difficulty in segregating moving objects in the periphery from their backgrounds as opposed to an object in the central vision) [30,31]. A deteriorated visual input caused by decreased visual acuity can also influence the efficacy of the vestibule-ocular reflex and, consequently, posture and balance [2]. Vernier acuity describes the ability to accurately align two dots or lines horizontally or vertically. This ability usually remains stable throughout life when the targets are sharp and other optical disturbances are neutralized [32,33,34,35].
+
+3. Dry Eye
+
+Dry eye is one of the most common ocular problems and affects approximately half the population with or without symptoms [36,37,38]. The prevalence rises and exacerbates as people age, especially in women, due to hormonal influences [36,37,38]. As fluctuating or blurry vision is one of the most prevailing symptoms of dry eye, appropriate diagnosis and management are imperative. Other symptoms include general discomfort, burning, pain, foreign body sensation, photosensitivity and tearing [39,40]. Both the rapid evaporation of the tears or an insufficient production can be the cause [39,40].
+
+A study was specifically designed to investigate the changes in tear stability and compared both biochemical and physical parameters in two cohorts separated in age by over 30 years, the older group 63.0 ± 4.0 years. A few correlations between the clinical and biochemical responses were found such as corneal staining and bulbar conjunctival redness, which coincided with elevated albumin (a biomarker for vascular permeability) and a decrease in lysozyme, lipocalin and lactoferrin proteins (the primary aqueous secretory tear proteins), which is often clinically expressed as a reduction in the tear flow rate and tear break-up time [41].
+
+Substance P and calcitonin gene-related peptide (CGRP) are neurotrophic mediators that are released from corneal nerve endings and play an important role in corneal epithelial wound healing [42,43]. The number of corneal nerves decreases with age and with it comes a decrease in these mediators in the tears [43]. A delayed inflammatory response can result as well as decreased tear production, especially reflex tears. With less tear volume, there is less tear turnover, which can raise tear osmolality [42,43,44,45,46]. Elevated osmolality irritates and can damage the epithelial cells as well as stimulate the nerve cells on the surface of the eye [44,45,46]. This in turn can stimulate the release of more inflammatory mediators and stress signals and further raise osmolality [47,48,49]. Elevated osmolality with age is occasionally attributed more to females; less of a correlation with age has been found in males [50,51]. Inconsistent findings between studies have been reported when discussing a decreased lipid volume and tear viscosity [52,53,54,55]. A decrease in active meibomian glands resulting from an atrophy of the meibomian gland acini, cystic dilation and focal hyperkeratinization of the ductal epithelium and secretion can be attributed to age, which directly affects evaporation and osmolality [51,52,53,56,57,58]. Alternatively, many consider behavior and external causes such as incomplete blinking, which can be an independent occurrence or stimulated by digital screen use, to be a source of meibomian dysfunction rather than age [59].
+
+An additional physiological parameter to consider is the decrease in the endothelial cell quantity at a rate of approximately 0.5–0.6% per year [60,61], slightly more in the peripheral cornea [62]. The primary function of this layer is to maintain corneal clarity through its pump action. Endothelial loss has been found to be correlated with severe dry eye, hypothesized to be attributed to reduced corneal nerves present both in the healthy elderly and in patients with dry eye disease [63]. If the cell decline both in number and functional capability is substantial, the corneal thickness potentially increases causing suboptimal corneal transparency [64,65]. Symptoms can include a decreased acuity and contract sensitivity or increased glare [66,67,68].
+
+The majority consensus in the literature suggests that the basal tear secretion rate stays relatively constant throughout life [69,70,71,72]. As far as an explanation regarding those that elude dry eye signs and symptoms, one theory suggests tear physiology; the stability, volume, evaporation, lipid layer structure and osmolality all remain fairly constant over time or decline at a rate that does not compromise the function. An alternative theory suggests that these parameters may decline but the reduced rate of drainage preserves the equilibrium [73,74].
+
+Clinical signs of dry eye include corneal staining, a decreased tear prism and tear break-up time, meibomian gland dysfunction and varying degrees in severity of blepharitis. Treatments vary depending on both the patient discomfort and clinical presentation and range from environmental changes such as ambient humidity and blinking exercises, topical artificial tears or prescription ointments as a palliative treatment to preserve corneal integrity to dietary modifications such as an omega-3 or a cyclosporin A intake to lower the inflammatory response or external treatments such as heat compresses and intense pulse light or radio frequency treatment to improve the meibomian gland function [75,76,77,78,79].
+
+4. Binocular Vision
+
+There is a decrease in binocular vision as people age, divided into mechanical and perceptual sources [20,30]. One hypothesis as to a perceptual cause is a reduction in the visual cortical processing [20,21,30]. Changes in collagen and elastin in the body mechanically modify the tone of the extraocular muscles. As a result, the pulling versus the relaxing relationship between the muscles changes, which in turn alters the eye position and the balance of power between the ocular muscles to stabilize the eye in various positions of gaze [80]. Although looking downward seems to be largely unaffected, a limited angle of upward gaze seems to be a commonly impaired direction of gaze [80,81].
+
+Binocular input is what provides a precise depth perception and allows for accurate spatial awareness and navigation [2]. True binocular vision requires ultimate coordination, harmony and correspondence between the two eyes. A slight slippage between the two eyes is occasionally enough to turn a phoria into a tropia [2,20,21,30]. Common manifestations of an imbalance are a divergence insufficiency, a convergence insufficiency or sagging eye syndrome, which can conceivably occur at every age but become much more prevalent after an age of 70 [2,20,21,30]. Treatment provided is decided on an individual basis and can be either optical or training. After the age of 70 there is often a decrease in stereo acuity, which is also attributed to a reduction in neurons in the striate cortex in the visual cortex of the brain [20,21,30,82]. It is difficult to separate stereo acuity from visual acuity completely as it is significantly affected and reduced if each eye does not see well enough, stressing the importance of correcting refractive errors in order to achieve maximum stereo acuity [83,84]. Most research was conducted under binocular conditions so it is important to consider the possibility that the results were affected by monocular blur [20,21,30,82].
+
+5. Ocular Motility
+
+A moving object of interest is accurately tracked using a combination of fixation pursuits and saccades. These complex processes must also be capable of adapting to modifications that develop throughout life affecting the forces acting on each eye. Examples of alterations include displaced extraocular muscles, changes in orbital fat, a decrease in the quantity of muscle fiber and sensitivity of the muscle spindles [81]. As people age, the aperture also increases and the eye sockets become wider. Many studies have found that age brings a difficulty both at maintaining fixation as well as suppressing unwanted eye movements [80,85,86,87]. Smooth pursuits are often interrupted with catch-up saccades [81,88]. One must recognize that visual tracking and reaction time are attention sensitive, which is independently adversely affected as people age [89]. Numerous elements of the saccade movement are affected including an increase in the direction error rate (although there are disagreements between studies) and a variability in accuracy specifically in anti-saccades but it is generally preserved in pro-saccades and reaction times [80,88]. The skills required are far more complex and beyond the focus of this review. Briefly, one must consider not only accurate saccade movements but also perceptual span (the area of the text or how many letters a fixation encompasses) and where in a word the individual lands each saccade (at the beginning, center or end of the word) [89,90]. Research indicates a possible increased difficulty in using parafoveal information in older adults as well as noted longer fixations and more regressions, a result of skipping, which occurs due to inaccurate saccades [85,89]. These changes can manifest both when navigating through space as well as when trying to read. Eye movement training has been shown to have a significant positive effect in post-stroke patients and a voluntary saccade protocol has been suggested for both patients with Parkinson’s disease and healthy adults [81,91].
+
+6. Visual Field
+
+Determining the peripheral field is threefold: seeing the object, the localization of an object in space and the speed of movement of the object [85,89]. There is a general constriction of functional visual fields and peripheral vision especially when the surroundings demand divided attention [85,89]. The loss is occasionally defined as an absolute scotoma and occasionally as a functional loss. It is as yet unclear why a few people are able to compensate for such a field loss with eye movements and a few are not [2,4,9,31,92].
+
+A shrinkage of several degrees of the peripheral vision in each decade above the age of 45 has been observed and is greater above the age of 65 [93,94]. The affected size of the visual field depends on the size of the observed target, luminance, color (notably blue) and the contrast between the target and the background [95]. After the age of 60, a decrease in sensitivity to dark adaptation, flicker and perimetry field tests has been observed [93,94]. The source of these changes is believed to occur in the retina and the changes are associated with changes in retinal metabolism, a result of a possible decrease in oxygen tension [96]. One study found the mean rate of loss of sensitivity between the ages of 20 and 40 was 0.101 dB per year and between the ages of 40 and 60, the loss was 0.172 dB per year [97].
+
+Dermatochalasis, which potentially progresses as people age, can cause a physical obstruction on the upper visual field and can be corrected surgically. Accurately assessing the object location in the periphery deteriorates with age but generally people are able to gage the speed of an object throughout life [2,4,9,31,92].
+
+7. Presbyopia
+
+Various photochemical changes occur to the intraocular lens as well as modifications to cytoplasm in the fibers in the lens cortex and to the solubility of protein in the nucleus [1,3]. Consequently, the elasticity of the cortex changes and the nucleus become stiffer and denser, resulting in an inability to increase the anterior convex curvature that would bring the focal point closer as required when observing a near target [1,98]. This process is termed presbyopia and begins to affect functionality approximately around the age of 40 [1,3]. Initially, the symptoms are eye discomfort or a distance blur for a few seconds after extended near work, which ultimately turns into blurry near vision [1]. Although a prevalent adaptation is to just hold the material further from the eyes, an external solution usually becomes unavoidable beyond the age of 50 and is customarily composed of an optical aid such as spectacles or contact lenses, which generally restore full visual function [1]. Pharmacological treatments are in various stages of development, which target either the parasympathetic system to initiate miosis and extend the depth of the field or the intraocular lens in an attempt to soften the crosslinked proteins as well as surgical innovations including intraocular implants based on multiple philosophies (such as accommodation or an extended depth of focus) [3,99,100,101].
+
+8. Contrast Sensitivity
+
+Contrast sensitivity is the disparity of light between an object and its background or between two adjacent objects [102]. Deterioration varies in photopic versus mesopic or scotopic environments [102]. It seems to be related to optical changes such as pupil miosis, a decrease in the concentration of photoreceptors (especially in the periphery) and to neurological causes including a reduction in the quantity and efficiency of neurons [103,104,105,106]. Specifically, this was found in the magnocellular pathway, which begins from the retinal ganglion cells and progresses to the magnocellular layers at the lateral geniculate nucleus (LGN) on to the primary visual cortex [107,108].
+
+In a well-lit environment, studies have found that contrast sensitivity was affected predominantly when patients were presented with mid- to high-frequency targets [10,107,109]. Contrast sensitivity decreased primarily at low frequencies in low illumination to the extent that researchers determined this to be a more significant cause for motor vehicle accidents than a loss of visual acuity [10,107,109]. In addition to the abovementioned, the decline is caused by an increased intraocular lens density, internal reflections and light scatter and a general decrease in retinal illumination [10,107,109,110]. Studies found that a decreased sensitivity manifesting as a difficulty in identifying faces supported the physiological change with finding changes in the visual cortex [10,109,110,111].
+
+9. Dark Adaptation
+
+The rapid regeneration of rhodopsin in photoreceptors is essential for dark adaptation [112]. Changes in the retina over time include a thickening of the retinal layers, specifically Bruch’s membrane. Additionally, a build-up of extracellular material between the layers and alterations in the retinal pigment epithelium occur. This build-up causes a localized deficiency of vitamin A, which leads directly to a rise in the adaptation threshold (and a delay in adaptation to low illumination) [112,113,114]. In addition, there is a mid-peripheral loss of rods at a rate of 0.4% per year. On average, an elderly person can take ten minutes to adjust to an environment that a young person would adapt to in two minutes; a significant delay [112,113,114]. A simple aid is to suggest the use of dark lenses encompassing the visual field in a very bright environment, thereby decreasing the adaptation time as light bleaching is avoided.
+
+10. Glare Recovery
+
+Studies have found a linear increase in visual acuity loss when exposed to the same glare source as people age, which then rises exponentially after the age of 65 [115,116,117]. In practical terms, it was found that a young person would lose up to one line of visual acuity (or less) whereas older people could lose up to five lines of visual acuity when exposed to the same source [117,118,119]. After a minimal exposure to a glare source, the recovery to best visual acuity can take up to three minutes longer in an elderly person compared with a young person. Additional studies found it can even take nine times as long to recover to the initial visual acuity after an exposure to a glare source. Glare can affect visual quality with respect to spatial orientation, contrast and color, even in photopic settings [117,118,119].
+
+11. Color Vision
+
+Aging influences color perception even when other characteristics such as visual acuity are not at all impaired [120]. Throughout the aging process, the intraocular lens absorbs more and more of the short wavelengths as a result of an accumulation of yellow pigment, which results in a slight blue-blindness [17,108]. In addition, light is scattered more in the intraocular media with age, mostly because of the intraocular lens. This in turn affects the sensitivity of all three-color photoreceptors [11,16,17]. The amount of light reaching the retina is further affected by pupil miosis and changes in the media. The direction of the rods becomes less perpendicular and their reduced numbers cause less photons to be absorbed in the photoreceptors or they are absorbed on an angle resulting in a less saturated color that is occasionally even perceived as a different color. The perception of a different color when light is absorbed on an angle, otherwise known as the Stiles–Crawford effect, occurs throughout life in the receptors out in the peripheral retina but here it manifests more centrally [11,16,17,121]. The difficulty is more at differentiating between similar hues (especially in the short to medium wavelength colors such as blue versus green) rather than between completely different colors (red versus blue) and is affected more in low illuminated surroundings [8,11,16,17].
+
+12. Speed of Visual Processing
+
+This skill can be defined as the amount of time required to make a judgment about a visual stimulus. It can include many types of visual tasks such as detecting the presence of or identifying a target, discriminating between targets, recognizing the target is familiar and indicating its location in space as well as other decisions about visual events. There is a slowing in the ability to process visual information with age, particularly in object identification, location and differentiation from a background [9,92,122]. The loss is increased when there is a crowding of objects in the visual field or tasks that demand divided attention. These studies included healthy subjects and eliminated people with neurological problems such as cases of Alzheimer’s or dementia, showing as well that the phenomenon is not connected to cognitive issues such as short-term memory loss [122]. It is further differentiated from neurological changes such as navigational impairment, which has been connected to deficits in the ability to mentally represent space in an object-centered (allocentric) format rather than in a self-centered (egocentric) format [123], and can definitely affect activities such as driving ability [9,124,125,126,127]. The speed of processing can be improved with training that focuses on both improving the speed of target searching and the ability to perform one or more attention-demanding task quickly [128,129,130].
+
+13. Developing Modes of Intervention and Prevention
+
+Although not specific to the ocular system, alterations in the cellular pathways and changes in cell genes, both at the protein and post-translational level as cells age, lead to a decline in function and occasionally can progress to disease. Investigating the causes and examining common patterns of changes as well as identifying biomarkers are part of the challenging tasks for researchers in their effort to create effective therapeutics.
+
+Current interventions include genetic, pharmacological and non-pharmacological approaches or lifestyle modifications such as diet to control both nutrient intake as well as metabolic regulation and exercise [131].
+
+Tele-health has expanded to the extent that it has become part of routine care in parts of the world [81]. Oculometrics pertains to the measurements of various eye movements including, but not exclusively, the oculomotor function, pupillary responses and optokinetic responses, a few of which, as mentioned, alter with age. Research is still endeavoring to create reliable and accessible systems to remotely monitor data such as eye-tracking. As the cortical and subcortical areas of the brain are involved with ocular movements, tracking or monitoring these movements potentially provides an indirect window to the neural and cognitive processing status [81].
+
+The utilization of artificial intelligence (AI) in healthcare and medicine is accelerating. As molecular, biochemical and genomic data of both healthy and unhealthy individuals are amassed, AI uses this information to identify biomarkers or features specific to certain processes and can then establish targets to treat. Ultimately, data can be used to innovate drugs or therapy and screening techniques can streamline a patient to a proper diagnosis and eventually may even be capable of optimizing the treatment for each individual [131].
+
+14. Summary
+
+The changes to the visual system that occur in the aging population affect daily activities in modern-day life and the quality of life of an ever-greater population. The predominant changes include many aspects of the visual sense including visual acuity, binocularity, contrast sensitivity, adaptation to changes in illumination, glare and visual processing. The environment, life choices and genetics all influence who will be affected, at what pace and to what capacity. As the decline occurs, the modes of treatment vary from optical to pharmacological to physical rehabilitation. Governments or health ministries can help to educate caregivers and the public and perhaps guide referrals or co-management with eye care practitioners who are experienced in working with this population to maximize care. Research continues to strive to decipher and ultimately control the plethora of underlying processes and to provide solutions to changes that affect modern everyday living so profoundly.
+
+Author Contributions
+
+Conceptualization, N.E., I.L. and N.L. (Naomi London); methodology, N.E., I.L. and N.L. (Naomi London); data curation, I.L., N.E. and N.L. (Naomi London); writing—original draft preparation, N.E. and N.L. (Nadav Levinge); writing—review and editing, Y.M., I.L., N.E., N.L. (Nadav Levinge) and N.L. (Naomi London). All authors have read and agreed to the published version of the manuscript.
+
+Funding
+
+This research received no external funding.
+
+Institutional Review Board Statement
+
+Not Applicable.
+
+Informed Consent Statement
+
+Not Applicable.
+
+Data Availability Statement
+
+Not Applicable.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest.
+
+Footnotes
+
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+References
+
+1.Moarefi M.A., Bafna S., Wiley W. A review of presbyopia treatment with corneal inlays. Ophthalmol. Ther. 2017;6:55–65. doi: 10.1007/s40123-017-0085-7. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+2.Saftari L.N., Kwon O.-S. Ageing vision and falls: A review. J. Physiol. Anthropol. 2018;37:11. doi: 10.1186/s40101-018-0170-1. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+3.Wolffsohn J.S., Davies L.N. Presbyopia: Effectiveness of correction strategies. Prog. Retin. eye Res. 2019;68:124–143. doi: 10.1016/j.preteyeres.2018.09.004. [DOI] [PubMed] [Google Scholar]
+
+4.Spear P.D. Neural bases of visual deficits during aging. Vis. Res. 1993;33:2589–2609. doi: 10.1016/0042-6989(93)90218-L. [DOI] [PubMed] [Google Scholar]
+
+5.Devaney K.O., Johnson H.A. Neuron loss in the aging visual cortex of man. J. Gerontol. 1980;35:836–841. doi: 10.1093/geronj/35.6.836. [DOI] [PubMed] [Google Scholar]
+
+6.Curcio C., Millican C.L., Allen K., Kalina R. Aging of the human photoreceptor mosaic: Evidence for selective vulnerability of rods in central retina. Investig. Ophthalmol. Vis. Sci. 1993;34:3278–3296. [PubMed] [Google Scholar]
+
+7.Curcio C.A. Photoreceptor topography in ageing and age-related maculopathy. Eye. 2001;15:376–383. doi: 10.1038/eye.2001.140. [DOI] [PubMed] [Google Scholar]
+
+8.Panda-Jonas S., Jonas J.B., Jakobczyk-Zmija M. Retinal photoreceptor density decreases with age. Ophthalmology. 1995;102:1853–1859. doi: 10.1016/S0161-6420(95)30784-1. [DOI] [PubMed] [Google Scholar]
+
+9.Andersen G.J., Ni R., Bower J.D., Watanabe T. Perceptual learning, aging, and improved visual performance in early stages of visual processing. J. Vis. 2010;10:4. doi: 10.1167/10.13.4. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+10.Sekuler R., Hutman L.P. Spatial vision and aging. I: Contrast sensitivity. J. Gerontol. 1980;35:692–699. doi: 10.1093/geronj/35.5.692. [DOI] [PubMed] [Google Scholar]
+
+11.Haegerstrom-Portnoy G. Short-wavelength-sensitive-cone sensitivity loss with aging: A protective role for macular pigment? JOSA A. 1988;5:2140–2144. doi: 10.1364/JOSAA.5.002140. [DOI] [PubMed] [Google Scholar]
+
+12.Haegerstrom-Portnoy G., Schneck M.E., Brabyn J.A. Seeing into old age: Vision function beyond acuity. Optom. Vis. Sci. 1999;76:141–158. doi: 10.1097/00006324-199903000-00014. [DOI] [PubMed] [Google Scholar]
+
+13.Dall’Orto G.C., Facchin A., Bellatorre A., Maffioletti S., Serio M. Measurement of visual acuity with a digital eye chart: Optotypes, presentation modalities and repeatability. J. Optom. 2021;14:133–141. doi: 10.1016/j.optom.2020.08.007. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+14.Leinonen J., Laakkonen E., Laatikainen L. Random measurement error in visual acuity measurement in clinical settings. Acta Ophthalmol. Scand. 2005;83:328–332. doi: 10.1111/j.1600-0420.2005.00469.x. [DOI] [PubMed] [Google Scholar]
+
+15.Williams M.A., Moutray T.N., Jackson A.J. Uniformity of visual acuity measures in published studies. Investig. Ophthalmol. Vis. Sci. 2008;49:4321–4327. doi: 10.1167/iovs.07-0511. [DOI] [PubMed] [Google Scholar]
+
+16.Barbur J.L., Konstantakopoulou E. Changes in color vision with decreasing light level: Separating the effects of normal aging from disease. JOSA A. 2012;29:A27–A35. doi: 10.1364/JOSAA.29.000A27. [DOI] [PubMed] [Google Scholar]
+
+17.Cooper B.A., Ward M., Gowland C.A., McIntosh J.M. The use of the Lanthony New Color Test in determining the effects of aging on color vision. J. Gerontol. 1991;46:P320–P324. doi: 10.1093/geronj/46.6.P320. [DOI] [PubMed] [Google Scholar]
+
+18.Panda-Jonas S., Jonas J.B., Jakobczyk-Zmija M. Retinal pigment epithelial cell count, distribution, and correlations in normal human eyes. Am. J. Ophthalmol. 1996;121:181–189. doi: 10.1016/S0002-9394(14)70583-5. [DOI] [PubMed] [Google Scholar]
+
+19.Curcio C.A., Sloan K.R., Kalina R.E., Hendrickson A.E. Human photoreceptor topography. J. Comp. Neurol. 1990;292:497–523. doi: 10.1002/cne.902920402. [DOI] [PubMed] [Google Scholar]
+
+20.Ghadban R., Martinez J.M., Diehl N.N., Mohney B.G. The incidence and clinical characteristics of adult-onset convergence insufficiency. Ophthalmology. 2015;122:1056–1059. doi: 10.1016/j.ophtha.2014.12.010. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+21.Cioplean D., Raluca L.N. Age related strabismus. Rom. J. Ophthalmol. 2016;60:54–58. [PMC free article] [PubMed] [Google Scholar]
+
+22.Brazel C.Y., Rao M.S. Aging and neuronal replacement. Ageing Res. Rev. 2004;3:465–483. doi: 10.1016/j.arr.2004.04.003. [DOI] [PubMed] [Google Scholar]
+
+23.Schliebs R., Arendt T. The cholinergic system in aging and neuronal degeneration. Behav. Brain Res. 2011;221:555–563. doi: 10.1016/j.bbr.2010.11.058. [DOI] [PubMed] [Google Scholar]
+
+24.Leuba G., Kraftsik R. Changes in volume, surface estimate, three-dimensional shape and total number of neurons of the human primary visual cortex from midgestation until old age. Anat. Embryol. 1994;190:351–366. doi: 10.1007/BF00187293. [DOI] [PubMed] [Google Scholar]
+
+25.Jorge L., Canário N., Quental H., Bernardes R., Castelo-Branco M. Is the retina a mirror of the aging brain? Aging of neural retina layers and primary visual cortex across the lifespan. Front. Aging Neurosci. 2020;11:360. doi: 10.3389/fnagi.2019.00360. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+26.Leuba G., Garey L. Evolution of neuronal numerical density in the developing and aging human visual cortex. Hum. Neurobiol. 1987;6:11–18. [PubMed] [Google Scholar]
+
+27.Long G.M., Crambert R.F. The nature and basis of age-related changes in dynamic visual acuity. Psychol. Aging. 1990;5:138–143. doi: 10.1037/0882-7974.5.1.138. [DOI] [PubMed] [Google Scholar]
+
+28.Borland R., Nicholson A. Visual motor co-ordination and dynamic visual acuity. Br. J. Clin. Pharmacol. 1984;18:69S–72S. doi: 10.1111/j.1365-2125.1984.tb02583.x. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+29.Ishigaki H., Miyao M. Implications for dynamic visual acuity with changes in age and sex. Percept. Mot. Ski. 1994;78:363–369. doi: 10.2466/pms.1994.78.2.363. [DOI] [PubMed] [Google Scholar]
+
+30.Vale A., Buckley J.G., Elliott D.B. Gait alterations negotiating a raised surface induced by monocular blur. Optom. Vis. Sci. 2008;85:1128–1134. doi: 10.1097/OPX.0b013e31818e8d2a. [DOI] [PubMed] [Google Scholar]
+
+31.Wood J.M. Aging, driving and vision. Clin. Exp. Optom. 2002;85:214–220. doi: 10.1111/j.1444-0938.2002.tb03040.x. [DOI] [PubMed] [Google Scholar]
+
+32.Lakshminarayanan V., Enoch J.M. Vernier acuity and aging. Int. Ophthalmol. 1995;19:109–115. doi: 10.1007/BF00133181. [DOI] [PubMed] [Google Scholar]
+
+33.Hou C., Good W.V., Norcia A.M. Validation study of VEP vernier acuity in normal-vision and amblyopic adults. Investig. Ophthalmol. Vis. Sci. 2007;48:4070–4078. doi: 10.1167/iovs.06-1368. [DOI] [PubMed] [Google Scholar]
+
+34.Barzegaran E., Norcia A.M. Neural sources of letter and Vernier acuity. Sci. Rep. 2020;10:1–11. doi: 10.1038/s41598-020-72370-3. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+35.Odell N.V., Leske D.A., Hatt S.R., Adams W.E., Holmes J.M. The effect of Bangerter filters on optotype acuity, Vernier acuity, and contrast sensitivity. J. Am. Assoc. Pediatric Ophthalmol. Strabismus. 2008;12:555–559. doi: 10.1016/j.jaapos.2008.04.012. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+36.Pistilli M., Maguire M.G., Greiner J.V., Asbell P.A. The Association between Signs and Symptoms in Patients with Dry Eye Disease. Investig. Ophthalmol. Vis. Sci. 2018;59:924. [Google Scholar]
+
+37.Ong E.S., Felix E.R., Levitt R.C., Feuer W.J., Sarantopoulos C.D., Galor A. Epidemiology of discordance between symptoms and signs of dry eye. Br. J. Ophthalmol. 2018;102:674–679. doi: 10.1136/bjophthalmol-2017-310633. [DOI] [PubMed] [Google Scholar]
+
+38.Martin E., Oliver K.M., Pearce E.I., Tomlinson A., Simmons P., Hagan S. Effect of tear supplements on signs, symptoms and inflammatory markers in dry eye. Cytokine. 2018;105:37–44. doi: 10.1016/j.cyto.2018.02.009. [DOI] [PubMed] [Google Scholar]
+
+39.Kawashima M., Sano K., Takechi S., Tsubota K. Impact of lifestyle intervention on dry eye disease in office workers: A randomized controlled trial. J. Occup. Health. 2018;60:281–288. doi: 10.1539/joh.2017-0191-OA. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+40.Gonzales J.A., Chou A., Rose-Nussbaumer J.R., Bunya V.Y., Criswell L.A., Shiboski C.H., Lietman T.M. How Are Ocular Signs and Symptoms of Dry Eye Associated With Depression in Women With and Without Sjögren Syndrome? Am. J. Ophthalmol. 2018;191:42–48. doi: 10.1016/j.ajo.2018.04.004. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+41.Mann A., Campbell D., Mirza Z., Hunt O., Wolffsohn J.S., Tighe B.J. Clinical and biochemical analysis of the ageing tear film. Br. J. Ophthalmol. 2020;104:1028–1032. doi: 10.1136/bjophthalmol-2018-313760. [DOI] [PubMed] [Google Scholar]
+
+42.Sacchetti M., Lambiase A. Neurotrophic factors and corneal nerve regeneration. Neural Regen. Res. 2017;12:1220–1224. doi: 10.4103/1673-5374.213534. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+43.Tummanapalli S.S., Willcox M.D., Issar T., Kwai N., Poynten A.M., Krishnan A.V., Pisarcikova J., Markoulli M. The effect of age, gender and body mass index on tear film neuromediators and corneal nerves. Curr. Eye Res. 2020;45:411–418. doi: 10.1080/02713683.2019.1666998. [DOI] [PubMed] [Google Scholar]
+
+44.Ferrero A., Alassane S., Binquet C., Bretillon L., Acar N., Arnould L., Muselier-Mathieu A., Delcourt C., Bron A.M., Creuzot-Garcher C. Dry eye disease in the elderly in a French population-based study (the Montrachet study: Maculopathy, Optic Nerve, nuTRition, neurovAsCular and HEarT diseases): Prevalence and associated factors. Ocul. Surf. 2018;16:112–119. doi: 10.1016/j.jtos.2017.09.008. [DOI] [PubMed] [Google Scholar]
+
+45.Essa L., Laughton D., Wolffsohn J.S. Can the optimum artificial tear treatment for dry eye disease be predicted from presenting signs and symptoms? Contact Lens Anterior Eye. 2018;41:60–68. doi: 10.1016/j.clae.2017.07.007. [DOI] [PubMed] [Google Scholar]
+
+46.Colorado L., Edwards K., Dinh L., Ha S., Liu D., Luu A., Trang S., Yu-Ting T.H., Schmid K.L. Lifestyle factors and menstrual cycle phases: Impact on dry eye signs and symptoms. Investig. Ophthalmol. Vis. Sci. 2018;59:4903. [Google Scholar]
+
+47.Baudouin C., Irkeç M., Messmer E.M., Benítez-del-Castillo J.M., Bonini S., Figueiredo F.C., Geerling G., Labetoulle M., Lemp M., Rolando M., et al. Clinical impact of inflammation in dry eye disease: Proceedings of the ODISSEY group meeting. Acta Ophthalmol. 2018;96:111–119. doi: 10.1111/aos.13436. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+48.Potvin R., Makari S., Rapuano C.J. Tear film osmolarity and dry eye disease: A review of the literature. Clin. Ophthalmol. 2015;9:2039–2047. doi: 10.2147/OPTH.S95242. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+49.Rolando M., Barabino S. The Subtle Role of Para-inflammation in Modulating the Progression of Dry Eye Disease. Ocul. Immunol. Inflamm. 2021;16:1–6. doi: 10.1080/09273948.2021.1906908. [DOI] [PubMed] [Google Scholar]
+
+50.Suzuki M., Massingale M.L., Ye F., Godbold J., Elfassy T., Vallabhajosyula M., Asbell P.A. Tear osmolarity as a biomarker for dry eye disease severity. Investig. Ophthalmol. Vis. Sci. 2010;51:4557–4561. doi: 10.1167/iovs.09-4596. [DOI] [PubMed] [Google Scholar]
+
+51.Stahl U., Willcox M., Stapleton F. Osmolality and tear film dynamics. Clin. Exp. Optom. 2012;95:3–11. doi: 10.1111/j.1444-0938.2011.00634.x. [DOI] [PubMed] [Google Scholar]
+
+52.Georgiev G.A., Eftimov P., Yokoi N. Structure-function relationship of tear film lipid layer: A contemporary perspective. Exp. Eye Res. 2017;163:17–28. doi: 10.1016/j.exer.2017.03.013. [DOI] [PubMed] [Google Scholar]
+
+53.Rantamäki A.H., Javanainen M., Vattulainen I., Holopainen J.M. Do lipids retard the evaporation of the tear fluid? Investig. Ophthalmol. Vis. Sci. 2012;53:6442–6447. doi: 10.1167/iovs.12-10487. [DOI] [PubMed] [Google Scholar]
+
+54.Mathers W.D., Lane J.A., Zimmerman M.B. Tear film changes associated with normal aging. Cornea. 1996;15:229–234. doi: 10.1097/00003226-199605000-00001. [DOI] [PubMed] [Google Scholar]
+
+55.Den S., Shimizu K., Ikeda T., Tsubota K., Shimmura S., Shimazaki J. Association between meibomian gland changes and aging, sex, or tear function. Cornea. 2006;25:651–655. doi: 10.1097/01.ico.0000227889.11500.6f. [DOI] [PubMed] [Google Scholar]
+
+56.Nien C.J., Paugh J.R., Massei S., Wahlert A.J., Kao W.W., Jester J.V. Age-related changes in the meibomian gland. Exp. eye Res. 2009;89:1021–1027. doi: 10.1016/j.exer.2009.08.013. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+57.Arita R., Itoh K., Inoue K., Amano S. Noncontact infrared meibography to document age-related changes of the meibomian glands in a normal population. Ophthalmology. 2008;115:911–915. doi: 10.1016/j.ophtha.2007.06.031. [DOI] [PubMed] [Google Scholar]
+
+58.Fasanella V., Agnifili L., Mastropasqua R., Brescia L., di Staso F., Ciancaglini M., Mastropasqua L. In vivo laser scanning confocal microscopy of human meibomian glands in aging and ocular surface diseases. BioMed Res. Int. 2016;2016 doi: 10.1155/2016/7432131. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+59.Mehra D., Galor A. Digital screen use and dry eye: A review. Asia-Pac. J. Ophthalmol. 2020;9:491–497. doi: 10.1097/APO.0000000000000328. [DOI] [PubMed] [Google Scholar]
+
+60.Gupta P.K., Berdahl J.P., Chan C.C., Rocha K.M., Yeu E., Ayres B., Farid M., Lee W.B., Beckman K.A., Kim T., et al. The corneal endothelium: Clinical review of endothelial cell health and function. J. Cataract. Refract. Surg. 2021;47:1218–1226. doi: 10.1097/j.jcrs.0000000000000650. [DOI] [PubMed] [Google Scholar]
+
+61.Galgauskas S., Krasauskaite D., Pajaujis M., Juodkaite G., Asoklis R.-S. Central corneal thickness and corneal endothelial characteristics in healthy, cataract, and glaucoma patients. Clin. Ophthalmol. 2012;6:1195–1199. doi: 10.2147/OPTH.S31821. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+62.Roszkowska A.M., Colosi P., D’Angelo P., Ferreri G. Age-related modifications of the corneal endothelium in adults. Int. Ophthalmol. 2004;25:163–166. doi: 10.1007/s10792-004-1957-0. [DOI] [PubMed] [Google Scholar]
+
+63.Kheirkhah A., Saboo U.S., Abud T.B., Dohlman T.H., Arnoldner M.A., Hamrah P., Dana R. Reduced corneal endothelial cell density in patients with dry eye disease. Am. J. Ophthalmol. 2015;159:1022–1026. doi: 10.1016/j.ajo.2015.03.011. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+64.Borroni D., Gadhvi K., Wojcik G., Pennisi F., Vallabh N.A., Galeone A., Ruzza A., Arbabi E., Menassa N., Kaye S., et al. The influence of speed during stripping in Descemet membrane endothelial keratoplasty tissue preparation. Cornea. 2020;39:1086–1090. doi: 10.1097/ICO.0000000000002338. [DOI] [PubMed] [Google Scholar]
+
+65.Borroni D., de Lossada C.R., Parekh M., Gadhvi K., Bonzano C., Romano V., Levis H.J., Tzamalis A., Steger B., Rechichi M., et al. Tips, Tricks, and Guides in Descemet Membrane Endothelial Keratoplasty Learning Curve. J. Ophthalmol. 2021;2021:1819454. doi: 10.1155/2021/1819454. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+66.Chen S., Zhu Q., Sun H., Zhang Y., Tighe S., Xu L., Zhu Y. Advances in culture, expansion and mechanistic studies of corneal endothelial cells: A systematic review. J. Biomed. Sci. 2019;26:1–7. doi: 10.1186/s12929-018-0492-7. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+67.Feizi S. Corneal endothelial cell dysfunction: Etiologies and management. Ther. Adv. Ophthalmol. 2018;10:2515841418815802. doi: 10.1177/2515841418815802. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+68.Rocha-de-Lossada C., Rachwani-Anil R., Borroni D., Sánchez-González J.-M., Esteves-Marques R., Soler-Ferrández F.-L., Gegúndez-Fernández J.-A., Romano V., Livny E., Calvo-de-Mora M.R. New Horizons in the Treatment of Corneal Endothelial Dysfunction. J. Ophthalmol. 2021;2021:6644114. doi: 10.1155/2021/6644114. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+69.Ayaki M., Negishi K., Kawashima M., Uchino M., Kaido M., Tsubota K. Age is a determining factor of dry eye-related signs and symptoms. Diagnostics. 2020;10:193. doi: 10.3390/diagnostics10040193. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+70.Prabha J.L. Tear secretion—a short review. Journal of Pharmaceutical Sciences and Research. 2014;6 [Google Scholar]
+
+71.Roka N., Shrestha S. Assessment of tear secretion and tear film instability in cases with pterygium and normal subjects. Nepal. J. Ophthalmol. 2013;5:16–23. doi: 10.3126/nepjoph.v5i1.7816. [DOI] [PubMed] [Google Scholar]
+
+72.Eter N., Göbbels M. A new technique for tear film fluorophotometry. Br. J. Ophthalmol. 2002;86:616–619. doi: 10.1136/bjo.86.6.616. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+73.Bron A.J., Willshire C. Tear Osmolarity in the Diagnosis of Systemic Dehydration and Dry Eye Disease. Diagnostics. 2021;11:387. doi: 10.3390/diagnostics11030387. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+74.Singh S., Shanbhag S.S., Basu S. Tear secretion from the lacrimal gland: Variations in normal versus dry eyes. Br. J. Ophthalmol. 2021;106:1–5. doi: 10.1136/bjophthalmol-2020-318159. [DOI] [PubMed] [Google Scholar]
+
+75.Sagaser S., Butterfield R., Kosiorek H., Kusne Y., Maldonado J., Fautsch M.P., Patel D., Shen J.F. Effects of Intense Pulsed Light on Tear Film TGF-β and Microbiome in Ocular Rosacea with Dry Eye. Clin. Ophthalmol. 2021;15:323–330. doi: 10.2147/OPTH.S280707. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+76.Fan Q., Pazo E.E., You Y., Zhang C., Zhang C., Xu L., He W. Subjective quality of vision in evaporative dry eye patients after intense pulsed light. Photobiomodulation Photomed. Laser Surg. 2020;38:444–451. doi: 10.1089/photob.2019.4788. [DOI] [PubMed] [Google Scholar]
+
+77.Suwal A., Hao J.-l., Zhou D.-d., Liu X.-f., Suwal R., Lu C.-w. Use of Intense Pulsed Light to Mitigate Meibomian Gland Dysfunction for Dry Eye Disease. Int. J. Med. Sci. 2020;17:1385–1392. doi: 10.7150/ijms.44288. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+78.Siedlecki A.N., Smith S.D., Siedlecki A.R., Hayek S.M., Sayegh R.R. Ocular pain response to treatment in dry eye patients. Ocul. Surf. 2020;18:305–311. doi: 10.1016/j.jtos.2019.12.004. [DOI] [PubMed] [Google Scholar]
+
+79.Osei K.A., Cox S.M., Nichols K.K. Dry Eye Disease Practice in Ghana: Diagnostic Perspectives. Treat. Modalities Chall. Optom. Vis. Sci. 2020;97:137–144. doi: 10.1097/OPX.0000000000001487. [DOI] [PubMed] [Google Scholar]
+
+80.Lee W.J., Kim J.H., Shin Y.U., Hwang S., Lim H.W. Differences in eye movement range based on age and gaze direction. Eye. 2019;33:1145–1151. doi: 10.1038/s41433-019-0376-4. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+81.Marandi R.Z., Gazerani P. Aging and eye tracking: In the quest for objective biomarkers. Future Neurol. 2019;14 doi: 10.2217/fnl-2019-0012. [DOI] [Google Scholar]
+
+82.Birnbaum M.H., Soden R., Cohen A.H. Efficacy of vision therapy for convergence insufficiency in an adult male population. J. Am. Optom. Assoc. 1999;70:225–232. [PubMed] [Google Scholar]
+
+83.Yekta A., Pickwell L., Jenkins T. Binocular vision, age and symptoms. Ophthalmic Physiol. Opt. 1989;9:115–120. doi: 10.1111/j.1475-1313.1989.tb00829.x. [DOI] [PubMed] [Google Scholar]
+
+84.Sánchez-González M.C., Sánchez-González J.-M., De-Hita-Cantalejo C., Vega-Holm M., Jiménez-Rejano J.-J., Gutiérrez-Sánchez E. The effect of age on binocular vision normative values. J. Pediatric Ophthalmol. Strabismus. 2020;57:363–371. doi: 10.3928/01913913-20200622-01. [DOI] [PubMed] [Google Scholar]
+
+85.Mack D.J., Heinzel S., Pilotto A., Stetz L., Lachenmaier S., Gugolz L., Srulijes K., Eschweiler G.W., Sünkel U., Berg D., et al. The effect of age and gender on anti-saccade performance: Results from a large cohort of healthy aging individuals. Eur. J. Neurosci. 2020;52:4165–4184. doi: 10.1111/ejn.14878. [DOI] [PubMed] [Google Scholar]
+
+86.Pelak V.S. Ocular motility of aging and dementia. Curr. Neurol. Neurosci. Rep. 2010;10:440–447. doi: 10.1007/s11910-010-0137-z. [DOI] [PubMed] [Google Scholar]
+
+87.Wouters R.J., van den Bosch W.A., Mulder P.G., Lemij H.G. Upper eyelid motility in blepharoptosis and in the aging eyelid. Investig. Ophthalmol. Vis. Sci. 2001;42:620–625. [PubMed] [Google Scholar]
+
+88.Paquette C., Fung J. Old age affects gaze and postural coordination. Gait Posture. 2011;33:227–232. doi: 10.1016/j.gaitpost.2010.11.010. [DOI] [PubMed] [Google Scholar]
+
+89.Paterson K.B., McGowan V.A., Warrington K.L., Li L., Li S., Xie F., Chang M., Zhao S., Pagán A., White S.J., et al. Effects of normative aging on eye movements during reading. Vision. 2020;4:7. doi: 10.3390/vision4010007. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+90.Seferlis F., Chimona T.S., Papadakis C.E., Bizakis J., Triaridis S., Skoulakis C. Age related changes in ocular motor testing in healthy subjects. J. Vestib. Res. 2015;25:57–66. doi: 10.3233/VES-150548. [DOI] [PubMed] [Google Scholar]
+
+91.Camacho P.B., Carbonari R., Shen S., Zadikoff C., Kramer A.F., López-Ortiz C. Voluntary saccade training protocol in persons with Parkinson’s disease and healthy adults. Front. Aging Neurosci. 2019;11:77. doi: 10.3389/fnagi.2019.00077. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+92.Salthouse T.A. Aging and measures of processing speed. Biol. Psychol. 2000;54:35–54. doi: 10.1016/S0301-0511(00)00052-1. [DOI] [PubMed] [Google Scholar]
+
+93.Swaminathan S.S., Greenberg M.B., Vanner E.A., Cavuoto K.M., Wellik S.R., Chang T.C. The effect of patient characteristics and sleep quality on visual field performance reliability. J. Ophthalmol. 2018;2018:2731260. doi: 10.1155/2018/2731260. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+94.Feng J., Craik F.I., Levine B., Moreno S., Naglie G., Choi H. Differential age-related changes in localizing a target among distractors across an extended visual field. Eur. J. ageing. 2017;14:167–177. doi: 10.1007/s10433-016-0399-7. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+95.Makino S., Otaki C., Nakayama T. Age-related changes in the normal visual field using colored targets. Nippon. Ganka Gakkai Zasshi. 1992;96:1317–1324. [PubMed] [Google Scholar]
+
+96.Ramsey D.J., Arden G. Hypoxia and dark adaptation in diabetic retinopathy: Interactions, consequences, and therapy. Curr. Diabetes Rep. 2015;15:1–13. doi: 10.1007/s11892-015-0686-2. [DOI] [PubMed] [Google Scholar]
+
+97.Collin H.B., Han C., Khor P.C. Age changes in the visual field using the Humphrey visual field analyser. Clin. Exp. Optom. 1988;71:174–178. doi: 10.1111/j.1444-0938.1988.tb03848.x. [DOI] [Google Scholar]
+
+98.Croft M.A., Glasser A., Kaufman P.L. Accommodation and presbyopia. Int. Ophthalmol. Clin. 2001;41:33–46. doi: 10.1097/00004397-200104000-00005. [DOI] [PubMed] [Google Scholar]
+
+99.Mercer R.N., Milliken C.M., V G.O.W.I., Rocha K.M. Future Trends in Presbyopia Correction. J. Refract. Surg. 2021;37:S28–S34. doi: 10.3928/1081597X-20210408-06. [DOI] [PubMed] [Google Scholar]
+
+100.Palomino-Bautista C., Sánchez-Jean R., Carmona-Gonzalez D., Piñero D.P., Molina-Martín A. Depth of field measures in pseudophakic eyes implanted with different type of presbyopia-correcting IOLS. Sci. Rep. 2021;11:1–8. doi: 10.1038/s41598-021-91654-w. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+101.McDonald M.B., Mychajlyszyn A., Mychajlyszyn D., Klyce S.D. Advances in Corneal Surgical and Pharmacological Approaches to the Treatment of Presbyopia. J. Refract. Surg. 2021;37:S20–S27. doi: 10.3928/1081597X-20210408-04. [DOI] [PubMed] [Google Scholar]
+
+102.Thompson W.B., Legge G.E., Kersten D.J., Shakespeare R.A., Lei Q. Simulating visibility under reduced acuity and contrast sensitivity. JOSA A. 2017;34:583–593. doi: 10.1364/JOSAA.34.000583. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+103.Elliott D.B. Contrast sensitivity decline with ageing: A neural or optical phenomenon? Ophthalmic Physiol. Opt. 1987;7:415–419. doi: 10.1111/j.1475-1313.1987.tb00771.x. [DOI] [PubMed] [Google Scholar]
+
+104.Wright C.E., Drasdo N. The influence of age on the spatial and temporal contrast sensitivity function. Doc. Ophthalmol. 1985;59:385–395. doi: 10.1007/BF00159172. [DOI] [PubMed] [Google Scholar]
+
+105.Owsley C., Sekuler R., Siemsen D. Contrast sensitivity throughout adulthood. Vis. Res. 1983;23:689–699. doi: 10.1016/0042-6989(83)90210-9. [DOI] [PubMed] [Google Scholar]
+
+106.Ross J., Clarke D., Bron A. Effect of age on contrast sensitivity function: Uniocular and binocular findings. Br. J. Ophthalmol. 1985;69:51–56. doi: 10.1136/bjo.69.1.51. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+107.Ward M.E., Gelfand J.M., Lui L.Y., Ou Y., Green A.J., Stone K., Pedula K.L., Cummings S.R., Yaffe K. Reduced contrast sensitivity among older women is associated with increased risk of cognitive impairment. Ann. Neurol. 2018;83:730–738. doi: 10.1002/ana.25196. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+108.Majid N.S., Badarudin N.E., Yahaya N.A. The awareness of visual function deterioration in the elderly: A review. J. Optom. Eye Health Res. 2019;1:18–33. [Google Scholar]
+
+109.Burton K.B., Owsley C., Sloane M.E. Aging and neural spatial contrast sensitivity: Photopic vision. Vis. Res. 1993;33:939–946. doi: 10.1016/0042-6989(93)90077-A. [DOI] [PubMed] [Google Scholar]
+
+110.Owsley C., Sekuler R., Bold C. Aging and low-contrast vision: Face perception. Investig. Ophthalmol. Vis. Sci. 1981;21:362–365. [PubMed] [Google Scholar]
+
+111.Li Z., Hu Y., Yu H., Li J., Yang X. Effect of age and refractive error on quick contrast sensitivity function in Chinese adults: A pilot study. Eye. 2021;35:966–972. doi: 10.1038/s41433-020-1009-7. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+112.Chen K.G., Alvarez J.A., Yazdanie M., Papudesu C., Wong W.T., Wiley H.E., Keenan T.D., Chew E.Y., Ferris F.L., III, Cukras C.A. Longitudinal study of dark adaptation as a functional outcome measure for age-related macular degeneration. Ophthalmology. 2019;126:856–865. doi: 10.1016/j.ophtha.2018.09.039. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+113.Messerlin A., Greth M., Bourcier T., Sauer A., Speeg-Schatz C., Gaucher D. Dark adaptation changes in highly myopic patients. Eur. J. Ophthalmol. 2019;29:287–294. doi: 10.1177/1120672118790194. [DOI] [PubMed] [Google Scholar]
+
+114.Jackson G.R., Owsley C.G.M., Jr. Aging and dark adaptation. Vis. Res. 1999;39:3975–3982. doi: 10.1016/S0042-6989(99)00092-9. [DOI] [PubMed] [Google Scholar]
+
+115.Liu Y.-C., Wilkins M., Kim T., Malyugin B., Mehta J.S. Cataracts. Lancet. 2017;390:600–612. doi: 10.1016/S0140-6736(17)30544-5. [DOI] [PubMed] [Google Scholar]
+
+116.Rosa A.M., Miranda Â., Costa J.F., Almeida E.A., Silva F., Castelo-Branco M., Murta J.N. Functional magnetic resonance imaging as an innovative tool to assess neuroadaptation after cataract surgery. Invest. Ophthalmol. Vis. Sci. 2016;57:22–28. [Google Scholar]
+
+117.Hwang A.D., Tuccar-Burak M., Goldstein R., Peli E. Impact of oncoming headlight glare with cataracts: A pilot study. Front. Psychol. 2018;9:164. doi: 10.3389/fpsyg.2018.00164. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+118.Skalicky S.E., Martin K.R., Fenwick E., Crowston J.G., Goldberg I., McCluskey P. Cataract and quality of life in patients with glaucoma. Clin. Exp. Ophthalmol. 2015;43:335–341. doi: 10.1111/ceo.12454. [DOI] [PubMed] [Google Scholar]
+
+119.Gutstein W., Sinclair S.H., Presti P., North R.V. Computer measurement of central visual acuity under Mesopic and glare conditions in eyes with nuclear cataract. J. Comput. Sci. Syst. Biol. 2015;8:354–364. doi: 10.4172/jcsb.1000210. [DOI] [Google Scholar]
+
+120.Ichikawa K., Yokoyama S., Tanaka Y., Nakamura H., Smith R.T., Tanabe S. The Change in Color Vision with Normal Aging Evaluated on Standard Pseudoisochromatic Plates Part-3. Curr. Eye Res. 2020;46:1038–1046. doi: 10.1080/02713683.2020.1843683. [DOI] [PubMed] [Google Scholar]
+
+121.Cakmak H.B., Cagil N., Simavlı H., Duzen B., Simsek S. Refractive error may influence mesopic pupil size. Curr. eye Res. 2010;35:130–136. doi: 10.3109/02713680903447892. [DOI] [PubMed] [Google Scholar]
+
+122.Bécu M., Sheynikhovich D., Tatur G., Agathos C.P., Bologna L.L., Sahel J.-A., Arleo A. Age-related preference for geometric spatial cues during real-world navigation. Nat. Hum. Behav. 2020;4:88–99. doi: 10.1038/s41562-019-0718-z. [DOI] [PubMed] [Google Scholar]
+
+123.Lopez A., Caffò A.O., Bosco A. Topographical disorientation in aging. Familiarity with the environment does matter. Neurol. Sci. 2018;39:1519–1528. doi: 10.1007/s10072-018-3464-5. [DOI] [PubMed] [Google Scholar]
+
+124.Lin F., Heffner K.L., Ren P., Tivarus M.E., Brasch J., Chen D.G., Mapstone M., Porsteinsson A.P., Tadin D. Cognitive and neural effects of vision-based speed-of-processing training in older adults with amnestic mild cognitive impairment: A pilot study. J. Am. Geriatr. Soc. 2016;64:1293–1298. doi: 10.1111/jgs.14132. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+125.Petersen A., Petersen A.H., Bundesen C., Vangkilde S., Habekost T. The effect of phasic auditory alerting on visual perception. Cognition. 2017;165:73–81. doi: 10.1016/j.cognition.2017.04.004. [DOI] [PubMed] [Google Scholar]
+
+126.Gögler N., Willacker L., Funk J., Strube W., Langgartner S., Napiórkowski N., Hasan A., Finke K. Single-session transcranial direct current stimulation induces enduring enhancement of visual processing speed in patients with major depression. Eur. Arch. Psychiatry Clin. Neurosci. 2017;267:671–686. doi: 10.1007/s00406-016-0761-y. [DOI] [PubMed] [Google Scholar]
+
+127.Haupt M., Sorg C., Napiórkowski N., Finke K. Phasic alertness cues modulate visual processing speed in healthy aging. Neurobiol. Aging. 2018;70:30–39. doi: 10.1016/j.neurobiolaging.2018.05.034. [DOI] [PubMed] [Google Scholar]
+
+128.Owsley C. Aging and vision. Vis. Res. 2011;51:1610–1622. doi: 10.1016/j.visres.2010.10.020. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+129.Penning M.D., Ruiz-Rizzo A.L., Redel P., Müller H.J., Salminen T., Strobach T., Behrens S., Schubert T., Sorg C., Finke K. Alertness training increases visual processing speed in healthy older adults. Psychol. Sci. 2021;32:340–353. doi: 10.1177/0956797620965520. [DOI] [PubMed] [Google Scholar]
+
+130.Elhakeem A., Hannam K., Deere K.C., Wong A., Gaysin T., Kuh D., Cooper R., Richards M., Tobias J.H. Day-to-day physical activity producing low gravitational impacts is associated with faster visual processing speed at age 69: Cross-sectional study. Eur. Rev. Aging Phys. Act. 2019;16:1–8. doi: 10.1186/s11556-019-0216-3. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+131.Mkrtchyan G.V., Abdelmohsen K., Andreux P., Bagdonaite I., Barzilai N., Brunak S., Cabreiro F., Cabo R.d., Campisi J., Cuervo A.M., et al. ARDD 2020: From aging mechanisms to interventions. Aging. 2020;12:24484–24503. doi: 10.18632/aging.202454. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Associated Data
+
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+
+Data Availability Statement
+
+Not Applicable.
+
+Articles from Vision are provided here courtesy of Multidisciplinary Digital Publishing Institute (MDPI)
+
+ACTIONS
+
+View on publisher site
+
+PDF (809.6 KB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

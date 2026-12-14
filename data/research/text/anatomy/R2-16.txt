@@ -1,0 +1,1727 @@
+Frontiers | Vision under mesopic and scotopic illumination
+
+Frontiers in Psychology
+
+About us About us
+Who we are
+Mission and values
+History
+Leadership
+Awards
+Impact and progress
+Frontiers' impact
+Our annual reports
+Thought leadership
+Researcher perspectives
+Publishing model
+How we publish
+Open access
+Quality and research integrity
+Peer review
+Technology and platforms
+Research Topics
+Publish your data with FAIR²
+Fee policy
+Services
+Societies
+National consortia
+Institutional partnerships
+Collaboration and indexation
+More from Frontiers
+Frontiers Forum
+Frontiers Planet Prize
+Press office
+Sustainability
+Career opportunities
+Contact us
+
+All journals All articles Submit data Submit manuscript
+
+Search
+
+Frontiers in Psychology
+
+Sections Sections
+Addictive Behaviors
+Auditory Cognitive Neuroscience
+Cognition
+Cognitive Science
+Comparative Psychology
+Consciousness Research and Mindfulness
+Cultural Psychology
+Decision Neuroscience
+Eating Behavior
+Educational Psychology
+Emotion Science
+Environmental Psychology
+Evolutionary Psychology
+Forensic and Legal Psychology
+Health Psychology
+Human Developmental Psychology
+Media Psychology
+Movement Science
+Neuropsychology
+Pediatric Psychology
+Perception Science
+Performance Science
+Personality and Social Psychology
+Positive Psychology
+Psycho-Oncology
+Psychology for Clinical Settings
+Psychology of Aging
+Psychology of Language
+Psychopathology
+Quantitative Psychology and Measurement
+Sport Psychology
+Theoretical and Philosophical Psychology
+Work and Organizational Psychology
+
+Articles Research Topics Editorial board About journal About journal
+Scope
+Field chief editors
+Mission and scope
+Facts
+Journal sections
+Open access statement
+Copyright statement
+Quality
+For authors
+Why submit?
+Article types
+Author guidelines
+Editor guidelines
+Publishing fees
+Submission checklist
+Contact editorial office
+
+About us About us
+Who we are
+Mission and values
+History
+Leadership
+Awards
+Impact and progress
+Frontiers' impact
+Our annual reports
+Thought leadership
+Researcher perspectives
+Publishing model
+How we publish
+Open access
+Quality and research integrity
+Peer review
+Technology and platforms
+Research Topics
+Publish your data with FAIR²
+Fee policy
+Services
+Societies
+National consortia
+Institutional partnerships
+Collaboration and indexation
+More from Frontiers
+Frontiers Forum
+Frontiers Planet Prize
+Press office
+Sustainability
+Career opportunities
+Contact us
+
+All journals All articles Submit data Submit manuscript
+
+Frontiers in Psychology
+
+Sections Sections
+Addictive Behaviors
+Auditory Cognitive Neuroscience
+Cognition
+Cognitive Science
+Comparative Psychology
+Consciousness Research and Mindfulness
+Cultural Psychology
+Decision Neuroscience
+Eating Behavior
+Educational Psychology
+Emotion Science
+Environmental Psychology
+Evolutionary Psychology
+Forensic and Legal Psychology
+Health Psychology
+Human Developmental Psychology
+Media Psychology
+Movement Science
+Neuropsychology
+Pediatric Psychology
+Perception Science
+Performance Science
+Personality and Social Psychology
+Positive Psychology
+Psycho-Oncology
+Psychology for Clinical Settings
+Psychology of Aging
+Psychology of Language
+Psychopathology
+Quantitative Psychology and Measurement
+Sport Psychology
+Theoretical and Philosophical Psychology
+Work and Organizational Psychology
+
+Articles Research Topics Editorial board About journal About journal
+Scope
+Field chief editors
+Mission and scope
+Facts
+Journal sections
+Open access statement
+Copyright statement
+Quality
+For authors
+Why submit?
+Article types
+Author guidelines
+Editor guidelines
+Publishing fees
+Submission checklist
+Contact editorial office
+
+Frontiers in Psychology
+
+Sections Sections
+Addictive Behaviors
+Auditory Cognitive Neuroscience
+Cognition
+Cognitive Science
+Comparative Psychology
+Consciousness Research and Mindfulness
+Cultural Psychology
+Decision Neuroscience
+Eating Behavior
+Educational Psychology
+Emotion Science
+Environmental Psychology
+Evolutionary Psychology
+Forensic and Legal Psychology
+Health Psychology
+Human Developmental Psychology
+Media Psychology
+Movement Science
+Neuropsychology
+Pediatric Psychology
+Perception Science
+Performance Science
+Personality and Social Psychology
+Positive Psychology
+Psycho-Oncology
+Psychology for Clinical Settings
+Psychology of Aging
+Psychology of Language
+Psychopathology
+Quantitative Psychology and Measurement
+Sport Psychology
+Theoretical and Philosophical Psychology
+Work and Organizational Psychology
+
+Articles Research Topics Editorial board About journal About journal
+Scope
+Field chief editors
+Mission and scope
+Facts
+Journal sections
+Open access statement
+Copyright statement
+Quality
+For authors
+Why submit?
+Article types
+Author guidelines
+Editor guidelines
+Publishing fees
+Submission checklist
+Contact editorial office
+
+Submit manuscript
+
+Search
+
+REVIEW article
+Front. Psychol. , 22 January 2015
+Sec. Perception Science
+Volume 5 - 2014 | https://doi.org/10.3389/fpsyg.2014.01594
+
+Published in
+
+Frontiers in Psychology
+Perception Science
+
+3.8 impact factor
+7 citescore
+
+Part of a Research Topic
+Color Vision Sensation and Perception
+170k views
+11 articles
+
+Editor & Reviewers
+Edited by
+M F
+Marcelo Fernandes Costa
+University of São Paulo, Brazil
+
+Reviewed by
+J L
+John L Barbur
+City University of London, United Kingdom
+
+A G
+Arthur Gilman Shapiro
+American University, United States
+
+Outline
+Abstract
+
+INTRODUCTION
+
+CLASSICAL EXPERIMENTAL METHODS FOR THE STUDY OF MESOPIC VISION
+
+INDEPENDENT CONTROL OF ROD AND CONE SIGNALING WITH A FOUR-PRIMARY PHOTOSTIMULATING METHOD
+
+NEURAL PATHWAYS RELATED TO MESOPIC VISION
+
+ROD CONTRIBUTIONS TO MESOPIC COLOR VISION
+
+ROD CONTRIBUTIONS TO SCOTOPIC COLOR VISION
+
+ROD–CONE INTERACTIONS IN TEMPORAL PROCESSING
+
+CONCLUSION AND FUTURE DIRECTIONS
+
+Statements
+
+REFERENCES
+
+Figures and Tables
+FIGURE 1
+View in article
+FIGURE 2
+View in article
+FIGURE 3
+View in article
+FIGURE 4
+View in article
+FIGURE 5
+View in article
+FIGURE 6
+View in article
+
+REVIEW article
+Front. Psychol. , 22 January 2015
+Sec. Perception Science
+Volume 5 - 2014 | https://doi.org/10.3389/fpsyg.2014.01594
+
+Vision under mesopic and scotopic illumination
+A J
+Andrew J. Zele 1 *
+
+D C
+Dingcai Cao 2 *
+
+1. Visual Science Laboratory, School of Optometry and Vision Science & Institute of Health and Biomedical Innovation, Queensland University of Technology Brisbane, QLD, Australia
+
+2. Visual Perception Laboratory, Department of Ophthalmology and Visual Sciences, University of Illinois at Chicago Chicago, IL, USA
+
+Article metrics
+View details
+Abstract
+Evidence has accumulated that rod activation under mesopic and scotopic light levels alters visual perception and performance. Here we review the most recent developments in the measurement of rod and cone contributions to mesopic color perception and temporal processing, with a focus on data measured using a four-primary photostimulator method that independently controls rod and cone excitations. We discuss the findings in the context of rod inputs to the three primary retinogeniculate pathways to understand rod contributions to mesopic vision. Additionally, we present evidence that hue perception is possible under scotopic, pure rod-mediated conditions that involves cortical mechanisms.
+
+INTRODUCTION
+The visual system is responsive to continual changes in the spectral, spatial, and temporal properties of the illuminant across ∼10 log units of dynamic range ( Hood and Finkelstein, 1986 ). This is accomplished, in part, by switching operations between two photoreceptor classes in the retina, rods and cones, which have partially overlapping operating light ranges. Under high illuminations, rods are in saturation and photopic vision ( Maxwell, 1860 ; Helmholtz, 1924 ; Hurvich and Jameson, 1957 ; Hering, 1964 ; DeValois and DeValois, 1993 ) is initiated by the outputs of three cone photoreceptor classes (L-, M-, and S-cones) with overlapping spectral sensitivities ( Smith and Pokorny, 1975 ) to provide trichromatic color perception. With intermediate, mesopic illuminations when rods gradually become sensitive and cones are still active, there are subtle changes and a reduction in both the perceptual quality and gamut of perceivable colors ( Nagel, 1924 ). Under dim, scotopic illuminations, only rods are active and color perception is still possible by different physiological computations than the trichromatic system ( Pokorny et al., 2006 , 2008 ; Elliott and Cao, 2013 ).
+Photoreceptor outputs are transmitted from retina to brain for image forming vision via three major classes of retinal ganglion cells in primates that process distinct aspects of visual information ( Dacey, 2000 ; Kaplan, 2004 ; Lee et al., 2010 ). The first class, known as parasol ganglion cells, project to the magnocellular (MC) layer of the LGN. The parasol ganglion cells display ON-center, OFF-surround antagonistic receptive field structures, with L- and M-cones contributing to both the centers and surrounds (spatial opponency; Rodieck, 1991 ). There are two subtypes of parasol ganglion cells based on the sign of the center response, including +(L+M) for ON-center cells and -(L+M) for OFF-center cells. The MC-pathway is believed to the physiological substrate of the luminous efficiency function ( Lennie et al., 1993 ). The second class, known as midget ganglion cells, receives differential L- and M-cone inputs in the receptive field center and surround. There are four subtypes of midget ganglion cells, depending on the type and sign of cone input in the center, including +L/-M (ON response to L-cone input but OFF-response to M-cone input in the center), –L/+M, +M/-L, and -M/+L. The surround of midget ganglion cells, however, can receive mixed inputs from both L- and M-cones instead of only one type of cone input ( Lee et al., 2012 ). Therefore midget ganglion cells display both “spatial opponency” and “chromatic opponency” to signal both spatial and chromatic (red–green) information. The notion that spatial and chromatic information is conveyed by two separate channels (“two-channel hypothesis” proposed by Rodieck, 1991 ) has now been dismissed. The midget ganglion cells project to the parvocellular (PC) layer in the LGN and mediate the “red–green” chromatic opponency signal and spatial acuity. The third class, known as small bistratified ganglion cells, has a spatially co-extensive center and surround receptive field structure that receives excitatory S-cone input and inhibitory L+M input. These cells project to the koniocellular (KC) layer of the LGN and are believed to mediate blue–yellow chromatic processing. Because the spectral signatures of the primary retinogeniculate neurons differ from human color perception ( DeValois and DeValois, 1993 ), cortical transformations of these retinal projections ( Calkins, 2004 ) and small populations of LGN cells with circuitry matching hue perception ( Tailby et al., 2008 ) is necessary ( Neitz and Neitz, 2008 ). Rod contribution to visual perception under mesopic illuminations is believed to be mediated via rod and cone inputs to the three pathways ( Lee et al., 1997 ; Crook et al., 2009 ; Field et al., 2009 ; Cao et al., 2010 ), with rod signals merging into the cone pathway in the retina either through the rod–cone gap junctions or through rod bipolars and AII amacrines to cone bipolars ( Daw et al., 1990 ; Sharpe and Stockman, 1999 ). This paper reviews current progress in understanding rod contributions to chromatic and temporal aspects of vision.
+The original determinations of the Duplicity Theory of Vision ( Schultze, 1866 ; von Kries, 1896 ; Müller, 1930 ; Saugstad and Saugstad, 1959 ; Stabell and Stabell, 2009 ) proposed separate and independent rod and cone functions, but the anatomical and physiological reality is that rods and cones share neural pathways in the retina ( Polyak, 1941 ; Daw et al., 1990 ; Wassle et al., 1995 ; Sharpe and Stockman, 1999 ). The study of mesopic vision within a range of 3-4 log units of illumination ( CIE, 1989 , 1994 ) when there is a dual processing of rod and cone signals, is about revealing the nature of interactions between rod and cone photoreceptor signals. Between daylight and darkness (namely, dawn and dusk), as well as in many modern indoor lighting settings and most nighttime outdoor and traffic lighting environments, the visual system combines rod and cone signals and rod–cone interactions can modify perceptual experience and alter almost every aspect of visual processing, including visual detection ( Buck et al., 1997 ; Sun et al., 2001b ) and discrimination ( Knight et al., 1998 ; Cao et al., 2008b ), hue perception ( Willmer, 1949 ; Lie, 1963 ; Trezona, 1970 ; Stabell and Stabell, 1971 ; Buck et al., 1998 ), color vision ( Cao et al., 2005 , 2008a ; Pokorny et al., 2006 ), temporal vision ( Kremers and Meierkord, 1999 ; Sun et al., 2001c ; Cao et al., 2006 ; Zele et al., 2008 ; Cao and Lu, 2012 ; Zele et al., 2012 , 2013 ), and spatial vision ( Lange et al., 1997 ). Buck (2004 , 2014 ) has comprehensively reviewed the effects of rod and cone interactions on human vision.
+Determining the physiological substrates and mechanisms of rod–cone interaction, and how these give rise to the altered perceptual experience under mesopic illumination are largely unresolved problems in visual neuroscience. Historically, many estimates of sensitivity, magnitude, and timing of the interaction are limited by methodological approaches that inadvertently alter the relative excitation of rods and three cone classes in an undesirable manner with variation in the stimulus parameters. A central challenge in the study of mesopic vision is therefore to develop methodologies to measure rod and cone signal contributions separately and during rod–cone interaction.
+
+CLASSICAL EXPERIMENTAL METHODS FOR THE STUDY OF MESOPIC VISION
+The methodologies developed to differentiate outer retina signaling are typically based on known functional differences between the rod and cone systems ( Figure 1 ), and apply these methods to study rod–cone interactions arising between the stimulus area and surround (lateral interactions) or within the stimulus area (local interactions). In one method, measurements are obtained during adaptation to darkness after exposure to a bleaching light; first for the initial cone plateau adaptation phase during which only cones are sensitive, and then during the full dark-adapted phase in which both rods and cones are sensitive, but when rods are more sensitive than cones ( Hecht and Hsia, 1945 ). As fully sensitive cones are functional during the later dark adaptation phase, rod responses can be affected by cone involvement and so there may be incomplete rod isolation. The adaptation state of rods and cones affects their relative sensitivities such that short wavelength adaptation decreases the slope of the scotopic threshold versus intensity (TvI) curve [0.72–0.78; Sharpe et al., 1992 ; Shapiro et al., 1996b ; although S-cone signals do not appear to regulate rod sensitivity ( Shapiro, 2002 )] whereas L-cone excitation desensitizes the rods and steepens the TvI slope from 0.80 to 0.98 ( Shapiro, 2002 ). The scotopic TvI function is more sensitive at higher illumination levels ( Sharpe et al., 1992 ; Shapiro et al., 1996b ; Shapiro, 2002 ) and rods remain active at higher illuminances ( Shapiro, 2002 ; Kremers et al., 2009 ) than reported initially by Aguilar and Stiles (1954) , meaning that the effect of rod intrusions may be underestimated in many experiments. Although the rod system has lower contrast sensitivity (ΔL/L = ∼0.14 vs. ∼0.015), its higher amplification enables single photon responses ( Hecht et al., 1942 ). The visual resolution of the two systems varies by some 1200:1 between dim scotopic illuminations (∼10 min arc) and bright photopic illuminations (∼5 s arc; Hecht and Mintz, 1939 ). Note that thresholds for acuity and contrast sensitivity are more complex than simple TVI curves for the rod and cone systems ( Barbur and Stockman, 2010 ). Importantly, because rod activity is optimized for low illumination and cones for high illumination, mesopic rod–cone interactions reflect signal processing at the extremes of the photoreceptor operating ranges.
+FIGURE 1
+
+Visual functions under scotopic, mesopic and photopic illumination. The luminance level (log cd.m -2 ) is the reference for estimating pupil diameter using the empirical relation between pupil diameter (mm) and field luminance ( Crawford, 1936 ; Pokorny and Smith, 1997 ). The reported values align approximately with the photopic retinal illuminance (photopic Troland is shown in bold) of the measurement conditions in the referenced study. When rod and cone values are both reported, rod values are italicized . Note that the reported values can vary with the observer, stimulus and measurement condition; see References for details of the experimental conditions: 1 Estimate of the light level under starlight and full moon from Smith et al. (1994) ; 2 CIE (1994) : the transition values are complexly dependent on the viewing conditions (for example, see estimates of the rod saturation range); 3 Crawford (1936) ; Pokorny and Smith (1997) ; 4 Km sc /Km ph = 2.49; 5 Cone threshold estimated at the cornea ( Koenig and Hofer, 2011 ); 6 Aguilar and Stiles (1954) , Shapiro (2002) , Kremers et al. (2009) . 7 Pokorny et al. (2006) ; 8 Rod data from Conner and MacLeod (1977) ; Hess and Nordby (1986) , Sun et al. (2001a) ; cone data from de Lange (1954) ; Kelly (1961) ; 9 Time to peak (tp ms) of the impulse response function from Cao et al. (2007) ; 10 Campbell and Green (1965) ; Hess and Nordby (1986) ; 11 Barlow (1958) .
+
+Foveal and parafoveal measurements have been used to compare cone and rod function because cones are the predominant photoreceptor class in the fovea and rods are most prevalent in the parafovea ( Curcio et al., 1990 ). This approach is limited by eccentric variations in the relative rod and cone densities, the temporal properties of rod vision ( Raninen and Rovamo, 1986 ) and chromatic properties of cone vision ( Moreland and Cruz, 1959 ). Moreover, rod–cone interactions may be affecting measurements and foveal and parafoveal stimuli may not truly reflect isolated cone or rod function. There is also no single eccentricity with only rod photoreceptors, unlike that for cones. The receptive fields sizes of the rod and cone system also differ. Compared to the spatial integration properties of the cone system, the rod system has larger areal summation (up to 0.4 vs. 0.025 deg 2 ; Barlow, 1958 ), a lower peak spatial contrast sensitivity (0.5 c/° vs. ∼4.0 c/°) and cut-off frequency (∼6 c/° vs. ∼60 c/°; Campbell and Green, 1965 ; Hess and Nordby, 1986 ), and so the differential responsivities of the two systems to the spatial frequency characteristics of the stimulus (e.g., area, edges, and borders; Barbur and Stockman, 2010 ) must be carefully balanced within the experimental design and in the interpretation of the data.
+The different spectral sensitivities of the two systems provide basis for isolating their responses. Long-wavelength adapting lights have been used to preferentially desensitize cones, but complete rod isolation is not achieved because rods and cones have roughly the same sensitivity at long wavelengths in the dark-adapted eye, and short-wavelength (S) and middle-wavelength (M) cones are not completely desensitized by long wavelength adapting lights ( Crawford and Palmer, 1985 ). Another method is to use high temporal frequencies to bias detection to cones ( Coletta and Adams, 1984 ). Rod system temporal integration is longer than the cone system (100 ms to ∼1s vs. ∼10-50 ms; Barlow, 1958 ) and both the scotopic peak temporal contrast sensitivity (5–9 Hz vs. 8–10 Hz) and maximum critical frequency is lower (20–28 Hz) than photopic vision (50–60Hz; de Lange, 1954 ; Conner and MacLeod, 1977 ; Sun et al., 2001a ). Rod and cone temporal sensitivities may be more similar, however, depending on the mesopic adaptation level, spectral properties of the illuminant and stimulus eccentricity, and complete cone isolation may not be achieved. Another approach is to take advantage of the Stiles–Crawford effect and focus the light from the test field near the edge of a fully dilated pupil, which reduces the quantal efficiency of the cones, but not rods ( Aguilar and Stiles, 1954 ). Taken together, the aim is to develop a method that controls for the distinct functional response properties of the rod and cone systems, in addition to differences in their retinal distributions, spectral sensitivities, sensitivity regulation, retinogeniculate, and higher order processing, factors that underlie the challenges and complexities encountered in the study of mesopic visual function.
+
+INDEPENDENT CONTROL OF ROD AND CONE SIGNALING WITH A FOUR-PRIMARY PHOTOSTIMULATING METHOD
+Standard signal generators with three-primary lights are sufficient to achieve independent control of rods and two cone photoreceptor classes in dichromatic observers ( Knoblauch, 1995 ; Kremers and Meierkord, 1999 ), but not the rods and three cone photoreceptors in trichromats to study rod–cone interactions. To do this, isoscotopic lines can define the combination of three primary lights with a constant scotopic luminance (fixed level of rod activity) within the domain of combinations with a constant photopic luminance, but even so it is not possible to control both scotopic and photopic luminance using three primaries in trichromats ( Shapiro et al., 1996a ). To achieve independent control, the number of primary lights must be no less than the number of active photoreceptors.
+The four-primary method overcomes limitations of traditional methods to allow independent control of the excitation of the rod and three cone photoreceptors at the same chromaticity, adaptation level and retinal locus ( Sun et al., 2001a ; Pokorny et al., 2004 ). The theoretical basis for four-primary photostimulating methodology is silent substitution, as defined by Shapiro et al. (1996a) . Effectively, the four-primary wavelengths are carefully chosen to maintain the excitation levels of some photoreceptor classes while varying the excitation of specific photoreceptor classes using silent substitution ( Estévez and Spekreijse, 1982 ).
+Considering silent substitution in color matching provides an example of independent control of rod and cones experimentally. In color matching, the chromaticity of an equal-energy spectrum light can be metamerically matched using a combination of three primary lights of different wavelengths (e.g., 460, 516, and 660 nm). The same chromaticity can also be matched using a different set of primary lights (e.g., 460, 558, and 660 nm). When a metameric match is determined for each of the sets of primaries, the L-, M-, and S-cone excitations will be equal for both matches. In this example, the two stimuli differ in only one primary (either 516 or 558 nm) while the other two primaries (460 and 660 nm) are the same in both stimuli. Since rods are more sensitive to 516 nm light than 558 nm light, switching these two sets of metameric primaries over time produces rod modulation while maintaining constant cone excitations. A similar approach can be applied to isolate L-, M-, or S-cones.
+The four-primary photostimulating method offers several advantages in the study of mesopic vision. First, it can modulate one photoreceptor class while keeping the excitations of the other three photoreceptors constant, thereby allowing analysis of the contribution of only one photoreceptor to visual perception. Second, the four-primary colorimeter can maintain the same mean cone chromaticity and luminance level, while changing rod or cone excitations. Third, since the four-primary method can modulate L-, M-, and S-cone excitation independently, the independent control of postreceptoral signals, defined in MacLeod and Boynton cone chromaticity space as L/(L+M) and S/(L+M), can be easily achieved, which is not the case with other methodologies.
+The four-primary photostimulating method is a better method for studying mesopic vision because direct measurements of isolated rod and cone functions and their interactions can be achieved, whereas other methods infer rod and cone functions from a comparison of measurements obtained under different conditions. Finally, the colorimeter calibration process can compensate for individual differences in pre-receptoral filtering (e.g., lens and macular pigment) to reduce errors associated with absorption of the primary lights by these filters at the plane of the retina ( Pokorny et al., 2004 ).
+
+NEURAL PATHWAYS RELATED TO MESOPIC VISION
+Since mesopic vision is a transitional stage between photopic and scotopic vision, it would be expected that both rod and cone signals would be sent to the cortex in mesopic conditions. The neural circuitry of the retina has been shown to allow both cone and rod signals to be transmitted to the pathways that carry information to the lateral geniculate nuclei (LGN) and then to the cortex. Physiological studies have demonstrated that, in addition to cone input, rods contribute to all three major retinogeniculate pathways. At mesopic and scotopic illuminations, physiological recordings from macaque retina indicate that parasol cells of the MC-pathway are the primary transmitter of rod signals ( Gouras and Link, 1966 ; Virsu and Lee, 1983 ; Virsu et al., 1987 ; Purpura et al., 1988 ; Lee et al., 1997 ; Cao et al., 2010 ), with evidence for rod and cone signaling via small bistratified ganglion cells of the KC-pathway ( Crook et al., 2009 ; Field et al., 2009 ) and midget ganglion cells of the PC-pathway ( Grünert, 1997 ; Lee et al., 1997 ; Dunn et al., 2007 ). The analysis of natural image statistics also indicates that rods provide input to all of the three major pathways ( Barrionuevo and Cao, 2014 ). The sharing of neural pathways allows for rod and cone signal interactions in visual system processing and provides the neural basis for rod contribution to color vision.
+Figure 2 shows a schematic of the two primary retinal rod pathways conveying visual information to the MC-, PC-, and KC-pathway ganglion cells that mediate different aspects of visual perception. The rod bipolar pathway (rods → rod bipolars → AII amacrine cells → ON/OFF cone bipolars) is a slower pathway that has been hypothesized to be active at scotopic light levels ( Verweij et al., 1999 ). The rod–cone gap junction pathway (rods → cones → ON/OFF cone bipolars) is a faster pathway that has been hypothesized to be active at scotopic and mesopic light levels ( Schneeweis and Schnapf, 1995 ; Verweij et al., 1999 ; Hornstein et al., 2005 ). However, studies have shown that, at certain light levels, both retinal rod pathways are active simultaneously in mesopic vision ( Sharpe et al., 1989 ; Stockman et al., 1991 ). Therefore, the visual system has potentially a transitional stage from the rod bipolar pathway to the rod–cone gap junction pathway . The transitional range during which both retinal rod pathways are potentially functioning is thought to occur at high scotopic and low mesopic light levels.
+FIGURE 2
+
+Neural pathways related to mesopic vision. Rod signals input to all three primary retinogeniculate pathways, namely the magnocellular (MC), parvocellular (PC), and koniocellular (KC) pathways. Only rod inputs to the MC pathway are shown in this schematic. Green circles indicate chemical synapses. The red zig–zags indicate electrical synapses. Retinal layers are indicated on the left: OS, Outer Segment; ONL, Outer Nuclear Layer; OPL, Outer Plexiform Layer; INL, Inner Nuclear Layer; IPL, Inner Plexiform Layer; GCL, Ganglion Cell Layer; NFL, Nerve Fiber Layer.
+
+ROD CONTRIBUTIONS TO MESOPIC COLOR VISION
+When both rods and cones are operational, rods influence all aspects of color vision ( Lythgoe, 1931 ; Gilbert, 1950 ; Trezona, 1970 ; Stabell and Stabell, 1975a , b, 1976 , 1979 , 1994 ; Smith and Pokorny, 1977 ; Montag and Boynton, 1987 ; Buck, 1997 ; Cao et al., 2005 ). In trichromatic observers, large field and peripherally viewed lights stimulate four different photoreceptor classes at mesopic light levels and as light level decreases, large field color matches made with three primaries do not obey Grassman’s laws ( Shapiro et al., 1994 ). Conversely, the dichromatic retina behaves similarly to the trichromatic retina with large or peripherally viewed mesopic stimuli when rods operate as the third photoreceptor class ( Smith and Pokorny, 1977 ). Rods have been consistently shown to enhance brightness ( Ikeda and Shimozono, 1981 ; Benimoff et al., 1982 ), produce brightness contrast (induction) in a central cone detected test field ( Sun et al., 2001b ), decrease saturation of spectral lights ( Lythgoe, 1931 ; Gilbert, 1950 ; Buck et al., 1998 ), and improve discrimination at long-wavelengths ( Stabell and Stabell, 1977 ). On the FM-100 hue test, rod intrusion causes discrimination loss and increased errors on the tritan axis ( Knight et al., 1998 ). The degradation in cone chromatic discrimination that occurs in the presence of rod activity was attributed initially to rods weakening the cone signal to produce a desaturation effect ( Lythgoe, 1931 ; Gilbert, 1950 ).
+Color percepts associated with rod activations have been studied using unique hue measurements and hue scaling ( Nerger et al., 1995 ; Buck et al., 1998 ; Nerger et al., 2003 ), color matching at low light levels ( Trezona, 1970 ), scotopic color contrast ( Willmer, 1949 ; Stabell and Stabell, 1994 ; Buck, 1997 ), by comparing measurements in foveal and parafoveal retinal locations and between dark-adapted and cone-plateau conditions ( Ambler, 1974 ; Nagy and Doyal, 1993 ) and under full moon-light ( Smith et al., 1994 ). Reports indicate that the rod percept is bluish, with evidence for multiple hue percepts (e.g., Nagel, 1924 ; Middleton and Mayo, 1952 ; Ambler, 1974 ; Smith et al., 1994 ; Stabell and Stabell, 1994 ; Buck et al., 1998 ; Nerger et al., 1998 ; Buck, 2001 ; Ishida, 2002 ; Shin et al., 2004 ). Rod activity also causes a shift (or bias) in perceived hue as demonstrated by Buck et al. (1998 , 2006 , 2008 , 2012 ), Buck (2001) , Knight and Buck (2002) , Thomas and Buck (2004) , Buck and DeLawyer (2014) , and Foote and Buck (2014) in a comprehensive series of investigations that quantified three predominant hue shifts (1) the shift of unique yellow to longer wavelengths to enhance the red–green balance toward green (rod green bias), (2) the shift of unique blue to longer wavelengths (rod red bias), and (3) the shift of unique green to longer wavelengths to enhance the blue–yellow balance toward blue (rod blue bias). The critical area up to which there are no further perceived changes in hue or saturation at a given eccentricity, increases with rod activity ( Pitts et al., 2005 ; Troup et al., 2005 ; Volbrecht et al., 2009 ). These experimental designs, however, do not yield results easily interpretable in terms of the underlying physiological mechanisms, and may be methodology dependent; for a discussion see Volbrecht et al. (2010) and Buck (2014) . One reason is that a single hue sensation may not be associated with a given cone class ( Knoblauch and Shevell, 2001 ). The most unambiguous approach is to measure the appearance of a rod signals in terms of cone activation at the same retinal location under the same adaptation conditions as achieved with a four-primary colorimeter. This negates the problems associated with a change in rod–cone excitation resulting from differences in a retinal eccentricity, illumination, or stimulus wavelength. When the four photoreceptor excitations are independently controlled ( Pokorny et al., 2004 ), it was demonstrated that rod signals cause chromaticity shifts in directions other than toward white, demonstrating that rod activity does not lead to a purely weakened cone signal ( Cao et al., 2005 ; Figure 3 ).
+FIGURE 3
+
+Chromaticity shifts in the color appearance of cone signals due to rod excitation. Data for one observer (JP) plotted in a relative cone Troland space at 2 photopic Td (A) and 10 photopic Td (B) . The arrows indicate the effect of increased rod excitation on the direction of the color shift from the stimulus chromaticities (unfilled circles) to the matching chromaticities (filled circles). Ellipses show the chromaticities of eight non-dark appearing basic colors. Adapted from Cao et al. (2005) .
+
+To characterize the color of rod signaling in terms of cone excitations [L/(L+M), S/(L+M), (L+M)], Cao et al. (2005 , 2008a , b ) used a four-primary photostimulator ( Pokorny et al., 2004 ) and developed a perceptual matching technique that equates rod percepts with cone percepts. Because post-receptoral pathways have no information about the photoreceptor class (rod or cone) initiating the signal, rod percepts matched to cone-mediated percepts can be linked to PC-, MC-, and KC- pathway signaling. With this methodology, an incremental change in rod excitation generates a blue–greenish percept, equivalent to a decrease in L/(L+M) excitation, and increases in both S/(L+M) and (L+M) excitation ( Cao et al., 2005 , 2008a , b ). Conversely, a decremental change in the rod excitation generates a reddish percept, equivalent to an increase in L/(L+M) excitation, a decrease in (L+M) excitation and little or no change in S/(L+M) ( Cao et al., 2008b ).
+Rod contributions to mesopic color perception involve differential rod signal weightings in the PC-, MC- and KC-pathways as a function of illumination level and rod contrast. The relationship between the incremental rod contrast signal (up to 80% rod contrast) and the level of PC-, MC-, and KC-pathway excitation is approximately linear ( Cao et al., 2008a ), consistent with physiological recordings from primate PC cells showing a linear relationship with cone contrast at all light levels, and MC cells showing a linear response at light levels less than 30 Td ( Purpura et al., 1988 ). The rod signal strength decreases with increasing retinal illuminance in a non-linear pattern across pathways ( Figure 4 ; Cao et al., 2008a ) that can be described by a physiologically plausible model based on primate retinal ganglion cell responses ( Smith et al., 2000 ; Zele et al., 2006 ; Cao et al., 2008a , c ) with rod contributions to the cone pathways via rod–cone gap junctions at mesopic levels ( Cao et al., 2008a ).
+FIGURE 4
+
+The cone contrasts that perceptually match a rod signal are linear as a function of rod contrast. The data were measured at 2, 10, and 100 Td (observer IS). The dashed lines are fits based on a physiologically plausible model. Adapted from Cao et al. (2008a) .
+
+In addition to affecting the perceived hue, brightness, and saturation, rod activity can alter cone-mediated chromatic discrimination ( Stabell and Stabell, 1977 ; Nagy and Doyal, 1993 ; Knight et al., 1998 , 2001 ; Cao et al., 2008b ; Shepherd and Wyatt, 2008 ; Volbrecht et al., 2011 ). In comparison to measurements under photopic illumination, chromatic sensitivity measured under mesopic illuminations is differentially altered in the areas of the protan, deutan, and tritan confusion lines, with the greatest sensitivity loss near the tritan axis, but in general, the magnitude of the rod intrusion is small when measured with luminance contrast masking techniques ( Walkey et al., 2001 ). When cone-mediated chromatic discrimination is affected by rod activity, it causes asymmetric changes for conditions where L-cone relative to M-cone excitation increases (L/M increment) and S-cone excitation decreases (S-decrement), without altering discrimination for other cone excitations ( Cao et al., 2008b ). Rod incremental signals degrade chromatic discrimination and rod decremental signals improve chromatic discrimination, with rod activity causing a shift in the ellipse origin and a change in the length of the minor axes ( Cao et al., 2008b ). Rod and cone signals combine differently in determining chromatic discrimination for different post-receptoral luminance and chromatic pathways such that the effects of rod pedestals are similar to chromatic L/(L+M) cone pedestals for L/M increment discrimination (rod contribution to the inferred PC pathway), but similar to luminance (L+M) cone pedestals for S-decrement discrimination (rod contribution to the inferred MC-pathway; Cao et al., 2008b ).
+
+ROD CONTRIBUTIONS TO SCOTOPIC COLOR VISION
+Textbook descriptions of rod contributions to color vision often state that rods signal only achromatic percepts, yet vision in twilight illumination is not always colorless (e.g., Nagel, 1924 ; Willmer, 1949 ; Thomson and Trezona, 1951 ; Middleton and Mayo, 1952 ; Lie, 1963 ; Ambler, 1974 ; Smith et al., 1994 ; Stabell and Stabell, 1994 ; Nerger et al., 1998 ; Buck, 2001 ; Ishida, 2002 ; Shin et al., 2004 ). The viewing conditions used in these studies, however, may not exclusively involve rods. Nagel (1924) noted that for illumination levels below cone threshold, many observers perceive short-wavelength reflective paper samples as blue, although he suggested that such observations do not contradict the notion of color blindness under scotopic light levels, but rather the impossibility of discriminating colors as qualities that are different from one another. Recent evidence in trichromats and dichromats brings this view into question ( Pokorny et al., 2006 , 2008 ).
+With photopic illumination, cones dominate vision; the rod system is in saturation for all but the longest visible wavelengths, and their contribution to visual perception is minimal as rods in saturation do not signal stimulus change. Rod–cone coupling can, however, extend the range of rod signaling ( Hornstein et al., 2005 ; Seeliger et al., 2011 ), regulate light adaptation ( Cameron and Lucas, 2009 ) and the coupling strength may be controlled by a retinal circadian clock which increases cone receptive field size and slow the kinetics of the cone response at nighttime ( Ribelayga et al., 2008 ). At high illuminations, rods make significant contributions to non-image forming functions via the melanopsin pathway to the circadian system ( Altimus et al., 2008 ) and the pupil control pathway (for review Feigl and Zele, 2014 ). With reductions in light level from daylight to twilight, both rods and cones contribute to visual perception and further reductions lead to a selective loss in S-cone sensitivity and a progressive increase in rod sensitivity ( Brown, 1951 ; Verriest, 1963 ; Walkey et al., 2001 ). Whilst L- and M-cones remain active, rods and L-cones primarily mediate percepts since rods are more sensitive than M-cones to mid- and short-wavelength light under twilight illumination ( Pokorny et al., 2006 ). As rods gradually become dominant during dark-adaptation, the peak of visual sensitivity shifts toward shorter wavelengths so that objects predominantly reflecting mid- and short-wavelength light appear relatively brighter than objects reflecting long-wavelength light ( Purkinje, 1825 ). For wavelengths greater than 650 nm, the photochromatic interval approaches zero and the rods and cones have about equal dark-adapted thresholds ( Hecht and Hsia, 1945 ; Wald, 1945 ). Thus, with reductions in light level and long-wavelength stimuli, there is no situation where rods alone merdiate vision. With progressively shorter wavelengths, however, rod sensitivity increases by a factor of 1000 or greater than cones in the mid- and short-wavelength regions of the visible spectrum ( Kohlrausch, 1931 ).
+McCann and Benton (1969) observed multi-colored percepts in complex scenes illuminated with a red appearing light (656 nm) set just above L-cone threshold and superimposed with a monochromatic light (546 or 450 nm) set below cone threshold (scotopic). Such percepts were also present with Mondrian patterns ( McCann, 1972 ). The rod contribution to this effect was determined by setting the threshold level for perception of faint blue–green, red, or yellow hues to each of 10 monochromatic lights (420–600 nm) in the presence of the 656 nm light (set just above L-cone threshold); the scotopic luminosity function matched the threshold levels of the 10 monochromatic lights ( McKee et al., 1977 ). When the 656 nm light was increased by 1.2 log units and each of the 10 monochromatic lights were re-adjusted to find a criterion called the optimum color (that was neither too blue–green nor too red), the observers reported a wide range of hue percepts and the data again matched the scotopic luminosity function, indicating that the optimum color involved the same mechanisms. Finally, the criterion optimum color was similar irrespective of whether a 510 nm light was imaged in the pupil center or pupil periphery; rod function was implicated by an absence of the Stiles–Crawford effect. The Stiles–Crawford effect for cones was found only when the irradiance of the 656 nm light was further increased and the irradiance of the 510 nm light at the criterion optimum color needed to be set at a level above cone threshold ( McKee et al., 1977 ). The percepts appear brighter, sharper, and slightly more saturated under photopic conditions. Taken together, these studies clearly demonstrate that multicolored percepts can be generated through interaction of L-cone and rod signals whereas independently, only (achromatic) lightness percepts are signaled. See McCann et al. (2004) for a review of rod and L-cone color.
+Pokorny et al. (2006) demonstrated that rods mediate variegated, scotopic hue percepts when multiple stimuli are present in the field of view. When observers are presented with an array of reflective paper samples under scotopic illumination, trichromatic participants perceive brighter appearing stimuli as blue–green–gray, and darker appearing stimuli as reddish-orange, irrespective of the photopically assigned color names. This rod color was termed relational because the color appearance of a paper samples changed depending on the lightness of other paper samples in view ( Pokorny et al., 2006 ). When the samples were viewed in isolation they were perceived as blue-green, consistent with Nagel’s (1924) description. Pokorny et al. (2006) hypothesized that the visual system estimates probable color based on prior experience of viewing color in the natural environment under dim viewing conditions. Figure 5 shows that a sample that appears gray at photopic illumination (i.e., has no chromatic information) invokes variegated color sensations at mesopic and scotopic illuminations. Such scotopic color perceptions are not restricted to trichromats; congenital dichromats have a rich color gamut under scotopic viewing conditions ( Pokorny et al., 2008 ). Although dichromats can name color in fair agreement with color normal observers under photopic conditions ( Scheibner and Boynton, 1968 ; Nagy and Boynton, 1979 ), the assigned color names under scotopic illuminations are not consistent with the scotopic lightness of the samples as were the names assigned by deuteranomalous trichromats and color normals. Pokorny et al. (2008) proposed that the limited color gamut experienced by a dichromat at photopic light levels leads to a limited association of rod color perception with objects differing in scotopic reflectance.
+FIGURE 5
+
+Surface color perception under scotopic illumination reveals relational hue percepts mediated exclusively via the rod pathway. Symbols show the reported color names from four trichromatic observers of the gray OSA-UCS color sample as a function of photopic illuminance. Symbol size refers to the lightness of the OSA-UCS sample, with lightness increasing with increasing symbol size. Light levels below about -2.25 log Lux are solely mediated by rods; the colored shaded areas demarcate the blue–green–gray and red–orange color categories used by the observers (samples below threshold were black). Adapted from Pokorny et al. (2006) .
+
+To understand rod color vision in complex viewing environments, Elliott and Cao (2013) investigated perceived hue in natural scene images under scotopic light levels. They showed that when a test patch had low variation in the luminance distribution and was a decrement in luminance compared to the surrounding area, reddish or orangish percepts were more likely to be reported compared to all other percepts. In contrast, when a test patch had high variation and was an increment in luminance, the probability of perceiving blue, green, or yellow hues increased. In addition, when observers had a strong, but singular daylight hue association for the test patch, color percepts were reported more often and hues appeared more saturated compared to patches with no daylight hue association. This suggests that some cortical mechanisms, which integrate experience in daylight conditions with the bottom–up rod signal processing under scotopic illumination, can modulate scotopic color perception.
+
+ROD–CONE INTERACTIONS IN TEMPORAL PROCESSING
+Rod–cone interactions are best illustrated with stimuli that change overtime because these conditions exploit the different temporal response properties of rods and cones. While it has been demonstrated that both rods and cones contribute signals to the retinogeniculate pathways, the relative contributions of rods and cones to each of the pathways are not known. To understand how rod and cone signals are combined in different post-receptoral pathways, summation paradigms were developed to measure threshold changes as a function of the phase, contrast, and adaptation state of rods and cones ( Ikeda and Urakubo, 1969 ; van den Berg and Spekreijse, 1977 ; Benimoff et al., 1982 ; Drum, 1982 ; Buck and Knight, 1994 ; Naarendorp et al., 1996 ; Kremers and Meierkord, 1999 ). A linear vector sum model demonstrates that a temporal combination of rod and cone signals may mediate flicker detection ( MacLeod, 1972 ; van den Berg and Spekreijse, 1977 ). A non-linear combination of rod and cone signals has been shown to mediate other tasks ( Buck and Knight, 1994 ). Because the cone pathway temporal response is faster than the rod pathway, temporal frequency dependent destructive interference between rod and cone signals causes cancelation when the signals are 180° out of phase ( MacLeod, 1972 ; van den Berg and Spekreijse, 1977 ) as can occur for the putative fast and slow rod pathways ( Conner, 1982 ; Sharpe et al., 1989 ; Stockman et al., 1991 ), but such interactions occur when the rods and cones have different sensitivities to the test stimuli and are in different states of adaptation. This is not a major factor for incremental or decremental stimuli, however, as the faster signal is processed before the slower signal ( Cao et al., 2007 ). The type of summation also depends on the pathways mediating detection. Using a four-primary colorimetery to measure thresholds for mixed rod and L-cone (or M-cone) modulations as a function of their relative phase and frequency (2 or 10 Hz), Sun et al. (2001c) showed that probability summation occurred when rod and cone signals were mediated separately via the MC and PC pathway, and linear summation (addition or cancelation) when rods and cone signals were both mediated via the MC pathway ( Sun et al., 2001c ). Consistent with this observation, physiological recordings of sinusoidal stimulation of macaque parasol cells show linear summation of rod and cone signals ( Cao et al., 2010 ).
+Mesopic vision can change depending on whether signaling involves both the faster rod–cone gap junction pathway and the slower rod bipolar pathway, or when signaling shifts between these pathways. If cones are more light adapted than rods, or there is higher cone contrast, cancelation occurs at a temporal frequency where there is a 180° phase shift between the fast and slow pathways ( van den Berg and Spekreijse, 1977 ; Conner, 1982 ; Sharpe et al., 1989 ; Stockman et al., 1991 , 1995 ). When higher cone light adaption promotes cone signaling via the faster pathway and rod signaling via the slower pathway, cone signaling is 60–80 ms faster than rod signaling ( MacLeod, 1972 ; van den Berg and Spekreijse, 1977 ; Barbur, 1982 ; Sharpe et al., 1989 ). On the contrary, when cone and rod latencies are estimated under conditions of comparable mesopic light adaptation and all photoreceptor signals are transmitted via the faster rod–cone gap junction pathway, the cone–rod latency difference is reduced to 8–20 ms ( Sun et al., 2001b ; Cao et al., 2007 ), in agreement with physiological estimates ( Schneeweis and Schnapf, 1995 ; Verweij et al., 1999 ). The transition from the slower to the faster pathways also changes the system gain, which has been noted in rod reaction time models during the transition from high scotopic to low mesopic light levels ( Cao et al., 2007 ).
+When rods are dark-adapted in the region surrounding a cone-detected target (lateral interaction), rods suppress cone flicker detection ( Lythgoe and Tansley, 1929 ; MacLeod, 1972 ; van den Berg and Spekreijse, 1977 ; Goldberg et al., 1983 ; Alexander and Fishman, 1984 ; Coletta and Adams, 1984 ; Stockman et al., 1991 ; Anderson and Vingrys, 2001 ; Cao et al., 2006 ; Zele and Vingrys, 2007 ). The mechanism and physiological substrates of lateral rod–cone interaction has been the subject of considerable debate. It was initially inferred from psychophysical studies that rods primarily interacted with L-cones when flicker sensitivity measured using stimulus conditions that caused rod excitation to vary with the wavelength of the test light ( Coletta and Adams, 1984 , 1985 ; Frumkes et al., 1988 ); such interpretations are not reconcilable with retinal physiology. Although early physiological reports in amphibians indicated that horizontal cells were the neural locus ( Frumkes and Eysteinsson, 1988 ), horizontal cell inputs in primates are additive and synapse primarily with cones ( Dacey et al., 1996 ). Using a four-primary colorimeter, it was demonstrated that lateral suppressive rod–cone interactions occur at low surround illuminances (≤0.5 Td) and are specific to receptoral (L-cone, M-cone) and postreceptoral [L+M+S] and [L+M+S+Rod] modulations containing luminance variation ( Cao et al., 2006 ). The lateral rod–cone interaction decrease cone critical fusion frequency (CFF) by about 6 Hz ( Cao et al., 2006 ) and reduce temporal contrast sensitivity for frequencies >6–8 Hz ( Zele et al., 2008 ). This suppression of temporally modulated sinusoidal stimuli seems to occur in a spatial frequency range of 1–2 c/° ( Lange et al., 1997 ). The mesopic L- and M-cone CFFs in trichromatic observers ( Cao et al., 2006 ) are also consistent with differences in CFF between protanopes and deuteranopes ( Smith and Pokorny, 1972 ; Lutze et al., 1989 ). That cone CFF at high mesopic light levels is suppressed by dim equiluminant surrounds (≤0.2 Td) that promote rod activity is consistent with the involvement of inhibitory signals from the AII amacrine cell directly to either cone bipolar cells or ganglion cells ( Cao and Lu, 2012 ) and is strong in the MC-pathway ( Cao et al., 2006 ). MC-pathway units respond vigorously to all of these modulation patterns used in the psychophysical investigation [L-, M-, L+M+S, L+M+S+Rod] ( Yeh et al., 1995 ) and rod inputs to the retinogeniculate pathways are predominant in MC-cells ( Lee et al., 1997 ).
+Suppressive rod–cone interactions with cone isolating flicker stimuli on dim backgrounds are not significant for S-cone modulations ( Cao et al., 2006 ) but interactions do occur when S-cones and rods are simultaneously temporally modulated ( Zele et al., 2012 ). Interactions between rods and S-cones might be more complex, with evidence from four-primary colorimetry for linear summation of the two signals in the KC pathway which produces antagonistic, phase dependent threshold changes ( Zele et al., 2012 ). These rod and S-cone interactions depend on the relative photoreceptor contrast ratios and a mutual, non-linear reinforcement, possibly originating at the photoreceptor level, that acts to decrease threshold (supra-additivity) with increasing contrast ratios ( Zele et al., 2012 ). It is known from physiological studies that KC-pathway units respond vigorously to S-cone and luminance containing modulations ( Yeh et al., 1995 ) with mesopic rod inputs to small bistratified ganglion cells in the macaque retina ( Crook et al., 2009 ; Field et al., 2009 ) and with high contrast incremental stimuli in lateral geniculate nucleus of rhesus ( Virsu and Lee, 1983 ), however, another study detected no physiologically measurable rod input to KC-ganglion units in macaque with temporal modulation ( Lee et al., 1997 ). Physiological recording in ganglion cells have indicated that the PC-units have weak inputs from rods ( Lee et al., 1997 ), consistent with a weak suppression of chromatic L/(L+M) signals ( Cao et al., 2006 ). Chromatic L/(L+M) flicker detection has a different pattern of suppression and is reduced relative to that found for luminance-containing modulations, with a peak suppression at about 5 Td ( Cao et al., 2006 ).
+The relative rod contributions to the three pathways depends on the rod temporal profile. Rods produce luminance signals transmitted via the MC pathway at all measured pulse durations from 25 to 1000 ms, but only produce chromatic signals transmitted by the PC and PC pathways when the pulse duration is >75 ms ( Figure 6 ; Zele et al., 2013 ). The implication is that the nature of the rod–cone interaction changes with the relative weighting of the rod and cone signals in the three pathways ( Zele et al., 2013 ). The perception of motion of peripherally fixated, small circular stimuli at photopic illuminances are distorted such that the circle takes on a comet like appearance, yet long temporal responses are not typically associated with photopic vision ( Barbur et al., 1986 ). Interestingly, the spectral response of the comet effect is consistent with rod–cone interactions, the implication being that rods in saturations can inhibit cone signaling ( Barbur et al., 1986 ). Rod–cone interactions produce large transient sensitivity reductions at stimulus onset and offset ( Buck et al., 1984 ; Buck, 1985 ; Pokorny et al., 2003 ; Zele and Vingrys, 2007 ) but the sensitivity loss due to rod–cone interactions can be less than that observed for mesopic cone–cone interactions ( Zele et al., 2013 ). The temporal adaptation response for non-opponent cone–cone interactions is monophasic whereas opponent cone–cone interactions are biphasic ( Zele et al., 2013 ). In contrast, different adaptation processes regulate rod and cone vision ( He and MacLeod, 2000 ) and so an increase in the local rod adaptation level facilities rod signaling through temporal summation, pointing to some intrinsic difference in the processing of rod and cone signals in post-receptoral pathways ( Zele et al., 2013 ).
+FIGURE 6
+
+Post-receptoral rod signaling weights in the MC, PC, and KC pathways depend on the temporal properties of the rod signal. Data were measured using a perceptual matching paradigm at 5 photopic Td (two observers; darker and lighter columns). Adapted from Zele et al. (2013) .
+
+An examination of the relationship between rod–cone interactions for stimuli that are temporally modulated (periodic) or pulsed (aperiodic) found the interactions are a general visual phenomenon affecting both periodic and aperiodic stimuli, causing the cone pathway temporal impulse response function (IRF) amplitude to decrease and the time-to peak to be delayed ( Zele et al., 2008 ). This suppressive effect is analogous to reducing cone system contrast sensitivity and increasing the integration time ( Zele et al., 2008 ). In the absence of an interaction, rod–cone latency differences at mesopic light levels are ∼20 ms ( Schneeweis and Schnapf, 1995 ; Verweij et al., 1999 ; Sun et al., 2001c ; Cao et al., 2007 ) and rod–cone interactions reduce this latency difference by ∼7 ms, potentially improving temporal processing under conditions where both rods and cones contribute to vision ( Zele et al., 2008 ). Rod–cone coupling may be important for these processes.
+Simple reaction times for rod or cone stimuli with various contrasts and retinal illuminances were measured ( Cao et al., 2007 ; Zele et al., 2007 ) and reaction times to cone stimuli were always shorter. These measured reaction times can be modeled by rod and cone IRFs ( Cao et al., 2007 ; Cao and Pokorny, 2010 ). In a separate investigation, the effects of rod–cone interaction on reaction time mediated by chromatic and luminance pathways were studied. Lateral rod–cone interactions increase cone-mediated RTs with the strongest rod–cone interactions in a dark surround ( Zele et al., 2014 ). Reaction time has been explored as a basis for developing a real world, performance based mesopic luminous efficiency functions ( He et al., 1997 , 1998 ; Walkey et al., 2005 , 2006a , b ) with the assumption that reaction time is signaled via the MC pathway ( He et al., 1998 ). Recent evidence, however, indicates there is an involvement of chromatic pathways ( Walkey et al., 2006b ) and rod–cone interactions alter cone mediated reaction times mediated via the chromatic and luminance pathways ( Zele et al., 2014 ). Further developments are required to evaluate the mesopic reaction time conditions under which Abney’s law holds, as required for photopic and scotopic luminous efficiency ( Lennie et al., 1993 ) and to ensure that the laboratory derivations of mesopic luminous efficiency are not affected by rod–cone interaction in practical real world conditions, and are robust to, or can easily accommodate, changes in relative rod and cone sensitivity that occur with changes in the viewing conditions so that its applicable in the broadest range of lighting environments.
+
+CONCLUSION AND FUTURE DIRECTIONS
+At present there are numerous outstanding problems in the study of the dual processing of rod and cone signals. The range and impact of rod–cone interactions on human visual function and performance is only becoming known, and the subtlety and significance of these effects is becoming apparent. The cortical mechanisms for scotopic color vision are still to be defined ( Pokorny et al., 2006 ; Elliott and Cao, 2013 ) and there are significant gaps in understanding the interactions between rods and S-cones for temporal processing and their roles in mesopic color perception. The quantification of the effects of rod–cone interaction on motion processing is also incomplete. To fully understand these processes under conditions best able to control for the differences between the rod and cone systems, the four-primary colorimetric method will be central. The generality of this methodology is becoming clear with new applications beyond psychophysics in the areas of physiology ( Cao et al., 2010 ), electroretinography ( Cao et al., 2011 ) and pupillometry ( Barrionuevo et al., 2014 ). Combinations of these techniques will be critical for determining the physiological substrates, both in the retina and cortex, in addition to answering questions about the mechanisms of rod–cone interaction including how the relative rod and cone weights change in the post-receptoral pathways and their affects on visual function and performance.
+Computational descriptions of mesopic vision derived from functional data in humans will be important for industrial applications that require optimal lighting conditions. The effects of rod–cone interaction in visual function and performance are directly applicable to many occupational environments, including transportation (i.e., aviation, maritime, rail, and road) and medicine. There are well-accepted luminosity functions for photopic and scotopic lighting conditions that are often used in science and industry, but complex nature of rod and cone contributions in mesopic illuminations means there is currently no accepted mesopic luminous efficiency function ( CIE, 1989 ; Stockman and Sharpe, 2006 ). It will be important to determine general mesopic luminous efficiency functions ( CIE, 1989 ), whether they be performance based ( He et al., 1998 ; Walkey et al., 2006b ), use minimum motion photometry ( Raphael and MacLeod, 2011 ) or equivalent luminance ( CIE, 2001 ), or a new method. The use of an inappropriate spectral luminous efficiency function in the mesopic region has energy efficiency and economic consequences, not to mention safety issues in, for example, lighting for nighttime transportation. Future developments in this area will include practical lighting standards for mesopic illuminations that are energy efficient and optimize visual performance. Advances in the study of mesopic vision should provide needed information for solutions to many industrial application problems. The development of a widely applicable, mesopic luminous efficiency function will be one of the most challenging problems encountered in this area of research.
+We anticipate that the development of new tests for the study of rod–cone interaction in normal eyes will have great potential for translation to applied investigations ( Alexander and Fishman, 1984 ; Arden and Hogg, 1985 ; Alexander et al., 1988 ; Falcao-Reis et al., 1991 ) for the development of non-invasive tests for the early detection of retinal eye disease with four-primary methodology ( Feigl and Zele, 2010 ; Feigl et al., 2011 ), and for understanding the progression of retinal eye diseases that affect both rods and cones (e.g., age-related macular degeneration, diabetes, cone–rod dystrophy). New developments of clinical mesopic vision tests will be important because most acquired retinal diseases involve both the rod and cone systems. Moreover, impaired vision in the mesopic range is probably the most sensitive and earliest sign of a range of retinal diseases ( Petzold and Plant, 2006 ). The number of complaints about disturbances in mesopic and scotopic vision after corneal refractive surgery is also increasing, indicating the importance of developing new measures of these visual disturbances ( Fan-Paul et al., 2002 ).
+In general, decision processing in perceptual detection or action tasks is cortically mediated and, therefore, the photoreceptor source of information in these tasks should not be a salient factor at the level of the cortex. In mesopic decision processing, rod and cone signals should be considered as largely interchangeable in terms of postreceptoral visual processing and decision processing for final perception ( Cao and Pokorny, 2010 ). However, if a retinal disease preferentially affects a particular photoreceptor class, thereby affecting rod and cone contributions to the retinogeniculate pathways and rod and cone interactions, visual perception may be affected. Therefore, the study of changes in rod and cone contributions and interactions in neural pathways in diseases may be helpful in understanding the mechanisms of visual loss. Expanding the study of retinal diseases by examining visual perception under mesopic conditions may prove to be illuminating.
+
+Statements
+Author contributions
+The Authors made equal intellectual contributions to the paper and are accountable for all intellectual aspects of the work.
+
+Acknowledgments
+Supported by the Australian Research Council ARC-DP140100333 (Andrew J. Zele), NIH National Eye Institute R01EY019651 (Dingcai Cao), UIC core grant for vision research P30-EY01792 and an Unrestricted Departmental Grant from the Research to Prevent Blindness.
+
+Conflict of interest
+The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+REFERENCES
+1
+
+Aguilar M. Stiles W. S. (1954). Saturation of the rod mechanism of the retina at high levels of illumination. Opt. Acta 159–65. 10.1080/713818657
+CrossRef
+Google Scholar
+
+2
+
+Alexander K. R. Fishman G. A. (1984). Rod-cone interaction in flicker perimetry. Br. J. Ophthalmol. 68303–309. 10.1136/bjo.68.5.303
+CrossRef
+Google Scholar
+
+3
+
+Alexander K. R. Fishman G. A. Derlacki D. J. (1988). Mechanisms of rod-cone interaction: evidence from congenital stationary nightblindness. Vision Res. 28575–583. 10.1016/0042-6989(88)90107-1
+CrossRef
+Google Scholar
+
+4
+
+Altimus C. M. Guler A. D. Villa K. L. McNeill D. S. Legates T. A. Hattar S. (2008). Rods-cones and melanopsin detect light and dark to modulate sleep independent of image formation. Proc. Natl. Acad. Sci. U.S.A. 10519998–20003. 10.1073/pnas.0808312105
+CrossRef
+Google Scholar
+
+5
+
+Ambler B. A. (1974). Hue discrimination in peripheral vision under conditions of dark and light adaptation. Percept. Psychophys. 15586–590. 10.3758/BF03199306
+CrossRef
+Google Scholar
+
+6
+
+Anderson A. J. Vingrys A. J. (2001). Multiple processes mediate flicker sensitivity. Vision Res. 412449–2455. 10.1016/S0042-6989(01)00139-0
+CrossRef
+Google Scholar
+
+7
+
+Arden G. B. Hogg C. R. (1985). Rod-cone interactions and analysis of retinal disease. Br. J. Ophthalmol. 69404–415. 10.1136/bjo.69.6.404
+CrossRef
+Google Scholar
+
+8
+
+Barbur J. L. (1982). Reaction-time determination of the latency between visual signals generated by rods and cones. Ophthalmic Physiol. Opt. 2179–185. 10.1111/j.1475-1313.1982.tb00175.x
+CrossRef
+Google Scholar
+
+9
+
+Barbur J. L. Dunn G. M. Wilson J. A. (1986). The perception of moving comets at high retinal illuminance levels: a rod-cone interaction effect. Biol. Cybern. 55145–158. 10.1007/BF00341930
+CrossRef
+Google Scholar
+
+10
+
+Barbur J. L. Stockman A. (2010). “Photopic, mesopic and scotopic vision and changes in visual performance,” in: Encyclopedia of the Eye eds Dartt D. E. Besharse J. C. Dana R. (Oxford: Elsevier), 323–331. 10.1016/B978-0-12-374203-2.00233-5
+CrossRef
+Google Scholar
+
+11
+
+Barlow H. B. (1958). Temporal and spatial summation in human vision at different background intensities. J. Physiol. 141337–350. 10.1113/jphysiol.1958.sp005978
+CrossRef
+Google Scholar
+
+12
+
+Barrionuevo P. A. Cao D. (2014). Contributions of rhodopsin, cone opsins, and melanopsin to postreceptoral pathways inferred from natural image statistics. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 31A131–A139. 10.1364/JOSAA.31.00A131
+CrossRef
+Google Scholar
+
+13
+
+Barrionuevo P. A. Nicandro N. McAnany J. J. Zele A. J. Gamlin P. Cao D. (2014). Assessing rod, cone, and melanopsin contributions to human pupil flicker responses. Invest. Ophthalmol. Vis. Sci. 55719–727. 10.1167/iovs.13-13252
+CrossRef
+Google Scholar
+
+14
+
+Benimoff N. Schneider S. Hood D. C. (1982). Interactions between rod and cone channels above threshold: a test of various models. Vision Res. 221133–1140. 10.1016/0042-6989(82)90078-5
+CrossRef
+Google Scholar
+
+15
+
+Brown W. R. J. (1951). The influence of luminance level on visual sensitivity to color differences. J. Opt. Soc. Am. 41684–688. 10.1364/JOSA.41.000684
+CrossRef
+Google Scholar
+
+16
+
+Buck S. L. (1985). Cone-rod interaction over time and space. Vision Res. 25907–916. 10.1016/0042-6989(85)90201-9
+CrossRef
+Google Scholar
+
+17
+
+Buck S. L. (1997). Influence of rod signals on hue perception: evidence from successive scotopic contrast. Vision Res. 371295–1301. 10.1016/S0042-6989(96)00276-3
+CrossRef
+Google Scholar
+
+18
+
+Buck S. L. (2001). What is the hue of rod vision? Color Res. Appl. 26S57–S59. 10.1002/1520-6378(2001)26:1+<::AID-COL13>3.0.CO;2-J
+CrossRef
+Google Scholar
+
+19
+
+Buck S. L. (2004). “Rod-cone interactions in human vision,” in The Visual Neurosciences eds Chalupa L. M. Werner J. (Cambridge, MA: MIT Press), 863–878.
+Google Scholar
+
+20
+
+Buck S. L. (2014). “The interaction of rod and cone signals: Pathways and psychophysics,” in The New Visual Neurosciences , eds Chalupa L. M. Werner J. (Cambridge, MA: MIT Press), 485–499.
+Google Scholar
+
+21
+
+Buck S. L. DeLawyer T. (2014). Dark versus bright equilibrium hues: rod and cone biases. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 31A75–A81. 10.1364/JOSAA.31.000A75
+CrossRef
+Google Scholar
+
+22
+
+Buck S. L. Juve R. Wisner D. Concepcion A. (2012). Rod hue biases produced on CRT displays. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 29A36–A43. 10.1364/JOSAA.29.000A36
+CrossRef
+Google Scholar
+
+23
+
+Buck S. L. Knight R. (1994). Partial additivity of rod signals with M- and L-cone signals in increment detection. Vision Res. 342537–2545. 10.1016/0042-6989(94)90240-2
+CrossRef
+Google Scholar
+
+24
+
+Buck S. L. Knight R. Fowler G. Hunt B. (1998). Rod influence on hue-scaling functions. Vision Res. 383259–3263. 10.1016/S0042-6989(97)00436-7
+CrossRef
+Google Scholar
+
+25
+
+Buck S. L. Sanocki E. Knight R. (1997). “Do rod signals add with S cone signals in increment detection,” in Colour Vision Deficiencies , ed. Cavonius C. (Dordrecht: Kluwer), 451–458.
+Google Scholar
+
+26
+
+Buck S. L. Stefurak D. L. Moss C. Regal D. (1984). The time-course of rod-cone interaction. Vision Res. 24543–548. 10.1016/0042-6989(84)90108-1
+CrossRef
+Google Scholar
+
+27
+
+Buck S. L. Thomas L. P. Connor C. R. Green K. B. Quintana T. (2008). Time course of rod influences on hue perception. Vis. Neurosci. 25517–520. 10.1017/S0952523808080279
+CrossRef
+Google Scholar
+
+28
+
+Buck S. L. Thomas L. P. Hillyer N. Samuelson E. M. (2006). Do rods influence the hue of foveal stimuli? Vis. Neurosci. 23519–523. 10.1017/S0952523806233510
+CrossRef
+Google Scholar
+
+29
+
+Calkins D. J. (2004). “Linking retinal circuits to color opponency,” in The Visual Neurosciences , eds Chalupa L. M. Werner J. (Cambridge, MA: MIT Press), 989–1002.
+Google Scholar
+
+30
+
+Cameron M. A. Lucas R. J. (2009). Influence of the rod photoresponse on light adaptation and circadian rhythmicity in the cone ERG. Mol. Vis. 152209–2216.
+Google Scholar
+
+31
+
+Campbell F. W. Green D. G. (1965). Optical and retinal factors affecting visual resolution. J. Physiol. 181576–593. 10.1113/jphysiol.1965.sp007784
+CrossRef
+Google Scholar
+
+32
+
+Cao D. Lee B. B. Sun H. (2010). Combination of rod and cone inputs in parasol ganglion cells of the magnocellular pathway. J. Vis. 101–15. 10.1167/10.11.4
+CrossRef
+Google Scholar
+
+33
+
+Cao D. Lu Y. H. (2012). Lateral suppression of mesopic rod and cone flicker detection. J Opt Soc Am A Opt. Image Sci. Vis. 29A188–A193. 10.1364/JOSAA.29.00A188
+CrossRef
+Google Scholar
+
+34
+
+Cao D. Pokorny J. (2010). Rod and cone contrast gains derived from reaction time distribution modeling. J. Vis. 101–15. 10.1167/10.2.11
+CrossRef
+Google Scholar
+
+35
+
+Cao D. Pokorny J. Grassi M. A. (2011). Isolated mesopic rod and cone electroretinograms realized with a four-primary method. Doc. Ophthalmol. 12329–41. 10.1007/s10633-011-9279-9
+CrossRef
+Google Scholar
+
+36
+
+Cao D. Pokorny J. Smith V. C. (2005). Matching rod percepts with cone stimuli. Vision Res. 452119–2128. 10.1016/j.visres.2005.01.034.
+CrossRef
+Google Scholar
+
+37
+
+Cao D. Pokorny J. Smith V. C. Zele A. J. (2008a). Rod contributions to color perception: linear with rod contrast. Vision Res. 482586–2592. 10.1016/j.visres.2008.05.001
+CrossRef
+Google Scholar
+
+38
+
+Cao D. Zele A. J. Pokorny J. (2008b). Chromatic discrimination in the presence of incremental and decremental rod pedestals. Vis. Neurosci. 25399–404. 10.1017/S0952523808080425
+CrossRef
+Google Scholar
+
+39
+
+Cao D. Zele A. J. Smith V. C. Pokorny J. (2008c). S-cone discrimination for stimuli with spatial and temporal chromatic contrast. Vis. Neurosci. 25349–354. 10.1017/S095252380808022X
+CrossRef
+Google Scholar
+
+40
+
+Cao D. Zele A. J. Pokorny J. (2006). Dark-adapted rod suppression of cone flicker detection: evaluation of receptoral and postreceptoral interactions. Vis. Neurosci. 23531–537. 10.1017/S0952523806233376
+CrossRef
+Google Scholar
+
+41
+
+Cao D. Zele A. J. Pokorny J. (2007). Linking impulse response functions to reaction time: rod and cone reaction time data and a computational model. Vision Res. 471060–1074. 10.1016/j.visres.2006.11.027
+CrossRef
+Google Scholar
+
+42
+
+CIE. (1989). Mesopic Photometry: History, Special Problems, and Practical Solutions .Publication CIE No. 81. Paris: Bureau Central de la CIE, TC1–01.
+Google Scholar
+
+43
+
+CIE. (1994). Light as a True Visual Quantity: Principles of Measurement . Publication CIE No. 41. 1st Edn 1978/Reprint 1994 Edn. Paris: Bureau Central de la CIE.
+Google Scholar
+
+44
+
+CIE. (2001). Testing of Supplementary Systems of Photometry .Vienna: Bureau of the Commission Internationale de l’Eclairage, CIE Publication No. 141.
+Google Scholar
+
+45
+
+Coletta N. J. Adams A. J. (1984). Rod cone interaction in flicker detection. Vision Res. 241333–1340. 10.1016/0042-6989(84)90188-3
+CrossRef
+Google Scholar
+
+46
+
+Coletta N. J. Adams A. J. (1985). Loss of flicker sensitivity on dim backgrounds in normal and dichromatic observers. Invest. Ophthomol. Vis. Sci. 26187.
+Google Scholar
+
+47
+
+Conner J. D. (1982). The temporal properties of rod vision. J. Physiol. 332139–155. 10.1113/jphysiol.1982.sp014406
+CrossRef
+Google Scholar
+
+48
+
+Conner J. D. MacLeod D. I. (1977). Rod photoreceptors detect rapid flicker. Science 195698–699. 10.1126/science.841308
+CrossRef
+Google Scholar
+
+49
+
+Crawford B. H. (1936). The dependence of pupil size upon external light stimulus under static and variable conditions. Proc. R. Soc. Lon. Ser. B Biol. Sci. 121376–395.
+Google Scholar
+
+50
+
+Crawford B. H. Palmer D. A. (1985). The scotopic visibility curve and cone intrusion. Vision Res. 25863–866. 10.1016/0042-6989(85)90194-4
+CrossRef
+Google Scholar
+
+51
+
+Crook J. D. Davenport C. M. Peterson B. B. Packer O. S. Detwiler P. B. Dacey D. M. (2009). Parallel ON and OFF cone bipolar inputs establish spatially coextensive receptive field structure of blue-yellow ganglion cells in primate retina. J. Neurosci. 298372–8387. 10.1523/JNEUROSCI.1218-09.2009
+CrossRef
+Google Scholar
+
+52
+
+Curcio C. A. Sloan K. R. Kalina R. E. Hendrickson A. E. (1990). Human photoreceptor topography. J. Comp. Neurol. 292497–523. 10.1002/cne.902920402
+CrossRef
+Google Scholar
+
+53
+
+Dacey D. M. (2000). Parallel pathways for spectral coding in primate retina. Annu. Rev. Neurosci. 23743–775. 10.1146/annurev.neuro.23.1.743
+CrossRef
+Google Scholar
+
+54
+
+Dacey D. M. Lee B. Stafford B. D. Pokorny K. J. Smith V. C. (1996). Horizontal cells of the primate retina: cone specificity without spectral opponency. Science 271656–659. 10.1126/science.271.5249.656
+CrossRef
+Google Scholar
+
+55
+
+Daw N. W. Jensen E. J. Bunken W. J. (1990). Rod pathways in the mammalian retinae. Trends Neurosci. 13110–115. 10.1016/0166-2236(90)90187-F
+CrossRef
+Google Scholar
+
+56
+
+de Lange H. (1954). Experiments on flicker and some calculations on an electrical analogue of the foveal systems. Physica 8935–950.
+Google Scholar
+
+57
+
+DeValois R. L. DeValois K. K. (1993). A multi-stage color model. Vision Res. 331053–1065. 10.1016/0042-6989(93)90240-W
+CrossRef
+Google Scholar
+
+58
+
+Drum B. (1982). Summation of rod and cone responses at absolute threshold. Vision Res. 22823–826. 10.1016/0042-6989(82)90014-1
+CrossRef
+Google Scholar
+
+59
+
+Dunn F. A. Lankheet M. J. Rieke F. (2007). Light adaptation in cone vision involves switching between receptor and post-receptor sites. Nature 449603–606. 10.1038/nature06150
+CrossRef
+Google Scholar
+
+60
+
+Elliott S. L. Cao D. (2013). Scotopic hue percepts in natural scenes. J. Vis. 1315. 10.1167/13.13.15
+CrossRef
+Google Scholar
+
+61
+
+Estévez O. Spekreijse H. (1982). The silent substitution method in visual research. Vision Res. 22681–691. 10.1016/0042-6989(82)90104-3
+CrossRef
+Google Scholar
+
+62
+
+Falcao-Reis F. M. Hogg C. R. Frumkes T. E. Arden G. B. (1991). Nyctalopia with normal rod function: a suppression of cones by rods. Eye 5138–144. 10.1038/eye.1991.25
+CrossRef
+Google Scholar
+
+63
+
+Fan-Paul N. I. Li J. Miller J. S. Florakis G. J. (2002). Night vision disturbances after corneal refractive surgery. Surv. Ophthalmol. 47533–546. 10.1016/S0039-6257(02)00350-8
+CrossRef
+Google Scholar
+
+64
+
+Feigl B. Cao D. Morris C. P. Zele A. J. (2011). Persons with age-related maculopathy risk genotypes and clinically normal eyes have reduced mesopic vision. Invest. Ophthomol. Vis. Sci. 521145–1150. 10.1167/iovs.10-5967
+CrossRef
+Google Scholar
+
+65
+
+Feigl B. Zele A. J. (2010). Macular function in tilted disc syndrome. Doc. Ophthalmol. 120201–203. 10.1007/s10633-010-9215-4
+CrossRef
+Google Scholar
+
+66
+
+Feigl B. Zele A. J. (2014). Melanopsin-expressing intrinsically photosensitive retinal ganglion cells in retinal disease. Optometry Vis. Sci. 91894–903. 10.1097/OPX.0000000000000284
+CrossRef
+Google Scholar
+
+67
+
+Field G. D. Greschner M. Gauthier J. L. Rangel C. Shlens J. Sher A. et al (2009). High-sensitivity rod photoreceptor input to the blue-yellow color opponent pathway in macaque retina. Nat. Neurosci. 121159–1164. 10.1038/nn.2353
+CrossRef
+Google Scholar
+
+68
+
+Foote K. G. Buck S. L. (2014). Rod hue biases for foveal stimuli on CRT displays. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 31A23–A26. 10.1364/JOSAA.31.000A23
+CrossRef
+Google Scholar
+
+69
+
+Frumkes T. E. Eysteinsson T. (1988). The cellular basis for suppressive rod cone interaction. Vis. Neurosci. 1263–273. 10.1017/S0952523800001929
+CrossRef
+Google Scholar
+
+70
+
+Frumkes T. E. Naarendorp F. Goldberg S. H. (1988). Abnormalities in retinal neurocircuitry in protanopes: evidence provided by psychophysical investigation of temporal-spatial interaction. Invest. Ophthomol. Vis. Sci. 29163.
+Google Scholar
+
+71
+
+Gilbert M. (1950). Colour perception in parafoveal vision. Proc. Physical. Soc. B 6383–89. 10.1088/0370-1301/63/2/303
+CrossRef
+Google Scholar
+
+72
+
+Goldberg S. H. Frumkes T. E. Nygaard R. W. (1983). Inhibitory influence of unstimulated rods in the human retina: evidence provided by examining cone flicker. Science 221180–182. 10.1126/science.6857279
+CrossRef
+Google Scholar
+
+73
+
+Gouras P. Link K. (1966). Rod and cone interaction in dark-adapted monkey ganglion cells. J. Physiol. 184499–510. 10.1113/jphysiol.1966.sp007928
+CrossRef
+Google Scholar
+
+74
+
+Grünert U. (1997). Anatomical evidence for rod input to the parvocellular pathway in the visual system of the primate. Eur. J. Neurosci. 9617–621. 10.1111/j.1460-9568.1997.tb01638.x
+CrossRef
+Google Scholar
+
+75
+
+He S. MacLeod D. I. (2000). Spatial and temporal properties of light adaptation in the rod system. Vision Res. 403073–3081. 10.1016/S0042-6989(00)00141-3
+CrossRef
+Google Scholar
+
+76
+
+He Y. Bierman A. Rea M. S. (1998). A system of mesopic photometry. Light. Res. Technol. 30175–181. 10.1177/096032719803000407
+CrossRef
+Google Scholar
+
+77
+
+He Y. Rea M. Bierman A. Bullough J. (1997). Evaluating light source efficacy under mesopic conditions using reaction times. J. Illum. Eng. Soc. 26125–138. 10.1080/00994480.1997.10748173
+CrossRef
+Google Scholar
+
+78
+
+Hecht S. Hsia Y. (1945). Dark adaptation following light adaptation to red and white lights. J. Opt. Soc. Am. 35261–267. 10.1364/JOSA.35.000261
+CrossRef
+Google Scholar
+
+79
+
+Hecht S. Mintz E. U. (1939). The visibility of single lines at various illuminations and the retinal basis of visual resolution. J. Gen. Physiol. 22593–612. 10.1085/jgp.22.5.593
+CrossRef
+Google Scholar
+
+80
+
+Hecht S. Shlaer S. Pirenne M. H. (1942). Energy, quanta and vision. J. Gen. Physiol. 224665–699.
+Google Scholar
+
+81
+
+Helmholtz H. (1924). Physiological Optics , Third German Edn, Vol. 3ed. Southall J. P. C. (Rochester, New York: Optical Society of America).
+Google Scholar
+
+82
+
+Hering E. (1964). Outlines of a Theory of the Light Sense , trans. Hurvich L. M. Jameson D. (Cambridge, MA: Harvard University Press).
+Google Scholar
+
+83
+
+Hess R. F. Nordby K. (1986). Spatial and temporal properties of human rod vision in the achromat. J. Physiol. 371387–406. 10.1113/jphysiol.1986.sp015982
+CrossRef
+Google Scholar
+
+84
+
+Hood D. C. Finkelstein M. A. (1986). “Sensitivity to Light,” in Handbook of Perception and Human Performance, Sensory Processes and Perception, Vol. 1ed. Boff K. Kaufman R. L. Thomas J. (New York: John Wiley & Sons).
+Google Scholar
+
+85
+
+Hornstein E. P. Verweij J. Li P. H. Schnapf J. L. (2005). Gap-junctional coupling and absolute sensitivity of photoreceptors in macaque retina. J. Neurosci. 2511201–11209. 10.1523/JNEUROSCI.3416-05.2005
+CrossRef
+Google Scholar
+
+86
+
+Hurvich L. M. Jameson D. (1957). An opponent-process theory of color vision. Psychol. Rev. 6384–404. 10.1037/h0041403
+CrossRef
+Google Scholar
+
+87
+
+Ikeda M. Shimozono H. (1981). Mesopic luminous-efficiency functions. J. Opt. Soc. Am. 71280–284. 10.1364/JOSA.71.000280
+CrossRef
+Google Scholar
+
+88
+
+Ikeda M. Urakubo M. (1969). Rod-cone interrelation. J. Opt. Soc. Am. 59217–222. 10.1364/JOSA.59.000217
+CrossRef
+Google Scholar
+
+89
+
+Ishida T. (2002). Color identification data obtained from photopic to mesopic illuminance levels. Color Res. Appl. 27252–259. 10.1002/col.10065
+CrossRef
+Google Scholar
+
+90
+
+Kaplan E. (2004). “The M, P, and K pathways of the primate visual system,” in The Visual Neurosciences , eds Chalupa L. M. Werner J. (Cambridge, MA: MIT Press), 481–493.
+Google Scholar
+
+91
+
+Kelly D. H. (1961). Visual responses to time-dependent stimuli: I. Amplitude sensitivity measurements. J. Opt. Soc. Am. 51422–429. 10.1364/JOSA.51.000422
+CrossRef
+Google Scholar
+
+92
+
+Knight R. Buck S. L. (2002). Time-dependent changes of rod influence on hue perception. Vision Res. 421651–1662. 10.1016/S0042-6989(02)00087-1
+CrossRef
+Google Scholar
+
+93
+
+Knight R. Buck S. L. Fowler G. A. Nguyen A. (1998). Rods affect S-cone discrimination on the Farnsworth-Munsell 100-hue test. Vision Res. 383477–3481. 10.1016/S0042-6989(97)00414-8
+CrossRef
+Google Scholar
+
+94
+
+Knight R. Buck S. L. Pereverzeva M. (2001). Stimulus size affects rod influence on tritan chromatic discrimination. Color Res. Appl. 26S65–S68. 10.1002/1520-6378(2001)26:1+<::AID-COL15>3.0.CO;2-D
+CrossRef
+Google Scholar
+
+95
+
+Knoblauch K. (1995). “Duel bases in dichromatic color space,” in Colour Vision Deficiencies XII , ed. Drum B. (Dordrecht: Kluwer Academic Publishers), 165–176.
+Google Scholar
+
+96
+
+Knoblauch K. Shevell S. K. (2001). Relating cone signals to color appearance: failure of monotonicity in yellow/blue. Vis. Neurosci. 18901–906. 10.1017/S0952523801186062
+CrossRef
+Google Scholar
+
+97
+
+Koenig D. Hofer H. (2011). The absolute threshold of cone vision. J. Vis. 111–24. 10.1167/11.1.21
+CrossRef
+Google Scholar
+
+98
+
+Kohlrausch A. (1931). “Tagesehen, dämmersehen, adaptation,” in Handbuch der Normalen und Pathologischen Physiologie , eds Bethe A. Bergmann G. Embden V. G. Ellinger A. (Berlin: Springer), 1499–1594.
+Google Scholar
+
+99
+
+Kremers J. Czop D. Link B. (2009). Rod and S-cone driven ERG signals at high retinal illuminances. Doc. Ophthalmol. 118205–216. 10.1007/s10633-008-9159-0
+CrossRef
+Google Scholar
+
+100
+
+Kremers J. Meierkord S. (1999). Rod-cone-interactions in deuteranopic observers: models and dynamics. Vision Res. 393372–3385. 10.1016/S0042-6989(99)00027-9
+CrossRef
+Google Scholar
+
+101
+
+Lange G. Denny N. Frumkes T. E. (1997). Suppressive rod-cone interactions: evidence for separate retinal (temporal) and extraretinal (spatial) mechanisms in achromatic vision. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 142487–2498. 10.1364/JOSAA.14.002487
+CrossRef
+Google Scholar
+
+102
+
+Lee B. B. Martin P. R. Uünert G. R. (2010). Retinal connectivity and primate vision. Prog. Ret. Eye Res. 29622–639. 10.1016/j.preteyeres.2010.08.004
+CrossRef
+Google Scholar
+
+103
+
+Lee B. B. Shapley R. M. Hawken M. J. Sun H. (2012). Spatial distributions of cone inputs to cells of the parvocellular pathway investigated with cone-isolating gratings. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 29A223–A232. 10.1364/JOSAA.29.00A223
+CrossRef
+Google Scholar
+
+104
+
+Lee B. B. Smith V. Pokorny C. J. Kremers J. (1997). Rod inputs to macaque ganglion cells. Vision Res. 372813–2828. 10.1016/S0042-6989(97)00108-9
+CrossRef
+Google Scholar
+
+105
+
+Lennie P. Pokorny J. Smith V. C. (1993). Luminance. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 101283–1293. 10.1364/JOSAA.10.001283
+CrossRef
+Google Scholar
+
+106
+
+Lie I. (1963). Dark adaptation and the photochromatic interval. Doc. Ophthalmol. 17411–510. 10.1007/BF00573528
+CrossRef
+Google Scholar
+
+107
+
+Lutze M. Smith V. C. Pokorny J. (1989). Critical flicker frequency in X-chromosome linked dichromats. Doc. Opthalmol. Proc. Ser. 5269–77.
+Google Scholar
+
+108
+
+Lythgoe R. (1931). Dark-adaptation and the peripheral colour sensations of normal subjects. Br. J. Ophthalmol. 15193–210. 10.1136/bjo.15.4.193
+CrossRef
+Google Scholar
+
+109
+
+Lythgoe R. J. Tansley K. (1929). The relation of the critical frequency of flicker to the adaptation of the eye. Proc. R. Soc. Lon. Ser. B 105B, 60–92.
+Google Scholar
+
+110
+
+MacLeod D. I. (1972). Rods cancel cones in flicker. Nature 235173–174. 10.1038/235173a0
+CrossRef
+Google Scholar
+
+111
+
+Maxwell J. C. (1860). On the theory of compound colors and relations of the colors of the spectrum (Reprinted with commentary by Qasim Zaidi. Color Res. Appl. 18 270–287, 1993). Philos. Trans. 15057–84. 10.1098/rstl.1860.0005
+CrossRef
+Google Scholar
+
+112
+
+McCann J. J. (1972). Rod-cone interactions: different color sensations from identical stimuli. Science 1761255–1257. 10.1126/science.176.4040.1255
+CrossRef
+Google Scholar
+
+113
+
+McCann J. J. Benton J. L. (1969). Interaction of the long-wave cones and the rods to produce color sensations. J. Opt. Soc. Am. 59103–107. 10.1364/JOSA.59.000103
+CrossRef
+Google Scholar
+
+114
+
+McCann J. J. Benton J. L. McKee S. P. (2004). Red/white projections and rod/long-wave cone color: an annotated bibliography. J. Electron. Imag. 138–14. 10.1117/1.1635830
+CrossRef
+Google Scholar
+
+115
+
+McKee S. P. McCann J. J. Benton J. L. (1977). Color vision from rod and long-wave cone interactions: conditions in which rods contribute to multicolored images. Vision Res. 17175–185. 10.1016/0042-6989(77)90080-3
+CrossRef
+Google Scholar
+
+116
+
+Middleton W. E. K. Mayo E. G. (1952). The appearance of colors in twilight. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 42116–121.
+Google Scholar
+
+117
+
+Montag E. D. Boynton R. M. (1987). Rod influence in dichromatic surface color perception. Vision Res. 272153–2162. 10.1016/0042-6989(87)90129-5
+CrossRef
+Google Scholar
+
+118
+
+Moreland J. D. Cruz A. (1959). Colour perception with the peripheral retina. Opt. Acta 6117–151. 10.1080/713826278
+CrossRef
+Google Scholar
+
+119
+
+Müller G. E. (1930). Über die Farbenempfindungen. Z. Psychol. Physiol. Sinnesorg. Ergänzung. 171–434.
+Google Scholar
+
+120
+
+Naarendorp F. Rice K. S. Sieving P. A. (1996). Summation of rod and S cone signals at threshold in human observers. Vision Res. 362681–2688. 10.1016/0042-6989(96)00023-5
+CrossRef
+Google Scholar
+
+121
+
+Nagel W. (1924). “Appendix: adaptation, twilight vision and the duplicity theory,” in Helmholtz’s Treatise on Physiological Optics, transl. J. P. Southall, 3rd German Edition (Rochester, NY: Optical Society of America), 313–343.
+Google Scholar
+
+122
+
+Nagy A. L. Boynton R. M. (1979). Large-field color naming of dichromats with rods bleached. J. Opt. Soc. Am. 691259–1265. 10.1364/JOSA.69.001259
+CrossRef
+Google Scholar
+
+123
+
+Nagy A. L. Doyal J. A. (1993). Red-green color discrimination as a function of stimulus field size in peripheral vision. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 101147–1156. 10.1364/JOSAA.10.001147
+CrossRef
+Google Scholar
+
+124
+
+Neitz J. Neitz M. (2008). Colour vision: the wonder of hue. Curr. Biol. 18R700–R702. 10.1016/j.cub.2008.06.062
+CrossRef
+Google Scholar
+
+125
+
+Nerger J. L. Volbrecht V. J. Ayde C. J. (1995). Unique hue judgments as a function of test size in the fovea and at 20-deg temporal eccentricity. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 121225–1232. 10.1364/JOSAA.12.001225
+CrossRef
+Google Scholar
+
+126
+
+Nerger J. L. Volbrecht V. J. Ayde C. J. Imhoff S. M. (1998). Effect of the S-cone mosaic and rods on red/green equilibria. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 152816–2826. 10.1364/JOSAA.15.002816
+CrossRef
+Google Scholar
+
+127
+
+Nerger J. L. Volbrecht V. J. Haase K. A. (2003). “The influence of rods on colour naming during dark adaptation,” in Normal and Defective Colour Vision ed. Mollon J. Pokorny J. Knoblauch K. (Oxford: Oxford University Press), 173–178.
+Google Scholar
+
+128
+
+Petzold A. Plant G. T. (2006). Clinical disorders affecting mesopic vision. Ophthalmic. Physiol. Opt. 26326–341. 10.1111/j.1475-1313.2006.00417.x
+CrossRef
+Google Scholar
+
+129
+
+Pitts M. A. Troup L. J. Volbrecht V. J. Nerger J. L. (2005). Chromatic perceptive field sizes change with retinal illuminance. J. Vis. 5435–443. 10.1167/5.5.4
+CrossRef
+Google Scholar
+
+130
+
+Pokorny J. Lutze M. Cao D. Zele A. J. (2006). The color of night: surface color perception under dim illuminations. Vis. Neurosci. 23525–530. 10.1017/S0952523806233492
+CrossRef
+Google Scholar
+
+131
+
+Pokorny J. Lutze M. Cao D. Zele A. J. (2008). The color of night: surface color categorization by color defective observers under dim illuminations. Vis. Neurosci. 25475–480. 10.1017/S0952523808080486
+CrossRef
+Google Scholar
+
+132
+
+Pokorny J. Smith V. C. (1997). “How much light reaches the retina?,” in Documenta Ophthalmologica Proceedings Series; Colour Vision Deficiencies XIII , ed. Cavonius C. (Great Britain: Kluwer Academic Publishers), 491–511.
+Google Scholar
+
+133
+
+Pokorny J. Smithson H. Quinlan J. (2004). Photostimulator allowing independent control of rods and the three cone types. Vis. Neurosci. 21263–267. 10.1017/S0952523804213207
+CrossRef
+Google Scholar
+
+134
+
+Pokorny J. Sun V. C. W. Smith V. C. (2003). Temporal dynamics of early light adaptation. J. Vis. 3423–431. 10.1167/3.6.3
+CrossRef
+Google Scholar
+
+135
+
+Polyak S. L. (1941). The Retina. Chicago: University of Chicago Press.
+Google Scholar
+
+136
+
+Purkinje J. (1825). Beobachtungen und Versuche zur Physiologie der Sinne. Neue Beiträge zur Kenntniss des Sehens in subjectiver Hinsicht . Berlin: Reimer.
+Google Scholar
+
+137
+
+Purpura K. Kaplan E. Shapley R. M. (1988). Background light and the contrast gain of primate P and M retinal ganglion cells. Proc. Natl. Acad. Sci. U.S.A. 854534–4537. 10.1073/pnas.85.12.4534
+CrossRef
+Google Scholar
+
+138
+
+Raninen A. Rovamo J. (1986). Perimetry of critical flicker frequency in human rod and cone vision. Vision Res. 261249–1255. 10.1016/0042-6989(86)90105-7
+CrossRef
+Google Scholar
+
+139
+
+Raphael S. MacLeod D. I. (2011). Mesopic luminance assessed with minimum motion photometry. J. Vis. 111–21. 10.1167/11.9.14
+CrossRef
+Google Scholar
+
+140
+
+Ribelayga C. Cao Y. Mangel S. C. (2008). The circadian clock in the retina controls rod-cone coupling. Neuron 59790–801. 10.1016/j.neuron.2008.07.017
+CrossRef
+Google Scholar
+
+141
+
+Rodieck R. W. (1991). “Which cells code for color?,” in: Pigments to Perception , eds Valberg A. B. B. (New York: Plenum), 83–93. 10.1007/978-1-4615-3718-2_10
+CrossRef
+Google Scholar
+
+142
+
+Saugstad P. Saugstad A. (1959). The duplicity theory. An evaluation. Adv. Ophthalmol. 91–51.
+Google Scholar
+
+143
+
+Scheibner H. M. Boynton R. M. (1968). Residual red-green discrimination in dichromats. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 581151–1158.
+Google Scholar
+
+144
+
+Schneeweis D. M. Schnapf J. L. (1995). Photovoltage of rods and cones in the macaque retina. Science 2681053–1056. 10.1126/science.7754386
+CrossRef
+Google Scholar
+
+145
+
+Schultze M. (1866). Zur anatomie und physiologie der retina. Arch. Mikr. Anat. Entwicklungsmech 2175–286. 10.1007/BF02962033
+CrossRef
+Google Scholar
+
+146
+
+Seeliger M. W. Brombas A. Weiler R. Humphries P. Knop G. Tanimoto N. et al (2011). Modulation of rod photoreceptor output by HCN1 channels is essential for regular mesopic cone vision. Nat. Commun. 2:532. 10.1038/ncomms1540
+CrossRef
+Google Scholar
+
+147
+
+Shapiro A. G. (2002). Cone-specific mediation of rod sensitivity in trichromatic observers. Invest. Ophthamol. Vis. Sci. 43898–905.
+Google Scholar
+
+148
+
+Shapiro A. G. Pokorny J. Smith V. C. (1994). Rod contribution to large field color-matching. Color Res. Appl. 19236–245. 10.1002/col.5080190404
+CrossRef
+Google Scholar
+
+149
+
+Shapiro A. G. Pokorny J. Smith V. C. (1996a). Cone-Rod receptor spaces, with illustrations that use CRT phosphor and light-emitting-diode spectra. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 132319–2328. 10.1364/JOSAA.13.002319
+CrossRef
+Google Scholar
+
+150
+
+Shapiro A. G. Pokorny J. Smith V. C. (1996b). An investigation of scotopic threshold-versus-illuminance curves for the analysis of color-matching data. Color. Res. Appl. 2180–86. 10.1002/(SICI)1520-6378(199604)21:2<80::AID-COL1>3.0.CO;2-0
+CrossRef
+Google Scholar
+
+151
+
+Sharpe L. T. Fach C. Stockman A. (1992). The field adaptation of the human rod visual system. J. Physiol. 445319–343. 10.1113/jphysiol.1992.sp018926
+CrossRef
+Google Scholar
+
+152
+
+Sharpe L. T. Stockman A. (1999). Rod pathways: the importance of seeing nothing. Trends in Neurosci. 22497–504. 10.1016/S0166-2236(99)01458-7
+CrossRef
+Google Scholar
+
+153
+
+Sharpe L. T. Stockman A. MacLeod D. I. (1989). Rod flicker perception: scotopic duality, phase lags and destructive interference. Vision Res. 291539–1559. 10.1016/0042-6989(89)90137-5
+CrossRef
+Google Scholar
+
+154
+
+Shepherd A. J. Wyatt G. (2008). Changes in induced hues at low luminance and following dark adaptation suggest rod-cone interactions may differ for luminance increments and decrements. Vis. Neurosci. 25387–394. 10.1017/S0952523808080358
+CrossRef
+Google Scholar
+
+155
+
+Shin J. C. Yaguchi H. Shioiri S. (2004). Change of color appearance in photopic, mesopic and scotopic vision. Opt. Rev. 11265–271. 10.1007/s10043-004-0265-2
+CrossRef
+Google Scholar
+
+156
+
+Smith G. Vingrys A. J. Maddocks J. D. Hely C. P. (1994). Color recognition and discrimination under full moonlight. Appl. Optics 334741–4748. 10.1364/AO.33.004741
+CrossRef
+Google Scholar
+
+157
+
+Smith V. C. Pokorny J. (1972). Spectral sensitivity of color-blind observers and the human cone photopigments. Vision Res. 122059. 10.1016/0042-6989(72)90058-2
+CrossRef
+Google Scholar
+
+158
+
+Smith V. C. Pokorny J. (1975). Spectral sensitivity of the foveal cone photopigments between 400 and 500 nm. Vision Res. 15161–171. 10.1016/0042-6989(75)90203-5
+CrossRef
+Google Scholar
+
+159
+
+Smith V. C. Pokorny J. (1977). Large-field trichromacy in protanopes and deuteranopes. J. Opt. Soc. Am. 67213–220. 10.1364/JOSA.67.000213
+CrossRef
+Google Scholar
+
+160
+
+Smith V. C. Pokorny J. Sun H. (2000). Chromatic contrast discrimination: data and prediction for stimuli varying in L and M cone excitation. Color Res. Appl. 25105–115. 10.1002/(SICI)1520-6378(200004)25:2<105::AID-COL5>3.0.CO;2-G
+CrossRef
+Google Scholar
+
+161
+
+Stabell B. Stabell U. (1976). Effects of rod activity on colour threshold. Vision Res. 161105–1110. 10.1016/0042-6989(76)90250-9
+CrossRef
+Google Scholar
+
+162
+
+Stabell B. Stabell U. (1979). Rod and cone contributions to change in hue with eccentricity. Vision Res. 191121–1125. 10.1016/0042-6989(79)90007-5
+CrossRef
+Google Scholar
+
+163
+
+Stabell B. Stabell U. (2009). The Duplicity Theory of Vision: From Newton to the Present. Cambridge: Cambridge University Press. 10.1017/CBO9780511605413
+CrossRef
+Google Scholar
+
+164
+
+Stabell U. Stabell B. (1971). Chromatic rod vision. II. Wavelength of pre-stimulation varied. Scand. J. Psychol. 12282–288. 10.1111/j.1467-9450.1971.tb00631.x
+CrossRef
+Google Scholar
+
+165
+
+Stabell U. Stabell B. (1975a). The effect of rod activity on colour matching functions. Vision Res. 151119–1123. 10.1016/0042-6989(75)90010-3
+CrossRef
+Google Scholar
+
+166
+
+Stabell U. Stabell B. (1975b). Scotopic contrast hues triggered by rod activity. Vision Res 151119–1123. 10.1016/0042-6989(75)90009-7
+CrossRef
+Google Scholar
+
+167
+
+Stabell U. Stabell B. (1977). Wavelength discrimination of peripheral cones and its change with rod intrusion. Vision Res. 17423–426. 10.1016/0042-6989(77)90034-7
+CrossRef
+Google Scholar
+
+168
+
+Stabell U. Stabell B. (1994). Mechanisms of chromatic rod vision in scotopic illumination. Vision Res. 341019–1027. 10.1016/0042-6989(94)90006-X
+CrossRef
+Google Scholar
+
+169
+
+Stockman A. Sharpe L. T. (2006). Into the twilight zone: the complexities of mesopic vision and luminous efficiency. Ophthal. Physl. Opt. 26225–239. 10.1111/j.1475-1313.2006.00325.x
+CrossRef
+Google Scholar
+
+170
+
+Stockman A. Sharpe L. T. Ruther K. Nordby K. (1995). Two signals in the human rod visual system: a model based on electrophysiological data. Vis. Neurosci. 12951–970. 10.1017/S0952523800009500
+CrossRef
+Google Scholar
+
+171
+
+Stockman A. Sharpe L. T. Zrenner E. Nordby K. (1991). Slow and fast pathways in the human rod visual system: electrophysiology and psychophysics. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 81657–1665. 10.1364/JOSAA.8.001657
+CrossRef
+Google Scholar
+
+172
+
+Sun H. Pokorny J. Smith V. C. (2001a). Control of the modulation of human photoreceptors. Color Res. Appl. 26S69–S75. 10.1002/1520-6378(2001)26:1+<::AID-COL16>3.0.CO;2-A
+CrossRef
+Google Scholar
+
+173
+
+Sun H. Pokorny J. Smith V. C. (2001b). Brightness Induction from rods. J. Vision 132–41. 10.1167/1.1.4
+CrossRef
+Google Scholar
+
+174
+
+Sun H. Pokorny J. Smith V. C. (2001c). Rod-cone interaction assessed in inferred magnocellular and parvocellular postreceptoral pathways. J. Vision 142–54. 10.1167/1.1.5
+CrossRef
+Google Scholar
+
+175
+
+Tailby C. Solomon S. G. Lennie P. (2008). Functional asymmetries in visual pathways carrying S-cone signals in macaque. J. Neurosci. 284078–4087. 10.1523/JNEUROSCI.5338-07.2008
+CrossRef
+Google Scholar
+
+176
+
+Thomas L. P. Buck S. L. (2004). Generality of rod hue biases with smaller, brighter, and photopically specified stimuli. Vis. Neurosci 21257–262.
+Google Scholar
+
+177
+
+Thomson L. C. Trezona P. W. (1951). The variations of hue discrimination with change of luminance level. J. Physiol. 11498–106. 10.1113/jphysiol.1951.sp004606
+CrossRef
+Google Scholar
+
+178
+
+Trezona P. W. (1970). Rod participation in the ‘blue’ mechanism and its effect on colour matching. Vision Res. 10317–332. 10.1016/0042-6989(70)90103-3
+CrossRef
+Google Scholar
+
+179
+
+Troup L. J. Pitts M. A. Volbrecht V. J. Nerger J. L. (2005). Effect of stimulus intensity on the sizes of chromatic perceptive fields. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 222137–2142. 10.1364/JOSAA.22.002137
+CrossRef
+Google Scholar
+
+180
+
+van den Berg T. J. T. P. Spekreijse H. (1977). Interaction between rod and cone signals studied with temporal sine wave stimulation. J. Opt. Soc. Am. 671210–1217. 10.1364/JOSA.67.001210
+CrossRef
+Google Scholar
+
+181
+
+Verriest G. (1963). Further studies on acquired deficiency of color discrimination. J. Opt. Soc. Am. 53185–195. 10.1364/JOSA.53.000185
+CrossRef
+Google Scholar
+
+182
+
+Verweij J. B. Peterson B. Dacey D. M. Buck S. L. (1999). Sensitivity and dynamics of rod signals in H1 horizontal cells of the macaque monkey retina. Vision Res. 393662–3672. 10.1016/S0042-6989(99)00093-0
+CrossRef
+Google Scholar
+
+183
+
+Virsu V. Lee B. B. (1983). Light adaptation in cells of macaque lateral geniculate nucleus and its relation to human light adaptation. J. Neurophysiol. 50864–878.
+Google Scholar
+
+184
+
+Virsu V. Lee B. B. Creutzfeldt O. D. (1987). Mesopic spectral responses and the Purkinje shift of macaque lateral geniculate cells. Vision Res. 27191–200. 10.1016/0042-6989(87)90181-7
+CrossRef
+Google Scholar
+
+185
+
+Volbrecht V. J. Clark C. L. Nerger J. L. Randell C. E. (2009). Chromatic perceptive field sizes measured at 10 degrees eccentricity along the horizontal and vertical meridians. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 261167–1177. 10.1364/JOSAA.26.001167
+CrossRef
+Google Scholar
+
+186
+
+Volbrecht V. J. Nerger J. L. Baker L. S. Trujillo A. R. Youngpeter K. (2010). Unique hue loci differ with methodology. Ophthal. Physl. Opt. 30545–552. 10.1111/j.1475-1313.2010.00727.x
+CrossRef
+Google Scholar
+
+187
+
+Volbrecht V. J. Nerger J. L. Trujillo A. R. (2011). Middle- and long-wavelength discrimination declines with rod photopigment regeneration. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 282600–2606. 10.1364/JOSAA.28.002600
+CrossRef
+Google Scholar
+
+188
+
+von Kries J. (1896). Uber die Funktion der Netzhautstabchen. Z. Psychol. Physiol. Sinnesorg. 981–123.
+Google Scholar
+
+189
+
+Wald G. (1945). Human vision and spectrum. Science 101653–658. 10.1126/science.101.2635.653
+CrossRef
+Google Scholar
+
+190
+
+Walkey H. C. Barbur J. L. Harlow J. A. Hurden A. Moorhead I. R. Taylor J. A. (2005). Effective contrast of colored stimuli in the mesopic range: a metric for perceived contrast based on achromatic luminance contrast. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 2217–28. 10.1364/JOSAA.22.000017
+CrossRef
+Google Scholar
+
+191
+
+Walkey H. C. Barbur J. L. Harlow J. A. Makous W. (2001). Measurements of chromatic sensitivity in the mesopic range. Color Res. Appl. 26S36–S42. 10.1002/1520-6378(2001)26:1+<::AID-COL9>3.0.CO;2-S
+CrossRef
+Google Scholar
+
+192
+
+Walkey H. C. Harlow J. A. Barbur J. L. (2006a). Changes in reaction time and search time with background luminance in the mesopic range. Ophthal. Physl. Opt. 26288–299. 10.1111/j.1475-1313.2006.00412.x
+CrossRef
+Google Scholar
+
+193
+
+Walkey H. C. Harlow J. A. Barbur J. L. (2006b). Characterising mesopic spectral sensitivity from reaction times. Vision Res. 464232–4243. 10.1016/j.visres.2006.08.002
+CrossRef
+Google Scholar
+
+194
+
+Wassle H. Grünert U. Chun M. H. Boycott B. B. (1995). The rod pathway of the macaque monkey retina: identification of AII-amacrine cells with antibodies against calretinin. J. Comp. Neurol. 361537–551. 10.1002/cne.903610315
+CrossRef
+Google Scholar
+
+195
+
+Willmer E. N. (1949). Low threshold rods and the perception of blue. J. Physiol. (London) 11117.
+Google Scholar
+
+196
+
+Yeh T. Lee B. B. Kremers J. (1995). The temporal response of ganglion cells of the macaque retina to cone-specific modulation. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 12456–464. 10.1364/JOSAA.12.000456
+CrossRef
+Google Scholar
+
+197
+
+Zele A. J. Cao D. Pokorny J. (2007). Threshold units: a correct metric for reaction time? Vision Res. 47608–611. 10.1016/j.visres.2006.12.003
+CrossRef
+Google Scholar
+
+198
+
+Zele A. J. Cao D. Pokorny J. (2008). Rod-cone interactions and the temporal impulse response of the cone pathway. Vision Res. 482593–2598. 10.1016/j.visres.2008.04.003
+CrossRef
+Google Scholar
+
+199
+
+Zele A. J. Kremers J. Feigl B. (2012). Mesopic rod and S-cone interactions revealed by modulation thresholds. J Opt Soc Am A Opt. Image Sci. Vis. 29A19–A26. 10.1364/JOSAA.29.000A19
+CrossRef
+Google Scholar
+
+200
+
+Zele A. J. Maynard M. L. Feigl B. (2013). Rod and cone pathway signaling and interaction under mesopic illumination. J. Vision 131–19. 10.1167/13.1.21
+CrossRef
+Google Scholar
+
+201
+
+Zele A. J. Maynard M. L. Joyce D. S. Cao D. (2014). Effect of rod-cone interactions on mesopic visual performance mediated by chromatic and luminance pathways. J. Opt. Soc. Am. A Opt. Image Sci. Vis. 31A7–A14. 10.1364/JOSAA.31.0000A7
+CrossRef
+Google Scholar
+
+202
+
+Zele A. J. Smith V. C. Pokorny J. (2006). Spatial and temporal chromatic contrast: effects on chromatic discrimination for stimuli varying in L- and M-cone excitation. Vis. Neurosci. 23495–501. 10.1017/S0952523806232012
+CrossRef
+Google Scholar
+
+203
+
+Zele A. J. Vingrys A. J. (2007). Defining the detection mechanisms for symmetric and rectified flicker stimuli. Vision Res. 472700–2713. 10.1016/j.visres.2007.05.005
+CrossRef
+Google Scholar
+
+Summary
+Keywords
+vision, rods, cones, scotopic, mesopic, photopic, color, temporal
+Citation
+Zele AJ and Cao D (2015) Vision under mesopic and scotopic illumination. Front. Psychol. 5:1594. doi: 10.3389/fpsyg.2014.01594
+Received
+14 October 2014
+
+Accepted
+28 December 2014
+
+Published
+22 January 2015
+
+Volume
+5 - 2014
+
+Edited by
+Marcelo Fernandes Costa, Universidade de S ao Paulo, Brazil
+
+Reviewed by
+John L. Barbur, City University London, UK; Arthur Gilman Shapiro, American University, USA
+
+Copyright
+© 2015 Zele and Cao.
+This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY) . The use, distribution or reproduction in other forums is permitted, provided the original author(s) or licensor are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.
+
+*Correspondence: Andrew J. Zele, Visual Science Laboratory, School of Optometry and Vision Science & Institute of Health and Biomedical Innovation, Queensland University of Technology, 60 Musk Avenue, Brisbane 4051, QLD, Australia e-mail: andrew.zele@qut.edu.au ; Dingcai Cao, Visual Perception Laboratory, Department of Ophthalmology and Visual Sciences, University of Illinois at Chicago, Room 149, 1905 West Taylor Street, Chicago, IL 60612, USA e-mail: dcao98@uic.edu
+This article was submitted to Perception Science, a section of the journal Frontiers in Psychology.
+
+Disclaimer
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article or claim that may be made by its manufacturer is not guaranteed or endorsed by the publisher.
+
+Article metrics
+View details
+
+Download
+PDF
+
+Download other formats
+ReadCube
+EPUB
+XML
+
+Cite article Share article
+Our quality
+Expert judgment makes science stronger
+Behind every published article stand expert reviewers safeguarding science. Discover our rigorous approach to peer review.
+
+Learn about peer review
+
+PDF
+Download other format
+ReadCube
+EPUB
+XML
+
+Outline
+Figures
+Cite
+Share
+Metrics
+More
+
+Outline
+
+Figures
+
+Cite article
+Copy to clipboard
+Copy citation
+Export citation file
+BibTex
+EndNote
+Reference Manager
+Simple Text file
+
+Share article
+Facebook
+X
+LinkedIn
+Email
+WeChat
+Share on WeChat
+
+Scan with WeChat to share this article
+
+Article metrics
+
+Guidelines
+
+Author guidelines
+Services for authors
+Policies and publication ethics
+Editor guidelines
+Fee policy
+
+Explore
+
+Articles
+Research Topics
+Journals
+How we publish
+
+Outreach
+
+Frontiers Forum
+Frontiers Policy Labs
+Frontiers for Young Minds
+Frontiers Planet Prize
+
+Connect
+
+Help center
+Emails and alerts
+Contact us
+Submit
+Career opportunities
+
+Follow us
+
+© 2026 Frontiers Media SA. All rights reserved.
+Privacy policy | Terms and conditions | Accessibility statement

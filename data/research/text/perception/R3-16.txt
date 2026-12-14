@@ -1,0 +1,587 @@
+Color category and inter-item interaction influence color working memory codependently - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+J Vis
+. 2024 Sep 6;24(9):5. doi: 10.1167/jov.24.9.5
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+Color category and inter-item interaction influence color working memory codependently
+
+Mengdan Sun
+
+Mengdan Sun
+
+1Department of Psychology, Soochow University, Suzhou, China
+
+Find articles by Mengdan Sun
+
+1,1,*, Xinyue Yang
+
+Xinyue Yang
+
+2Faculty of Psychology, Beijing Normal University, Beijing, China
+
+Find articles by Xinyue Yang
+
+2,2,*, Chundi Wang
+
+Chundi Wang
+
+3Department of Psychology, School of Humanities and Social Sciences, Beihang University, Beijing, China
+
+Find articles by Chundi Wang
+
+3,3
+
+Author information
+
+Article notes
+
+Copyright and License information
+
+1Department of Psychology, Soochow University, Suzhou, China
+
+2Faculty of Psychology, Beijing Normal University, Beijing, China
+
+3Department of Psychology, School of Humanities and Social Sciences, Beihang University, Beijing, China
+
+1
+Email: mengdansun@suda.edu.cn
+
+2
+Email: yangxinyue9891@163.com
+
+3
+Email: wangchundi@buaa.edu.cn
+
+*
+MS and XY contributed equally to this work.
+
+Accepted 2024 Aug 2; Received 2023 Nov 9; Collection date 2024 Sep.
+
+Copyright 2024 The Authors
+
+This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+PMC Copyright notice
+
+PMCID: PMC11383193 PMID: 39240584
+
+Abstract
+
+Our brains do not always encode visual information in a veridical way. Visual working memory (WM) for features such as color can be biased. WM bias comes from several sources. Category priors can lead to WM bias. For example, color WM is biased toward or away from category prototypes. In addition to category knowledge, contextual factors can induce and modulate WM bias; however, these biases of different sources have usually been investigated independently with different tasks. The present study sought to explore how color WM is influenced by both color category and concurrent distractor. Specifically, we asked participants to retain two color items in WM to investigate how the WM representation of the target color is biased by learned category knowledge and contextual inter-item interactions. Our study found that the WM representation of the target color is biased toward or away from the category prototypes and away from the distractor color that is simultaneously held in WM, indicating that both color category and concurrent distractor bias color WM. More importantly, the weight of these two biases depends on the specific color category, suggesting that category priors and inter-item interaction biases are not simply additive but flexible. Furthermore, we revealed that both types of biases arise from perceptual processes.
+
+Keywords: category priors, context, color, working memory bias, inter-item interaction
+
+Introduction
+
+Our brain does not always encode visual information veridically. For example, visual working memory (WM) for features such as color and orientation can be biased. WM bias derives from different sources. Category priors can induce WM bias. Color WM is reported biased toward or away from the category prototype (Bae, Olkkonen, Allred, & Flombaum, 2015; Spencer & Hund, 2002), and orientation WM is repelled from the cardinal axis (i.e., the cardinal bias) (Bae, 2022; Bae & Luck, 2019; Pratte, Park, Rademaker, & Tong, 2017; Wei & Stocker, 2015). In addition to innate or learned priors, contextual factors can also induce and modulate WM bias (Wedell, Hayes, & Kim, 2020). When multiple visual features are presented simultaneously or sequentially, they may interact with each other, giving rise to attraction or repulsion bias (Bae, 2022; Bae & Luck, 2017; Brady & Alvarez, 2011; Golomb, 2015; Huttenlocher, Hedges, & Duncan, 1991; Park & Zhang, 2024; Rademaker, Bloem, De Weerd, & Sack, 2015; Rauber & Treue, 1998; Rideaux & Edwards, 2016). In other words, the target WM is distorted by another present non-target feature. The WM bias caused by inter-item interaction is sensitive to other contextual variables, including target–distractor similarity (Foerster & Schneider, 2020), stimulus distribution (Foerster & Schneider, 2020; Hu, Wang, Talhelm, & Zhang, 2021; McKinley, Peterson, & Hout, 2023), and attentional allocation (Lee & Cho, 2019).
+
+The current study was interested in how color WM would be influenced by color category and concurrent distractor simultaneously. Specifically, we asked participants to maintain two color items in WM and explored how the WM representation of the target color was biased by category knowledge and contextual inter-item interaction. The impact of innate or learned priors and context in WM biases have been mostly investigated independently within different task settings (Esposito, Chiarella, Raffone, Nikolaev, & Van Leeuwen, 2023; Jabar & Fougnie, 2022; Jia, Cheng, Lu, Wu, & Wang, 2023; Langlois, Jacoby, Suchow, & Griffiths, 2021; Sampaio, Jones, Engelbertson, & Williams, 2020; Sreenivasan & Jha, 2007). On the one hand, researchers focusing on the effect of priors have often probed the WM bias of one single feature (Jabar & Fougnie, 2022; Langlois et al., 2021; Sampaio et al., 2020). On the other hand, most studies investigating contextual effects in WM bias have often ignored potential effects of priors (Esposito et al., 2023; Jia et al., 2023; Sreenivasan & Jha, 2007).
+
+Recently, a few attempts to explore how these two mechanisms operate simultaneously in WM bias (Bae, 2022; Taylor & Bays, 2018). Taylor and Bays (2018) found that the cardinal bias in orientation systematically decreases after exposure to a stimulus distribution that is incongruent to the orientation distribution in natural settings. This study suggested that the effect of priors in WM bias can be eliminated by contextual effects. Bae (2022) revealed similar results, that the cardinal bias in orientation was canceled out by inter-item interaction between sequentially presented orientations. However, the context effect caused by inter-item interaction in WM bias did not always win over the cardinal bias. Their relative weights in WM bias were modulated by attentional priority. In addition to those direct findings, the categorical bias in WM is in accordance with Bayesian theories of perception that the perception or recall of colors incorporates priors and generates biases. Numerous studies have shown that Bayesian priors can be adapted to changed stimulus environments occurring over short time scales (Adams, Rohlf, & Slice, 2004; Berniker, Voss, & Kording, 2010; Chalk, Seitz, & Series, 2010; Körding & Wolpert, 2004). Hence, we hypothesized that categorical bias might be outweighed by inter-item interaction in our study.
+
+Experiment 1
+
+Methods
+
+Participants
+
+Twenty participants (eight males; mean age, 23.95 years old) participated in Experiment 1a, and 21 participants (nine males; mean age, 22.95 years old) participated in Experiment 1b. All participants reported having normal or corrected-to-normal vision. All of them had normal color vision. The participants provided consent before the experiment. The experiment was approved by the Ethics Committee at Beihang University, Beijing, China.
+
+Stimuli and procedure
+
+All stimuli were presented on a 14-inch calibrated display (refresh rate, 60 Hz). The xyY values of the white point and the monitor primaries were measured. The input–output value of each channel was also measured to define the gamma curve. This information was used to determine the appropriate RGB values for each color stimulus as suggested by Brainard, Pelli, and Robson (2002). The experiment was run with MATLAB R2016a (MathWorks, Natick, MA) via Psychtoolbox (Brainard, 1997; Pelli, 1997). Participants sat at a viewing distance of 50 cm, such that the display subtended approximately 39.15° by 28.02° of visual angle. Each participant was required to complete two tasks in the following order: WM task and categorization task.
+
+WM task in Experiment 1a
+
+The stimulus for the WM task was one colored disk. The surface color C1 was randomly selected from 23 colors (130°–240°; step size, 5°) from the green–blue range in the CIELAB space (L = 54; radius = 29) (Figure 1A), which only varied in hue. All of the color stimuli from the WM task were then used in the categorization task. In the WM task, each trial began with a fixation at the center of the screen for 1000 ms inside a rectangular area (Figure 1B). After that, one colored disk was presented in the center for 150 ms (presentation stage), followed by a 50-ms color mask (masking stage). The mask was a square with the same length as the diameter of the color stimulus (Figure 1C). The RGB values of each pixel of the mask were randomly and independently generated from a normal distribution with a mean of 128 and a standard deviation of 50. Then, a blank screen was presented for 750 ms (delay stage). After the delay stage, a color wheel was presented on the screen (response stage), and the participants clicked on the color wheel to report the hue that most closely resembled the remembered color. The participants could change their responses by clicking on different locations on the color wheel, and the hue clicked was displayed at the center. The color wheel was rotated randomly on each trial to prevent position–color association. There were 368 trials in total.
+
+Figure 1.
+
+Open in a new tab
+
+Stimuli and tasks in Experiment 1. (A) Hue ranges of two chromatic colors used for the WM task. (B) Procedure for the WM task. (C) Illustration of the color mask. (D) Procedure for the categorization task.
+
+WM task in Experiment 1b
+
+The stimuli for the WM task were two disks whose surface colors consisted of two chromatic colors (C1, C2). The color C1 was randomly selected from 23 colors (130°–240°; step size, 5°) from the green–blue range in the CIELAB space (L = 54; radius = 29) (Figure 1A), which only varied in hue. The color C2 was 15° (small distance) or 30° (large distance) larger than C1, thus ranging from 145° to 270°. The colors C1 and C2 had equal probabilities of being the target or the distractor color. In other words, the hue degree of the target color was larger than the distractor color on half the trials and smaller on the other half. All of the color stimuli from the WM task were then used in the categorization task.
+
+In the WM task, each trial began with a fixation at the center of the screen for 1000 ms inside a rectangular area (Figure 1B). After that, two disks with two surface colors C1 and C2 were presented at two locations for 150 ms (presentation stage), followed by a 50-ms mask (masking stage). Then, a blank screen was presented for 750 ms (delay stage). After the delay stage, one of the locations was given a cue for 50 ms instructing which of the two stimuli was the target (cueing stage). A color wheel was presented on the screen (response stage), and the participants clicked on the color wheel to report the hue that most closely resembled the remembered color. The participants could change their responses by clicking on different locations on the color wheel, and the hue clicked was displayed at the center. The color wheel was rotated randomly on each trial to prevent position–color association. There were 368 trials in total. Trials from small distance and large distance conditions were mixed and presented in a random order for each participant.
+
+Categorization task
+
+In the categorization task, each trial began with a fixation at the center of the screen for 1000 ms. Then one colored disk was presented in the screen center. The participants were asked to make two judgments. First, they had to decide whether the color was “green” or “blue” by pressing “J” or “M” on the keyboard. After that, they had to rate how typical this color was as a category example by key presses on a five-point scale (1, not typical at all; 5, very typical). There were 174 trials in total (six trials for each color).
+
+Results
+
+Category prototypes and boundary
+
+Figures 2A and 2C plot the results of the categorization task in Experiments 1a and 1b. For each experiment, we first calculated the category boundary and prototypes at the group level. The average proportion of “blue” responses was fitted with a psychometric function defined as 1/(1 + exp(−(x − α)/β)), where α is the threshold (estimated value at which “blue” would be reported half of the time)—that is, the green–blue boundary (Figure 2A). The group boundary was 191.7° (95% confidence interval [CI], 190.7°–192.7°) in Experiment 1a, according to which we divided the color stimuli into two categories: green (145°–190°) and blue (195°–270°). The group boundary was 195.1° (95% CI, 194.4°–195.7°) in Experiment 1b (Figure 2C), according to which we divided the color stimuli into two categories: green (145°–195°) and blue (200°–270°).
+
+Figure 2.
+
+Open in a new tab
+
+Results of the categorization task in Experiments 1. (A) The green–blue boundary in Experiment 1a. (B) The location of the peak of the curve indicates the value of the color stimulus with the greatest typicality (i.e., the category prototype). The estimated prototypes were 144.0° (green) and 235.9° (blue) in Experiment 1a. (C) The green–blue boundary in Experiment 1b. (D) The estimated prototypes were 147.9° (green) and 234.0° (blue) in Experiment 1b.
+
+To compute category prototypes, we fitted the average typicality ratings with von Mises functions: f(x)=exp(k×[cos(x-μ)])[2×π×I0(k)×m]+b. The von Mises distribution is considered to be the circular analog of the normal distribution and thus was used because the color space is circular. In this model, the value of x corresponds to the location of the color stimuli in color space (i.e., hue degree). This function included four free parameters: µ (mean parameter), k (standard deviation parameter), m (modulation depth), and b (baseline). The mean parameter µ determines the location of the peak of the curve, and thus it indicates the value of the color stimulus with the greatest typicality (i.e., the category prototype). The model fitting was applied separately for each color category (green, blue) and each experiment. The estimated prototypes were 144.0° (95% CI, 141.9°–146.1°) for green and 235.9° for blue (95% CI, 234.4°–237.4°) in Experiment 1a (Figure 2B), and they were 147.9° (95% CI, 145.0°–150.9°) and 234.0° (95% CI, 233.1°–234.9°) in Experiment 1b (Figure 2D). Figures 2B and 2D plot the group-level boundary and typicality rating. Because there were individual differences in color categorization, there were infrequent cases where subjects classified a stimulus within the group-level boundaries of one color category as the other category (e.g., a “blue” classified as “green”). To give a clear picture of the individual differences, we additionally plot individual typicality ratings in the Supplementary Materials (Supplementary Figure S1).
+
+Category effects in WM bias in Experiment 1a
+
+Figure 3A plots the distribution of mean reported errors (reported hue value minus target hue value) as a function of hue in Experiment 1a. We hypothesized that the color positions relative to the category prototypes (counterclockwise or clockwise) would influence the WM bias if the color WM is biased toward or away from the category prototypes. To test this category effect, we divided the color stimuli into four groups according to their category membership and positions relative to the category prototypes (Figure 3B): green colors counterclockwise to the prototype, green colors clockwise to the prototype, blue colors counterclockwise to the prototype, and blue colors clockwise to the prototype. As shown in Figure 3A, the colors located counterclockwise to the category prototypes were reported with greater positive errors than colors clockwise to the prototypes, suggesting that color WM is attracted toward the category prototypes. A 2 (color category: green or blue) × 2 (category position: counterclockwise or clockwise) repeated-measures analysis of variance (ANOVA) was conducted on the reported errors (Figure 3C). We found a significant interaction effect, F(1, 19) = 22.44, p < 0.001, partial η2 = 0.542, and significant main effects of color category, F(1, 19) = 10.43, p = 0.004, partial η2 = 0.354, and category position, F(1, 19) = 163.16, p < 0.001, partial η2 = 0.896. Further simple-effect analyses revealed that the category position significantly influenced the WM bias for both green and blue colors: green, t(19) = 5.14, p < 0.001, Cohen's d = 1.150; blue, t(19) = 12.24, p < 0.001, Cohen's d = 2.737. The effect of category position was more pronounced for blue colors than green colors, which is probably associated with the uneven distribution of color ranges across color categories. The green category had a wider color range, and the blue category had a narrower color range. Consequently, the WM bias for green colors changed less drastically as a function of hue than for blue colors.
+
+Figure 3.
+
+Open in a new tab
+
+Results for Experiment 1. (A) The distribution of mean reported errors (reported hue minus target) as a function of hue in Experiment 1a. (B) Condition assignment, where the color stimuli were divided into four groups based on their category membership and position relative to the category prototypes. (C) Category effect in Experiment 1a. (D) The distribution of mean reported errors (reported hue value minus target value) as a function of hue value in Experiment 1b. (E) Category effect in Experiment 1b. (F) Inter-item effect in Experiment 1b. *p < 0.05, **p < 0.01, ***p < 0.001.
+
+Category and inter-item effects in WM bias in Experiment 1b
+
+We first examined whether and how color category and inter-item interaction influence WM bias independently in Experiment 1b. Figure 3D plots the distribution of mean reported errors (reported hue value minus target hue value) as a function of hue. As in Experiment 1a, we divided the color stimuli into four groups according to their category membership and positions relative to the category prototypes (Figure 3B). Consistent with the findings in Experiment 1a, the colors located counterclockwise to the category prototypes were reported with greater positive errors than colors located clockwise to the prototypes, suggesting that color WM is attracted toward the category prototypes. However, the category effects in Experiment 1b were less obvious compared to Experiment 1a, because the mean reported errors were more uniformly distributed as a function of hue value. A 2 (color category: green or blue) × 2 (category position: counterclockwise or clockwise) repeated-measures ANOVA was conducted on the reported errors (Figure 3E). We found a significant interaction effect, F(1, 20) = 11.713, p = 0.003, partial η2 = 0.369, and main effect of position, F(1, 20) = 24.44, p < 0.001, partial η2 = 0.550. The main effect of color category was not significant, F(1, 20) = 0.81, p = 0.38, partial η2 = 0.039. Further simple-effect analyses revealed that the category position significantly influenced WM bias for blue colors, t(20) = 5.98, p < 0.001, Cohen's d = 1.304, but not green colors, t(20) = 1.82, p = 0.083, Cohen's d = 0.398.
+
+Figure 3F plots the mean reported errors when the relative position of the target color to the distractor color on the green–blue scale was varied (counterclockwise to distractor vs. clockwise to distractor). Note that leftward positions mean smaller hue values and rightward positions mean larger hue values. The target color was reported with greater positive errors when the target was clockwise to the distractor compared to when the target was counterclockwise to the distractor. Paired t-tests revealed significant differences between these two conditions, t(20) = 3.05, p = 0.006, Cohen's d = 0.666. This finding suggested that these two concurrent items repel each other.
+
+Co-effects of color category and inter-item interaction in Experiment 1b
+
+We then examined the co-effects of color category and inter-item interaction in WM bias (Figures 4A and 4B). A 2 (color category: green or blue) × 2 (category position: counterclockwise to prototype or clockwise to prototype) × 2 (target–distractor position: target counterclockwise to distractor or target clockwise to distractor) repeated-measures ANOVA was conducted on the reported errors, which revealed a significant three-way interaction, F(1, 20) = 13.36, p = 0.002, partial η2 = 0.401. Hence, we tested the effects of category position and target–distractor position for green and blue colors separately. For green colors, the repeated-measures ANOVA (category position: counterclockwise to prototype or clockwise to prototype; target–distractor position: target counterclockwise to distractor or target clockwise to distractor) suggested a significant interaction, F(1, 20) = 9.71, p = 0.005, partial η2 = 0.327. Further analyses revealed that category position significantly influenced color WM when the target color was counterclockwise to the distractor (p < 0.001), but not the other way around (p = 0.256). Target–distractor position significantly influenced color WM regardless of the category position of the target (p < 0.01). For blue colors, repeated-measures ANOVA (category position: counterclockwise to prototype or clockwise to prototype; target–distractor position: target counterclockwise to distractor or target clockwise to distractor) also suggested a significant interaction, F(1, 20) = 7.77, p = 0.011, partial η2 = 0.280. Further analyses revealed that category position significantly influenced color WM regardless of the target–distractor position (p < 0.001). Target–distractor position significantly influenced color WM when the target was counterclockwise to the category prototype (p = 0.005) but not when it was clockwise to the prototype (p = 0.203). We believe that the differential effects of category position and target–distractor position can be attributed to the stimulus-specific variations in category effects (Bae et al., 2015). Inter-item interaction could be less pronounced for the color stimuli with great category bias and more obvious for those with small category bias. In summary, these results suggest that color category and inter-item interaction do not influence color WM in parallel but codependently.
+
+Figure 4.
+
+Open in a new tab
+
+The co-effects of color category and inter-item interaction in WM bias in Experiment 1b. (A) The distribution of mean reported errors (reported hue minus target) as a function of hue when the target–distractor position was varied. (B) Category and inter-item effects for the green and blue category. The black arrows indicate the direction of the category effect (leftward means clockwise) for the target color, and the orange arrows indicate the direction of the inter-item effect. *p < 0.05, **p < 0.01, ***p < 0.001.
+
+Additional analyses: Central tendency bias and serial bias in Experiment 1
+
+Our study used a limited sample space, which created a risk of biased responses, such as the central tendency bias (i.e., regression toward the mean). To test whether there was a central tendency bias and how it may interact with the bias of interest (i.e., category and inter-item bias), we analyzed the error data from Experiment 1b using multiple linear regression. We first built a model (termed Model A) with category position (counterclockwise to prototype or clockwise to prototype) and target–distractor position (target counterclockwise to distractor or target clockwise to distractor) as predictive variables. The data for all participants were pooled together. On the basis of Model A, we constructed a new model with an additional variable of actual color value (termed Model A.1). We assumed that a central tendency bias would be manifested by a negative correlation between the actual color value and the reported errors (Olkkonen, McCarthy, & Allred, 2014). In the presence of a central tendency, a significant main effect of the actual color value was anticipated, with Model A.1 outperforming Model A.1. The results of regression analysis (Supplementary Tables S1 and S2) showed that Model A was statistically significant, F(2, 7725) = 189.63, p < 0.001, and accounted for 4.7% of the variance in reported error (R2 = 0.047). Both category position (p < 0.001) and target–distractor position (p < 0.001) were found to be significant predictors of reported error. Model A.1 was found to be statistically significant, F(3, 7724) = 169.43, p < 0.001, and accounted for 6.1% of the variance in reported error (R2 = 0.061). All variables, including category position (p < 0.001), target–distractor position (p < 0.001), and actual color value (p < 0.001), were found to be significant predictors of reported error. The results from Experiment 1b suggest that the actual color value negatively predicts the reported error of the target, indicating the presence of central tendency bias. However, the presence of central tendency bias did not influence the main results of our study. After including the variable of actual color value in the model, we still observed significant category and inter-item effects.
+
+We additionally investigated serial dependence effects in our study. To probe the presence of serial dependence effects, we tested whether the target representation in the current trial was attracted to or repulsed by the target color in the previous trial. We compared the mean reported errors when the target color in the previous trial was clockwise versus counterclockwise to the target color in the current trial. As shown in Supplementary Figure S2, the target color was reported with greater positive errors when the target color in the current trial was clockwise (i.e., smaller hue value) to the target color in the previous trial compared with when the target color in the current trial was counterclockwise (i.e., larger hue value) to the target color in the previous trial, indicating attraction bias in both experiments. Repeated-measures ANOVA (current or previous position: clockwise or counterclockwise; experiment: Experiment 1a or Experiment 1b) revealed a significant effect of current–previous position, F(1, 39) = 14.89, p < 0.001, partial η2 = 0.276. Neither the effect of experiment, F(1, 39) = 0.014, p = 0.908, partial η2 = 0.000, nor interaction, F(1, 39) = 3.27, p = 0.078, partial η2 = 0.077, was significant. These results suggest that the target representation in the current trial was attracted by the target color in the previous trial, no matter whether the target color was concurrent with another color (Experiment 1b) or not (Experiment 1a).
+
+Discussion
+
+Experiment 1 suggested that the WM representation of the target color is biased toward category prototypes and away from the distractor color simultaneously held in WM, indicating the presence of categorical biases and inter-item biases in color WM. Furthermore, we found that the weights of these two biases depend on specific color categories. For green colors, the bias caused by inter-item interaction was persistent regardless of the category position of the target, whereas the category bias was only observed when the target was pushed counterclockwise by the distractor. For blue colors, the category bias was persistent regardless of the position of the target relative to the distractor, whereas the bias caused by inter-item interaction was only observed when the target was counterclockwise to the category prototype. The additional analysis showed the presence of a central tendency bias and a serial bias in Experiment 1. The target representation in the current trial was drawn to the target color in the previous trial and regressed toward the mean color value at the same time, but these biases have not influenced our main results. One may wonder whether categorical biases and inter-item biases would generalize to other color categories because we used only a limited number of color samples in Experiment 1. Hence, we conducted Experiment 2 where the purple–pink range was used for stimulus sampling. In addition, Experiment 2 was also intended to investigate whether these effects derive from a perceptual or mnemonic process by implementing both delayed and undelayed estimation procedures in the WM task.
+
+Experiment 2
+
+The aim of Experiment 2 was twofold. First, we intended to examine whether the category and inter-item effects observed in Experiment 1 would generalize to other color categories. Second, Experiment 2 aimed to investigating whether these effects derive from a perceptual or mnemonic process. In this experiment, we used a purple–pink range for stimulus sampling and employed both delayed and undelayed estimation procedures (Bae et al., 2015). We hypothesized that the effect would be more exaggerated with a delayed estimation procedure than an undelayed estimation procedure if the effects had mnemonic origins.
+
+Methods
+
+Participants
+
+Twenty-one participants (13 males; mean age, 23.67 years old) participated in Experiment 2. All participants reported having normal or corrected-to-normal vision. All of them had normal color vision. The participants provided consent before the experiment. The experiment was approved by the Ethics Committee at Beihang University, Beijing, China.
+
+Stimuli and procedure
+
+The stimuli and procedure were identical to Experiment 1b except for the following changes. The color C1 was randomly selected from among 26 colors (270°–345°; step size, 3°) from the purple–pink range in the CIELAB space (L = 54; radius = 29) (Figure 1A) and only varied in hue. The color C2 was 30° larger than C1, thus ranging from 300° to 375°. As in Bae et al. (2015), we implemented both delayed and undelayed estimation procedures in the WM task. For delayed estimation, there was a delay of 1000 ms after the mask presentation. For undelayed estimation, the color wheel for response was presented immediately after the mask. There were two blocks for each estimation procedure, and the order of the two estimation procedures was balanced across participants. Each participant completed four blocks of 156 trials, totaling 624 trials. The categorization procedure was identical to Experiment 1 except that the participants decided whether the color was “purple” or “pink” rather than “green” or “blue.”
+
+Results
+
+Category prototypes and boundary
+
+As in Experiment 1, we first calculated category boundary and prototypes at the group level in Experiment 2 (Figures 5A and 5B). The group boundary was 325.4° (95% CI, 290.9°–353.9°), according to which we divided the color stimuli into two categories: purple (270°–324°) and pink (327°–375°). The estimated purple prototype was 310.4° (95% CI, 309.2°–311.7°), and the estimated pink prototype was 351.6° (95% CI, 349.8°–353.3°).
+
+Figure 5.
+
+Open in a new tab
+
+Results in Experiment 2. (A) The purple–pink boundary. (B) The location of the peak of the curve indicates the value of the color stimulus with the greatest typicality (i.e., the category prototype). The estimated prototypes are 314.0° (purple) and 351.6° (pink). (C) The distribution of mean reported errors (reported hue minus target) as a function of hue. (D) Category effect. (E) Inter-item effect in Experiment 1b. (F) The co-effects of color category and inter-item interaction in WM bias for delayed and undelayed estimation. *p < 0.05, **p < 0.01, ***p < 0.001.
+
+Category and inter-item effects for purple and pink
+
+Figure 5C plots the distribution of mean reported errors (reported hue value minus target hue value) as a function of hue in Experiment 2. As in Experiment 1, we divided the color stimuli into two groups according to their category membership and positions relative to the category prototypes: purple colors clockwise to the prototype, purple colors counterclockwise to the prototype, pink colors clockwise to the prototype, pink colors counterclockwise to the prototype. Figure 5D plots the mean reported errors of the target color for two categories when category position was varied. The pattern of the category effect was distinct from that in Experiment 1. The colors located clockwise to the category prototypes were reported with greater positive errors than colors located counterclockwise to the prototypes, suggesting that color WM is pushed away from the category prototypes. We conducted a 2 (color category: purple or pink) × 2 (category position: clockwise to prototype or counterclockwise to prototype) repeated-measures ANOVA on the reported errors. We found a significant interaction effect, F(1, 20) = 14.59, p < 0.001, partial η2 = 0.422, and significant main effects of color category, F(1, 20) = 14.00, p < 0.001, partial η2 = 0.412, and category position, F(1, 20) = 35.80, p < 0.001, partial η2 = 0.642. Further simple-effect analyses revealed that the category position significantly influenced WM bias for purple colors but not pink colors: purple, t(20) = 6.74, p < 0.001, Cohen's d = 1.471; pink, t(20) = 0.361, p = 0.722, Cohen's d = 0.079.
+
+The pattern of inter-item effect was consistent with that observed in Experiment 1 (Figure 5E). The target color was reported with greater positive errors when the target was clockwise to the distractor compared with when the target was counterclockwise to the distractor. Paired t-tests revealed significant differences between these two conditions, t(20) = 11.73, p < 0.001, Cohen's d = 2.561. It suggested that these two concurrent items repel each other.
+
+Co-effects of color category and inter-item interaction: Delayed versus undelayed estimation
+
+Then we investigated whether categorical and inter-item effects would be influenced by delayed versus undelayed estimation (Figure 5F). After pooling two categories together, we conducted a 2 (delay: delayed or undelayed) × 2 (category position: clockwise to prototype or counterclockwise to prototype) × 2 (target–distractor position: target counterclockwise to distractor or target clockwise to distractor) repeated-measures ANOVA on the reported mean errors. We found a significant interaction effect between category position and target–distractor position, F(1, 20) = 21.41, p < 0.001, partial η2 = 0.517, replicating the findings in Experiment 1b. Target–distractor position also significantly influenced the reported error of the target, F(1, 20) = 130.39, p < 0.001, partial η2 = 0.867, but not category position, F(1, 20) = 0.03, p = 0.859, partial η2 = 0.002. Further analyses revealed that category position significantly influenced color WM regardless of the target–distractor position (p < 0.01). Target–distractor position significantly influenced color WM regardless of the category position of the target (p < 0.001). The interaction between category position and target–distractor position was mainly caused by a greater inter-item effect for the target colors that were counterclockwise to the prototype than for those clockwise to the prototype.
+
+Importantly, we found no evidence of delay effects. The main effect of delay was not significant, and the variable of delay did not interact with other variables (p > 0.1). In other words, none of the category effects, inter-item effects, or their interaction was modulated by whether the recall was immediate or delayed, suggesting perceptual origins for these effects. The finding that category effects are not modulated by delay is surprising, as Bae et al. (2015) revealed greater category bias for delayed estimation than undelayed estimation. We suspected that the null effect of delay on category effect could be associated with the insignificant category biases in the pink category observed earlier. Hence, we assessed the effect of delay separately for the purple and pink categories. The category effect for each color category was quantified by the differences in reported errors between the two category position conditions (counterclockwise to prototype minus clockwise to prototype). We found that, for the purple category, delayed recall induced marginally significantly greater category biases than undelayed recall, t(20) = 2.04, p = 0.055, Cohen's d = 0.444. No difference was found for the pink category between the two delay conditions, t(20) = 0.69, p = 0.496, Cohen's d = 0.151. Even though there is some evidence that the category effect was modulated by immediate versus delayed recall, it is noteworthy that the category effect was present for undelayed estimation, in favor of a perceptual origin.
+
+Discussion
+
+We found in Experiment 2 that inter-item biases were not limited to green and blue categories and can be generalized to other color categories. Interestingly, we revealed category bias for the purple category but not the pink category. The insignificant category effect for the pink category might be associated with the category typicality of the color samples used in this experiment. As is shown in Figure 5B, the ratings of category typicality of the pink colors are more homogeneously distributed, compared to colors of other categories (e.g., purple, green). Furthermore, Experiment 2 revealed that the category and inter-item biases may arise from perceptual processes instead of mnemonic processes. However, the category bias, present for undelayed estimation, is also influenced by whether or not the recall is delayed. For the purple category, delayed recall induced greater category biases than undelayed recall, consistent with Bae et al. (2015).
+
+General discussion
+
+Results from our study suggested that the WM representation of the target color is biased toward category prototypes and away from the distractor color simultaneously held in WM, indicating both categorical biases and inter-item biases in color WM. More importantly, these two types of bias interact with each other, and the weights of these two biases depend on the specific color category of the target, as well as the position within its category. Furthermore, we found that the inter-item biases may arise from perceptual processes instead of mnemonic processes because the magnitudes of the inter-item biases were comparable for the delayed and undelayed estimations. In contrast, the category bias appeared with undelayed recall but increased when the recall was delayed.
+
+In contrast to previous studies that separately investigated categorical bias and inter-item interaction in color WM (Esposito et al., 2023; Jabar & Fougnie, 2022; Jia et al., 2023; Langlois et al., 2021; Sampaio et al., 2020; Sreenivasan & Jha, 2007), the current study is the first, to our knowledge, to explore their interactions. First, our results suggested the emergence of both biases when two items are held in WM, and these biases are not limited to specific color categories. The target color is attracted toward (e.g., green) or repelled from (e.g., purple) category prototypes. This finding was consistent with previous studies that have reported similar systematic biases for color and orientation WM due to learned priors (Bae et al., 2015; Bae & Luck, 2019; Pratte et al., 2017; Wei & Stocker, 2015). In addition to the category effect, we also found a significant inter-item interaction effect such that the two color items in WM repel each other. This finding is in accordance with some previous studies on the inter-item interaction effect (Bae & Luck, 2017; Golomb, 2015; Rademaker et al., 2015; Rauber & Treue, 1998; Rideaux & Edwards, 2016). However, previous research has found inter-item interactions in the form of attraction (Brady & Alvarez, 2011; Huttenlocher et al., 1991; Park & Zhang, 2024) instead of the repulsion present in our study. This discrepancy can be explained by the view of memory fidelity (Chunharas, Rademaker, Brady, & Serences, 2022; Lively, Robinson, & Benjamin, 2021). WM items with high memory fidelity tend to repel representations of similar items, and those with low memory fidelity tend to attract representations of similar items (Chunharas et al., 2022; Lively et al., 2021). As this study presented only two color items for memory, the participants were able to effectively process the color information. Consequently, the WM representation of the color items had relatively high memory fidelity, resulting in a repulsion effect during inter-item interaction.
+
+More importantly, our study suggested that these two effects are not simply additive but rather flexibly interact with one another. The interaction between category and inter-item effects depends on the specific color category of the target and the specific position within its color category. Bayesian theories of perception suggest that the perception or recall of colors incorporates priors and produces perceptual biases and that the weight of the prior is adjusted according to the contextual content. Numerous studies have shown that Bayesian priors can be adapted to changed stimulus environments occurring over short time scales (Adams et al., 2004; Berniker et al., 2010; Chalk et al., 2010; Körding & Wolpert, 2004). These theories can explain our finding that the weight of the category priors was not fixed but varied depending on the concurrent memoranda. Furthermore, the results of Experiment 2 revealed that both categorical and inter-item effects may arise from perceptual processes. Brouwer and Heeger (2013) proposed that the fine-grained neural color space in visual cortex can be warped into a categorical space during active color categorization. This categorical clustering is attributed to a color-specific gain change, and the gain of each neuron changes as a function of its selectivity relative to the category prototype. This categorical space may be induced not only by active color categorization but also by color estimation, delayed or not (Bae et al., 2015). This explains why we observe category bias for both immediate and delayed estimation. When there is a concurrent color representation, inter-item bias is superimposed on category bias. The addition of these two effects contains non-uniformities and is modulated by the specificity of the target color within the feature space (Schurgin, Wixted, & Brady, 2020). The inter-item bias can be explained by the underlying neural mechanisms of lateral inhibition (Blakemore, Carpenter, & Georgeson, 1970). The lateral inhibition explanations propose that visual features (like color) may be represented in a map-like manner, where neighboring neurons encode neighboring parts of the feature space. Lateral inhibitory connections between these neurons help to enhance the precision of feature representations. Consequently, if similar features are present, and their representations are coded by adjacent neurons, these neurons may inhibit each other. As a result, the neurons representing this similar region of feature space become relatively suppressed, leading to a bias that pushes the feature representations apart.
+
+There is some evidence that the category bias is modulated by delayed or undelayed estimation. Delayed recall leads to greater category bias than undelayed recall for the purple category but not the pink category. The finding that category bias increased under delayed recall is consistent with previous findings (Bae et al., 2015; Yan, Christophel, Allefeld, & Haynes, 2023). Even though the category bias emerges for immediate recall, an extended duration leads to a more categorical encoding of the stimuli (Yan et al., 2023). In addition to the biases of interest, the color WM was subject to other biases in our study. We revealed the emergence of a central tendency bias and a serial dependence bias. Specifically, the target representation in the current trial was attracted to the target color in the previous trial and biased toward the mean color value in the meantime. Also, we observed that the target representation in Experiment 1a and 1b were positively biased overall but not in Experiment 2 (Supplementary Figure S3). This difference may lie in the distinct color sampling procedures between these two experiments. In Experiment 1, hues were sampled from the blue–green part of the CIELAB space, whereas the purple–pink part was sampled in Experiment 2. The positive bias in hue estimation was also reported in a previous study (Experiment 2 in Olkkonen et al., 2014) in which the blue–green range was used. However, these biases were not effects of interest in our study and did not influence our main results. Future work may choose to quantify the biases of different sources, including central tendency bias and serial dependence.
+
+Supplementary Material
+
+Supplement 1
+
+jovi-24-9-5_s001.docx (471.4KB, docx)
+
+Acknowledgments
+
+Supported by the Natural Science Foundation of Jiangsu Province (BK20230489) and Social Science Foundation of Jiangsu Province (23YYC005).
+
+Commercial relationships: none.
+
+Corresponding authors: Mengdan Sun; Chundi Wang.
+
+Emails: mengdansun@suda.edu.cn; wangchundi@buaa.edu.cn.
+
+Address: Department of Psychology, Soochow University, Suzhou, China; Department of Psychology, School of Humanities and Social Sciences, Beihang University, Beijing, China.
+
+References
+
+Adams, D. C., Rohlf, F. J., & Slice, D. E. (2004). Geometric morphometrics: Ten years of progress following the ‘revolution’. Italian Journal of Zoology,
+71(1), 5–16, 10.1080/11250000409356545. [DOI] [Google Scholar]
+
+Bae, G.-Y. (2022). Breaking the cardinal rule: The impact of inter-item interaction and attentional priority on the cardinal biases in orientation working memory. Attention, Perception, & Psychophysics,
+84(7), 2186–2194, 10.3758/s13414-021-02374-2. [DOI] [PubMed] [Google Scholar]
+
+Bae, G.-Y., & Luck, S. J. (2017). Interactions between visual working memory representations. Attention, Perception, & Psychophysics,
+79(8), 2376–2395, 10.3758/s13414-017-1404-8. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Bae, G.-Y., & Luck, S. J. (2019). Reactivation of previous experiences in a working memory task. Psychological Science,
+30(4), 587–595, 10.1177/0956797619830398.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Bae, G.-Y., Olkkonen, M., Allred, S. R., & Flombaum, J. I. (2015). Why some colors appear more memorable than others: A model combining categories and particulars in color working memory. Journal of Experimental Psychology: General,
+144(4), 744–763, 10.1037/xge0000076.
+[DOI] [PubMed] [Google Scholar]
+
+Berniker, M., Voss, M., & Kording, K. (2010). Learning priors for Bayesian computations in the nervous system. PLoS One,
+5(9), e12686, 10.1371/journal.pone.0012686.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Blakemore, C., Carpenter, R. H. S., & Georgeson, M. A. (1970). Lateral inhibition between orientation detectors in the human visual system. Nature,
+228(5266), 37–39, 10.1038/228037a0.
+[DOI] [PubMed] [Google Scholar]
+
+Brady, T. F., & Alvarez, G. A. (2011). Hierarchical encoding in visual working memory: Ensemble statistics bias memory for individual items. Psychological Science,
+22(3), 384–392, 10.1177/0956797610397956.
+[DOI] [PubMed] [Google Scholar]
+
+Brainard, D. H. (1997). The Psychophysics Toolbox. Spatial Vision,
+10(4), 433–436, 10.1163/156856897X00357.
+[DOI] [PubMed] [Google Scholar]
+
+Brainard, D. H., Pelli, D. G., & Robson, T. (2002). Display characterization. In Hornak J. P. (Ed.), Encyclopedia of imaging science and technology (pp. 172–188). New York: Wiley, 10.1002/0471443395.img011. [DOI] [Google Scholar]
+
+Brouwer, G. J., & Heeger, D. J. (2013). Categorical clustering of the neural representation of color. The Journal of Neuroscience,
+33(39), 15454–15465, 10.1523/JNEUROSCI.2472-13.2013.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Chalk, M., Seitz, A. R., & Series, P. (2010). Rapidly learned stimulus expectations alter perception of motion. Journal of Vision,
+10(8):2, 1–18, 10.1167/10.8.2. [DOI] [PubMed] [Google Scholar]
+
+Chunharas, C., Rademaker, R. L., Brady, T. F., & Serences, J. T. (2022). An adaptive perspective on visual working memory distortions. Journal of Experimental Psychology: General,
+151(10), 2300–2323, 10.1037/xge0001191.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Esposito, A., Chiarella, S. G., Raffone, A., Nikolaev, A. R., & Van Leeuwen, C. (2023). Perceptual bias contextualized in visually ambiguous stimuli. Cognition,
+230, 105284, 10.1016/j.cognition.2022.105284.
+[DOI] [PubMed] [Google Scholar]
+
+Foerster, R. M., & Schneider, W. X. (2020). Oculomotor capture by search-irrelevant features in visual working memory: On the crucial role of target–distractor similarity. Attention, Perception, & Psychophysics,
+82(5), 2379–2392, 10.3758/s13414-020-02007-0. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Golomb, J. D. (2015). Divided spatial attention and feature-mixing errors. Attention, Perception, & Psychophysics,
+77(8), 2562–2569, 10.3758/s13414-015-0951-0. [DOI] [PubMed] [Google Scholar]
+
+Hu, L., Wang, C., Talhelm, T., & Zhang, X. (2021). Distinguishing the neural mechanism of attentional control and working memory in feature-based attentive tracking. Psychophysiology,
+58(2), e13726, 10.1111/psyp.13726.
+[DOI] [PubMed] [Google Scholar]
+
+Huttenlocher, J., Hedges, L. V., & Duncan, S. (1991). Categories and particulars: Prototype effects in estimating spatial location. Psychological Review,
+98(3), 352–376, 10.1037/0033-295X.98.3.352.
+[DOI] [PubMed] [Google Scholar]
+
+Jabar, S. B., & Fougnie, D. (2022). How do expectations change behavior? Investigating the contributions at encoding versus decision-making. Journal of Experimental Psychology: Learning, Memory, and Cognition,
+48(2), 226–241, 10.1037/xlm0001055.
+[DOI] [PubMed] [Google Scholar]
+
+Jia, L., Cheng, M., Lu, J., Wu, Y., & Wang, J. (2023). Context consistency improves ensemble perception of facial expressions. Psychonomic Bulletin & Review,
+30(1), 280–290, 10.3758/s13423-022-02154-5.
+[DOI] [PubMed] [Google Scholar]
+
+Körding, K. P., & Wolpert, D. M. (2004). Bayesian integration in sensorimotor learning. Nature,
+427(6971), 244–247, 10.1038/nature02169.
+[DOI] [PubMed] [Google Scholar]
+
+Langlois, T. A., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2021). Serial reproduction reveals the geometry of visuospatial representations. Proceedings of the National Academy of Sciences, USA,
+118(13), e2012938118, 10.1073/pnas.2012938118. [DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Lee, H. J., & Cho, Y. S. (2019). Memory facilitation for emotional faces: Visual working memory trade-offs resulting from attentional preference for emotional facial expressions. Memory & Cognition,
+47(6), 1231–1243, 10.3758/s13421-019-00930-8.
+[DOI] [PubMed] [Google Scholar]
+
+Lively, Z., Robinson, M. M., & Benjamin, A. S. (2021). Memory fidelity reveals qualitative changes in interactions between items in visual working memory. Psychological Science,
+32(9), 1426–1441, 10.1177/0956797621997367.
+[DOI] [PubMed] [Google Scholar]
+
+McKinley, G. L., Peterson, D. J., & Hout, M. C. (2023). How does searching for faces among similar-looking distractors affect distractor memory?
+Memory & Cognition,
+51(6), 1404–1415, 10.3758/s13421-023-01405-7.
+[DOI] [PubMed] [Google Scholar]
+
+Olkkonen, M., McCarthy, P. F., & Allred, S. R. (2014). The central tendency bias in color perception: Effects of internal and external noise. Journal of Vision,
+14(11):5, 1–15, 10.1167/14.11.5. [DOI] [PubMed] [Google Scholar]
+
+Park, H.-B., & Zhang, W. (2024). The dynamics of attentional guidance by working memory contents. Cognition,
+242, 105638, 10.1016/j.cognition.2023.105638.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Pelli, D. G. (1997). The VideoToolbox software for visual psychophysics: Transforming numbers into movies. Spatial Vision,
+10(4), 437–442, 10.1163/156856897X00366.
+[DOI] [PubMed] [Google Scholar]
+
+Pratte, M. S., Park, Y. E., Rademaker, R. L., & Tong, F. (2017). Accounting for stimulus-specific variation in precision reveals a discrete capacity limit in visual working memory. Journal of Experimental Psychology: Human Perception and Performance,
+43(1), 6–17, 10.1037/xhp0000302.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Rademaker, R. L., Bloem, I. M., De Weerd, P., & Sack, A. T. (2015). The impact of interference on short-term memory for visual orientation. Journal of Experimental Psychology: Human Perception and Performance,
+41(6), 1650–1665, 10.1037/xhp0000110.
+[DOI] [PubMed] [Google Scholar]
+
+Rauber, H.-J., & Treue, S. (1998). Reference repulsion when judging the direction of visual motion. Perception,
+27(4), 393–402, 10.1068/p270393.
+[DOI] [PubMed] [Google Scholar]
+
+Rideaux, R., & Edwards, M. (2016). The cost of parallel consolidation into visual working memory. Journal of Vision,
+16(6):1, 1–14, 10.1167/16.6.1. [DOI] [PubMed] [Google Scholar]
+
+Sampaio, C., Jones, M., Engelbertson, A., & Williams, M. (2020). Bayesian priors in estimates of object location in virtual reality. Psychonomic Bulletin & Review,
+27(6), 1309–1316, 10.3758/s13423-020-01782-z.
+[DOI] [PubMed] [Google Scholar]
+
+Schurgin, M. W., Wixted, J. T., & Brady, T. F. (2020). Psychophysical scaling reveals a unified theory of visual memory strength. Nature Human Behaviour,
+4(11), 1156–1172, 10.1038/s41562-020-00938-0. [DOI] [PubMed] [Google Scholar]
+
+Spencer, J. P., & Hund, A. M. (2002). Prototypes and particulars: Geometric and experience-dependent spatial categories. Journal of Experimental Psychology: General,
+131(1), 16–37, 10.1037/0096-3445.131.1.16.
+[DOI] [PubMed] [Google Scholar]
+
+Sreenivasan, K. K., & Jha, A. P. (2007). Selective attention supports working memory maintenance by modulating perceptual processing of distractors. Journal of Cognitive Neuroscience,
+19(1), 32–41, 10.1162/jocn.2007.19.1.32.
+[DOI] [PubMed] [Google Scholar]
+
+Taylor, R., & Bays, P. M. (2018). Efficient coding in visual working memory accounts for stimulus-specific variations in recall. The Journal of Neuroscience,
+38(32), 7132–7142, 10.1523/JNEUROSCI.1018-18.2018.
+[DOI] [PMC free article] [PubMed] [Google Scholar]
+
+Wedell, D. H., Hayes, W. M., & Kim, J. (2020). Context effects on reproduced magnitudes from short-term and long-term memory. Attention, Perception, & Psychophysics,
+82(4), 1710–1726, 10.3758/s13414-019-01932-z. [DOI] [PubMed] [Google Scholar]
+
+Wei, X.-X., & Stocker, A. A. (2015). A Bayesian observer model constrained by efficient coding can explain ‘anti-Bayesian’ percepts. Nature Neuroscience,
+18(10), 1509–1517, 10.1038/nn.4105.
+[DOI] [PubMed] [Google Scholar]
+
+Yan, C., Christophel, T. B., Allefeld, C., & Haynes, J.-D. (2023). Categorical working memory codes in human visual cortex. NeuroImage,
+274, 120149, 10.1016/j.neuroimage.2023.120149.
+[DOI] [PubMed] [Google Scholar]
+
+Associated Data
+
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+
+Supplementary Materials
+
+Supplement 1
+
+jovi-24-9-5_s001.docx (471.4KB, docx)
+
+Articles from Journal of Vision are provided here courtesy of Association for Research in Vision and Ophthalmology
+
+ACTIONS
+
+View on publisher site
+
+PDF (2.6 MB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

@@ -1,0 +1,688 @@
+Bright paint makes interior-space surfaces appear farther away | PLOS One
+
+    Skip to main content
+
+Advertisement
+
+  PLOS One
+
+    Publish
+
+      Submissions
+
+    Getting Started
+
+    Submission Guidelines
+
+    Figures
+
+    Tables
+
+    Supporting Information
+
+    LaTeX
+
+    What We Publish
+
+    Preprints
+
+    Revising Your Manuscript
+
+    Submit Now
+
+    Calls for Papers
+
+      Policies
+
+    Best Practices in Research Reporting
+
+    Human Subjects Research
+
+    Animal Research
+
+    Competing Interests
+
+    Disclosure of Funding Sources
+
+    Licenses and Copyright
+
+    Data Availability
+
+    Complementary Research
+
+    Materials, Software and Code Sharing
+
+    Ethical Publishing Practice
+
+    Authorship
+
+    Corrections, Expressions of Concern, and Retractions
+
+      Manuscript Review and Publication
+
+    Criteria for Publication
+
+    Editorial and Peer Review Process
+
+    Editor Center
+
+    Guidelines for Reviewers
+
+    Accepted Manuscripts
+
+    Comments
+
+  Submit Your Manuscript
+
+  Discover a faster, simpler path to publishing in a high-quality journal. PLOS ONE promises fair, rigorous peer review,
+  broad scope, and wide readership – a perfect fit for your research every time.
+
+     Learn More
+
+      Submit Now
+
+      About
+
+    Why Publish with PLOS ONE
+
+    Journal Information
+
+    Staff Editors
+
+    Editorial Board
+
+    Section Editors
+
+    Advisory Groups
+
+    Find and Read Articles
+
+    Publishing Information
+
+    Publication Fees
+
+    Press and Media
+
+    Contact
+
+  Browse
+
+        Search
+        Search
+
+      advanced search
+
+      Browse Subject Areas
+      ?
+
+        Click through the PLOS taxonomy to find articles in your field.
+        For more information about PLOS Subject Areas, click
+          here.
+
+    Loading metrics
+
+  Open Access
+  Peer-reviewed
+
+  Research Article
+
+  Bright paint makes interior-space surfaces appear farther away
+
+Christoph von Castell   ,
+
+    Roles
+    Conceptualization,
+
+    Formal analysis,
+
+    Investigation,
+
+    Methodology,
+
+    Project administration,
+
+    Visualization,
+
+    Writing – original draft
+
+   * E-mail: castell@uni-mainz.de
+  Affiliation
+    Johannes Gutenberg-Universität Mainz, Mainz, Germany
+
+        http://orcid.org/0000-0002-0677-1055
+
+       ⨯
+
+Heiko Hecht,
+
+    Roles
+    Conceptualization,
+
+    Funding acquisition,
+
+    Resources,
+
+    Supervision,
+
+    Writing – review & editing
+
+  Affiliation
+    Johannes Gutenberg-Universität Mainz, Mainz, Germany
+
+       ⨯
+
+Daniel Oberfeld
+
+    Roles
+    Conceptualization,
+
+    Funding acquisition,
+
+    Methodology,
+
+    Resources,
+
+    Supervision,
+
+    Writing – review & editing
+
+  Affiliation
+    Johannes Gutenberg-Universität Mainz, Mainz, Germany
+
+       ⨯
+
+      Bright paint makes interior-space surfaces appear farther away
+
+  Christoph von Castell,
+
+  Heiko Hecht,
+
+  Daniel Oberfeld
+
+      x
+
+        Published: September 5, 2018
+
+https://doi.org/10.1371/journal.pone.0201976
+
+            Article
+
+            Authors
+
+            Metrics
+
+            Comments
+
+    Media Coverage
+
+      Reader Comments
+
+    Figures
+
+  Figures
+
+AbstractPrevious studies have reported that bright ceilings appear higher than dark ceilings, irrespective of the other colorimetric properties of the ceiling color (hue, saturation) and irrespective of the luminance of the remaining room surfaces (walls, floor). In the present study, we expand these findings to width and depth estimates. We presented stereoscopic full-scale room simulations on a head-mounted display and varied the luminance of the side walls, rear wall, and ceiling independently of each other. Participants judged the width and depth of the simulated rooms. Our results show that the perceived spatial layout of a given room is significantly influenced by the luminance of the direct bounding surfaces (e.g., the side walls when judging perceived width) but less affected by the luminance of the other surfaces. In the discussion, we provide an overall picture of effects of surface luminance on the perceived layout of interior spaces and discuss the conclusions in the context of existing interior-design guidelines.
+
+Citation: von Castell C, Hecht H, Oberfeld D (2018) Bright paint makes interior-space surfaces appear farther away. PLoS ONE 13(9):
+           e0201976.
+
+        https://doi.org/10.1371/journal.pone.0201976Editor: Matthew Longo, Birkbeck University of London, UNITED KINGDOMReceived: December 21, 2017; Accepted: July 25, 2018; Published:  September 5, 2018Copyright:  © 2018 von Castell et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.Data Availability: All relevant data are within the paper and its supporting information files.Funding: This study was supported by a grant from Deutsche Forschungsgemeinschaft (DFG): "Innenraumwahrnehmung", HE 2122/10-2 (Heiko Hecht) and OB 346/5-2 (Daniel Oberfeld). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.Competing interests:  The authors have declared that no competing interests exist.
+
+IntroductionIn architecture and interior design, color is an important means to modify the visual experience of interiors such that it meets the users' requirements. Apart from the aesthetic impression they create (e.g., [1–3]), surface colors of interior space affect performance (e.g., [4–8], but see [9]) as well as emotion and well-being (e.g., [10–12]). Surface color is even supposed to have the power to change the room's perceived layout. Experts in architecture and interior design propose consistent and systematic relations between the brightness (perceived luminance [13]; e.g., bright vs. dark) of a surface paint and the perceived position of this surface in space relative to the observer (e.g., [14–18]). Because home improvement and home staging have become very popular during the last decades, it is hardly surprising that expert guidelines regarding the effects of interior color on the perceived layout of interior spaces enjoy great popularity. For example, it is a common DIY recommendation to paint the rear wall of a long and narrow hallway in a darker color than the other room surfaces in order to diminish the perceived depth and, thus, optimize the perceived layout of the unfavorably shaped room (e.g., [19,20]).
+To put it more precisely, architects assume that the luminance of the bounding surfaces (i.e., the room surface(s) that constitute the respective judged spatial dimension: the rear wall in the case of perceived depth, the side walls in the case of perceived width, or the ceiling in the case of perceived height) as well as the luminance of the surrounding surfaces (i.e., the room surfaces neighboring the bounding surfaces; e.g., the rear wall and the ceiling in the case of perceived width) are of importance when one wishes to adjust the perceived layout of a given room. With regard to the bounding surfaces, it is supposed that bright paint makes surfaces appear farther away (as compared to dark paint) and thus increases the perceived extent of the respective room dimension. A rear wall with a bright paint, for example, should then appear farther away than the same rear wall painted in a dark color. In the same line of argumentation, architects also suppose the perceived width of a given room to increase with side-wall luminance and the perceived height to increase with ceiling luminance (e.g., [14], pp. 98–100; [17], pp. 106–108; [15], p. 53). With regard to the paint of the surrounding surfaces, architects implicate an effect of the luminance contrast with the bounding surfaces. For the example of the narrow hallway, the shortening effect of a dark-painted rear-wall on perceived depth is supposed to be more pronounced when the side walls and the ceiling are painted in a brighter color than the rear wall (e.g., [14], pp. 98–100; [16], pp. 65–69; [15], p. 53). By the same token, when the design aim is to visually reduce the width of the room, architectural guidelines suggest to paint the side walls in a darker shade than the rear wall and the ceiling (e.g., [14], p. 100). Similar considerations apply to the optimal combination of ceiling color and wall color in order to maximize the perceived height. Here, it is suggested to combine a bright ceiling color with a slightly darker wall color in order to maximize the room's perceived height (e.g., [15], p. 53).
+Taken together, experts in the field of architecture suggest that both the luminance of the bounding surfaces and the luminance of the surrounding surfaces influence the perceived extent of a given spatial dimension. Technically speaking, the latter should be an increasing function of bounding-surface luminance. The strength of this relation is assumed to be moderated by the luminance contrast between the bounding and surrounding surfaces, in the sense that a higher contrast increases the effect of bounding-surface luminance.
+Is there empirical evidence for the interior-design recommendations outlined above? A series of previous studies from our lab [21–24] demonstrated that bright ceilings indeed appear higher than dark ceilings. For example, Oberfeld et al. [21] presented full-scale stereoscopic room simulations and varied the luminance of the ceiling, the walls, and the floor as well as the simulated height (290 to 310 cm) of the rooms. Participants judged the height of the rooms in units of centimeters. In line with the architects' opinion, they reported that light-gray ceilings appeared higher than medium-gray and dark-gray ceilings. However, the observed effects of wall-luminance variation did not match the predictions derived from the interior-design guidelines. The strength of the effect of ceiling luminance was not moderated by the luminance contrast between the ceiling and the walls. Instead, the data showed a purely additive effect of wall luminance: participants judged the combination of the brightest ceiling color with the brightest wall color even higher than the combination of the brightest ceiling color with any darker wall color. Moreover, the height estimates remained largely unaffected by the variation of floor luminance.
+Effects of surface luminance on the perceived layout of interior spaces have also been investigated in terms of more holistic outcome measures such as spaciousness. Spaciousness refers to the perception of the room layout in terms of narrow/cramped and wide/spacious (for a more detailed discussion see, e.g., [25–27]). It has been shown that brighter surfaces, whether it be through an increase in illumination or reflectance, make rooms appear more spacious as compared to darker surfaces [2,28–30]. Thus, both the perceived extent of single room dimensions and spaciousness increase when surface luminance increases.
+These results raise the question of whether the observed effect of ceiling luminance on height estimates generalizes to effects of side-wall and rear-wall luminance on the perceived width and depth of interior spaces. To answer this question, in the present study we varied the luminance of the rear wall, side-walls, and ceiling independently of each other and asked our participants to estimate the width and depth of stereoscopically presented full-scale interior spaces.
+
+Method
+
+Ethics statement
+This study has been conducted in accordance with the Declaration of Helsinki and has been approved by the Institutional Review Board of the Department of Psychology at the Johannes Gutenberg-Universität Mainz (approval number 2016-JGU-psychEK-012).
+
+Participants
+20 observers (11 women and 9 men), aged from 19 to 38 (M = 25.10 years, SD = 5.15 years) participated voluntarily in the experiment. One further participant failed to complete the experiment and was therefore excluded from all analyses. All participants gave their written informed consent. They were uninformed about the objective of the experiment. Before the experiment, potential risks were explained to the participants. After the experiment, participants were informed about the intention of the experiment.
+All participants were familiar with the metric system and had normal or corrected-to-normal vision with the aid of contact lenses. Eyeglass wearers were excluded from participation due to space limitations within the head-mounted display (HMD). The visual acuity of all participants was 1.00 (Snellen fraction 6/6) or better, as confirmed by the Freiburg Visual Acuity Test (FrACT; [31]). Stereoscopic acuity was tested using a digital version of the Titmus test [32] with stereoscopic disparities of 800, 400, 200, 140, 100, 80, 60, 50, and 40 seconds of arc. In the Titmus test, at least six of the nine trials had to be answered correctly in order to qualify for participation.
+
+Stimuli and apparatus
+On each trial, we presented one rectangular room stereoscopically on an HMD. Between trials, we varied the surface luminance (bright, dark) of rear wall, side walls, and ceiling independently of each other (see Fig 1), resulting in 8 different surface-luminance configurations. The colorimetric values of the presented surface colors are shown in Table 1. The colorimetric values of the dark-gray floor remained constant. All surfaces were overlaid with a fine-grained texture. The rooms were illuminated by means of a D65 [33] invisible light source positioned in the center of the room.
+
+          Download:
+          PNGlarger imageTIFForiginal imageTable 1.  Colorimetric values of the presented surfaces.Columns x, y, and Y display the CIE xyY values according to the 10° CIE 1964 standard observer [34], specified relative to a D65 white point [33].
+
+              https://doi.org/10.1371/journal.pone.0201976.t001
+          Download:
+          PNGlarger imageTIFForiginal imageFig 1.  Screenshots of the display presented to the left eye of the 8 presented surface-luminance combinations.Row 1 shows rooms with bright rear walls, row 2 shows rooms with dark rear walls. Columns 1 and 2 show rooms with bright side walls; columns 3 and 4 show rooms with dark side walls. Columns 1 and 3 show rooms with bright ceilings; columns 2 and 4 show rooms with dark ceilings. In all screenshots, the simulated width, depth, and height were 4.50 m, 6.00 m, and 2.90 m, respectively.
+
+              https://doi.org/10.1371/journal.pone.0201976.g001Depending on the experimental block, we additionally varied the physical width (4.30, 4.50, and 4.70 m) or depth (5.80, 6.00, and 6.20 m) of the simulated rooms. In trials where the width was varied (width blocks), the depth was set constant at the medium value of 6.00 m. When depth was varied (depth blocks), the width was set constant at the medium value of 4.50 m. In all trials, the ceiling height was set constant at 2.90 m (see Fig 2, top and side view).
+
+          Download:
+          PNGlarger imageTIFForiginal imageFig 2.  Top view (left-hand side) and side view (right-hand side) of the observer's virtual position relative to the simulated rooms.Within the simulated rooms, the gray-shaded areas were not visible to the observer.
+
+              https://doi.org/10.1371/journal.pone.0201976.g002The observer’s virtual position remained constant at 20 cm in front of the simulated room’s invisible front wall, horizontally centered between the left and the right side wall (see Fig 2, top view). The virtual viewing direction was horizontally and vertically perpendicular to the room’s rear wall. Subjects were instructed that their virtual position was like sitting on a chair and leaning with their back against the horizontal center of the simulated room’s front wall.
+The geometric field of view (gFOV; enclosed visual angle of the projection) was approximately 100° horizontally × 100° vertically. The virtual field of view (vFOV; visible area of the simulated room) corresponded to the gFOV (see Fig 2, top and side view). Subjects’ head position was fixed by means of a chin rest. The virtual eye height was set constant at 1.30 m (see Fig 2, side view) and corresponded to physical eye height. We did not use head-tracking.
+The stimuli were generated using Vizard 5 [35] on a Core i5 computer with an NVIDIA QuadroFX1800 graphics board and presented on an Oculus Rift DK2™ (second developer's kit). The HMD had a resolution of 960 × 1,080 pixels per eye (horizontal × vertical), a color resolution of 8 bits per channel, and a refresh rate of 75 Hz. The individual inter-pupillary distance of each subject was measured with the aid of a pupil distance meter (bon PD-2) before the experiment and taken into account when computing the binocular disparity of the images presented to the left and right eye.
+
+Design and procedure
+Subjects judged the width of the simulated rooms in one half of the blocks (width blocks) and the depth in the other half (depth blocks). On each trial, the simulated room was presented for 5 seconds. Subsequently, subjects provided a verbal estimate of the width / depth of the presented room in units of meters and centimeters. No time limit was given for the response. The experimenter entered the estimate using the computer keyboard and then advanced to the next trial.
+Width and depth blocks were presented in alternating order. The initial block type (width vs. depth) was balanced between subjects. In each block, we presented the 8 different surface-luminance configurations combined with the 3 different spatial extents of width (width blocks) or depth (depth blocks) in a factorial design, resulting in 24 trials per block. The experiment consisted of 2 sessions of 10 blocks each, such that each condition (judged dimension × surface-luminance configuration × spatial extent) was presented 10 times.
+In session 1, prior to the first width and depth block, subjects completed each six training trials (drawn at random from the 24 trials). The training trials were not taken into account in the data analyses. The time interval between sessions 1 and 2 was minimally 1 hour and maximally 1 week. In total, the experiment consisted of 492 trials and lasted approximately 130 min (70 min for session 1 and 60 min for session 2).
+Subjects were tested individually in a dimly lit rectangular office room with approximately 12.50 m2 surface area and 2.90 m ceiling height. Due to the use of the HMD, the office room was not visible to the participants during the trials.
+
+ResultsFor both dependent measures, we analyzed the subjects’ mean estimates in the 24 experimental conditions, averaged across the 10 repetitions per condition. Data were corrected in two steps prior to the analyses. First, 1 width estimate and 6 depth estimates were excluded because the experimenter had made an error when entering the participant’s estimate. Second, individual means were corrected for outliers using the Tukey criterion. Estimates more than 1.5 times the interquartile range below the first quartile or above the third quartile were classified as outliers and excluded from further analyses. This affected only 101 of the remaining 4799 width estimates (2.1%) and 136 of the remaining 4794 depth estimates (2.8%). We calculated one repeated measures analysis of variance (rmANOVA) for the width estimates and another for the depth estimates, using a univariate approach with Huynh and Feldt [36] correction for the degrees of freedom. The correction factor  is reported. In the analysis of the width estimates, the within-subjects factors were side-wall luminance, rear-wall luminance, ceiling luminance, and physical width. In the analysis of the depth estimates, the within-subjects factors were side-wall luminance, rear-wall luminance, ceiling luminance, and physical depth. The α-level was .05 in all analyses.
+
+Width estimates
+The mean width estimates are depicted in Fig 3. The rmANOVA showed a significant effect of side-wall luminance, F(1,19) = 17.85, p < .001, η2p = .48, Cohen's [37] dz = 0.98. On average, rooms with bright side walls appeared 7.88 cm wider than rooms with dark side walls (see Fig 3, panel A). In contrast, the mean width estimates remained largely unaffected by the variation of rear-wall luminance (see Fig 3, panel B), F(1,19) = 2.38, p = .140, η2p = .11, dz = 0.38, and ceiling luminance (see Fig 3, panel C), F(1,19) = 1.30, p = .268, η2p = .06, dz = 0.25. In addition, the rmANOVA showed a significant effect of physical width, F(2,38) = 30.33, p < .001, η2p = .61, . The width estimates increased as physical width increased (see Fig 3), indicating that subjects really judged the width of the presented rooms. The width estimates under the different levels of simulated width differed significantly from each other, as witnessed by post-hoc paired-samples t-tests (two-tailed) with Hochberg [38] correction for multiple testing: , dz = 1.13 for the comparison 450 cm vs. 430 cm; , dz = 1.31 for the comparison 470 cm vs. 450 cm.
+
+          Download:
+          PNGlarger imageTIFForiginal imageFig 3.  Mean width estimates as a function of physical width.The data lines in panels A, B, and C show the effects of side-wall luminance, rear-wall luminance, and ceiling luminance, respectively. Error bars show ± 1 standard error of the mean (SEM) of the 20 subjects in each condition.
+
+              https://doi.org/10.1371/journal.pone.0201976.g003The rear-wall luminance × ceiling luminance interaction reached significance, F(1,19) = 5.70, p = .027, η2p = .23. As can be seen in Fig 4, we observed slightly smaller width estimates when both the rear wall and the ceiling were dark as compared to all other combinations of rear-wall luminance and ceiling luminance. All other effects were not significant (all p-values ≥ .166).
+
+          Download:
+          PNGlarger imageTIFForiginal imageFig 4.  Mean width estimates as a function of ceiling luminance and rear-wall luminance.Error bars show ± 1 SEM of the 20 subjects in each condition.
+
+              https://doi.org/10.1371/journal.pone.0201976.g004Across all experimental conditions, the mean perceived width was 385.38 cm (SD = 144.49 cm). Relative to the mean physical width of 450 cm, this indicates an underestimation of 14.36% on average.
+
+Depth estimates
+The mean depth estimates are depicted in Fig 5. The rmANOVA showed a significant effect of rear-wall luminance, F(1,19) = 7.52, p = .013, η2p = .28, dz = 0.62. Perceived depth increased with increasing rear-wall luminance (see Fig 5, panel B). On average, bright rear walls appeared 6.84 cm farther away than dark rear walls. In contrast, the depth estimates remained largely unaffected by the variation of side-wall luminance (see Fig 5, panel A), F(1,19) = 2.41, p = .137, η2p = .11, dz = 0.32, and ceiling luminance (see Fig 5, panel C), F(1,19) = 0.01, p = .919, η2p < .01, dz = 0.02. The effect of physical depth was significant, F(2,38) = 27.59, p < .001, η2p = .59, . Comparable to the results for the width estimates, perceived depth increased as physical depth increased (see Fig 5). The post-hoc paired-samples t-tests showed that the depth estimates under the different levels of simulated depth differed significantly from each other: , dz = 1.18 for the comparison 600 cm vs. 580 cm; , dz = 1.14 for the comparison 620 cm vs. 600 cm.
+
+          Download:
+          PNGlarger imageTIFForiginal imageFig 5.  Mean depth estimates as a function of physical depth.The data lines in panels A, B, and C show the effects of side-wall luminance, rear-wall luminance, and ceiling luminance, respectively. Error bars show ± 1 SEM of the 20 subjects in each condition.
+
+              https://doi.org/10.1371/journal.pone.0201976.g005In the rmANOVA, the rear-wall luminance × side-wall luminance interaction and the rear-wall luminance × side-wall luminance × ceiling luminance interaction were also significant, F(1,19) = 4.99, p = .038, η2p = .21 and F(1,19) = 4.52, p = .047, η2p = .19, respectively. As shown in Fig 6, the depth estimates were more strongly influenced by the variation of rear-wall luminance when the side walls were dark as compared to bright. In addition, this interaction was more pronounced when the ceiling was dark (see Fig 6, left panel) as compared to bright (see Fig 6, right panel). All other effects were not significant (all p-values ≥ .246).
+
+          Download:
+          PNGlarger imageTIFForiginal imageFig 6.  Mean depth estimates as a function of side-wall luminance, ceiling luminance, and rear-wall luminance.Error bars show ± 1 SEM of the 20 subjects in each condition.
+
+              https://doi.org/10.1371/journal.pone.0201976.g006Across all experimental conditions, the mean perceived depth was 363.74 cm (SD = 142.87 cm), indicating that participants underestimated the mean physical depth (600 cm) by 39.38% on average. Comparing our results for the width and depth estimates, participants showed a more pronounced underestimation of depth than of width (the average width underestimation was 14.36%). In addition, the observed underestimation of width and depth exceeds the amount of underestimation reported in previous studies concerned with the perceived height of interior spaces [21–24]. Note that this is in line with the results from von Castell et al. [25] whose subjects estimated the width, depth, and height of square stereoscopic room simulations. They reported the most pronounced underestimation for depth, followed by width, and height. We will return to this topic in the Discussion section.
+
+DiscussionIn the present study, we varied the luminance of interior-space surfaces (i.e., ceiling, side walls, and rear wall) independently of each other. Participants' estimates of the width and depth of the presented rooms indicated that a bright paint of the bounding surfaces, which constitute the respective judged spatial dimension (e.g., the side walls in the case of judged width), enlarges the perceived extent of this dimension: a bright rear wall makes a room appear deeper and bright side walls make a room appear wider as compared to a dark surface paint. Cohen's [37] dz indicated a medium (depth, dz = 0.62) to strong (width, dz = 0.98) effect size. It is interesting to compare these effect sizes with the effect sizes of the variation in simulated width and depth. Be reminded that we had varied the simulated width and depth in three steps of 20 cm around 450 cm and 600 cm, respectively. On average, we found a dz of 1.22 ([1.31 + 1.13] / 2) for the effect of a 20 cm increase in simulated width on the width estimates, and a dz of 1.16 ([1.18+ 1.14] / 2) for the effect of a 20 cm increase in simulated depth on the depth estimates. Thus, an increase in side-wall luminance yielded 80% (0.98 / 1.22 · 100%) of the effect size of a 20 cm increase of simulated width on the width estimates. An increase in rear-wall luminance yielded 53% (0.62 / 1.16 · 100%) of the effect size of a 20 cm increase of simulated depth on the depth estimates. Put differently, an increase in side-wall luminance yielded the same effect on the width estimates as a 16.0 cm (0.80 · 20 cm) increase in simulated width, and an increase in rear-wall luminance yielded the same effect on the depth estimates as a 10.6 cm (0.53 · 20 cm) increase in simulated depth. The luminance variation of the surrounding surfaces yielded merely subordinate effects on both the width and depth estimates. We found smaller width estimates when both the ceiling and the rear wall were dark as compared to all other combinations of rear-wall and ceiling luminance. In addition, bright side walls reduced the perceived decrease of room depth produced by a dark rear wall, especially when the ceiling was dark. All other effects regarding the luminance of the surrounding surfaces did not reach significance. In sum, the luminance of the surrounding surfaces had either a small additive effect, as in the case of perceived width, or a small moderating effect, as in the case of perceived depth. Note, however, that the luminance effect of the bounding surfaces remained consistent across all experimental manipulations: brighter bounding surfaces appeared to be farther away or farther apart.
+How do the results of the present study integrate into previous findings? Table 2 provides a short overview of the results from the present study and previous studies concerned with luminance effects on the perceived extent of spatial dimensions. We first consider effects of bounding-surface luminance (highlighted by a gray background in Table 2). Across all studies and spatial dimensions, the data show an increase in perceived spatial extent (cf. column ) with increasing bounding-surface luminance. With one exception (achromatic condition in [24]), the gain in perceived extent reached significance with medium to large effect sizes. Second, the variation of the luminance of the surrounding surfaces did only influence the perceived extent of the height dimension: Oberfeld et al. [21] and Oberfeld and Hecht [22] reported an approximately additive effect of wall-luminance on the perceived height of interior spaces. Third, and not depicted in Table 2, the effect of bounding-surface luminance was merely slightly influenced by the luminance contrast with the surrounding surfaces. In the present study, we found only side-wall luminance to moderate the effect of rear-wall luminance on perceived depth, especially when the ceiling was dark (see above). In addition, Oberfeld et al. [21] and Oberfeld and Hecht [22] reported the effect of ceiling luminance on the perceived height of interior spaces to be virtually unaffected by wall luminance. Thus, considering the results from Table 2, the following picture emerges: a bright room surface appears more distant to the observer as compared to a dark room surface, mostly independent of its orientation in space and the luminance contrast between it and its surrounding surfaces.
+
+          Download:
+          PNGlarger imageTIFForiginal imageTable 2.  Overview of effects of surface luminance on the perceived layout of interior space, as a function of the room surface that was varied in luminance, and the room dimension that was judged by the observers. indicates the mean simulated size of the judged spatial dimension. Yb and Yd indicate the luminance of the brightest and the darkest presented surface color, respectively. The difference in perceived brightness (ΔB), the mean difference in perceived spatial extent (), and Cohen's [37] dz are reported for the comparison of the brightest and darkest presented surface color. We calculated the difference in perceived brightness between the dark and the bright stimulus by ΔB = Yb0.33−Yd0.33, where the power function links the perceived brightness B to the physical luminance Y (e.g., [39], see also [40,41]). Bold dz-values indicate significant effects (p < .05). Effects of bounding-surface luminance are highlighted by a gray background.
+
+              https://doi.org/10.1371/journal.pone.0201976.t002In the Introduction, we had derived two rules from the architectural experts' guidelines: First, the perceived extent of a given spatial dimension is a positive function of bounding-surface luminance. Second, the strength of this relation is moderated by the luminance contrast between the bounding and the surrounding surfaces in the sense that a higher contrast increases the effect of variations in bounding-surface luminance. How do our results fit with these predictions? Our results do clearly support the first prediction: brighter surfaces appeared farther away than darker surfaces. However, our results do not support the second prediction. We found the effect of bounding-surface luminance to be mostly independent of the luminance of the surrounding surfaces, notwithstanding our finding that bright side walls mitigated the reduction in perceived depth due to a dark rear-wall paint, especially when the ceiling was dark. Note that the direction of this interaction is not compatible with the second design guideline: if one follows the suggestion that an increase in luminance contrast between bounding surface and surrounding surfaces increases the effect of bounding surface luminance, bright side-walls should have reinforced the reduction in perceived depth due to a dark rear wall paint. In sum, our findings only partly support the guidelines suggested by experts in the field.
+The discrepancy between empirical data and predominant opinion in the application area raises the question about the applicability of our findings to the real world. All results in Table 2 are from experiments presenting stereoscopic simulations of interior spaces. Despite many advantages, such as an almost perfect stimulus control and a highly economic generation of the rather complex stimulus material, it is obvious that simulations have limitations in comparison to real-world scenes. Most prominently, to control for possible interactions with further room properties such as window arrangement, daylight condition, furniture arrangement, and so on, we presented rather minimalistic simulations of unfurnished and windowless interior spaces, which questions the full ecological validity of the stimuli. However, we argue that the control of potential confounding variables outweighs potential limitations regarding the ecological validity of the stimulus material. In addition, even though rather clear-cut in structure, the simulations unambiguously evoked the perception of an interior space. As a second point, it should be noted that stereoscopic simulations provide less accurate depth cues as compared to real scenes (cf. [42]). Many studies regarding the perception of visual extent in virtual environments have reported a pronounced underestimation of stereoscopically presented spatial extent as compared to estimates of spatial extent in real environments, in particular, but not exclusively [25,43], for estimated depth (e.g., [43–50]; for a review see [51]). Such pictorial displays do suffer from sagittal foreshortening, in particular if the pictorial space is empty (see, e.g., [52,53]) and no feedback is provided (e.g., [54,55]; but see [56]). In line with these findings, we also observed a consistent underestimation of the presented spatial extent for both the width (cf. [25,43]) and the depth estimates in the present study. However, this does not have a systematic bearing on the effects reported here.
+Due to the within-subjects design we used in the current experiment, all reported effects refer to deviations from the observers' individual baseline due to the variation of the independent variables. For example, our finding that brighter surfaces appear farther away than darker surfaces is based on the perceived extent of room dimensions bordered by bright surfaces relative to the perceived extent of equally sized room dimensions bordered by dark surfaces. Thus, the direction and slope of the reported effects remained unaffected by the absolute level of estimates. Following this consideration, we argue that the overall underestimation of spatial extent in virtual environments is not at odds with the transferability of our results to real-world environments. Having said this, the replication of our findings in real-world scenes and under more ecological conditions (windows, furnishing, etc.) would be desirable.
+A further limitation concerns potential effects of the remaining color dimensions, which can be described in terms of hue (e.g., red, green, blue) and saturation (i.e., the distance to an achromatic stimulus of the same brightness, i.e., a neutral gray) (cf. [57–59]). We only used achromatic surface colors (shades of gray) in the present study. Thus, we cannot evaluate potential effects of chromatic wall and ceiling colors on the perceived width and depth of interior spaces. With regard to perceived height, however, von Castell et al. [24] varied the luminance (bright, dark), hue (red, green, blue), and saturation (achromatic, low, high) of the ceiling paint independently of each other and could replicate the luminance effect obtained for achromatic ceiling colors. In addition, they only found a small effect of hue (in the sense that green ceilings appeared somewhat lower as compared to all other chromatic and achromatic ceilings) and virtually no effect of saturation on the height estimates, which indicates that effects of ceiling color on the perceived height of interior spaces are mainly driven by the luminance dimension of color. We expect the effects of surface color on the perceived width and depth to be also mainly driven by differences in the luminance of the surface paint. If this is the case, then the chromatic characteristics of the room paint can be freely chosen in order to maximize the usability of the room in terms of the aesthetic experience, measures of well-being (e.g., in counseling or hospital rooms), or performance outcomes (e.g., in classrooms or office rooms). However, the effects of surface hue or saturation need further investigation.
+Which practical implications can be derived from our results? First, in order to make a room appear maximally large, our data plead for painting all walls and the ceiling in the brightest possible color. Second, our results also indicate that effects due to the luminance contrast between adjacent room surfaces, such as between the rear wall and side walls or between the walls and the ceiling, only play a minor part and should not be overstated.
+
+Supporting informationS1 File. Raw data of the width and depth estimates.Archive file containing the raw datasets (i.e., uncorrected and not aggregated across repetitions per condition) for the width estimates (widthEstimates.csv) and depth estimates (depthEstimates.csv). When the variable 'typoExperimenter' has the value 'true', this indicates that the experimenter noted an uncorrected typo for the entered estimate on the given trial. These trials were excluded before performing the outlier analysis. When the variable 'outlier' has the value 'true', this indicates that the estimate on the given trial was more than 1.5 times the interquartile range below the first quartile or above the third quartile, relative to the set of ten trials collected for the given combination of subject and experimental condition (judged dimension × surface-luminance configuration × spatial extent). These trials were excluded from our data analyses.
+https://doi.org/10.1371/journal.pone.0201976.s001(ZIP)
+
+Acknowledgments
+We are grateful to Agnes Münch for the programming of the experiment. We thank Robin Welsch and Judith Sturm for collecting the data.
+This study was supported by a grant from Deutsche Forschungsgemeinschaft (DFG): "Innenraumwahrnehmung", HE 2122/10-2 (Heiko Hecht) and OB 346/5-2 (Daniel Oberfeld).
+References1.
+            Acking CA, Küller H (1972) The perception of an interior as a function of its colour. Ergonomics 15(6): 645–654.  pmid:4652863
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    2.
+            Franz G (2006) Space, color, and perceived qualities of indoor environments. In: Tolba MK, Abdel-Hadi A, Soliman S, editors. Environment, health and sustainable development Proceedings of the 19th International Association for People-Environment Studies Conference (IAPS). Seattle, WA, USA Hogrefe & Huber. 3.
+            Yildirim K, Cagatay K, Ayalp N (2015) Effect of wall colour on the perception of classrooms. Indoor and Built Environment 24(5): 607–616.
+                      View Article
+
+                      Google Scholar
+                    4.
+            Ainsworth RA, Simpson L, Cassell D (1993) Effects of three colors in an office interior on mood and performance. Perceptual and Motor Skills 76(1): 235–241.  pmid:8451130
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    5.
+            Al-Ayash A, Kane RT, Smith D, Green-Armytage P (2016) The influence of color on student emotion, heart rate, and performance in learning environments. Color Research and Application 41(2): 196–205.
+                      View Article
+
+                      Google Scholar
+                    6.
+            Kwallek N (2005) Color in Office Environments. Implications 5(1): 1–6.
+                      View Article
+
+                      Google Scholar
+                    7.
+            Kwallek N, Woodson H, Lewis CM, Sales C (1997) Impact of three interior color schemes on worker mood and performance relative to individual environmental sensitivity. Color Research and Application 22(2): 121–132.
+                      View Article
+
+                      Google Scholar
+                    8.
+            Kwallek N, Lewis CM, LinHsiao JWD, Woodson H (1996) Effects of nine monochromatic office interior colors on clerical tasks and worker mood. Color Research and Application 21(6): 448–458.
+                      View Article
+
+                      Google Scholar
+                    9.
+            von Castell C, Stelzmann D, Oberfeld D, Welsch R, Hecht H (2018) Cognitive performance and emotion are indifferent to ambient color. Color Research & Application 43(1): 65–74.
+                      View Article
+
+                      Google Scholar
+                    10.
+            Küller R, Ballal S, Laike T, Mikellides B, Tonello G (2006) The impact of light and colour on psychological mood: a cross-cultural study of indoor work environments. Ergonomics 49(14): 1496–1507.  pmid:17050390
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    11.
+            Küller R, Mikellides B, Janssens J (2009) Color, arousal, and performance: A comparison of three experiments. Color Research and Application 34(2): 141–152.
+                      View Article
+
+                      Google Scholar
+                    12.
+            Kunishima M, Yanase T (1985) Visual effects of wall colors in living rooms. Ergonomics 28(6): 869–882.  pmid:4029112
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    13.
+            Gilchrist AL (2007) Lightness and brightness. Current Biology 17(8): R267–R269.  pmid:17437699
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    14.
+            Gießler JF (1990) Entwurf und Gestaltung für den Innenausbau: Grundlagen und Arbeitsmittel [Concept and design for interior construction: Basics and methods]. Stuttgart: Deutsche Verlags-Anstalt. 15.
+            Neufert E, Kister J (2009) Bauentwurfslehre [Architects' data]. Wiesbaden: Vieweg & Teubner. 16.
+            Meerwein G, Rodeck B, Mahnke FH (2007) Farbe—Kommunikation im Raum [Color—Communication in architectural space]. Basel: Birkhäuser. 17.
+            Heuser KC (1989) Innenarchitektur und Raumgestaltung. Band 1: Grundlagen, Gestaltungregeln und Gesetzmäßigkeiten [Interior architecture and interior design. Volume 1: Basics, design rules, and regularities]. Augsburg: Augustus. 18.
+            Müller W (1976) Elemente des Bauens. Band 9: Innenarchitektur [Elements of construction. Volume 9: Interior design]. Stuttgart: Koch. 19.
+            Shore C (2012) Tips for painting your hallway. 20.
+            Dinobile K (2017) How to use paint colors to change the feeling of a room. 21.
+            Oberfeld D, Hecht H, Gamer M (2010) Surface lightness influences perceived room height. The Quarterly Journal of Experimental Psychology 63(10): 1999–2011.  pmid:20401809
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    22.
+            Oberfeld D, Hecht H (2011) Fashion versus perception: The impact of surface lightness on the perceived dimensions of interior space. Human Factors 53(3): 284–298.  pmid:21830513
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    23.
+            von Castell C, Hecht H, Oberfeld D (2017) Measuring perceived ceiling height in a visual comparison task. The Quarterly Journal of Experimental Psychology 70(3): 516–532.  pmid:26822335
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    24.
+            von Castell C, Hecht H, Oberfeld D (in press) Which attribute of ceiling color influences perceived room height? Human Factors.  pmid:30067403
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    25.
+            von Castell C, Oberfeld D, Hecht H (2014) The effect of furnishing on perceived spatial dimensions and spaciousness of interior space. PLoS ONE 9(11).
+                      View Article
+
+                      Google Scholar
+                    26.
+            Stamps AE, Krishnan VV (2006) Spaciousness and boundary roughness. Environment and Behavior 38(6): 841–872.
+                      View Article
+
+                      Google Scholar
+                    27.
+            Imamoglu V (1986) Assessing the spaciousness of interiors. METU Journal of the Faculty of Architecture 7(127–142).
+                      View Article
+
+                      Google Scholar
+                    28.
+            Martyniuk O, Flynn JE, Spencer TJ, Hendrick C (1973) Effect of environmental lighting on impression and behavior. In: Küller R, editor. Architectural Psychology: Proceedings of the Lund Conference. Lund: Studentlitteratur ab. pp. 51–63. 29.
+            Inui M, Miyata T (1973) Spaciousness in interiors. Lighting Research and Technology 5(2): 103–111.
+                      View Article
+
+                      Google Scholar
+                    30.
+            Stamps AE (2007) Evaluating spaciousness in static and dynamic media. Design Studies 28(5): 535–557.
+                      View Article
+
+                      Google Scholar
+                    31.
+            Bach M (1996) The Freiburg visual acuity test—automatic measurement of visual acuity. Optometry and Vision Science 73(1): 49–53. pmid:8867682
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    32.
+            Bennett AG, Rabbetts RB (1998) Clinical visual optics. Oxford: Butterworth-Heinemann. 33.
+            Commission Internationale de l'Éclairage (2008) Colorimetry—Part 2: Standard llluminants for Colorimetry. 34.
+            Commission Internationale de l'Éclairage (2006) Colorimetry—Part 1: CIE Standard Colorimetric Observers. 35.
+            WorldViz (2016) Vizard 5 [Computer Software]. 5 ed. Santa Barbara, CA: WorldViz. 36.
+            Huynh H, Feldt LS (1976) Estimation of the Box correction for degrees of freedom from sample data in randomized block and split-plot designs. Journal of Educational Statistics 1(1): 69–82.
+                      View Article
+
+                      Google Scholar
+                    37.
+            Cohen J (1988) Statistical power analysis for the behavioral sciences. Hillsdale, N.J.: L. Erlbaum Associates. 38.
+            Hochberg Y (1988) A sharper Bonferroni procedure for multiple tests of significance. Biometrika 75(4): 800–802.
+                      View Article
+
+                      Google Scholar
+                    39.
+            Stevens SS (1975) Psychophysics: Introduction to its perceptual, neural, and social prospects. New York: John Wiley & Sons. 40.
+            Marsden AM (1970) Brightness-luminance relationships in an interior. Lighting Research & Technology 2(1): 10–16.
+                      View Article
+
+                      Google Scholar
+                    41.
+            Marsden AM (1969) Brightness—a review of current knowledge. Lighting Research & Technology 1(3): 171–181.
+                      View Article
+
+                      Google Scholar
+                    42.
+            Hoffman DM, Girshick AR, Akeley K, Banks MS (2008) Vergence-accommodation conflicts hinder visual performance and cause visual fatigue. Journal of Vision 8(3).
+                      View Article
+
+                      Google Scholar
+                    43.
+            Kelly JW, Hammel W, Sjolund LA, Siegel ZD (2015) Frontal extents in virtual environments are not immune to underperception. Attention Perception & Psychophysics 77(6): 1848–1853.
+                      View Article
+
+                      Google Scholar
+                    44.
+            Kunz BR, Wouters L, Smith D, Thompson WB, Creem-Regehr SH (2009) Revisiting the effect of quality of graphics on distance judgments in virtual environments: A comparison of verbal reports and blind walking. Attention, Perception, & Psychophysics 71(6): 1284–1293.
+                      View Article
+
+                      Google Scholar
+                    45.
+            Grechkin TY, Nguyen TD, Plumert JM, Cremer JF, Kearney JK (2010) How does presentation method and measurement protocol affect distance estimation in real and virtual environments? ACM Transactions on Applied Perception 7(4).
+                      View Article
+
+                      Google Scholar
+                    46.
+            Geuss MN, Stefanucci JK, Creem-Regehr SH, Thompson WB (2012) Effect of viewing plane on perceived distances in real and virtual environments. Journal of Experimental Psychology-Human Perception and Performance 38(5): 1242–1253.  pmid:22409144
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    47.
+            Piryankova IV, de la Rosa S, Kloos U, Bülthoff HH, Mohler BJ (2013) Egocentric distance perception in large screen immersive displays. Displays 34(2): 153–164.
+                      View Article
+
+                      Google Scholar
+                    48.
+            Leyrer M, Linkenauger SA, Bülthoff HH, Mohler BJ (2015) Eye height manipulations: A possible solution to reduce underestimation of egocentric distances in head-mounted displays. ACM Transactions on Applied Perception 12(1): 3–25.
+                      View Article
+
+                      Google Scholar
+                    49.
+            Leyrer M, Linkenauger SA, Bülthoff HH, Mohler BJ (2015) The importance of postural cues for determining eye height in immersive virtual reality. Plos One 10(5).
+                      View Article
+
+                      Google Scholar
+                    50.
+            Kuhl SA, Thompson WB, Creem-Regehr SH (2009) HMD calibration and its effects on distance judgments. ACM Trans Appl Percept 6(3): 1–20.
+                      View Article
+
+                      Google Scholar
+                    51.
+            Renner RS, Velichkovsky BM, Helmert JR (2013) The perception of egocentric distances in virtual environments—a review. Acm Computing Surveys 46(2).
+                      View Article
+
+                      Google Scholar
+                    52.
+            Mohler BJ, Creem-Regehr SH, Thompson WB, Bülthoff HH (2010) The Effect of viewing a self-avatar on distance judgments in an HMD-based virtual environment. Presence-Teleoperators and Virtual Environments 19(3): 230–242.
+                      View Article
+
+                      Google Scholar
+                    53.
+            Loyola M (2017) The influence of the availability of visual cues on the accurate perception of spatial dimensions in architectural virtual environments. Virtual Reality: 1–9.
+                      View Article
+
+                      Google Scholar
+                    54.
+            Kelly JW, Donaldson LS, Sjolund LA, Freiberg JB (2013) More than just perception-action recalibration: Walking through a virtual environment causes rescaling of perceived space. Attention Perception & Psychophysics 75(7): 1473–1485.
+                      View Article
+
+                      Google Scholar
+                    55.
+            Siegel ZD, Kelly JW, Cherep LA (2017) Rescaling of perceived space transfers across virtual environments. Journal of Experimental Psychology-Human Perception and Performance 43(10): 1805–1814.  pmid:28967784
+                      View Article
+
+                        PubMed/NCBI
+
+                      Google Scholar
+                    56.
+            Kelly JW, Cherep LA, Siegel ZD (2017) Perceived space in the HTC Vive. Acm Transactions on Applied Perception 15(1).
+                      View Article
+
+                      Google Scholar
+                    57.
+            Wyszecki G, Stiles WS (2000) Color science: Concepts and methods, quantitative data, and formulae. New York: John Wiley & Sons. 58.
+            Boyce RB (2014) Human factors in lighting. Boca Raton, FL: CRC Press. 59.
+            Fairchild MD (2005) Color Appearance Models. Chichester, UK: Wiley.
+
+    Download PDF
+
+      Citation
+      XML
+
+    Print
+
+    Share
+
+      Reddit
+
+      Facebook
+
+      LinkedIn
+
+      Mendeley
+
+      Bluesky
+
+      Email
+
+  Advertisement
+
+  Subject Areas ?
+
+      For more information about PLOS Subject Areas, click
+        here.
+      We want your feedback. Do these Subject Areas make sense for this article? Click the target next to the incorrect Subject Area and let us know. Thanks for your help!
+
+              Luminance
+
+        Is the Subject Area "Luminance" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Eyes
+
+        Is the Subject Area "Eyes" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Sensory perception
+
+        Is the Subject Area "Sensory perception" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Vision
+
+        Is the Subject Area "Vision" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Paints
+
+        Is the Subject Area "Paints" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Visual acuity
+
+        Is the Subject Area "Visual acuity" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Color vision
+
+        Is the Subject Area "Color vision" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+              Emotions
+
+        Is the Subject Area "Emotions" applicable to this article?
+          Yes
+          No
+          Thanks for your feedback.
+
+    Publications
+    PLOS Aging and Health
+    PLOS Biology
+    PLOS Climate
+    PLOS Complex Systems
+    PLOS Computational Biology
+    PLOS Digital Health
+    PLOS Ecosystems
+    PLOS Genetics
+
+    PLOS Global Public Health
+    PLOS Medicine
+    PLOS Mental Health
+    PLOS Neglected Tropical Diseases
+    PLOS One
+    PLOS Pathogens
+    PLOS Sustainability and Transformation
+    PLOS Water
+
+    Home
+
+    Blogs
+
+    Collections
+
+    Give feedback
+
+    LOCKSS
+
+  Privacy Policy
+  Terms of Use
+
+  Advertise
+  Media Inquiries
+  Contact
+
+PLOS is a nonprofit 501(c)(3) corporation, #C2354500, based in California, US

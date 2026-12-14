@@ -1,0 +1,495 @@
+Morphology of the normative human cone photoreceptor mosaic and a publicly available adaptive optics montage repository - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+Sci Rep
+. 2024 Oct 5;14:23166. doi: 10.1038/s41598-024-74274-y
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+Morphology of the normative human cone photoreceptor mosaic and a publicly available adaptive optics montage repository
+
+Robert F Cooper
+Robert F Cooper
+
+1 Joint Department of Biomedical Engineering, Marquette University and Medical College of Wisconsin, Milwaukee, USA
+
+2 Department of Ophthalmology, Medical College of Wisconsin, Milwaukee, USA
+
+Find articles by Robert F Cooper
+
+1, 2 , Snega Kalaparambath
+Snega Kalaparambath
+
+3 Scheie Eye Institute, Department of Ophthalmology, University of Pennsylvania, Philadelphia, USA
+
+Find articles by Snega Kalaparambath
+
+3 , Geoffrey K Aguirre
+Geoffrey K Aguirre
+
+4 Department of Neurology, University of Pennsylvania, Philadelphia, USA
+
+Find articles by Geoffrey K Aguirre
+
+4 , Jessica I W Morgan
+Jessica I W Morgan
+
+3 Scheie Eye Institute, Department of Ophthalmology, University of Pennsylvania, Philadelphia, USA
+
+5 Center for Advanced Retinal and Ocular Therapeutics, University of Pennsylvania, Philadelphia, USA
+
+Find articles by Jessica I W Morgan
+
+3, 5, ✉
+
+Author information
+
+Article notes
+
+Copyright and License information
+
+1 Joint Department of Biomedical Engineering, Marquette University and Medical College of Wisconsin, Milwaukee, USA
+
+2 Department of Ophthalmology, Medical College of Wisconsin, Milwaukee, USA
+
+3 Scheie Eye Institute, Department of Ophthalmology, University of Pennsylvania, Philadelphia, USA
+
+4 Department of Neurology, University of Pennsylvania, Philadelphia, USA
+
+5 Center for Advanced Retinal and Ocular Therapeutics, University of Pennsylvania, Philadelphia, USA
+
+✉ Corresponding author.
+
+Received 2024 Apr 2; Accepted 2024 Sep 24; Collection date 2024.
+
+© The Author(s) 2024
+
+Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ .
+
+PMC Copyright notice
+
+PMCID: PMC11455974 PMID: 39369063
+
+Abstract
+
+Adaptive optics ophthalmoscopy has enabled visualization of the in vivo human photoreceptor mosaic in health, disease and its treatment. Despite this, the clinical utility of the imaging technology has been limited by a lack of automated analysis techniques capable of accurately quantifying photoreceptor structure and a lack of an available normative image database. Here, we present a fully automated algorithm for estimating cone spacing and density over a complete adaptive optics montage along with a database of normative images and cone densities. We imaged the cone mosaics surrounding the fovea and along the horizontal and vertical meridians of fifty normal-sighted controls with a custom-built, multimodal adaptive optics scanning light ophthalmoscope. Cone spacing was automatically measured in the frequency domain and spacing measurements were converted to estimates of cone density at all locations across the montage. Consistent with previous reports, cone density measurements were highest near fovea (152,906 ± 53,209 cones/mm 2 ) and decreased exponentially with eccentricity. A 2.5-fold variation was found in cone density estimates at 0.1 mm, this variation decreased to 1.75-fold at 1 mm. We provide all images, mosaic quantifications, and automated software open source. This database will aid investigators in translating adaptive optics ophthalmoscopy to clinical applications.
+
+Supplementary Information
+
+The online version contains supplementary material available at 10.1038/s41598-024-74274-y.
+Subject terms: Retina, Imaging and sensing
+Introduction
+
+Adaptive optics (AO) ophthalmoscopy has enabled noninvasive observation of subcellular retinal structure for more than a quarter century 1 . The technique measures and compensates for the optical aberrations present in the living eye; this is often (but not always) achieved through use of a wavefront sensor for measuring aberrations, and a deformable mirror for correcting aberrations. By incorporating aberration correction in ophthalmic imaging systems such as scanning light ophthalmoscopes, noninvasive retinal imaging has approached the resolution expected for diffraction limited imaging through the dilated pupil of the living eye. Diffraction-limited imaging enables investigators to observe the structure and function of individual cells within the retina in both cross-sectional and longitudinal studies, and to study cellular integrity in health, disease, and treatment.
+
+Despite the capabilities of AO-enhanced imaging, the clinical utility and thus wide-spread adoption of the technique has been hindered in part by the lack of automated tools available for quantification of features visible in AO montages; in particular, the photoreceptor mosaic. For example, current state of the art methods for assessing cone mosaic structure in AO ophthalmoscope images involves extraction of small regions of interest (ROIs) followed by semi-automated cone identification algorithms for identifying cell locations, followed by analysis of the mosaic in each ROI 2 , 3 . The entire process is inherently sensitive to selection bias, meaning that all mosaic quantifications and interpretations are bound to the operator’s choice of ROI and cone locations. The vast majority of studies circumvent this by ensuring that all data is selected by a single individual, or a group of individuals that are then assessed using an inter-grader agreement measure such as an interclass correlation coefficient 2 , 4 – 7 .
+
+Hidden in results of an AO ophthalmoscopy study is the significant amount of training and labor necessary to complete the processing and analysis of the image data. Training individuals to be consistent and accurate ROI and cone identifiers is an extensive process that requires years of experience and training 4 . Further, despite advances in photoreceptor identification, the sensitivity and specificity of algorithms available to date have not enabled fully-automated analysis pipelines. The clinical utility of AO ophthalmoscopy is further hampered by the lack of substantive, publicly available, normative datasets, inclusive of AO images. This represents a significant limitation for effective comparisons across research groups and restricts analyses of abnormal retinal findings. Moreover, it hampers the development of AO-centric algorithms by groups that do not possess an AO ophthalmoscope. Thus, there is a substantial need for algorithms capable of quantifying the photoreceptor mosaic structure without operator input, and also for a publicly available normative database of quantified photoreceptor mosaic images.
+
+In this work, we present a fully automated algorithm for estimating local cone photoreceptor mosaic density over a complete, montaged AO dataset. We provide normative analyses for total cone counts and cone density versus retinal eccentricity for all four retinal meridians attained from 50 eyes of 50 participants with no known retinal or corneal pathology. In addition, we include an open-access database of the multi-modal AOSLO montaged images, and the automated analysis results from each montage. In addition to providing quantitative measures of normative photoreceptor mosaic morphology only enabled by a dataset of this scale, it is our hope that these data spur the development of novel algorithms and normative comparisons for the broader AO ophthalmoscopy community.
+Results
+
+Fifty normal sighted control participants aged 18–67 years (mean 27.8 years, standard deviation 9.5 years) participated in the study (Supplemental Table 1 ). All participants had best corrected visual acuities of 20/25 or better. Participant axial lengths ranged from 22.11 to 27.52 mm (mean 24.34 mm, standard deviation 1.35 mm) and had a range of corrective prescriptions from − 11.25 D to + 0.75 D (Supplemental Table 1 ). A single, randomly selected eye from each participant was successfully imaged, registered, montaged and analyzed (Fig. 1 ). Foveal centers were automatically found in all but two participants (11065, 11081). For these participants, the algorithm automatically detected that it was unable to successfully find the foveal center, and therefore prompted the user (RFC) to draw a rectangular box encompassing the fovea and parafoveal region, from which the foveal center was then automatically determined using the same method as for the full montage. The cone densities for almost all individuals from confocal and split-detection modalities were successfully blended according to the average radial confidence of the montage (see “ Methods ” section). Eight participants had algorithm confidence that was similar between the confocal and split-detection modalities. In these cases, the blend radius was selected from the location with the highest similarity between the two modalities.
+
+Fig. 1.
+
+Open in a new tab
+
+Example multi-modal AOSLO montage and cone density estimations from participant 11,002. Split detection and confocal AOSLO images depict the photoreceptor inner segment and waveguiding outer segment reflectance respectively ( A ). Cone spacing was measured and converted to an estimated cone density for each point in the montage ( B ). Higher cone densities correspond to warmer colors.
+Retinal coverage was largely consistent across participants, enabling us to summarize density, and algorithm confidence (Fig. 2 ). Moderate inter-participant variability in the rotational axis of each participants’ meridian strips lead to a reduced analyzable region (defined as > 10 participants) in retinal locations distant from the foveal center (Fig. 2 B). This resulted in a 53.7% reduction in total coverage, though most excluded areas were data from single participants and did not preclude detailed analysis along each meridian. Across all montages, confidence was highest in the perifoveal macula from 1 to 2 mm eccentricity, with a decrease in confidence observed at the fovea, around montage edges, and at the most distant eccentricities (Fig. 2 D).
+
+Fig. 2.
+
+Open in a new tab
+
+Average density ( A ), overlap map ( B ), density standard deviation ( C ) and confidence measure ( D ) compiled from all 50 AOSLO montages. The black outline corresponds to the region of the montage containing more than 10 participants.
+In each participant and in the 50 participant average, density along the meridians followed the previously reported relationship as a function of eccentricity (Figs. 3 A and 4 ) 8 – 12 . Consistent with prior observations, greater inter-participant variability was observed closer to the fovea (standard deviation: >15,000 cones/mm 2 at 0.1 mm) than at greater eccentricities (standard deviation: ~2,000 cones/mm 2 at 3 mm; Fig. 4 C). Further, average density was observed to be consistently higher along the horizontal (temporal and nasal) meridians in comparison to the vertical (superior and inferior) meridians (Fig. 3 A), and this was roughly mirrored in density standard deviation (Fig. 3 C). Conversely, meridian-averaged confidence increased logarithmically as a function of eccentricity, starting at ~ 0.6 A.U. near the fovea, and reaching ~ 0.9 A.U. at greater eccentricities (Fig. 3 B). This is consistent with a priori observations of images obtained near the fovea, and images of densely packed foveal cone photoreceptors that are at the edge of this AOSLO’s resolution.
+
+Fig. 3.
+
+Open in a new tab
+
+Average cone density ( A ), confidence ( B ), and standard deviation ( C ) from all 50 participants versus eccentricity from the fovea for all four cardinal meridians. Cone density measurements in this study agreed with previous reports and demonstrated a clear separation between the horizontal and vertical meridians ( A inset; shaded regions are the 95% confidence interval for each meridian). Standard deviation was generally higher in the horizontal meridians near the center of fixation, becoming increasing noisy with eccentricity.
+Fig. 4.
+
+Open in a new tab
+
+The individual density curves of all 50 participants as a function of eccentricity, grouped by meridian.
+We extracted peak cone densities (PCD) and minimum densities by fitting each participants’ meridians to a pair of Cauchy distributions with equivalent scales (see “ Methods ” section). This yielded average (± std dev) PCDs of 152,906 ± 53,209 cones/mm 2 , consistent with prior reports 8 , 9 , 13 – 16 . From these same distributions we estimated the total cones present in each montage. We found that the total number of cones were strongly correlated with minimum density (Pearson r  = 0.89 CI:0.81–0.93, p  < 0.001), but not PCD ( p  = 0.24; Fig. 5 B /C ). Minimum cone density was not correlated with PCD ( p = 0.34). Total cone counts at 1 mm were slightly lower on average than previously reported counts in histology 8 (93,117 vs. 88,612 cones). However, our population showed significant overlap with their 7 participants, with 96% (48/50) of our participants within the prediction interval of histological data at that retinal location (Fig. 5 A).
+
+Fig. 5.
+
+Open in a new tab
+
+Individual total cone counts as a function of eccentricity ( blue lines ) showed good agreement with histology-based cone counts ( gold line ) 8 , with 96% of our participants’ data falling within the prediction interval ( gold error bars , A ). Minimum cone density and peak cone density are plotted versus total cone counts at 3 mm ( B , C ). Minimum cone density was correlated with the total number of cones ( r  = 0.89, whereas peak cone density was not.
+Discussion
+
+Here we present a fully automated approach for measuring cone photoreceptor density across AOSLO montages. This approach automatically estimated cone density in all 50 eyes, rarely requiring input from the user 2/50 participants). Our analysis yielded results consistent with prior observations of density and total cone counts, but also allowed us to interrogate more metrics, such as the inter-participant variability and total cones per participants.
+
+Our automated measurements of cone density also enabled estimates of the total cones in our analyzable area. We found that broadly, total cone counts were in agreement with those reported by Curcio et al. over the 0–1 mm eccentricity range 8 . Moreover, prior studies have suggested that while the human fovea features widely varying densities, retina-wide total cone counts are relatively consistent, with most reports (excepting Østerberg’s) 17 featuring total cone estimates around 4 million 8 , 18 , 19 . For instance, Curcio et al. observed 3-fold and 1.4-fold ranges at 0.1 and 1 mm respectively in 7 retinas. Our data is consistent with these ranges, with 2.5- and 1.75-fold ranges at 0.1 and 1 mm. While this was consistent with the prior hypotheses of relatively consistent total cone counts across individuals, it was unclear what, if anything, drove the relationship within individuals. In particular, if an individual with higher total cone counts also had a higher PCDs, that would imply that the pressure to form a fovea was roughly equivalent between individuals, and the variability in foveal density was a consequence of the baseline cone count in each individual. Our data did not support this hypothesis, as the PCD was uncorrelated with total cone counts (Fig. 5 C). Instead, the minimum cone density was correlated with total cone counts, implying that the increase in cone density concomitant with formation of a fovea is independent of the original cone gradient.
+
+Interestingly, we observed that the standard deviation for cone density was typically greater in the nasal-temporal meridians than the inferior-superior meridians, mirroring average density, and indicating a scale-sensitive relationship between the mean and standard deviation. It is unclear why the horizontal meridians are more variable. This difference cannot be accounted for by our algorithm, as it is not directionally sensitive, nor by the presence of vasculature or other disruptive retinal structures. As our algorithm agnostically assesses cone density in a moving window style, we would have expected greater variability, if any, along the vertical meridians due to the increased presence of vasculature.
+
+Notably, there are a few outliers in our data shown in Fig. 4 . These outliers likely occurred from the presence of visible rod photoreceptors or the retinal vasculature. In most of the subjects causing outliers (11101 and 11087, superior outliers, 11076 and 11092 nasal outliers), resolution of the rod photoreceptors resulted in two observable peaks within the pseudopolar log power spectrum. As our algorithm only fits a single peak, this could lead to inaccurate density estimates. Future versions of the algorithm could be modified to detect and properly handle the additional peak caused by the rods. Image quality was considered high for all images, though local regions within an image could have areas of reduced photoreceptor visibility which may also contribute to outlier values.
+
+A major feature of this work is the dataset’s size, coverage, and availability. The scale of this dataset allows us to assess, with an estimate of confidence, what is a ‘normal’ density for any location covered by our merged montage, as well as the expected variance for a given location. The coverage of this dataset (~ 6 mm centered at the fovea) enables direct comparison of data that lie along the meridians, and interpolated estimates of data that lie between them. Moreover, we have made the de-identified data including the montaged AOSLO images and processed montage data (stored as MATLAB .mat files) readily available at https://figshare.com/s/8263d11ac4200b9c3723 . We anticipate this will facilitate development of other algorithms, particularly those that require large amounts of training data (as for neural networks) or multiple independent images (as each montage contains ~ 57–111 confocal, split detection, and dark-field image triplets, for a total of 4,039 image triplets).
+
+While these data are consistent with prior reports, there are some assumptions made in their calculation that are important to describe. First, the algorithm itself is based in the Fourier domain, which enables us to extract a direct measurement of cell spacing for each retinal region. To convert this inter-cell spacing value to density, we assume that the cone mosaic is arranged in a roughly triangular lattice. This is a reasonable assumption for individuals without retinal pathology and the algorithm performs well as a result. It is unclear, however, how well the algorithm will perform in the presence of retinal pathology, as loss of photoreceptors could reduce the regularity of the mosaic and potentially break the triangular lattice assumption. Further testing and validation will be needed in such cases and therefore caution should be used if it is applied in montages featuring significant retinal degeneration. Modifications to the algorithm such as a placing a minimum confidence requirement may prove useful for future applications to pathology. In addition, we only included axial lengths to estimate the retinal magnification factor for each individual participant. Further algorithmic development could include additional methods to consider individual optics in determining the retinal magnification 20 , 21 .
+
+The reference implementation of the automated algorithm discussed in this manuscript was implemented in MATLAB 2023a and is freely available at https://github.com/OCVL/Full-Auto-Density-Mapping under the Apache 2.0 license. Examples of how to run the scripts, as well as instructions on how to reproduce the analyses shown here are also included. Additionally, while the analyses in this work all used linear units (cones/mm 2 , microns), the software is also capable of producing all analyses in terms of angular units (degrees); montage data processed using angular units are provided at https://figshare.com/s/8263d11ac4200b9c3723 . As previously reported as best practice, we maintain consistency using either linear or angular units throughout the analysis pipeline 22 . We expect the algorithm will work on images of the photoreceptors acquired with other AO imaging systems, though this idea will need to be tested as more datasets from other groups become publicly available.
+Methods
+
+Participant recruitment
+
+The Institutional Review Board at the University of Pennsylvania approved the study and the study followed the tenets of the Declaration of Helsinki. 50 participants participated in the observational study following explanation of the procedures and study risks and after giving informed consent. Inclusion criteria included visual acuity of 20/25 or better and no history of ocular disease. Best corrected visual acuity (BCVA) was measured using the Early Treatment Diabetic Retinopathy Study (ETDRS) 23 , axial length was measured using an IOL Master (Carl Zeiss Meditec USA, Dublin, CA). The scale of the retinal images was determined by taking the ratio of the participants’ axial lengths to an average axial length of 24 mm using the method previously described 24 .
+Adaptive optics scanning light ophthalmoscope imaging
+
+The multi-modal adaptive optics scanning light ophthalmoscope (AOSLO) used in this study has been previously described 25 , 26 . Briefly: An infrared 795 nm super luminescent diode was used to illuminate the retina and three photomultiplier tubes arranged for confocal and simultaneous non-confocal split detection captured infrared retinal reflections 26 . Closed loop adaptive optics (AO) correction was implemented through the use of a wavefront sensor and 97-channel deformable mirror. Participants were cyclopleged with one drop each of Phenylephrine and Tropicamide, a dental impression was used to keep the head fixed relative to the AOSLO imaging system, and participants were instructed to fixate on a fixation target al.igned with the AOSLO imaging system to minimize eye movement. Retinal images were acquired over the central 3.5 × 3.5°surrounding the imaging raster and along all four meridians of the macula out to approximately 10˚. At each retinal location, an image sequence of 150 frames was acquired at a rate of 18 frames per second. The system was focused on the photoreceptor layer, such that the confocal images displayed the waveguided photoreceptor outer segment reflectance mosaic while the split-detection images displayed the photoreceptor inner segment mosaic 1 .
+
+Following image acquisition, AOSLO image sequences were desinusoided using images acquired of a Ronchi ruling with known spacing of 118.1 lines per mm, a reference frame from the image sequence was automatically selected using a custom MATLAB algorithm 27 based on Salmon et al 28 ., and 50 frames of the AO image sequence were registered to the reference frame to create a high quality averaged image at each location 29 . Co-localized confocal 30 , non-confocal split detection 26 , and dark-field 31 images from each location were then automatically aligned to each other to form a larger montage using a previously described algorithm 27 . Montages assembled in this fashion were then supplemented with additional registered images as needed to bridge any gaps in the montage. Gaps in the automated montages were most often caused by large horizontal blood vessels in the AO video sequence. Less often, there was a larger than normal jump in fixation. For these cases, lower quality average images (or a single frame of the AOSLO video acquisition) that spanned the gap were used to fill the breaks. Importantly, these images were not retained for further analysis of cone mosaic structure, but instead were used only to ensure the accurate spatial positioning of images relative to the rest of the montage.
+Fully automated analysis of the pointwise density of cone photoreceptors
+
+Once montaged, each registered confocal, and non-confocal split detection image pair was extracted from the montage, maintaining their global placement within the montage. These images were then used as the input to a custom MATLAB algorithm for automatically extracting cone spacing and density over a complete montage. The main features of this algorithm have been previously described 32 . Briefly: We divide an image into a series of overlapping ROIs. Each ROI is transformed using the discrete Fourier transform (DFT) and converted it to a pseudopolar representation of its log power spectrum. We obtained a radial average over a horizontally-oriented 90° wedge and fit the result with a single and dual piecewise first-order exponentials designed to extract the ROI’s modal (cell) spacing. A confidence metric was also derived from this fit based on the residuals of the final fit. A pixelwise weighted average of overlapping ROIs across the montage was calculated to create spacing and confidence maps for the montage. To convert between angular and linear units, we assumed a scale factor of 291 microns/degree for a participant with a 24 mm axial length and then multiplied by a magnification factor for each subject, using each subjects’ axial length in mm divided by 24 mm 33 . Finally, we converted spacing maps to density in millimeters, assuming that on average cells are arranged in a triangular lattice 34 .
+
+In this work, we have enhanced the previously described algorithm to enable peak density finding, eccentricity-dependent ROI sizes, and multi-dataset blending. To find the location of peak cone density (PCD), we first performed the previously described algorithm on montages using a fixed 256 × 256-pixel ROI size. Using the resultant density map, we created a binary mask of all pixel values greater than the 85th percentile. The bounding box of the largest connected component in the binary mask was used to refine the search area. Within the refined region, we smoothed density values with a 2D Gaussian filter (σ = 8), determined the contour at the 85th percentile, and fit the convex hull of the contour with an ellipse. The center of this ellipse was taken as the location of peak density in the montage and used for the remainder of the algorithm as the foveal center. In this way, foveal locations were identified even for cases where the foveal cones were not resolved. As a catch to ensure the proper fovea region is detected, the algorithm checks all contiguous areas of pixels detected with cone densities above the 85th percentile and if any of the smaller areas is more than 40% the size of the largest area the algorithm will prompt the user to draw a box around the fovea and parafoveal region. The algorithm will then proceed as described above using the manually selected region.
+
+While the above was highly effective at finding the location of the PCD, it was often insufficient for obtaining an accurate measure of PCD due to the number of overlapping images at that location. For this reason, we also isolated the confocal image that contained the PCD and analyzed its density separately from the full montages for later integration. The ability to independently analyze and integrate foveal images is provided as an optional step in our reference implementation of the algorithm.
+
+The topography of the normal human retina features high, rapidly varying densities close to the foveal center and lower, gradual changes moving out towards the periphery 8 – 11 . We used the knowledge of this topography in conjunction with the location of peak density to generate eccentricity-dependent ROI sizes. We used a previously described approach 9 based on an exponential function to calculate ROI size as a function of distance from the location of peak density. Specifically, we obtained the analytical solution to an exponential function that intersected eccentricities of 1 to 10° at the sizes of 128 × 128 pixels to 384 × 384 pixels, respectively. Eccentricities < 1° were fixed at 128 pixels, and eccentricities > 10° were fixed at 384. This function was used to determine ROI sizes across all images in the montage, resulting in smaller ROIs (finer sampling) close to the region of peak density, and larger ROIs (coarser sampling) further away. In some cases, ROIs extended beyond the valid image area; in these cases, we shrunk the ROI by pixels until it was fully encapsulated by the image.
+
+To combine data from multiple datasets (the confocal and split-detection modality montages, as well as the high quality foveal image), we first used a stitching algorithm based on the pixelwise confidence from each modality. First, we ran each modality through our algorithm separately, resulting in a pair of density and confidence maps from each dataset. We then rescaled all montages to the smallest micron/pixel scale in the dataset, then calculated the radial average of each confidence map centered on the location of peak density (determined from the dataset with higher confidence at that location). From this, we determined which dataset had higher average confidence as a function of eccentricity. We chose this location as the ‘seam’, or ‘transition radius’ at which one dataset is used over the other. For example, typically our confocal modality had higher confidence close to the location of peak density so its data was used in the radius close to the location of peak density, and vice versa for the split detection modality. To prevent hard seams between the stitched datasets, we linearly blended the values of each dataset over a range determined by when the confidence of either dataset was 0.2 (20%) higher than the other. This process is summarized in Fig. 6 .
+
+Fig. 6.
+
+Open in a new tab
+
+The algorithm used to assess the data. First, the confocal and split-detector montages and foveal images were analyzed using a previously described algorithm ( blue box ). Following that, we estimated the foveal center from the confocal data ( orange box ) and blended to form a single density and confidence montage per participant ( green box ).
+Summary of pointwise density and confidence
+
+Before aggregation, each participant’s density maps were filtered to remove low confidence data and outliers. Specifically, we removed regions with confidence values below the montage’s 5th percentile and densities above the median foveal density beyond 400 microns. We flipped all montages as necessary to ensure consistent Nasal/Temporal axes and co-aligned each dataset using their automatically determined locations of peak density. Next, we down-sampled each density and confidence map by a factor of 4 to minimize spatial redundancy and accelerate processing. From these co-aligned, down-sampled maps, we first determined the number of montages that overlapped at each pixel (an “overlap map”), then calculated the average density and confidence at each pixel.
+
+To summarize density and confidence across all participants, we used the overlap map to exclude regions with less than 10 participants. From these regions, we extracted 1° strips along each meridian, and averaged along the short axis of each strip to obtain estimates of density and confidence as a function of eccentricity.
+
+We performed similar analyses on individual participants’ data. We first determined the average density and confidence along each meridian as described above. We then obtained total cone estimates as a function of eccentricity as follows: from each participant’s density map, we extracted a polar average of the horizontal and vertical meridians. Many participants exhibited erroneously low densities close to the fovea as cone spacing at that location approached or surpassed the resolution limit of our device; 20 of the 50 participants had unresolvable foveal cones, and of the remaining 30, 13 were unresolvable with the algorithm. Thus, for 33 of our 50 subjects, we excluded data that was not consistently monotonically decreasing as a function of eccentricity. To interpolate the expected cone densities at this location, we fit a pair of amplitude-linked dual Cauchy distributions to the vertical and horizontal meridians simultaneously. This ensured that both meridians reached the same maximal peak but allowed differing distribution widths to account for slight differences in falloff observed between the vertical and horizontal meridians (Fig. 3 A). Moreover, the Cauchy distribution is dual-sided and easily extendable to a bivariate expression encapsulating the falloff differential between the vertical and horizontal meridian, unlike previously used exponential 10 and power fits 35 which are only analytically defined for univariate data. From these bivariate fits, we estimated the number of cones present in a series of annuli with increasing internal radii. The width of each annulus was fixed at 5 pixels (~ 7 μm); this size was determined empirically to have sufficient size as to provide a reasonable estimate of total cones while not sacrificing resolution. The density in each annulus was divided into horizontal and vertical wedges, and the mean density was determined within the horizontal and vertical wedges. The horizontal and vertical wedge’s mean densities were multiplied by their respective areas and summed to obtain an estimate of the number of cones present in that annulus. A cumulative sum was then calculated over all annuli to obtain a total cone estimate as a function of eccentricity.
+Electronic supplementary material
+
+Below is the link to the electronic supplementary material.
+
+Supplementary Material 1 (14KB, xlsx)
+
+Acknowledgements
+
+We thank Alfredo Dubra for sharing the adaptive optics scanning light ophthalmoscopy optical design as well as adaptive optics control, image acquisition and image registration software. Funding provided by: National Institutes of Health (NIH R01EY028601, U01EY025864, R01EY030227, P30EY001583), Foundation Fighting Blindness, F. M. Kirby Foundation, Research to Prevent Blindness.
+Author contributions
+
+JIWM designed the study, SK, RFC, and JIWM collected data, all authors contributed to data analysis and result interpretation, RFC and JIWM wrote the manuscript and all authors edited the manuscript.
+Data availability
+
+The datasets generated during and/or analyzed during the current study are available at the following FigShare location: https://figshare.com/s/8263d11ac4200b9c3723 .
+Declarations
+
+Competing interests
+
+RFC is an inventor on US Patent 11607125. JIWM is an inventor on US Patent 8226236, US Patent 11607125 and receives funding from Beacon Therapeutics. All other authors declare no conflicts of interest.
+Footnotes
+
+Publisher’s note
+
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+References
+
+1. Morgan, J. I. W., Chui, T. Y. P. & Grieve, K. Twenty-five years of clinical applications using adaptive optics ophthalmoscopy [Invited]. Biomed. Opt. Express 14 , 387–428. 10.1364/BOE.472274 (2023).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+2. Garrioch, R. et al. Repeatability of in vivo parafoveal cone density and spacing measurements. Optom. Vis. Sci. 89 , 632–643. 10.1097/OPX.0b013e3182540562 (2012).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+3. Cunefare, D. et al. Open source software for automatic detection of cone photoreceptors in adaptive optics ophthalmoscopy using convolutional neural networks. Sci. Rep. 7 . 10.1038/s41598-017-07103- (2017). [ DOI ] [ PMC free article ] [ PubMed ]
+
+4. Morgan, J. I. W., Vergilio, G. K., Hsu, J., Dubra, A. & Cooper, R. F. The reliability of cone density measurements in the presence of rods. Transl. Vis. Sci. Technol. 7 , 21 (2018). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+5. Morgan, J. I. W., Chen, M., Huang, A. M., Jiang, Y. Y. & Cooper, R. F. Cone identification in choroideremia: Repeatability, reliability, and automation through use of a convolutional neural network. Transl. Vis. Sci. Technol. 9 , 40 (2020). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+6. Abozaid, M. A. et al. In Ch. 37—Retinal Degenerative Diseases . Advances in Experimental Medicine and Biology, 277–283 Vol. 854 (eds C. Bowes Rickman et al.) (Springer, 2016).
+
+7. Tanna, P. et al. Reliability and repeatability of cone density measurements in patients with stargardt disease and RPGR-associated retinopathy. Invest. Ophthalmol. Vis. Sci. 58 , 3608–3615. 10.1167/iovs.17-21904 (2017).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+8. Curcio, C. A., Sloan, K. R., Kalina, R. E. & Hendrickson, A. E. Human photoreceptor topography. J. Comp. Neurol. 292 , 497–523 (1990).
+[ DOI ] [ PubMed ] [ Google Scholar ]
+
+9. Cooper, R. F., Wilk, M. A., Tarima, S. & Carroll, J. Evaluating descriptive metrics of the human cone mosaic. Investig. Ophthalmol. Vis. Sci. 57 , 2992–3001 (2016).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+10. Song, H., Chui, T. Y., Zhong, Z., Elsner, A. E. & Burns, S. A. Variation of cone photoreceptor packing density with retinal eccentricity and age. Investig. Ophthalmol. Vis. Sci. 52 , 7376–7384. 10.1167/iovs.11-7199 (2011).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+11. Park, S. P., Chung, J. K., Greenstein, V., Tsang, S. H. & Chang, S. A study of factors affecting the human cone photoreceptor density measured by adaptive optics scanning laser ophthalmoscope. Exp. Eye Res. 108 , 1–9. 10.1016/j.exer.2012.12.011 (2013).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+12. Wang, X., Hoshi, S., Liu, R. & Zhang, Y. Modeling human macular cone photoreceptor spatial distribution. Invest. Ophthalmol. Vis. Sci. 65 , 14. 10.1167/iovs.65.8.14 (2024). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+13. Wells-Gray, E. M., Choi, S. S., Bries, A. & Doble, N. Variation in rod and cone density from the fovea to the mid-periphery in healthy human retinas using adaptive optics scanning laser ophthalmoscopy. Eye (Lond) . 30 , 1135–1143 (2016).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+14. Wilk, M. A. et al. Assessing the spatial relationships between fixation and foveal specializations. Vis. Res. (2016). (in press). [ DOI ] [ PMC free article ] [ PubMed ]
+
+15. Wang, Y. et al. Human foveal cone photoreceptor topography and its dependence on eye length. Elife 8 , e47148 (2019).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+16. Domdei, N. et al. Cone density is correlated to outer segment length and retinal thickness in the human foveola. Investig. Ophthalmol. Vis. Sci. 64 , 11 (2023). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+17. Østerberg, G. A. Topography of the layer of rods and cones in the human retina. Acta Ophthalmol. 13 , 1–97 (1935). [ Google Scholar ]
+
+18. Jonas, J. B., Schneider, U. & Naumann, G. O. H. Count and density of human retinal photoreceptors. Graefes Arch. Clin. Exp. Ophthalmol. 230 , 505–510 (1992).
+[ DOI ] [ PubMed ] [ Google Scholar ]
+
+19. Polyak, S. L. The Retina (The University of Chicago Press, 1941). [ Google Scholar ]
+
+20. Huang, X., Anderson, T. & Dubra, A. Retinal magnification factors at the fixation locus derived from schematic eyes with four individualized surfaces. Biomed. Opt. Express . 13 , 3786–3808. 10.1364/BOE.460553 (2022).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+21. Aguirre, G. K. A model of the entrance pupil of the human eye. Sci. Rep. 9 , 9360. 10.1038/s41598-019-45827-3 (2019).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+22. Li, K. Y., Tiruveedhula, P. & Roorda, A. Intersubject variability of foveal cone photoreceptor density in relation to eye length. Invest. Ophthalmol. Vis. Sci. 51 , 6858–6867. 10.1167/iovs.10-5499 (2010).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+23. Ferris III, F. L., Kassoff, A., Bresnick, G. H. & Bailey, I. New visual acuity charts for clinical research. Am. J. Ophthalmol. 94 , 91–96 (1982).
+[ PubMed ] [ Google Scholar ]
+
+24. Morgan, J. I. et al. High-resolution adaptive optics retinal imaging of cellular structure in choroideremia. Invest. Ophthalmol. Vis. Sci. 55 , 6381–6397. 10.1167/iovs.13-13454 (2014).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+25. Dubra, A. et al. Noninvasive imaging of the human rod photoreceptor mosaic using a confocal adaptive optics scanning ophthalmoscope. Biomed. Opt. Express 2 , 1864–1876. 10.1364/BOE.2.001864 (2011).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+26. Scoles, D. et al. In vivo imaging of human cone photoreceptor inner segments. Investig. Ophthalmol. Vis. Sci. 55 , 4244–4251. 10.1167/iovs.14-14542 (2014).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+27. Chen, M. et al. Multi-modal automatic montaging of adaptive optics retinal images. Biomed. Opt. Express . 7 , 4899–4918 (2016).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+28. Salmon, A. E. et al. An automated reference frame selection (ARFS) algorithm for cone imaging with adaptive optics scanning light ophthalmoscopy. Transl. Vis. Sci. Technol. 6 . 10.1167/tvst.6.29 (2017). [ DOI ] [ PMC free article ] [ PubMed ]
+
+29. Dubra, A. & Harvey, Z. In Biomedical Image Registration Lecture Notes in Computer Science . 60–71 (eds Fischer, B., Dawant, B. & Lorenz, C.) (Springer, 2010).
+
+30. Dubra, A. & Sulai, Y. Reflective afocal broadband adaptive optics scanning ophthalmoscope. Biomed. Opt. Express 2 , 1757–1768 (2011).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+31. Scoles, D., Sulai, Y. N. & Dubra, A. In vivo dark-field imaging of the retinal pigment epithelium cell mosaic. Biomed. Opt. Express 4 , 1710–1723 (2013).
+[ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+32. Cooper, R. F., Aguirre, G. K. & Morgan, J. I. W. Fully automated estimation of spacing and density for retinal mosaics. Transl. Vis. Sci. Technol. 8 , 26–26 (2019). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+33. Bennett, A. G., Rudnicka, A. R. & Edgar, D. F. Improvements on Littmann’s method of determining the size of retinal features by fundus photography. Graefes Arch. Clin. Exp. Ophthalmol. 232 , 361–367 (1994).
+[ DOI ] [ PubMed ] [ Google Scholar ]
+
+34. Williams, D. R. & Coletta, N. J. Cone spacing and the visual resolution limit. J. Opt. Soc. Am. A 4 , 1514–1523 (1987).
+[ DOI ] [ PubMed ] [ Google Scholar ]
+
+35. Wilk, M. A., Cooper, R. F., Wilk, B. M., Langlo, C. S. & Carroll, J. In ARVO Annual Meeting Abstract Number 2802 (Association for Research in Vision and Ophthalmology, 2016).
+
+Associated Data
+
+This section collects any data citations, data availability statements, or supplementary materials included in this article.
+
+Supplementary Materials
+
+Supplementary Material 1 (14KB, xlsx)
+
+Data Availability Statement
+
+The datasets generated during and/or analyzed during the current study are available at the following FigShare location: https://figshare.com/s/8263d11ac4200b9c3723 .
+
+Articles from Scientific Reports are provided here courtesy of Nature Publishing Group
+
+ACTIONS
+
+View on publisher site
+
+PDF (2.0 MB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

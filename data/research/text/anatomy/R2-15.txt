@@ -1,0 +1,1270 @@
+MELANOPSIN AND THE INTRINSICALLY PHOTOSENSITIVE RETINAL GANGLION CELLS: BIOPHYSICS TO BEHAVIOR - PMC
+
+Skip to main content
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+Official websites use .gov
+
+A
+.gov website belongs to an official
+government organization in the United States.
+
+Secure .gov websites use HTTPS
+
+A lock (
+
+Lock
+
+Locked padlock icon
+
+) or https:// means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+
+Search
+
+Log in
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log out
+
+Search…
+
+Search NCBI
+
+Primary site navigation
+
+Search
+
+Logged in as:
+
+Dashboard
+
+Publications
+
+Account settings
+
+Log in
+
+Search PMC Full-Text Archive
+
+Search in PMC
+
+Journal List
+
+User Guide
+
+PERMALINK
+
+Copy
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+
+Learn more:
+PMC Disclaimer
+|
+
+PMC Copyright Notice
+
+Neuron
+. Author manuscript; available in PMC: 2020 Oct 23.
+
+Published in final edited form as: Neuron. 2019 Oct 23;104(2):205–226. doi: 10.1016/j.neuron.2019.07.016
+
+Search in PMC
+
+Search in PubMed
+
+View in NLM Catalog
+
+Add to search
+
+MELANOPSIN AND THE INTRINSICALLY PHOTOSENSITIVE RETINAL GANGLION CELLS: BIOPHYSICS TO BEHAVIOR
+
+Michael Tri H Do
+Michael Tri H Do
+
+1 F.M. Kirby Neurobiology Center and Department of Neurology, Boston Children’s Hospital and Harvard Medical School. Center for Life Science 12061, 3 Blackfan Circle, Boston, MA 02115, USA
+
+Find articles by Michael Tri H Do
+
+1
+
+Author information
+
+Copyright and License information
+
+1 F.M. Kirby Neurobiology Center and Department of Neurology, Boston Children’s Hospital and Harvard Medical School. Center for Life Science 12061, 3 Blackfan Circle, Boston, MA 02115, USA
+
+✉ Correspondence should be addressed to michael.do@childrens.harvard.edu .
+
+PMC Copyright notice
+
+PMCID: PMC6944442 NIHMSID: NIHMS1535102 PMID: 31647894
+
+The publisher's version of this article is available at Neuron
+
+SUMMARY
+
+The mammalian visual system encodes information over a remarkable breadth of spatiotemporal scales and light intensities. This performance originates with its complement of photoreceptors: the classic rods and cones, as well as the intrinsically photosensitive retinal ganglion cells (ipRGCs). IpRGCs capture light with a G protein-coupled receptor called melanopsin, depolarize like photoreceptors of invertebrates such as Drosophila , discharge electrical spikes, and innervate dozens of brain areas to influence physiology, behavior, perception, and mood. Several visual responses rely on melanopsin to be sustained and maximal, and require ipRGCs to occur at all. IpRGCs fulfill their roles using mechanisms that include an unusual conformation of the melanopsin protein, an extraordinarily slow phototransduction cascade, divisions of labor even among cells of a morphological type, and unorthodox configurations of circuitry. The study of ipRGCs has yielded insight into general topics that include photoreceptor evolution, cellular diversity, and the steps from biophysical mechanisms to behavior.
+
+Keywords: Melanopsin, Opsin, Intrinsically Photosensitive Retinal Ganglion Cell, Retina, Signal Transduction, Phototransduction, Membrane Excitability, Circadian Rhythms, Sleep, Pupillary Reflex
+IN BRIEF
+
+Light exerts diverse influences on mammals by activating melanopsin, a receptor expressed by ganglion-cell photoreceptors. This aspect of the visual system is reviewed here, with emphasis on physiological specializations for regulating innate functions like the circadian clock and pupillary constriction.
+
+Mammals sense light for diverse purposes. Resolving spatial and temporal detail supports object recognition and action guidance, such as during a chase through the woods. On the other hand, integrating over space and time blurs details together to provide a representation of ambient light intensity. This representation is used to synchronize the circadian clock with the solar day and to drive seasonal rhythms in physiology. Thus, the visual system encodes information over a variety of spatiotemporal scales and does so across the billion-fold change in light intensity that accompanies the earth’s rotation. Mechanisms that serve these needs are found in the first steps in vision, where photoreceptors convert light into a biological response.
+
+Until about twenty years ago, it was believed that the mammalian retina was duplex, possessing two types of photoreceptors: rods and cones ( Figure 1A ). An early fissure in this belief stemmed from observations of individuals who had profound degeneration of these neurons and lacked visual awareness. Light suppressed their melatonin level, much as it did in the normally sighted ( Czeisler et al., 1995 ). Some “blind” individuals also woke and slept as if their circadian clocks maintained synchrony with the environmental cycle of illumination and darkness. A potential explanation was that enough rods and cones survived to support basic functions but not conscious perception. However, light also suppressed melatonin and set the circadian clocks of mice that were engineered to entirely lack these photoreceptors—provided that the eyes were intact ( Freedman et al., 1999 ; Lucas et al., 1999 ). Moreover, even in normal animals, certain responses exhibited dependencies on the wavelength, intensity, and duration of illumination that were poorly explained by the properties of rods and cones (e.g., Brainard et al., 2001 ; Lucas et al., 2001 ; Takahashi et al., 1984 ). It appeared that an ocular source of photoreception awaited discovery (see Do and Yau, 2010 for additional historical perspective).
+
+Figure 1. Overview of the retina and ipRGCs.
+
+Open in a new tab
+
+(A) A highly simplified schematic of the retina in cross-section, oriented with the inner aspect (nearer the center of the eye) down. The outer photoreceptors (i.e., rods/cones) drive bipolar cells (BCs). In the inner plexiform layer (IPL), BCs synapse with retinal ganglion cells (RGCs). Left : ON circuitry. Rods (top) drive rod BCs, whose signals pass through amacrine cells (ACs) to cone BCs. In the inner IPL, ON cone BCs convey signals to ON RGCs. ON RGCs show greater depolarization when light intensity increases. Center , OFF circuitry. In the outer IPL, OFF cone BCs provide synaptic input to OFF RGCs. OFF RGCs show greater depolarization when light intensity decreases. Right : a sample of circuits for outer- and inner-stratifying ipRGCs, which are both ON. ON cone BCs make ectopic synapses with the former and conventional synapses with the latter. Rod pathways also drive ipRGCs. IpRGCs make chemical and electrical synapses with ACs (not shown).
+
+(B)
+En face view of mouse M1 ipRGCs that were revealed by melanopsin immunolabeling and traced ( Berson et al., 2010 ). Asterisks mark cells with somata displaced from the RGC layer to above the IPL.
+
+(C) A sample of ipRGC influences.
+This source was found in an unlikely place within the eye. Rods and cones are part of the outer retina, which lies farthest from the incoming light. On the other side, in the inner retina, are retinal ganglion cells (RGCs). These neurons convey information from the eye to the brain. A small fraction of RGCs is distinguished by expression of a visual pigment called melanopsin (Opn4; see Box as well as Figures 1B and 2 ; Hattar et al., 2002 ; Provencio et al., 1998 ; Provencio et al., 2002 ). These are the intrinsically photosensitive RGCs (ipRGCs; Berson et al., 2002 ). Light activates melanopsin to trigger a G protein cascade that causes membrane depolarization. This response is opposite to that of rods and cones, which hyperpolarize, but resembles that of photoreceptors found in invertebrates like fruit flies and horseshoe crabs. IpRGCs fire spikes. They are understood to use glutamate as their primary neurotransmitter; uniquely among RGCs, they also express a peptide neurotransmitter called PACAP (pituitary adenylate cyclase activating peptide; Hannibal et al., 2002a ). IpRGCs have a widespread influence, innervating dozens of regions throughout the brain ( Figures 1C and 3 ). Among them are the suprachiasmatic nucleus (SCN, master circadian clock), olivary pretectal nucleus (OPN, pupillary constriction), and dorsal lateral geniculate nucleus (dLGN, visual perception; Brown et al., 2010 ; Delwig et al., 2016 ; Ecker et al., 2010 ; Gooley et al., 2003 ; Hattar et al., 2006 ; Morin and Studholme, 2014 ; Quattrochi et al., 2018 ). Known influences of ipRGCs extend well beyond their direct targets. Examples are regulation of melatonin synthesis in the pineal gland and of synaptic plasticity in the hippocampus ( LeGates et al., 2012 ). IpRGCs themselves are diverse, with six types identified in the mouse (called M1 - M6; see below and Figure 2 ). The mammalian retina is not duplex but multiplex.
+
+Box: A primer on animal visual pigments.
+
+An animal visual pigment has two parts, opsin (a G-protein-coupled receptor) and chromophore (the photosensitive ligand, a covalently-linked derivative of vitamin A called retinaldehyde or, simply, retinal). Upon photon absorption, the chromophore has an opportunity to isomerize and drive a conformational change of the opsin. For activation, this isomerization is typically from 11- cis retinal to all- trans retinal.
+
+Activated pigments take one of two principal paths. In the first, opsin and isomerized chromophore dissociate. This process is called bleaching because visible light is absorbed well by pigment but poorly by its separate parts ( Fein and Szuts, 1982 ). Opsin must combine with new chromophore to regenerate functional pigment. In the second path, absorption of a subsequent photon drives pigment from the active state. Pigments whose active states are long-lived tend to deactivate in this manner. Such pigments have an intrinsic capacity to be activated repeatedly during illumination. They are classified as bistable or, more generally, multistable. Bleaching and multistability are not mutually exclusive. Illumination of sufficient intensity may cause bleachable pigments to absorb photons in quick succession, switching them between active and inactive states ( Ritter et al., 2008 ). Moreover, pigments with stable active states may bleach on occasion.
+
+Two types of visual pigment are recognized in the animal kingdom, ciliary and rhabdomeric, which are typically found in the primary photoreceptors of vertebrates and invertebrates, respectively ( Fain et al., 2010 ; Shichida and Matsuyama, 2009 ). They are recognized by their protein sequence and genomic structure. Ciliary pigments tend to be bleachable and rhabdomeric pigments bistable.
+
+The spectra of all vitamin A-based pigments have shapes that are virtually identical (when plotted on a frequency or reciprocal-wavelength axis; Lamb, 1995 ). Given only the peak wavelength sensitivity (λ max ) of a pigment, its entire spectrum can be reconstructed using an empirical function that is referred to as the nomogram ( Govardovskii et al., 2000 ). The uncommon exceptions are pigments that use accessory chromophores and therefore exhibit more complex spectral sensitivities ( Kirschfeld et al., 1977 ).
+
+Often, the conformational states of a pigment have distinct spectra, each defined by its λ max and the nomogram ( Hillman et al., 1983 ). Delivering wavelengths that are preferentially absorbed by one state will drive it to an adjoining state. If two states are close in spectral sensitivity, light will always produce a mixture of both states. On the other hand, if two states are well-separated, light can drive practically all pigment molecules into one state or the other depending on wavelength. Pigment states and their interconversions underlie the spectral sensitivity of the cell’s response (the “action spectrum”).
+
+An important note is that wavelength and intensity are interchangeable in determining the probability that a pigment absorbs a photon. For example, even if a pigment has a λ max in the visible range, infrared or ultraviolet light can cause activation if sufficiently intense.
+Figure 2. A comparison of mouse and macaque ipRGCs.
+
+Open in a new tab
+
+(A) The six types of ipRGC recognized in the mouse retina. Black and red dendrites are those that stratify in the inner (ON) and outer (OFF) IPL, respectively, while blue dendrites are those that visit the outer IPL before returning the inner IPL ( Quattrochi et al., 2018 ).
+
+(B) The outer photoreceptor mosaic of the mouse, to scale with the ipRGCs in (A) on the left and expanded on the right . Rods are small and numerous. Cones are stained ( Jeon et al., 1998 ).
+
+(C) Inner- and outer-stratifying ipRGCs of the macaque peripheral retina ( Liao et al., 2016 ). The outer-stratifying ipRGCs tend to have their somata displaced from the ganglion cell layer to the opposite side of the IPL. Same scale as A.
+Figure 3. Major brain targets of mouse ipRGCs.
+
+Open in a new tab
+
+A sample of ipRGC brain targets is depicted in a quasi-sagittal schematic of the mouse brain. Below is a plot of innervation densities across ipRGC types, drawn after Berson and colleagues ( Quattrochi et al., 2018 ) and incorporating additional information ( Ecker et al., 2010 ; Hattar et al., 2006 ; Huang et al., 2019 ; Morin and Studholme, 2014 ; Zhao et al., 2014 ). Each blue dot indicates the approximate density of innervation by its size, a white dot indicates undetectable innervation, and lack of a dot indicates an absence of information. M5s and M6s are pooled because their projections were examined together for technical reasons. Abbreviations: AH, anterior hypothalamus; BST, bed nucleus of the stria terminalis; dLGN, dorsal lateral geniculate nucleus; IGL, intergeniculate leaflet; LH, lateral hypothalamus; MA, medial amygdala; OPN, olivary pretectal nucleus (with shell, s, and core, c, regions); PA, preoptic area, which includes the VLPO (ventrolateral preoptic area); PAG, periaqueductal gray; PHb, perihabenular zone; pSON, peri-supraoptic nucleus; SC, superior colliculus; SCN, suprachiasmatic nucleus; sPa, subparaventricular zone; and vLGN, ventral lateral geniculate nucleus.
+Rods, cones, and ipRGCs are presently the only mammalian cells known to convert light into electrical signals ( Hattar et al., 2003 ; Panda et al., 2003 ). Rods are sensitive enough to support sight even in starlight, while cones are equipped for color vision in daylight ( Ingram et al., 2016 ; Naarendorp et al., 2010 ); downstream of these outer photoreceptors are numerous RGC types that convey distinct features of the visual image to the brain ( Gollisch and Meister, 2010 ; Sanes and Masland, 2015 ). This review is concerned with the roles that ipRGCs play, both as photoreceptors and retinal output neurons, and the mechanisms that support those roles. IpRGCs of the M1 type are examined most deeply because they are the best understood, allowing connections to be drawn from biophysics to behavior. A broad sweep will be made through additional topics, including the other ipRGC types, influences of melanopsin on development, potential roles of melanopsin in health, and challenges for future research. Nevertheless, aspects of this large and rapidly expanding field will be missed or only glimpsed. Expert reviews are cited along the way to help fill these gaps. Finally, the information given will concern common laboratory rodents unless noted; other species are discussed toward the end.
+
+Inferring properties of the ipRGC pathway from non-image visual functions
+
+The part played by ipRGCs is most obvious for non-image vision, a set of functions that respond more to irradiance (the overall intensity of illumination) than to contrast (local, spatiotemporal differences in illumination; reviewed by Warthen and Provencio, 2012 ). Irradiance governs important parameters such as visibility, temperature, and the types of species that are active. Unsurprisingly, many functions that use irradiance information are essential. For example, irradiance is the principal regulator of the circadian clock, which establishes normal patterns of gene expression throughout the body. The clock encodes irradiance by pooling light over large portions of the visual scene and broad intervals of time ( Dobb et al., 2017 ; Mouland et al., 2017 ; Nelson and Takahashi, 1991 ), raising the possibility that ipRGCs exhibit specializations for spatial and temporal integration.
+
+Several properties of ipRGCs may be inferred from another non-image visual function, the pupillary light reflex (PLR), where contraction of the iris muscle limits the amount of light entering the eye. Photoreceptor contributions to the PLR have been studied extensively because it is relatively quick and readily quantified ( Keenan et al., 2016 ; Lall et al., 2010 ; Lucas et al., 2001 ). The PLR sets the balance between visual sensitivity, which is supported by a large pupil, and spatial resolution, which benefits from a small pupil. This balance appears to maximize information transmission over environmental irradiances spanning many orders of magnitude (at least in humans, where this topic has been studied; Laughlin, 1992 ). Thus, examination of the PLR also provides insight into mechanisms of effective motor control.
+
+Pupillary constriction increases with irradiance, up to saturation, and is sustained for as long as the stimulus lasts ( Figure 4 ). Deleting the melanopsin gene removes the intrinsic photosensitivity of ipRGCs and makes constriction abnormally transient. That is, it decays over minutes despite the continued presence of light ( Keenan et al., 2016 ; Zhu et al., 2007 ). As a consequence, steady-state constriction never exceeds about a fifth of its normal maximum (transient constriction is less affected; Keenan et al., 2016 ; Lucas et al., 2003 ). Disabling the outer photoreceptors but sparing melanopsin reduces the speed and sensitivity of constriction. Nevertheless, it is sustained and reaches its normal maximum at high irradiances ( Figure 4 ; Keenan et al., 2016 ; Lall et al., 2010 ; Lucas et al., 2003 ). These studies indicate that the PLR receives complementary drives: outer photoreceptors, which are especially important over seconds and low irradiances, and the intrinsic responses of ipRGCs, which become critical over minutes and irradiances that exceed moonlight. Ablating ipRGCs eliminates constriction even though rods, cones, and other RGC types remain functional ( Güler et al., 2008 ; Hatori et al., 2008 ). It appears that retinal information must traverse ipRGCs to drive the PLR. To summarize, outer photoreceptors send signals through ipRGCs to mediate a sensitive and relatively quick PLR, while the intrinsic photosensitivity of ipRGCs holds the PLR steady over most irradiances and takes it to completion in bright light (note that the iris itself responds to bright light in some mammals; Wang et al., 2017 ; Xue et al., 2011 ).
+
+Figure 4. Contributions of ipRGCs and outer photoreceptors to non-image vision.
+
+Open in a new tab
+
+Depicted are cases for animals that are wild-type (black), have only outer photoreceptors (i.e., rods/cones) for photoreceptors (melanopsin knockout; red), or have only ipRGCs for photoreceptors (outer photoreceptor loss or inactivation; blue). Left , Without melanopsin, responses cannot reach their normal maxima in bright light. Without the outer photoreceptors, responses are insensitive but can reach their normal maxima. Right , Without melanopsin, responses are abnormally transient. Without outer photoreceptors, responses are slow but sustained. These cartoons are not meant to be interpreted quantitatively, and the abscissae are undefined because the general understanding holds across functions that operate over different irradiances and time scales.
+Other aspects of non-image vision share much with the PLR in terms of their retinal origins, including the importance of ipRGCs. Photoregulation of the circadian clock depends in part on the outer photoreceptors, is attenuated in bright light if the melanopsin gene is deleted, exhibits lower sensitivity if only melanopsin phototransduction is active, and is undetectable if ipRGCs are ablated ( Altimus et al., 2010 ; Dkhissi-Benyahya et al., 2007 ; Freedman et al., 1999 ; Güler et al., 2008 ; Hatori et al., 2008 ; Hattar et al., 2003 ; Panda et al., 2002 ; Ruby et al., 2002 ; van Oosterhout et al., 2012 ). The acute induction and maintenance of sleep by broadband (white) light in nocturnal species is abnormally transient without melanopsin and undetectable without ipRGCs ( Altimus et al., 2008 ; Lupi et al., 2008 ; Muindi et al., 2013 ; Tsai et al., 2009 ). Light also causes a suppression of locomotor activity in nocturnal animals, termed “negative masking,” which is abnormally transient without melanopsin and absent without ipRGCs ( Goz et al., 2008 ; Mrosovsky and Hattar, 2003 ). Consensus is lacking on some points, such as the relative roles of rods, cone types, and ipRGCs in these various functions. Nevertheless, the common thread is that ipRGCs are a key link between outer photoreceptors and downstream processes, while melanopsin phototransduction is important for sustained and maximal responses to light ( Figure 4 ).
+
+Variations among non-image functions point toward complexity in ipRGC signaling. In animals lacking melanopsin, pupillary constriction decays over minutes ( Keenan et al., 2016 ), while sleep and negative masking decay over hours ( Mrosovsky and Hattar, 2003 ; Muindi et al., 2013 ). Hence, the requirement for melanopsin phototransduction manifests over time scales that span at least an order of magnitude across different functions. The irradiance required to evoke melanopsin-driven responses also varies. In animals lacking the outer photoreceptors, ipRGCs first drive pupillary constriction at an irradiance that is 1–2 log units greater than that needed to entrain the circadian clock ( Hattar et al., 2003 ; Xue et al., 2011 ). The non-image visual functions of normal animals also show varied thresholds (e.g., circadian photoentrainment, pupillary constriction, and negative masking; Butler and Silver, 2011 ). IpRGC pathways appear to be diversified according to downstream needs.
+
+To conclude, examination of non-image vision raises predictions about the melanopsin system of ocular photoreception. Mechanisms are likely to exist for integration over space and time, for the outer photoreceptors to drive ipRGCs, for ipRGC phototransduction to be relatively insensitive but sustained, and for the generation of functional diversity.
+M1 ipRGCs: molecular, cellular, and circuit mechanisms that support non-image vision
+
+The M1 ipRGCs are central to non-image vision. These cells densely innervate brain areas that mediate it (e.g., SCN, OPN and intergeniculate leaflet) while sparsely innervating those that support image vision (i.e., dLGN and SC; Figure 3 ); the innervation patterns of non-M1 cells follow a largely complementary pattern ( Baver et al., 2008 ; Brown et al., 2010 ; Ecker et al., 2010 ; Hattar et al., 2006 ; Quattrochi et al., 2018 ). Moreover, circadian photoregulation is absent when all ipRGCs are ablated but persists even if only a subset of M1s survives ( Chen et al., 2011 ; Güler et al., 2008 ). These points do not exclude other ipRGC types from non-image vision, nor do they exclude M1s from image vision (see below). Nevertheless, the molecular, cellular, and circuit properties of M1s appear the best-suited of the ipRGC types for encoding irradiance.
+
+This section begins with the phototransduction cascade used by M1s, where key molecules have been identified. The discussion then turns to mechanisms that allow M1s to integrate over space, time, and wavelength; to generate sustained responses; and to diversify for the establishment of dynamic range.
+
+The M1 phototransduction cascade.
+
+Melanopsin is required for the intrinsic photosensitivity of ipRGCs, and no other visual pigment has been detected in these cells (reviewed by Do and Yau, 2010 ). Melanopsin is a pigment of the rhabdomeric type (see Box ), with human melanopsin bearing a closer resemblance to a scallop opsin in its protein sequence than to any vertebrate opsin known ( Provencio et al., 2000 ). In mouse, two splice isoforms of melanopsin have been found, short (Opn4S) and long (Opn4L; Pires et al., 2009 ). Opn4S differs from Opn4L in its abbreviated C-terminal tail, which lacks four potential phosphorylation sites. The isoforms diverge in their expression patterns. Opn4S is enriched in M1s and Opn4L in non-M1s. Loss-of-function experiments suggest that Opn4S is important for the PLR, Opn4L for negative masking, and both for circadian photoentrainment and sleep regulation ( Jagannath et al., 2015 ). It is not known if these divergent effects reflect differences in the protein function of these splice isoforms, differences in their expression across ipRGC types, or both.
+
+Downstream of melanopsin are G proteins of the q/11 family (Gα q , Gα 11 , and Gα 14 ), which drive PLCβ4 to open TrpC6/TrpC7 nonselective cation channels ( Graham et al., 2008 ; Jiang et al., 2018 ; Sonoda et al., 2018 ; Warren et al., 2006 ; Xue et al., 2011 ). Eliminating these G proteins or PLCβ4 leaves only a tiny photocurrent, suggesting that they are the dominant players. By analogy to other PLC pathways, the second messenger may be a metabolite of PIP2, though not necessarily the usual candidates, IP3 and DAG. Indeed, PLCβ4 and TrpC6/7 are closely related to norpA and Trp in Drosophila photoreceptors, respectively, where PIP2 cleavage is thought to generate protons and mechanical force for channel activation ( Hardie and Franze, 2012 ; Huang et al., 2010 ). With regard to response termination, melanopsin is subject to phosphorylation and arrestin binding, though these processes have yet to be explicitly examined in M1s ( Blasic et al., 2012a ; Blasic et al., 2012b ; Blasic et al., 2014 ; Cameron and Robinson, 2014 ; Fahrenkrug et al., 2014 ; Mure et al., 2018 ; Mure et al., 2016 ; Somasundaram et al., 2017 ).
+
+In pursuing additional components of M1 phototransduction, a challenge is that the photocurrent has a low density (less than ~0.2 pA μm −2 ; Do et al., 2009 ). Consequently, applying agents to isolated patches of membrane might not produce enough of a response to identify the second messenger. Furthermore, if this low density corresponds to sparse expression of transduction molecules, some may be difficult to identify at the RNA and protein levels ( Berg et al., 2019 ; Rheaume et al., 2018 ; Siegert et al., 2012 ). Overall, little is known about the properties, expression levels, and distributions of phototransduction components in M1s. These parameters are exquisitely tuned in rods, cones, and Drosophila photoreceptors ( Hardie and Postma, 2008 ; Ingram et al., 2016 ; Luo et al., 2008 ), raising the possibility of a similar optimization in M1s for the specific requirements of non-image vision.
+Mechanisms of spatial integration.
+
+Mouse M1s have a dendritic arbor that is ~300 μm in diameter, encompassing ~10° of visual angle ( Berson et al., 2010 ). This is a ~150-fold wider view than that of a rod or cone ( Figure 2B ; Carter-Dawson and LaVail, 1979 ). M1s integrate over this patch of the visual scene, with excitation growing alongside the amount of the receptive field illuminated ( Figure 5A ; Zhao et al., 2014 ). By comparison, RGCs with the classical center-surround receptive field respond vigorously with stimulation of the center but not both center and surround, an arrangement that favors the encoding of spatial contrast ( Barlow, 1953 ; Kuffler, 1953 ).
+
+Figure 5. Spatial, temporal, and spectral integration by mouse M1 ipRGCs.
+
+Open in a new tab
+
+(A) Increasing the size of a spot within the receptive field of an M1 causes the response (normalized photovoltage) to increase, up to saturation ( Zhao et al., 2014 ).
+
+(B) Dim-flash responses of outer photoreceptors and M1s (normalized photocurrent, having the same waveform as the single-photon response). Note the 10-fold longer time base for the M1. The dashed line indicates the baseline current and the timing of the flash is shown below the curves, which are traced from electrophysiological recordings ( Emanuel et al., 2017 ; Field and Rieke, 2002 ; Nikonov et al., 2006 ).
+
+(C)
+Top , Repeated presentation of the same pulse of light causes a progressive increase in firing rate due to cumulative activation of melanopsin phototransduction. Bottom , traces taken from the first (i) and sixth (vi) presentations, highlighting persistent firing in darkness. At 35 °C, as shown here, the subthreshold membrane voltage decays in subsequent darkness with an average time constant of ~2 min. No blockers of synaptic transmission.
+
+(D)
+Top , Mouse melanopsin is understood to have three states (R, M, and E). The peak spectral sensitivities of R and E are determined from the electrophysiological responses of M1s. Spectrophotometric measurements of purified melanopsin yielded similar values (467 and 446 nm, respectively) and gave information for M (476 nm; Matsuyama et al., 2012 ). Bottom , The distribution of melanopsin states as a function of wavelength, estimated from a model based on values from purified melanopsin.
+
+(E) The action spectrum of an M1 measured atop a background of broadband (white) light. The spectrum is accounted for by roughly equal fractions of melanopsin molecules activating from R and E (the action spectra of which are shown in black and red, respectively).
+
+(F) Voltage response of an M1 at room temperature (where persistent responses are extremely stable). A 50-ms flash of 440-nm light drives an initial burst of firing that is truncated by depolarization block. Adaptation returns the voltage to a range that produces firing, and firing persists in darkness until it is suppressed by a 10-s pulse of 560-nm light. Blockers of synaptic transmission included. Plots in C-F are reproduced from Emanuel and Do, 2015 .
+
+(G) An explanation of the cellular response in terms of melanopsin tristability. The only state found after prolonged darkness is R. Light drives R to M, which activates the cell. M has a high degree of thermal stability. Longer wavelengths of light drive M to E (and, to a lesser extent, R), which suppresses cellular activity. A subsequent short-wavelength or broadband stimulus can initiate another cycle.
+Spatial integration by M1s arises from both synaptic and intrinsic mechanisms. Synaptic input carries signals originating with the outer photoreceptors, is net excitatory, and appears uniform across the receptive field ( Dumitrescu et al., 2009 ; Zhao et al., 2014 ). It is also of the ON variety, being activated when light intensifies. This last finding was initially puzzling because M1s spread their dendrites in a layer that was long understood to contain presynaptic terminals of OFF bipolar cells (BCs), which are activated when light dims, but only traveling axons of ON BCs. It turns out that ON BC axons make synapses with M1 dendrites en passant or via small branches ( Figure 1A ; Dumitrescu et al., 2009 ). This exception to retinal wiring rules contributes to the extensive spatial integration displayed by M1s.
+
+With regard to intrinsic photosensitivity, each M1 expresses melanopsin over the entirety of its soma and dendrites ( Berson et al., 2002 ; Hattar et al., 2002 ; Provencio et al., 2002 ). Light responses evoked from these two locations appear similar ( Do et al., 2009 ). Thus, photons absorbed from different parts of the visual scene have uniform impacts, supporting spatial integration.
+Photon capture by melanopsin.
+
+The probability of photon capture by M1s depends on their density of melanopsin molecules. A rough estimate is that each μm 2 of plasma membrane contains a handful, giving each cell ~10 4 molecules total ( Do et al., 2009 ). By contrast, the outer photoreceptors express their pigment at ~30,000 μm −2 within hundreds of membrane specializations that are stacked in the light path, for a total of 10 8 per cell ( Luo et al., 2008 ). The sparseness of melanopsin reduces the sensitivity of M1s, helping these cells operate over higher irradiances. Given the dense network of M1 dendrites ( Figure 1B ), melanopsin sparseness also prevents shadows from being cast on the underlying rods and cones.
+
+This estimate of M1 pigment density is a snapshot. Melanopsin protein rises at the onset of illumination to peak at the end of the day and then falls in darkness ( Hannibal et al., 2005 ; Mathes et al., 2007 ). Constant light or darkness causes a decrease or increase of melanopsin immunoreactivity over days, respectively ( Hannibal et al., 2005 ). There is also evidence that the circadian clock controls melanopsin expression ( Hannibal et al., 2005 ; Sakamoto et al., 2004 ). The functional consequences of these expression changes are not entirely clear. A clue is that a circadian variation in the highest firing rates of ipRGCs has been reported, though M1s have not been specifically examined ( Weng et al., 2009 ).
+A large and prolonged single-photon response increases sensitivity and mediates temporal integration over tens of seconds.
+
+The building block of the light response is the activation of one pigment molecule following the absorption of one photon, producing the single-photon response (SPR; its properties are often deduced from the “dim-flash” response, which is the linear superposition of several SPRs). The dark-adapted SPR of M1s is somewhat larger than that of rods (~1 pA, vs. ~0.5 pA) and far larger than that of cones (~0.04 pA; Cao et al., 2014 ; Do et al., 2009 ; Mendez et al., 2000 ). Because M1s have a high input resistance and tend to cross spike threshold occasionally even in darkness, a single photon absorption may substantially influence the firing rate ( Do et al., 2009 ; Emanuel et al., 2017 ).
+
+This influence on M1 output is long-lasting. The duration of an SPR is often quantified as the integration time (t i , the area under the normalized response), which gives the window in which responses will sum effectively ( Baylor and Hodgkin, 1973 ). In mice, the dark-adapted t i is ~200 ms for rods and ~80 ms for cones, respectively ( Figure 5B ; Cao et al., 2014 ; Mendez et al., 2000 ). That of M1s is measured on a different scale, being ~8 s ( Do et al., 2009 ; Emanuel et al., 2017 ). The response has an overall lifetime of ~30 s, producing a representation of illumination that is extensively smoothed over time ( Figure 5B ).
+Persistent responses support temporal integration over minutes.
+
+If light is sufficiently bright, extinguishing it does not cause an immediate return of the M1 photocurrent to baseline. The photocurrent can continue for many minutes and, being graded with stimulus strength, supports temporal integration within this interval ( Figure 5C ). This persistent response reflects the stability of melanopsin’s active state ( Emanuel and Do, 2015 ). During decrements of irradiance, this stability is evident in a gradual relaxation of the photocurrent to a lower level ( Milner and Do, 2017 ). Hence, the persistent response acts as a strong low-pass filter on fluctuating light.
+
+How does the persistent response last minutes if the SPR only lasts tens of seconds? Likely, the persistent response arises from pigment molecules that have escaped the usual shut-off mechanisms. This is the case for a similar response observed in invertebrate photoreceptors, the “prolonged depolarizing afterpotential,” which arises when more pigments have been activated than there are arrestin molecules to quench them ( Hillman et al., 1983 ). Indeed, the SPR appears to be terminated actively in M1s. Removal of extracellular Ca 2+ allows the response to continue far longer than usual, indicating the existence of strong negative feedback mechanisms that might be exceeded to produce the persistent response (discussed further below; Do and Yau, 2013 ). An open question is whether the persistent response is subject to negative feedbacks of its own, which would therefore be poised to increase the precision of temporal integration by M1s.
+Conformational changes of melanopsin support spectral integration and the acute suppression of persistent responses.
+
+While spectral changes at dawn and dusk can help set the circadian clock ( Roenneberg and Foster, 1997 ; Solessio and Engbretson, 1993 ; Walmsley et al., 2015 ), integrating over the spectrum allows the total light intensity to be encoded. Properties of the melanopsin molecule mediate spectral integration (see Box for background material). As illustrated in Figure 5D , purified mouse melanopsin exhibits three states: R (“melanopsin,” bound to 11- cis retinal and displaying a peak wavelength sensitivity, λ max , of 467 nm), M (“metamelanopsin,” all- trans retinal, red shifted from R to 476 nm), and E (“extramelanopsin,” 7-cis retinal, blue-shifted from R to 446 nm; Matsuyama et al., 2012 ). R and M are the expected ground and signaling states, respectively ( Walker et al., 2008 ). Electrophysiological examination of M1s revealed the presence of a third state that matches the spectral sensitivity of E and is electrically silent ( Emanuel and Do, 2015 ). Under common lighting conditions, melanopsin molecules activate from R or E with roughly even probability to trigger responses that are indistinguishable. The spectral sensitivity of the cell, reflecting both states, is unusually broad ( Figure 5E ). Therefore, conformational changes of melanopsin endow M1s with an intrinsic capacity for integration over wavelength ( Emanuel and Do, 2015 ). The broad spectral sensitivity of M1s peaks at 460 nm, similar to the wavelength distribution at twilight and matching the λ max of melatonin suppression in humans ( Brainard et al., 2001 ; Emanuel and Do, 2015 ; Walmsley et al., 2015 ).
+
+The interconversion of melanopsin states allows the persistent response to be acutely suppressed by light ( Figure 5F ). As mentioned above, the persistent response reflects the stability of melanopsin’s signaling state, M. Long wavelengths are absorbed more effectively by M than the other states ( Figure 5D ). Thus, long-wavelength illumination drives melanopsin molecules away from the M state. These molecules accumulate in the E state, which is the least effective at absorbing long wavelengths. Because E is electrically silent, the persistent response is suppressed. Practically, the effectiveness of suppression does not increase monotonically as wavelength is increased. Past about 560 nm, all states absorb photons so poorly that light has little effect unless it is extremely intense ( Emanuel and Do, 2015 ). Whether any kind of natural illumination suppresses persistent responses is unknown.
+
+Mouse melanopsin is currently the only pigment that is thought to be tristable or use 7- cis retinal. The extent to which these characteristics generalize to other pigments, and what their structural determinants are, remain to be understood.
+Extrinsic mechanisms of spectral integration.
+
+M1s are downstream of both rods and cones. Consequently, in mouse, the light responses of M1s can originate with four pigments: melanopsin (λ max = 460 nm under broadband illumination), rhodopsin (500 nm), ultraviolet-wavelength-sensitive (UVS) opsin (360 nm), and medium-wavelength-sensitive (MWS) opsin (510 nm). These pigments have overlapping influences over a wide range of intensities and may therefore broaden the wavelength sensitivity of M1s to encompass a large region of the spectrum ( Joesch and Meister, 2016 ; Naarendorp et al., 2010 ; Tikidji-Hamburyan et al., 2017 ). The degree of broadening may vary with topography because UVS and MWS opsins are expressed in reciprocal gradients across the mouse retina ( Hughes et al., 2013 ).
+Adaptation and the production of steady responses.
+
+When given a step of light that is just intense enough to activate melanopsin phototransduction in M1s, the cascade produces a photocurrent that rises gradually to steady state. Brighter light causes the current to rise more rapidly, peak, and then relax to a plateau ( Do and Yau, 2013 ). This relaxation reflects adaptation ( Wong et al., 2005 ). As light intensifies further, both peak and plateau increase in magnitude until saturating. Their difference also widens; for the largest responses, the plateau is just a few percent of the peak (typically below ~80 pA), reflecting the high potency of adaptation ( Milner and Do, 2017 ). Furthermore, over much of the cell’s operating range, a change in irradiance drives an opposite and near-equal change in sensitivity ( Do and Yau, 2013 ). That is, adaptation of phototransduction in M1s follows the classic Weber-Fechner law, as it does in rods and cones ( Luo et al., 2008 ).
+
+To appreciate the role of adaptation, consider that the steady photocurrent comprises a succession of SPRs that overlap according to their duration and frequency of occurrence. In dim light where SPRs are infrequent, they are large and prolonged to maximize sensitivity. In brighter light, they become smaller and briefer to blunt the approach to saturation, thereby extending dynamic range. This process is evident in the analog responses of rods, cones, and M1s. For M1s, adaptation also keeps the photocurrent from driving the spike generator into a refractory state, at least over a few log units of irradiance (see below; Do and Yau, 2013 ).
+
+Recovery from adaptation occurs slowly for M1s. Examined at room temperature, this process requires hours ( Wong et al., 2005 ). Recovery is likely to be faster at body temperature, but remain far slower than the minutes and tens of minutes seen in cones and rods, respectively ( Lamb and Pugh, 2004 ). An intriguing speculation is that this slowness allows adaptation to recover more completely over the long nights of winter to strengthen phototransduction during dim and short days, and less completely over the short nights of summer to weaken phototransduction during bright and long days ( Wong et al., 2005 ). Therefore, in conferring flexibility to melanopsin phototransduction, adaptation may promote constancy in the output of M1s across environmental variations. This idea has yet to be tested. Also unknown is how the PLC-based phototransduction cascade used by M1s produces adaptation that is quantitatively similar to that of the cyclic nucleotide-based cascade used by rods and cones.
+Maintaining photosensitivity over long time scales.
+
+IpRGCs have been observed to fire continuously over hours of illumination ( Wong, 2012 ) and M1s are likely to be no exception ( Milner and Do, 2017 ). For phototransduction to be sustained, pigment molecules must remain available for activation. The output of an isolated rod or cone gradually diminishes because its pigments bleach in light ( Box ). M1s have a larger, intrinsic capacity for sustained signaling because the active state of melanopsin (M) is stable. As such, it has the opportunity to absorb a photon, convert to a silent state (R or E), and be reactivated ( Figure 5G ). An automatic mechanism of pigment regeneration is another commonality between M1s and the rhabdomeric photoreceptors of species like Drosophila .
+
+Melanopsin is likely to regenerate through more than one pathway. When ipRGCs are deeply dark-adapted, all melanopsin appears to be in the R state ( Emanuel and Do, 2015 ; Walker et al., 2008 ). Light cannot produce this condition, as it always forms R in a mixture with the other states ( Emanuel and Do, 2015 ). A possible mechanism is that melanopsin bleaches on occasion and then binds new 11- cis retinal, which defines the R state. Melanopsin is relatively resistant to bleaching ( Emanuel and Do, 2015 ; Sexton et al., 2012 ). That said, experimental provision of chromophore to light-exposed M1s can increase their sensitivity by several-fold ( Do et al., 2009 ; Fu et al., 2005 ). An endogenous supply route for 11- cis retinal has been traced from the retinal pigment epithelium (the principal source of chromophore in the retina) through the Müller glia to ipRGCs ( Zhao et al., 2016 ). IpRGCs appear to be more intimately associated with Müller glia than conventional RGCs ( Viney et al., 2007 ), perhaps in support of this pathway. Much is unknown about the processes that regenerate melanopsin (reviewed by Lucas, 2006 ). Notably, their rates are undefined, even though they set the magnitude of the steady response that sustains downstream processes over extended time scales.
+
+Functional evidence for a sustained synaptic input to M1s is lacking ( Milner and Do, 2017 ; Zhao et al., 2014 ), though an anatomical observation raises the possibility that such an input exists. Conventional RGCs tend to fire transiently at the onset and/or offset of light ( Wong et al., 2007 ). This transience partially reflects the “dyad” circuit motif of the retina: A BC terminal drives both an RGC and an amacrine cell (AC), and the AC can curtail responses by providing both feedback inhibition to the BC and feedforward inhibition to the RGC. The ectopic synapses that ON BCs make with M1s appear to lack the AC component ( Kim et al., 2012 ). If these monadic synapses operated in a distinct fashion, they would be another exception to retinal wiring rules that supports irradiance encoding by M1s. M1s are known to receive inhibition, but the sources and functional consequences have not been identified ( Zhao et al., 2014 ). In principle, inhibition could promote signaling over long time scales; for example, intermittent hyperpolarization would allow voltage gated channels to recover from inactivation, supporting the firing of spikes.
+Dividing labor for dynamic range.
+
+A hallmark of M1s is their functional heterogeneity ( Emanuel et al., 2017 ). Most physiological parameters vary across the population, with many spanning a log unit or more. Furthermore, lack of covariation among parameters gives each cell a biophysical profile that is highly individualistic, with no actual profile resembling the average. Consequently, a fixed stimulus evokes varied spike patterns across the M1s that it activates.
+
+These seemingly chaotic collections of parameters give rise to orderly behaviors. The most commonly encountered M1 has an irradiance-firing (IF) relation that is unimodal ( Figure 6A ; Milner and Do, 2017 ). That is, firing increases as irradiance exceeds threshold, reaches a peak rate at a higher irradiance, and then falls silent as irradiance rises further. Silencing results from the melanopsin-driven photocurrent growing large enough (even with adaptation) that the membrane voltage becomes too depolarized to support spike generation. In other words, intrinsic depolarization block confines spiking to a limited range of irradiances. Unimodal IF relations have a shape that is highly conserved among M1s. However, the intrinsic properties of these cells cause their IF relations to occupy different positions on the irradiance axis. This dispersion of sensitivities allows the population to operate from moonlight to full daylight ( Figure 6B ).
+
+Figure 6. Irradiance encoding by mouse M1 ipRGCs.
+
+Open in a new tab
+
+(A)
+Top , The irradiance-firing (IF) relation of a “unimodal” M1. Bottom , Excerpts of voltage at the indicated points showing intrinsic depolarization block at high irradiance (iv).
+
+(B) The IF relations of different M1s, offset vertically for visualization. These relations are naturally arrayed across the irradiance axis. Scattered in the top end of the range are a few IF relations that are monotonic rather than unimodal. Intensities correspond to moonlight (a), twilight (b), and daylight (c). The shapes and positions of these relations are similar whether synaptic transmission is blocked (as is the case here) or not ( Milner and Do, 2017 ).
+Image vision requires that a similar set of features is sampled across the scene. Accordingly, rods, cones, and conventional RGCs of a type are largely uniform in their responses. M1s, being relatively unconcerned with spatial information, have diversified for the collective encoding of irradiance. This strategy appears to have several advantages. First, the population covers a broader range than any given cell; sensitivity varies more across M1s, even with synaptic inputs blocked, than between rods and cones. Second, because some cells fire less as others fire more, metabolic costs are reduced. Third, downstream cells have the potential to sample from M1s of relevant tunings, perhaps helping to explain the varied thresholds of non-image visual functions. Additional advantages may be found in the effect of light history. One example concerns falling irradiance, when unimodal M1s exit depolarization block, resume firing, and then deactivate. Many of these cells resume firing at irradiances far below those that first activated them, likely because the persistence of melanopsin activity prolongs the period of depolarization block ( Milner and Do, 2017 ). This extension of firing is expected to dampen the effect of falling irradiance, further reducing the impact of temporal contrast. These observations underscore open questions regarding how the M1 population responds to natural modulations of irradiance, and how this population drives downstream circuits.
+
+In summary, M1s are specialized at several stages for non-image vision. At the molecular level, intrinsic properties of melanopsin itself produce integration over time and wavelength. At the tissue level, interactions between the retina and pigment epithelium support continuous signaling over hours of illumination. In between are numerous biophysical and circuit mechanisms that meet the challenges of encoding environmental irradiance over a vast range, and despite spatiotemporal contrast in the scene.
+Non-M1 ipRGCs and their involvement in image vision
+
+Subconscious influences of light on physiology provided an early hint that ipRGCs exist. Additional study has indicated that ipRGCs contribute to visual perception, particularly non-M1 ipRGCs (reviewed by Sonoda and Schmidt, 2016 ). This expanded role and the mechanisms that support it are examined here.
+
+Melanopsin and human perception.
+
+An individual with profound degeneration of the outer photoreceptors could report the presence of light if its wavelength was near the λ max of melanopsin, suggesting that activation of this pigment impinges upon awareness ( Zaidi et al., 2007 ). This possibility has been examined in sighted individuals using the technique of silent substitution. Here, the spectrum of light is changed to selectively modulate one pigment type. The degree of selectivity depends on several variables, such as how precisely the spectral sensitivities of the relevant pigments are defined, how different these sensitivities are from one another, and what the spectrum of illumination is after filtering by ocular elements ( Snodderly et al., 1984 ; Spitschan et al., 2015 ). Targeting melanopsin in this manner produces a sense of brightness that is accompanied by activation of visual cortex ( Spitschan et al., 2017 ). Coarse spatiotemporal patterns can also be discriminated ( Allen et al., 2019 ). Moreover, increasing the activation of melanopsin enhances the brightness and sharpness of vision mediated by cones ( Allen et al., 2019 ; Brown et al., 2012 ; Horiguchi et al., 2013 ; Saito et al., 2018 ; Yamakawa et al., 2019 ; Zele et al., 2018a ; Zele et al., 2018b ). These studies suggest that melanopsin phototransduction within ipRGCs influences image vision.
+
+Two questions stand out for consideration. One is whether human melanopsin has multiple states with distinct spectral sensitivities, like mouse melanopsin ( Emanuel and Do, 2015 ; Mure et al., 2009 ). If so, its spectral sensitivity depends on the balance of states, and this balance evolves over time according to the particular parameters of the stimulus. In other words, human melanopsin may be a moving target. Another question is whether melanopsin expression outside of ipRGCs is relevant to perception (see below). Immunohistochemistry suggests that melanopsin is even present in some human cones, a topic that has not been explored further ( Dkhissi-Benyahya et al., 2006 ). The answers to these questions are pertinent to the design and interpretation of silent substitution experiments.
+Influences of ipRGCs on pathways for image vision.
+
+In mice that lack outer photoreceptors, the dLGN exhibits large receptive fields that are arranged in a retinotopic map ( Procyk et al., 2015 ); downstream, visual cortex shows light-evoked activity ( Brown et al., 2010 ). These animals cannot navigate to a visual target ( Lin et al., 2008 ), suggesting that signals originating with ipRGCs provide insufficient spatial information for this task (also see Allen et al., 2010 ; Ecker et al., 2010 ; Hattar et al., 2003 ). However, these signals do appear to influence image vision. Driving melanopsin phototransduction in normal mice produces several effects in the dLGN, including elevations of both baseline and evoked firing rates, a tuning of response selectivities, and a modulation of oscillations at the population level ( Allen et al., 2017 ; Allen et al., 2014 ; Davis et al., 2015 ; Storchi et al., 2017 ; Storchi et al., 2015 ). The result is a representation of irradiance and an improvement in response fidelity. Nearby, in the intergeniculate leaflet and ventral LGN, are neurons that encode differences in irradiance between the two eyes, presumably using signals from upstream ipRGCs ( Pienaar et al., 2018 ). The superior colliculus (SC), a classic center for image vision, also shows modulation by ipRGCs (though subtle; Dasilva et al., 2016 ). Curiously, even brain regions traditionally considered to be exemplars of non-image vision show properties that appear suitable for image vision. Many neurons in the SCN respond preferentially to contrast, even color contrast, and display relatively small, monocular receptive fields with center-surround organization ( Mouland et al., 2017 ; Walmsley and Brown, 2015 ; Walmsley et al., 2015 ). Taken together, these findings indicate that melanopsin phototransduction influences image vision in mice, in part by activating ipRGCs that innervate the dLGN.
+
+IpRGCs may influence image vision by signaling within the retina itself. Chemical neurotransmission from ipRGCs can drive a subset of dopaminergic ACs to fire even when signals from the outer photoreceptors are blocked ( Zhang et al., 2008 ; also see Perez-Fernandez et al., 2019 ; Viney et al., 2007 ). This drive is speculated to originate from axon collaterals that emerge occasionally from ipRGCs and ramify within the synaptic layer ( Joo et al., 2013 ; Prigge et al., 2016 ). IpRGCs also form gap junctions with a striking variety of ACs ( Müller et al., 2010 ; Reifler et al., 2015 ). In addition, stimulation of ipRGCs leads to the activation of other RGC types ( Milosavljevic et al., 2018 ). IpRGCs even appear to influence the flow of information from cones to their postsynaptic BCs ( Barnard et al., 2006 ; Hankins and Lucas, 2002 ). Additional complexity arises from the modulation of ipRGCs by retinal circuitry, with responses to adenosine, dopamine, melatonin, opioids, and somatostatin observed in these cells ( Cleymaet et al., 2019 ; Pack et al., 2015 ; Sodhi and Hartwick, 2014 ; Van Hook et al., 2012 ; Vuong et al., 2015 ). Whether certain aspects of vision are best served by ipRGC influences within the retina, as compared to those within the brain, awaits investigation.
+The suitability of non-M1 ipRGC types for image vision.
+
+As mentioned above, ipRGCs are diverse (reviewed by Schmidt et al., 2011 ). In the mouse retina, six RGC types are understood to express melanopsin and respond directly to light, including the M1s ( Figure 2A ; Ecker et al., 2010 ; Quattrochi et al., 2018 ; Stabio et al., 2018 ; Zhao et al., 2014 ). With the exception of M3s, all ipRGCs meet criteria for being true cell types in the retina: They form independent mosaics, have distinguishable morphologies, and exhibit distinct responses to light. The M3s are consistently found across animals but are few in number and variable in morphology; physiologically, they are like M2s ( Berson et al., 2010 ; Schmidt and Kofuji, 2011 ). M3s resemble developmental accidents in these respects ( Masland et al., 1993 ). Little more is known about them, and they are omitted from subsequent discussion of “non-M1s.” Unlike M1s, non-M1s densely innervate centers of the brain for image vision and exhibit center-surround receptive fields ( Figure 3 and 7A ), suggesting that they have parts to play in resolving spatial, temporal, and spectral contrast.
+
+Figure 7. Functional diversity of mouse ipRGCs.
+
+Open in a new tab
+
+(A) The receptive field of an M1 from Figure 5 , replotted for comparison with the receptive fields of M2s - M6s. The responses of non-M1s decrease as larger stimuli activate increasing amounts of the inhibitory surround (drawn from Quattrochi et al., 2018 ; Zhao et al., 2014 ).
+
+(B) The melanopsin-driven, intensity-voltage relations of ipRGC types. The stimulus was a relatively brief (10 s) pulse of light ( Zhao et al., 2014 ). Intensity-current relations can show greater differences ( Schmidt and Kofuji, 2009 ). Blockers of synaptic transmission included.
+
+(C) Long-lasting steps of light (10 min) evoke relatively sensitive responses in M4s ( Sonoda et al., 2018 ). Blockers of synaptic transmission included.
+
+(D) Melanopsin phototransduction increases the contrast sensitivity of M4s (black, wild-type and red, melanopsin-knockout) even at light intensities that evoke no detectable depolarization ( top , compare with C). The effect of melanopsin phototransduction is even more pronounced at higher irradiance ( bottom ). No blockers of synaptic transmission.
+
+(E) Opposite responses to different wavelengths by M5s. Top , depolarization in ultraviolet light. Bottom , hyperpolarization in green light ( Stabio et al., 2018 ). No blockers of synaptic transmission.
+Melanopsin immunoreactivity is high in M1s, moderate in M2s, and typically undetectable in M4s–M6s without prodigious amplification ( Ecker et al., 2010 ; Quattrochi et al., 2018 ; Stabio et al., 2018 ). Indeed, a pulse of saturating light triggers a photocurrent in M1s that is hundreds of picoamperes in size and easily maximizes or overdrives spike generation (see above). The same pulse produces tens of picoamperes in M2s and brings them to just a quarter of their maximum firing rate ( Schmidt and Kofuji, 2009 ). Melanopsin phototransduction is also more sensitive in M1s than M2s, requiring a roughly ten-fold brighter pulse to be triggered in the latter. When M4s, M5s, and M6s are stimulated with a pulse of light, these cells produce intrinsic responses that are similar in size and sensitivity to those of M2s, if not even smaller and less sensitive ( Figure 7B ; Ecker et al., 2010 ; Estevez et al., 2012 ; Jiang et al., 2018 ; Quattrochi et al., 2018 ; Stabio et al., 2018 ; Zhao et al., 2014 ). From these experiments, it would seem that the intrinsic responses of non-M1s are diminutive, and that these cells are driven primarily by their synaptic inputs.
+
+The picture shifts when delivering steady light rather than brief pulses. In this condition, the intrinsic response of M4s increases over minutes to a plateau that is substantial in the rough equivalent of moonlight ( Figure 7C ; Sonoda et al., 2018 ). Therefore, the sensitivity of melanopsin phototransduction is comparable between M4s and M1s, at least under prolonged illumination ( Milner and Do, 2017 ; Zhao et al., 2014 ). One possible explanation for the heightened sensitivity of M4s to steady light is temporal summation of extremely long-lived SPRs. The SPRs of non-M1s await characterization. Nevertheless, it would appear that cells expressing tiny amounts of melanopsin can generate intrinsic responses to light that are quite sensitive in certain circumstances.
+
+The intrinsic responses of M4s have functional relevance. In proceeding, it is helpful to note that “M4” is a new alias for a classical RGC type, the “sustained ON α” RGC, which is considered to participate in image vision. Melanopsin phototransduction depolarizes M4s toward threshold and raises their input resistance, increasing the impact of their synaptic inputs. As a result, M4s are more sensitive to contrast ( Figure 7D ; Sonoda et al., 2018 ). In mice lacking the melanopsin gene, sensitivity to visual contrast is reduced in M4s and at the behavioral level ( Schmidt et al., 2014 ).
+
+Properties of the other non-M1 types appear suitable for image vision. M5s exhibit opposite responses to blue and yellow light, allowing them to encode color contrast. M6s have small receptive fields, likely supporting the discrimination of spatial detail ( Figures 7A and E ; Quattrochi et al., 2018 ; Stabio et al., 2018 ). How these ipRGC types use melanopsin is unclear. It is not required for the differential wavelength sensitivity or sustained responses of M5s, at least over the 10-s period examined. Melanopsin does have an intriguing expression pattern in these cells, being localized to the soma and most proximal dendrites. This pattern may help explain why M5s have a low intrinsic photosensitivity (there is less surface area for photon capture) and especially strong center-surround antagonism (melanopsin does not oppose inhibition in the dendrites; Stabio et al., 2018 ; Zhao et al., 2014 ). In exploring how melanopsin phototransduction may be tailored to non-M1 ipRGCs, it is worth minding the likely influences of these cells outside of image vision. For example, M2s provide a fifth of the retinal input to the SCN (M1s provide the rest; Baver et al., 2008 ). Meanwhile, M4s trigger a multisynaptic pathway that has been implicated in the regulation of mood ( Huang et al., 2019 ), and use melanopsin to encode irradiance ( Schmidt et al., 2014 ; but see Schroeder et al., 2018 ).
+Varieties of melanopsin phototransduction.
+
+The melanopsin phototransduction cascade varies across ipRGC types. While M1s primarily use PLCβ4 to open TrpC6/TrpC7 channels, M4s do not. One study finds that PLCβ4 closes a K + channel instead (producing the aforementioned increase in input resistance; Sonoda et al., 2018 ). Another finds that PLCβ4 is not involved. Rather, a rise in cyclic nucleotides causes nonselective cation channels to open ( Jiang et al., 2018 ). The origin of this disagreement is a mystery ( Do, 2018 ). Solving it would be of interest for the understanding of photoreceptor evolution because PLC and cyclic nucleotides represent the two principal lineages of phototransduction, which have appeared unmingled in cells across phylogeny ( Fain et al., 2010 ; Yau and Hardie, 2009 ). The possibility now exists that they lie side by side in M1s and M4s—and even coexist within M2s ( Jiang et al., 2018 ). Uncovering the molecular components of phototransduction in the remaining ipRGC types may provide additional insight into how cells have evolved specializations for their roles.
+
+To summarize, ipRGCs of the M2, M4, M5, and M6 types are positioned to influence image vision. Their roles, and the mechanisms used to fulfill them, are new areas of exploration. Specializations can range from the configuration of melanopsin phototransduction to the map of functional connectivity within the brain. A lesson from these studies is that image and non-image vision are not always separable. For example, irradiance influences the encoding of patterns, in part through melanopsin-driven responses that are too sluggish to carry much information about temporal contrast. Representations of irradiance and the visual image can blend within ipRGC pathways.
+Toward a further dissection of ipRGC heterogeneity
+
+Although ipRGCs are diverse, most knowledge concerns these cells as one population, having resulted from deletion of the melanopsin gene or hijacking of melanopsin expression for cellular manipulation. Lumping cells obscures their individual contributions and perhaps some of their collective contributions as well (e.g., if the various types mediated opposing effects, manipulating all could have little net outcome). Interpretation of such experiments is also complicated by the developmental roles of melanopsin (see below) and the expression of melanopsin in tissues that include cornea, iris, and vasculature ( Delwig et al., 2018 ; Ondrusova et al., 2017 ; Sikka et al., 2014 ; Wang et al., 2017 ; Xue et al., 2011 ). The use of viruses for manipulation also carries the risk of transducing some ipRGC types more effectively than others, and of inducing changes that are unrelated to the viral cargo ( Jackman et al., 2014 ). As a consequence, much remains unclear about how the ipRGC types divide or pool labor for the various aspects of non-image and image vision. More specific methods of manipulation are needed.
+
+The promise of such methods is illustrated by studies in which any cell that expresses both melanopsin and Brn3b (a transcription factor, often named POU4F2) is poisoned. All ipRGCs that survive into adulthood appear to be M1s and represent a quarter of the normal M1 population. These cells preferentially innervate the SCN and send few axons to other brain areas ( Chen et al., 2011 ; Li and Schmidt, 2018 ). The animals appear normal in some regards (e.g., circadian photoentrainment) but not others (e.g., the PLR). Hence, subsets of M1s appear to mediate different downstream functions ( Chen et al., 2011 ). Additional use of the Brn3b/melanopsin ablation model has uncovered a brain area that is implicated in regulating mood, the perihabenular region ( Fernandez et al., 2018 ), and revealed mechanisms by which light regulates body temperature ( Rupp et al., 2019 ) as well as development (see below; Chew et al., 2017 ). Thus, several insights have arisen from splitting the M1 population. It is possible that further subdivisions exist, given that these cells oversample visual space by ~4-fold and show heterogeneity of form as well as function ( Berson et al., 2010 ; Emanuel et al., 2017 ; Hughes et al. 2013 ).
+
+Several challenges lie ahead for the dissection of ipRGC types. One concern is that manipulating some cells may make others play parts that they ordinarily do not, causing the normal division of labor to be misjudged. Also troublesome is the potential for off-target effects. For example, the melanopsin gene locus is not immune to transient or stochastic activity; using it to drive a constitutive Cre recombinase results in Cre-dependent reporter expression even in cortical pyramidal neurons, which presumably lack melanopsin phototransduction ( Ecker et al., 2010 ). Intersectional strategies should provide greater control. Even so, the Brn3b/melanopsin ablation model kills three-fold more M1s than are immunoreactive for these proteins in the normal adult, suggesting that the pattern of melanopsin expression changes substantially during development ( Chen et al., 2011 ; Jain et al., 2012 ). Additional challenges arise from the physiological diversity of ipRGCs. For example, illumination differentially activates M1s to evoke spike patterns that are highly uncorrelated ( Emanuel et al., 2017 ; Hughes et al., 2013 ; Milner and Do, 2017 ). These patterns would be poorly mimicked by current methods of artificial activation, such as electrical shock or optogenetic stimulation, hindering the analysis of ipRGC circuits. These considerations invite the creation of new approaches.
+A survey of melanopsins and ipRGCs across species
+
+Cells that express melanopsin are found throughout the animal kingdom. This section looks beyond rodents to other mammals, with an emphasis on primates. Sketches are also provided of melanopsin cells in non-mammalian vertebrates and beyond.
+
+Melanopsin-expressing RGCs of various mammalian species.
+
+Melanopsin-expressing RGCs (mRGCs), which are likely to be intrinsically photosensitive, vary in proportion and form within the mammalian class. A striking example is the subterranean mole rat, Spalax ehrenberghi , which has mRGCs in abundance—they account for nearly 90% of all RGCs, compared to a few percent in mice and a fraction of a percent in primates ( Hannibal et al., 2017 ; Hannibal et al., 2002b ; Liao et al., 2016 ; Masri et al., 2016 ; Nasir-Ahmad et al., 2017 ). Spalax mRGCs give rise to brain pathways for non-image vision that are greatly hypertrophied (while pathways for image vision are atrophied; Cooper et al., 1993 ). The animal exhibits circadian photoentrainment even though its eyes reside permanently beneath fur and skin, suggesting that its mRGCs are specialized for heightened sensitivity. A milder expansion of mRGCs is found in the nocturnal microbat, where these cells compose >15% of all RGCs ( Jeong et al., 2018 ). In the tree shrew, mRGCs may release dopamine, which is typically the province of amacrine cells ( Johnson et al., 2019 ). The Mongolian gerbil appears to lack M2s ( Jeong and Jeon, 2015 ), the type that is reminiscent of the ancestral photoreceptor (see above). There are also similarities across species. For example, five types of mRGC, which are intrinsically photosensitive, have been found in the rat ( Zhao et al., 2014 ). In addition, the outer-stratifying mRGCs of rabbits receive ectopic synapses from ON BCs like their mouse orthologs ( Hoshi et al., 2009 ). Unfortunately, a comprehensive comparison across species is not possible at this time. One reason is that most melanopsin immunostaining was performed without additional amplification, which is required to reliably observe the M4 - M6 types in mouse. Another reason is that many analyses were performed when the catalog of mouse mRGCs contained fewer types for reference. Nonetheless, mRGCs are conserved across mammals and exhibit variations that are likely suited to the particular niche of each species.
+A comparison of mouse and primate ipRGCs.
+
+Closer to home are the ipRGCs of primates. Macaque ipRGCs have been studied most and exhibit many similarities with mouse ipRGCs; for example, in the existence of outer- and inner-stratifying types, pattern of brain innervation, reception of synaptic input carrying signals from the outer photoreceptors, expression of melanopsin throughout the somatodendritic arbor, PACAP immunoreactivity, and intrinsic responses to light that are prolonged and relatively insensitive ( Dacey et al., 2005 ; Gamlin et al., 2007 ; Hannibal et al., 2014 ; Liao et al., 2016 ). Some of these characteristics have been examined in humans and marmosets, and are conserved ( Grunert et al., 2011 ; Hannibal et al., 2017 ; Liao et al., 2016 ; Nasir-Ahmad et al., 2017 ). Macaque and human ipRGCs drive pupillary constriction in a similar way to their mouse counterparts: Melanopsin phototransduction provides a slow but sustained activation, and ipRGCs themselves are important for carrying signals from the outer photoreceptors ( Gooley et al., 2012 ; McDougal and Gamlin, 2010 ; Ostrin et al., 2018 ). Hence, many features are shared between the ipRGC pathways of mice and primates (with “primates” referring to humans and macaques from this point onward).
+
+IpRGC pathways also exhibit substantial differences between these species. For instance, the dendritic fields of primate ipRGCs can exceed a millimeter in diameter, while those of mouse ipRGCs tend to be no more than ~350 μm ( Figure 2C ; Berson et al., 2010 ; Quattrochi et al., 2019; Liao et al., 2016 ; Schmidt and Kofuji, 2011 ; Stabio et al., 2018 ). These retinal sizes translate into viewing angles of ~5° and ~10°, respectively, meaning that primate ipRGCs integrate light over a smaller region of the scene despite being gargantuan. Upstream of ipRGCs in humans and macaques are three cone pigments that are entirely or almost entirely unmixed within single cones, with λ max values near 430, 531, and 561 nm ( Peng et al., 2019 ; Schnapf et al., 1988 ). In the mouse, most cones co-express two pigments. In addition, primates and mice favor different rod pathways ( Grimes et al., 2018 ; Tikidji-Hamburyan et al., 2017 ). Thus, the extrinsic drives to primate and mouse ipRGCs are likely to diverge under most environmental conditions. This divergence may underlie overt differences in visual responses. For example, short-wavelength-sensitive (SWS) cones and melanopsin appear antagonistic in controlling the primate but not murine pupil ( Hayter and Brown, 2018 ; Spitschan et al., 2014 ). This antagonism is likely to reflect an OFF response in macaque ipRGCs driven by SWS cones ( Dacey et al., 2005 ). To summarize, primate and mouse ipRGCs differ markedly in the kinds of spatial and spectral information they receive.
+
+Primate and mouse ipRGCs may also have distinct intrinsic photosensitivities. Mouse melanopsin is tristable, conferring a degree of spectral integration (see above). Although parallel studies are lacking for primates, their melanopsin is argued to be bistable, which would not support spectral integration ( Mure et al., 2007 ). Furthermore, there is cause to believe that the intrinsic responses of primate ipRGCs are shorter-lived ( Spoida et al., 2016 ; Tsukamoto et al., 2015 ), which would reduce their capacity for temporal integration. Finally, most M1s in the mouse fire spikes over a limited range of irradiances (see above; Milner and Do, 2017 ). The one electrophysiological study of primate ipRGCs observed that these cells change their firing rate monotonically with irradiance over a broad range ( Dacey et al., 2005 ). This comparison raises the possibility that mouse and primate ipRGCs encode irradiance in qualitatively different ways. Due to the paucity of studies on the light responses of primate ipRGCs, it is too early to know if these differences are real or only apparent. Nevertheless, caution is warranted in extrapolating from rodent to primate.
+Melanopsin cells beyond mammals.
+
+Outside of Mammalia is a profusion of melanopsins and melanopsin-expressing cell types. Melanopsin genes fall into two families, Opn4m and Opn4x ( Bellingham et al., 2006 ). While mammals appear to possess only one melanopsin gene, a member of Opn4m , other animals can have several. In the zebrafish retina are three melanopsins of the Opn4m family and two melanopsins of the Opn4x family, which have largely non-overlapping expression across the major neuron types ( Davies et al., 2011 ). Melanopsin expression in the brain may allow larval zebrafish to seek light ( Fernandes et al., 2012 ). Melanopsins are also varied and broadly expressed in chicken retina and brain, suggesting that this is a common theme among non-mammalian vertebrates ( Bailey and Cassone, 2005 ; Chaurasia et al., 2005 ). The various melanopsins differ with regard to spectral sensitivity, propensity for bleaching, and downstream signaling ( Davies et al., 2011 ; Torii et al., 2015 ; Torii et al., 2007 ). The functional consequences of this diversity are largely unexplored.
+
+Outside of vertebrates, melanopsin-like genes have been found in species as distant as coral (reviewed by Do and Yau, 2010 ). Photoreceptors of the lancelet, Branchiostoma , deserve special mention. These cells express a melanopsin molecule that appears to be bistable, rather than tristable as in the mouse ( Koyanagi et al., 2005 ). The downstream G protein cascade is extraordinarily fast—it produces an SPR lasting 2 ms, which is four orders of magnitude briefer than that of mouse M1s ( Angueyra et al., 2012 ; Ferrer et al., 2012 ; Gomez et al., 2009 ). Additional work in this vein would provide insight into how photoreceptive cells and molecules are tailored to ethological needs.
+The influence of ipRGCs in development
+
+Mice express melanopsin as embryos, long before rod and cone pigments are detectable ( Tarttelin et al., 2003 ). A mammal may seem too opaque for this to matter, but the body wall of a pigmented mouse only attenuates light by ~50-fold ( Rao et al., 2013 ). In daylight, its womb is lit like an office, and embryos are quite translucent. Indeed, depriving the embryo of light or melanopsin causes an increase in the number of retinal neurons and interferes with development of the retinal blood vessels: The embryonic vasculature persists longer than it should, and the mature vasculature is overgrown ( Rao et al., 2013 ). The vascular phenotype is reminiscent of retinopathy of prematurity, an abnormal proliferation of retinal vessels in pre-term infants that can cause blindness ( Hellstrom et al., 2013 ; Rao et al., 2013 ).
+
+IpRGCs are functional in the unopened eyes of neonatal mice, and some cells are more sensitive at this stage than in the adult, consistent with the need to sense light through overlying tissue ( Sekaran et al., 2005 ; Sexton et al., 2015 ; Tu et al., 2005 ). Melanopsin phototransduction is sufficiently strong that light causes these young animals to vocalize and move away (rods and cones are too immature to signal light at this age; Delwig et al., 2012 ; Johnson et al., 2010 ). Another role for ipRGCs is found in the spontaneous waves of retinal activity that refine connectivity between the retina and dLGN. Light activates melanopsin to extend the duration of these waves ( Kirkby and Feller, 2013 ; Renna et al., 2011 ). This extension appears dispensable for refinement under normal lighting conditions. However, ipRGCs themselves are not. Ablating them impairs refinement and reduces visual acuity ( Chew et al., 2017 ). IpRGC ablation also prevents light from setting the endogenous period of the circadian clock during development ( Chew et al., 2017 ). Collectively, these observations indicate that melanopsin and ipRGCs play several roles in early life, raising the possibility of a connection with developmental disorders.
+IpRGCs and human health
+
+The impacts of light on adult health have been reviewed from several perspectives in recent years, with reference to melanopsin and ipRGCs ( Fisk et al., 2018 ; Jagannath et al., 2013 ; Ksendzovsky et al., 2017 ; Lazzerini Ospri et al., 2017 ; Lucas et al., 2014 ; Ramsey et al., 2013 ). Here, the aim is to provide an impression of these impacts and how they might be actively shaped using knowledge of ipRGCs.
+
+Generally speaking, light affects humans as it does nocturnal mice, though with polarity reversals appropriate to the difference in temporal niche. For example, while broadband light induces sleep in mice, it improves alertness, attention, and reaction time in humans ( Lucas et al., 2014 ). The connection of light to health is often made in the context of the circadian clock, whose effects on physiology are quite ubiquitous. Common sources of circadian disruption are jet lag and shift work. In the short term, they impair sleep, cognition, and mood. Chronic disruption may increase susceptibility to cancer, metabolic disorder, cardiovascular disease, and psychological illness (reviewed by Menet and Rosbash, 2011 ; Sahar and Sassone-Corsi, 2009 ; Takahashi et al., 2008 ). Circadian disruption is also reported to precipitate mania in individuals with bipolar disorder ( Plante and Winkelman, 2008 ). The principal regulator of the circadian clock is light, and manipulating light has therapeutic potential. For example, controlling the timing and wavelength of illumination may help in the management of bipolar disorder ( Phelps, 2016 ). For seasonal affective disorder (SAD), a depressive state that manifests when there is little light in the environment, illumination is an established treatment. The spectral sensitivities of these effects are consistent with a contribution from melanopsin. More directly, polymorphisms of melanopsin have been associated with cases of SAD as well as variations in the timing of sleep (reviewed by Roecklein et al., 2013 ). These research efforts are generally at a pioneering stage. Nonetheless, given the central role of ipRGCs in regulating the clock, sleep, and a diversity of other functions, these cells are in a position to broadly influence health.
+
+Can knowledge of melanopsin and ipRGCs be used to redesign lighting for health? Studies in mouse models suggest strong effects of even simple manipulations. For example, while medium-wavelength light induces sleep like broadband light, short-wavelength light produces signs of arousal instead ( Pilorz et al., 2016 ). Additionally, while dim light increases locomotor activity, bright light suppresses it ( Thompson et al., 2008 ). Translating such effects to humans is not straightforward. An illustrative case is the persistent response generated by mouse ipRGCs, which prolongs their activity for minutes unless acutely suppressed by light of particular wavelengths ( Emanuel and Do, 2015 ). Exposure of individuals to these wavelengths could suppress ipRGCs at opportune times, such as before sleep. However, there are several unknowns. Whether human ipRGCs produce light-suppressible persistent responses is one. Another is whether suppression would have a net benefit, given that the outer photoreceptors will be activated while light is given for melanopsin suppression. Suppression may also potentiate ipRGC responses to subsequent illumination by reducing any ongoing adaptation ( Mure et al., 2007 ). Similar unknowns surround the design of lighting that is meant to activate human ipRGCs. Filling these gaps in knowledge requires study of humans and species with similar visual systems (see above)—their ipRGCs receive extrinsic and intrinsic drives whose spectral and temporal characteristics require further definition, and whose dependencies on the intensity and history of illumination are incompletely known.
+Optogenetic uses of melanopsin
+
+Melanopsin activates G proteins of various families ( Jiang et al., 2018 ; Newman et al., 2003 ), a promiscuity that allows it to confer photosensitivity to practically any cell type ( Melyan et al., 2005 ; Panda et al., 2005 ; Qiu et al., 2005 ). Artificial expression of melanopsin has been used to control hormone secretion, the contraction of cardiomyocytes, and the activation of astrocytes ( Beiert et al., 2014 ; Mederos et al., 2019 ; Tsunematsu et al., 2013 ; Ye et al., 2011 ). For mice that are blind from a lack outer photoreceptors, ocular overexpression of melanopsin permits a degree of visual navigation ( Lin et al., 2008 ). Melanopsin overexpression also has been observed to promote regeneration of the optic nerve ( Li et al., 2016 ).
+
+Melanopsin has several advantages as an optogenetic tool. Being a G-protein-coupled receptor, it can trigger intracellular signaling of many kinds; for example, to mobilize intracellular Ca 2+ stores or regulate gene expression. Furthermore, because most organisms already express a variant of their own, artificially-expressed melanopsin is likely to be processed normally and evade immune surveillance. If melanopsin couples to a cascade that exhibits amplification and negative feedback, the light response gains sensitivity and dynamic range, features that are lacking in responses driven by channelrhodopsins. In addition, melanopsin tends to produce responses that rise and decay slowly ( Bailes and Lucas, 2013 ; Lin et al., 2008 ; Spoida et al., 2016 ; but see Yasin et al., 2017 ), making the level of cellular activation more robust to fluctuations in illumination. At the same time, light of a particular composition can be used to suppress melanopsin activity, providing a measure of temporal control ( Emanuel and Do, 2015 ; Spoida et al., 2016 ). The time course of activation also can be tuned by using different variants of melanopsin ( Spoida et al., 2016 ; Tennigkeit et al., 2019 ; Tsukamoto et al., 2015 ). Given the large number of uncharacterized variants and advances in protein engineering, the artificial uses of melanopsin may expand in coming years.
+Closing remarks
+
+The study of ipRGCs has emphasized that rare, small, and variable components can have major impacts on the organism. There may be fewer melanopsin molecules in all ipRGCs of a mouse retina than there are rhodopsins in a single rod, but deleting the melanopsin gene causes overt changes in physiology and behavior. Whether light increases the firing of an M1 or silences it depends on the particular cell in question and differences measured on a picoampere scale, the same used for current through a typical ion channel. Effects of this kind are difficult to detect using high-throughput techniques like multielectrode recording and Ca 2+ imaging, and are easily missed even with common methods of single-cell electrophysiology. In addition, ipRGCs comprise a few percent of the total output cells of the mouse retina yet are required for basic functions like the PLR and circadian photoregulation.
+
+Another message is that molecules and signaling motifs that are conserved across cell types may nevertheless diverge in their functional outputs. M1s use effectors and channels that are close orthologs of those in Drosophila photoreceptors ( Hardie and Postma, 2008 ). Even so, the single photon response is measured on a time scale of seconds for the former and milliseconds for the latter ( Do et al., 2009 ; Henderson et al., 2000 ). Conversely, M1s and M4s have different phototransduction cascades yet generate responses that share the same polarity and an extended time course ( Emanuel and Do, 2015 ; Jiang et al., 2018 ; Sonoda et al., 2018 ).
+
+Further study of ipRGCs has the potential to provide practical knowledge. For example, these cells are unusually regenerative, and examination of this capacity has identified a protein whose overexpression promotes axon regrowth ( Bray et al., 2019 ). IpRGCs might also contain clues for neuroprotective mechanisms because of their high resistance to injury and to diseases like optic neuropathy ( Ksendzovsky et al., 2017 ). Moreover, they drive the “post-illumination pupillary response,” which has gained interest as a diagnostic tool for both neurodegenerative and affective disorders in humans ( Gamlin et al., 2007 ; La Morgia et al., 2018 ; Tsunematsu et al., 2013 ). These emerging research directions were quite unanticipated when ipRGCs were discovered.
+
+On a final note, irradiance encoding may appear to be a simple problem, but mammals use a mechanism in which pigments assume exotic conformations and labor is divided both across and within cell types, accruing benefits in dynamic range, temporal integration, spectral integration, and signaling flexibility. Additional complexity is likely to arise in the downstream processing of these signals, which is largely unexplored. Moreover, while mammals sense light primarily through the retina, there are also local reactions. For example, photon absorption by skin initiates pigmentation, vitamin D synthesis, and opioid release ( Nguyen and Fisher, 2018 ). Some local effects are melanopsin-dependent, such as contraction of the iris and vasodilation, while others are not, like photoentrainment of the retinal clock ( Sikka et al., 2014 ; Van Gelder and Buhr, 2016 ; Xue et al., 2011 ). Whether a logic exists for mediating photoresponses locally or centrally, using melanopsin or other pigments, is an open question.
+ACKNOWLEDGMENTS
+
+Valuable comments on the manuscript were provided by R. H. Masland, J. R. Sanes, C. Chen, and M. L. Andermann, as well as by laboratory members (G. S. Bryman, E. S. Milner, A. Liu, C. P. Morquette, A. B. Chen, and H. Blume). Support was provided by the National Institutes of Health (EY023648, EY025555, EY028633, EY025840) and by the Harvard Brain Initiative (Bipolar Seed Grant).
+Footnotes
+
+Publisher's Disclaimer: This is a PDF file of an unedited manuscript that has been accepted for publication. As a service to our customers we are providing this early version of the manuscript. The manuscript will undergo copyediting, typesetting, and review of the resulting proof before it is published in its final citable form. Please note that during the production process errors may be discovered which could affect the content, and all legal disclaimers that apply to the journal pertain.
+
+DECLARATION OF INTERESTS
+
+The author is affiliated with the Center for Brain Science (Harvard University), the Division of Sleep Medicine (Brigham and Women’s Hospital, Harvard Medical School), and the Broad Institute of MIT and Harvard. He declares no competing interests.
+
+REFERENCES
+
+Allen AE, Cameron MA, Brown TM, Vugler AA, and Lucas RJ (2010). Visual responses in mice lacking critical components of all known retinal phototransduction cascades. PLoS ONE
+5, e15063. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Allen AE, Martial FP, and Lucas RJ (2019). Form vision from melanopsin in humans. Nature Communications
+10, 2274. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Allen AE, Storchi R, Martial FP, Bedford RA, and Lucas RJ (2017). Melanopsin Contributions to the Representation of Images in the Early Visual System. Curr Biol
+27, 1623–1632 e1624. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Allen AE, Storchi R, Martial FP, Petersen RS, Montemurro MA, Brown TM, and Lucas RJ (2014). Melanopsin-driven light adaptation in mouse vision. Curr Biol
+24, 2481–2490. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Altimus CM, Güler AD, Alam NM, Arman AC, Prusky GT, Sampath AP, and Hattar S (2010). Rod photoreceptors drive circadian photoentrainment across a wide range of light intensities. Nature Neuroscience
+13, 1107–1112. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Altimus CM, Güler AD, Villa KL, McNeill DS, Legates TA, and Hattar S (2008). Rods-cones and melanopsin detect light and dark to modulate sleep independent of image formation. Proc Natl Acad Sci U S A
+105, 19998–20003. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Angueyra JM, Pulido C, Malagon G, Nasi E, and Gomez M (2012). Melanopsin-expressing Amphioxus photoreceptors transduce light via a phospholipase C signaling cascade. PLoS One
+7, e29813. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Bailes HJ, and Lucas RJ (2013). Human melanopsin forms a pigment maximally sensitive to blue light (λmax ≈ 479 nm) supporting activation of Gq/11 and Gi/o signalling cascades. Proceedings of the Royal Society B
+280, 20122987. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Bailey MJ, and Cassone VM (2005). Melanopsin expression in the chick retina and pineal gland. Molecular Brain Research
+134, 345–348. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Barlow HB (1953). Summation and inhibition in the frog’s retina. The Journal of Physiology
+119, 69–88. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Barnard AR, Hattar S, Hankins MW, and Lucas RJ (2006). Melanopsin regulates visual processing in the mouse retina. Curr Biol
+16, 389–395. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Baver SB, Pickard GE, Sollars PJ, and Pickard GE (2008). Two types of melanopsin retinal ganglion cell differentially innervate the hypothalamic suprachiasmatic nucleus and the olivary pretectal nucleus. The European Journal of Neuroscience
+27, 1763–1770. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Baylor DA, and Hodgkin AL (1973). Detection and resolution of visual stimuli by turtle photoreceptors. Journal of Physiology
+234, 163–198. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Beiert T, Bruegmann T, and Sasse P (2014). Optogenetic activation of G q signalling modulates pacemaker activity of cardiomyocytes. Cardiovascular research
+102, 507–516. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Bellingham J, Chaurasia SS, Melyan Z, Liu C, Cameron MA, Tarttelin EE, Iuvone PM, Hankins MW, Tosini G, and Lucas RJ (2006). Evolution of melanopsin photoreceptors: discovery and characterization of a new melanopsin in nonmammalian vertebrates. PLoS Biology
+4, e254. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Berg D, Kartheiser K, Leyrer M, Saali A, and Berson DM
+Transcriptomic Signatures of Postnatal and Adult Intrinsically Photosensitive Retinal Ganglion Cells, eNeuro
+10.1523/ENEURO.022-19.2019, 2019. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Berson DM, Castrucci AM, and Provencio I (2010). Morphology and mosaics of melanopsin-expressing retinal ganglion cell types in mice. Journal of Comparative Neurology
+518, 17. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Berson DM, Dunn FA, and Takao M (2002). Phototransduction by retinal ganglion cells that set the circadian clock. Science
+295, 1070–1073. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Blasic JR Jr., Brown RL, and Robinson PR (2012a). Phosphorylation of mouse melanopsin by protein kinase A. PLoS ONE
+7, e45387. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Blasic JR Jr., Lane Brown R, and Robinson PR (2012b). Light-dependent phosphorylation of the carboxy tail of mouse melanopsin. Cellular and Molecular Life Sciences
+69, 1551–1562. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Blasic JR Jr., Matos-Cruz V, Ujla D, Cameron EG, Hattar S, Halpern ME, and Robinson PR (2014). Identification of critical phosphorylation sites on the carboxy tail of melanopsin. Biochemistry
+53, 2644–2649. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Brainard GC, Hanifin JP, Greeson JM, Byrne B, Glickman G, Gerner E, and Rollag MD (2001). Action spectrum for melatonin regulation in humans: evidence for a novel circadian photoreceptor. J Neurosci
+21, 6405–6412. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Bray ER, Yungher BJ, Levay K, Ribeiro M, Dvoryanchikov G, Ayupe AC, et al.
+Thrombospondin-1 Mediates Axon Regeneration in Retinal Ganglion Cells. Neuron. 2019. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Brown TM, Gias C, Hatori M, Keding SR, Semo M, Coffey PJ, Gigg J, Piggins HD, Panda S, and Lucas RJ (2010). Melanopsin contributions to irradiance coding in the thalamo-cortical visual system. PLoS Biol
+8, e1000558. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Brown TM, Tsujimura S, Allen AE, Wynne J, Bedford R, Vickery G, Vugler A, and Lucas RJ (2012). Melanopsin-based brightness discrimination in mice and humans. Curr Biol
+22, 1134–1141. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Butler MP, and Silver R (2011). Divergent photic thresholds in the non-image-forming visual system: entrainment, masking and pupillary light reflex. Proceedings of the Royal Society B
+278, 745–750. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Cameron EG, and Robinson PR (2014). beta-Arrestin-dependent deactivation of mouse melanopsin. PLoS ONE
+9, e113138. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Cao LH, Luo DG, and Yau K-W (2014). Light responses of primate and other mammalian cones. Proc Natl Acad Sci U S A
+111, 2752–2757. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Carter-Dawson LD, and LaVail MM (1979). Rods and cones in the mouse retina. I. Structural analysis using light and electron microscopy. Journal of Comparative Neurology
+188, 245–262. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Chaurasia SS, Rollag MD, Jiang G, Hayes WP, Haque R, Natesan A, Zatz M, Tosini G, Liu C, Korf HW, et al. (2005). Molecular cloning, localization and circadian expression of chicken melanopsin (Opn4): differential regulation of expression in pineal and retinal cell types. Journal of Neurochemistry
+92, 158–170. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Chen SK, Badea TC, and Hattar S (2011). Photoentrainment and pupillary light reflex are mediated by distinct populations of ipRGCs. Nature
+476, 92–95. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Chew KS, Renna JM, McNeill DS, Fernandez DC, Keenan WT, Thomsen MB, Ecker JL, Loevinsohn GS, VanDunk C, Vicarel DC, et al. (2017). A subset of ipRGCs regulates both maturation of the circadian clock and segregation of retinogeniculate projections in mice. eLife
+6. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Cleymaet AM, Gallagher SK, Tooker RE, Lipin MY, Renna JM, Sodhi P, Berg D, Hartwick ATE, Berson DM, and Vigh J (2019). μ-Opioid Receptor Activation Directly Modulates Intrinsically Photosensitive Retinal Ganglion Cells. Neuroscience
+408, 400–417. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Cooper HM, Herbin M, and Nevo E (1993). Ocular regression conceals adaptive progression of the visual system in a blind subterranean mammal. Nature
+361, 156–159. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Czeisler CA, Shanahan TL, Klerman EB, Martens H, Brotman DJ, Emens JS, Klein T, and Rizzo JF 3rd (1995). Suppression of melatonin secretion in some blind patients by exposure to bright light. New England Journal of Medicine
+332, 6–11. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Dacey DM, Liao HW, Peterson BB, Robinson FR, Smith VC, Pokorny J, Yau K-W, and Gamlin PD (2005). Melanopsin-expressing ganglion cells in primate retina signal colour and irradiance and project to the LGN. Nature
+433, 749–754. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Dasilva M, Storchi R, Davis KE, Grieve KL, and Lucas RJ (2016). Melanopsin supports irradiance-driven changes in maintained activity in the superior colliculus of the mouse. Eur J Neurosci
+44, 2314–2323. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Davies WI, Zheng L, Hughes S, Tamai TK, Turton M, Halford S, Foster RG, Whitmore D, and Hankins MW (2011). Functional diversity of melanopsins and their global expression in the teleost retina. Cellular and Molecular Life Sciences
+68, 4115–4132. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Davis KE, Eleftheriou CG, Allen AE, Procyk CA, and Lucas RJ (2015). Melanopsin-derived visual responses under light adapted conditions in the mouse dLGN. PLoS ONE
+10, e0123424. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Delwig A, Chaney SY, Bertke AS, Verweij J, Quirce S, Larsen DD, Yang C, Buhr E, Van Gelder RN, Gallar J, et al. (2018). Melanopsin expression in the cornea. Vis Neurosci
+35, E004. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Delwig A, Larsen DD, Yasumura D, Yang CF, Shah NM, and Copenhagen DR (2016). Retinofugal Projections from Melanopsin-Expressing Retinal Ganglion Cells Revealed by Intraocular Injections of Cre-Dependent Virus. PLoS ONE
+11, e0149501. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Delwig A, Logan AM, Copenhagen DR, and Ahn AH (2012). Light evokes melanopsin-dependent vocalization and neural activation associated with aversive experience in neonatal mice. PLoS ONE
+7, e43787. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Dkhissi-Benyahya O, Gronfier C, De Vanssay W, Flamant F, and Cooper HM (2007). Modeling the role of mid-wavelength cones in circadian responses to light. Neuron
+53, 677–687. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Dkhissi-Benyahya O, Rieux C, Hut RA, and Cooper HM (2006). Immunohistochemical evidence of a melanopsin cone in human retina. Invest Ophthalmol Vis Sci
+47, 1636–1641. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Do MTH (2018). Mixed Palettes of Melanopsin Phototransduction. Cell
+175, 637–639. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Do MTH, Kang SH, Xue T, Zhong H, Liao HW, Bergles DE, and Yau K-W (2009). Photon capture and signalling by melanopsin retinal ganglion cells. Nature
+457, 281–287. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Do MTH, and Yau K-W (2010). Intrinsically Photosensitive Retinal Ganglion Cells. Physiol Rev
+90, 1547–1581. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Do MTH, and Yau K-W (2013). Adaptation to steady light by intrinsically photosensitive retinal ganglion cells. Proc Natl Acad Sci U S A
+110, 7470–7475. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Dobb R, Martial F, Elijah D, Storchi R, Brown TM, and Lucas RJ (2017). The impact of temporal modulations in irradiance under light adapted conditions on the mouse suprachiasmatic nuclei (SCN). Scientific Reports
+7, 10582. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Dumitrescu ON, Pucci FG, Wong KY, and Berson DM (2009). Ectopic retinal ON bipolar cell synapses in the OFF inner plexiform layer: contacts with dopaminergic amacrine cells and melanopsin ganglion cells. The Journal of Comparative Neurology
+517, 226–244. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ecker JL, Dumitrescu ON, Wong KY, Alam NM, Chen SK, LeGates T, Renna JM, Prusky GT, Berson DM, and Hattar S (2010). Melanopsin-expressing retinal ganglion-cell photoreceptors: cellular diversity and role in pattern vision. Neuron
+67, 49–60. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Emanuel AJ, and Do MTH (2015). Melanopsin tristability for sustained and broadband phototransduction. Neuron
+85, 1043–1055. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Emanuel AJ, Kapur K, and Do MTH (2017). Biophysical Variation within the M1 Type of Ganglion Cell Photoreceptor. Cell Reports
+21, 1048–1062. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Estevez ME, Fogerson PM, Ilardi MC, Borghuis BG, Chan E, Weng S, Auferkorte ON, Demb JB, and Berson DM (2012). Form and function of the M4 cell, an intrinsically photosensitive retinal ganglion cell type contributing to geniculocortical vision. Journal of Neuroscience
+32, 13608–13620. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Fahrenkrug J, Falktoft B, Georg B, Hannibal J, Kristiansen SB, and Klausen TK (2014). Phosphorylation of rat melanopsin at Ser-381 and Ser-398 by light/dark and its importance for intrinsically photosensitive ganglion cells (ipRGCs) cellular Ca2 + signaling. The Journal of Biological Chemistry
+289, 35482–35493. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Fain GL, Hardie R, and Laughlin SB (2010). Phototransduction and the evolution of photoreceptors. Curr Biol
+20, R114–124. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Fein A, and Szuts EZ (1982). Photoreceptors: Their Role in Vision, Vol 5 (Cambridge University Press; ). [ Google Scholar ]
+
+Fernandes AM, Fero K, Arrenberg AB, Bergeron SA, Driever W, and Burgess HA (2012). Deep brain photoreceptors control light-seeking behavior in zebrafish larvae. Curr Biol
+22, 2042–2047. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Fernandez DC, Fogerson PM, Lazzerini Ospri L, Thomsen MB, Layne RM, Severin D, Zhan J, Singer JH, Kirkwood A, Zhao H, et al. (2018). Light affects mood and learning through distinct retina-brain Pathways. Cell
+175, 71–84 e18. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ferrer C, Malagon G, Gomez M, and Nasi E (2012). Dissecting the determinants of light sensitivity in amphioxus microvillar photoreceptors: possible evolutionary implications for melanopsin signaling. J Neurosci
+32, 17977–17987. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Field GD, and Rieke F (2002). Nonlinear signal transfer from mouse rods to bipolar cells and implications for visual sensitivity. Neuron
+34, 773–785. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Fisk AS, Tam SKE, Brown LA, Vyazovskiy VV, Bannerman DM, and Peirson SN (2018). Light and Cognition: Roles for Circadian Rhythms, Sleep, and Arousal. Frontiers in neurology
+9, 56. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Freedman MS, Lucas RJ, Soni B, von Schantz M, Munoz M, David-Gray Z, and Foster R (1999). Regulation of mammalian circadian behavior by non-rod, non-cone, ocular photoreceptors. Science
+284, 502–504. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Fu Y, Zhong H, Wang MH, Luo DG, Liao HW, Maeda H, Hattar S, Frishman LJ, and Yau K-W (2005). Intrinsically photosensitive retinal ganglion cells detect light with a vitamin A-based photopigment, melanopsin. Proc Natl Acad Sci U S A
+102, 10339–10344. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Gamlin PD, McDougal DH, Pokorny J, Smith VC, Yau K-W, and Dacey DM (2007). Human and macaque pupil responses driven by melanopsin-containing retinal ganglion cells. Vision Research
+47, 946–954. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Gollisch T, and Meister M (2010). Eye Smarter than Scientists Believed: Neural Computations in Circuits of the Retina. Neuron
+65, 150–164. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Gomez M, Angueyra JM, and Nasi E (2009). Light-transduction in melanopsin-expressing photoreceptors of amphioxus. Proceedings of the National Academy of Sciences
+106, 9081–9086. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Gooley JJ, Ho Mien I, St Hilaire MA, Yeo SC, Chua EC, van Reen E, Hanley CJ, Hull JT, Czeisler CA, and Lockley SW (2012). Melanopsin and rod-cone photoreceptors play different roles in mediating pupillary light responses during exposure to continuous light in humans. J Neurosci
+32, 14242–14253. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Gooley JJ, Lu J, Fischer D, and Saper CB (2003). A broad role for melanopsin in nonvisual photoreception. Journal of Neuroscience
+23, 7093–7106. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Govardovskii VI, Fyhrquist N, Reuter T, Kuzmin DG, and Donner K (2000). In search of the visual pigment template. Visual Neuroscience
+17, 509–528. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Goz D, Studholme K, Lappi DA, Rollag MD, Provencio I, and Morin LP (2008). Targeted destruction of photosensitive retinal ganglion cells with a saporin conjugate alters the effects of light on mouse circadian rhythms. PLoS ONE
+3, e3153. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Graham DM, Wong KY, Shapiro P, Frederick C, Pattabiraman K, and Berson DM (2008). Melanopsin ganglion cells use a membrane-associated rhabdomeric phototransduction cascade. J Neurophysiol
+99, 2522–2532. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Grimes WN, Baudin J, Azevedo AW, and Rieke F (2018). Range, routing and kinetics of rod signaling in primate retina. eLife
+7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Grunert U, Jusuf PR, Lee SC, and Nguyen DT (2011). Bipolar input to melanopsin containing ganglion cells in primate retina. Vis Neurosci
+28, 39–50. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Güler AD, Ecker JL, Lall GS, Haq S, Altimus CM, Liao HW, Barnard AR, Cahill H, Badea TC, Zhao H, et al. (2008). Melanopsin cells are the principal conduits for rod-cone input to non-image-forming vision. Nature
+453, 102–105. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hankins MW, and Lucas RJ (2002). The primary visual pathway in humans is regulated according to long-term light exposure through the action of a nonclassical photopigment. Curr Biol
+12, 191–198. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hannibal J, Christiansen AT, Heegaard S, Fahrenkrug J, and Kiilgaard JF (2017). Melanopsin expressing human retinal ganglion cells: Subtypes, distribution and intraretinal connectivity. The Journal of Comparative Neurology
+526, 1877–1895. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hannibal J, Georg B, Hindersson P, and Fahrenkrug J (2005). Light and darkness regulate melanopsin in the retinal ganglion cells of the albino Wistar rat. Journal of Molecular Neuroscience : MN
+27, 147–155. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hannibal J, Hindersson P, Knudsen SM, Georg B, and Fahrenkrug J (2002a). The photopigment melanopsin is exclusively present in pituitary adenylate cyclase-activating polypeptide-containing retinal ganglion cells of the retinohypothalamic tract. J Neurosci
+22, RC191. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hannibal J, Hindersson P, Nevo E, and Fahrenkrug J (2002b). The circadian photopigment melanopsin is expressed in the blind subterranean mole rat, Spalax. Neuroreport
+13, 1411–1414. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hannibal J, Kankipati L, Strang CE, Peterson BB, Dacey D, and Gamlin PD (2014). Central projections of intrinsically photosensitive retinal ganglion cells in the macaque monkey. The Journal of Comparative Neurology
+522, 2231–2248. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hardie RC, and Franze K (2012). Photomechanical responses in Drosophila photoreceptors. Science
+338, 260–263. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hardie RC, and Postma M (2008). 1.05 - Phototransduction in microvillar photoreceptors of Drosophila and other invertebrates
+In The Senses: A Comprehensive Reference, Basbaum AI, ed. (Elsevier Science/Academic Press; ). [ Google Scholar ]
+
+Hatori M, Le H, Vollmers C, Keding SR, Tanaka N, Schmedt C, Jegla T, and Panda S (2008). Inducible ablation of melanopsin-expressing retinal ganglion cells reveals their central role in non-image forming visual responses. PLoS ONE
+3, e2451. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hattar S, Kumar M, Park A, Tong P, Tung J, Yau K-W, and Berson DM (2006). Central projections of melanopsin-expressing retinal ganglion cells in the mouse. The Journal of Comparative Neurology
+497, 326–349. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hattar S, Liao HW, Takao M, Berson DM, and Yau K-W (2002). Melanopsin-containing retinal ganglion cells: architecture, projections, and intrinsic photosensitivity. Science
+295, 1065–1070. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hattar S, Lucas RJ, Mrosovsky N, Thompson S, Douglas RH, Hankins MW, Lem J, Biel M, Hofmann F, Foster RG, et al. (2003). Melanopsin and rod-cone photoreceptive systems account for all major accessory visual functions in mice. Nature
+424, 76–81. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hayter EA, and Brown TM (2018). Additive contributions of melanopsin and both cone types provide broadband sensitivity to mouse pupil control. BMC Biology
+16, 83. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hellstrom A, Smith LE, and Dammann O (2013). Retinopathy of prematurity. Lancet
+382, 1445–1457. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Henderson SR, Reuss H, and Hardie RC (2000). Single photon responses in Drosophila photoreceptors and their regulation by Ca 2+ . Journal of Physiology
+524, 179–194. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hillman P, Hochstein S, and Minke B (1983). Transduction in invertebrate photoreceptors: role of pigment bistability. Physiol Rev
+63, 668–772. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Horiguchi H, Winawer J, Dougherty RF, and Wandell BA (2013). Human trichromacy revisited. Proc Natl Acad Sci U S A
+110, E260–269. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Hoshi H, Liu W-L, Massey SC, and Mills SL (2009). ON Inputs to the OFF Layer: Bipolar Cells That Break the Stratification Rules of the Retina. The Journal of Neuroscience
+29, 8875–8883. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Huang J, Liu CH, Hughes SA, Postma M, Schwiening CJ, and Hardie RC (2010). Activation of TRP channels by protons and phosphoinositide depletion in Drosophila photoreceptors. Curr Biol
+20, 189–197. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Huang L, Xi Y, Peng Y, Yang Y, Huang X, Fu Y, Tao Q, Xiao J, Yuan T, An K, et al. (2019). A visual circuit related to habenula underlies the antidepressive effects of light therapy. Neuron
+102, 14. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Hughes S, Watson TS, Foster RG, Peirson SN, and Hankins MW (2013). Nonuniform distribution and spectral tuning of photosensitive retinal ganglion cells of the mouse retina. Curr Biol
+23, 1696–1701. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ingram NT, Sampath AP, and Fain GL (2016). Why are rods more sensitive than cones?
+The Journal of physiology
+594, 5415–5426. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Jackman SL, Beneduce BM, Drew IR, and Regehr WG (2014). Achieving high-frequency optical control of synaptic transmission. J Neurosci
+34, 7704–7714. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Jagannath A, Hughes S, Abdelgany A, Pothecary CA, Di Pretoro S, Pires SS, Vachtsevanos A, Pilorz V, Brown LA, Hossbach M, et al. (2015). Isoforms of melanopsin mediate different behavioral responses to light. Curr Biol
+25, 2430–2434. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Jagannath A, Peirson SN, and Foster RG (2013). Sleep and circadian rhythm disruption in neuropsychiatric illness. Current Opinion in Neurobiology
+23, 888–894. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Jain V, Ravindran E, and Dhingra NK (2012). Differential expression of Brn3 transcription factors in intrinsically photosensitive retinal ganglion cells in mouse. Journal of Comparative Neurology
+520, 742–755. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Jeon CJ, Strettoi E, and Masland RH (1998). The major cell populations of the mouse retina. J Neurosci
+18, 8936–8946. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Jeong MJ, and Jeon CJ (2015). Localization of melanopsin-immunoreactive cells in the Mongolian gerbil retina. Neuroscience Research
+100, 6–16. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Jeong MJ, Kim HG, and Jeon CJ (2018). The organization of melanopsin-immunoreactive cells in microbat retina. PLoS ONE
+13, e0190435. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Jiang Z, Yue WWS, Chen L, Sheng Y, and Yau K-W (2018). Cyclic-nucleotide- and HCN-channel-mediated phototransduction in intrinsically photosensitive retinal ganglion cells. Cell
+175, 652–664 e612. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Joesch M, and Meister M (2016). A neuronal circuit for colour vision based on rod-cone opponency. Nature
+532, 236–239. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Johnson EN, Westbrook T, Shayesteh R, Chen EL, Schumacher JW, Fitzpatrick D, and Field GD (2019). Distribution and diversity of intrinsically photosensitive retinal ganglion cells in tree shrew. The Journal of Comparative Neurology
+527, 328–344. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Johnson J, Wu V, Donovan M, Majumdar S, Renteria RC, Porco T, Van Gelder RN, and Copenhagen DR (2010). Melanopsin-dependent light avoidance in neonatal mice. Proc Natl Acad Sci U S A
+107, 17374–17378. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Joo HR, Peterson BB, Dacey DM, Hattar S, and Chen SK (2013). Recurrent axon collaterals of intrinsically photosensitive retinal ganglion cells. Vis Neurosci
+30, 175–182. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Keenan WT, Rupp AC, Ross RA, Somasundaram P, Hiriyanna S, Wu Z, Badea TC, Robinson PR, Lowell BB, and Hattar SS (2016). A visual circuit uses complementary mechanisms to support transient and sustained pupil constriction. eLife
+5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Kim HL, Jeon JH, Koo TH, Lee UY, Jeong E, Chun MH, Moon JI, Massey SC, and Kim IB (2012). Axonal synapses utilize multiple synaptic ribbons in the mammalian retina. PLoS One
+7, e52295. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Kirkby LA, and Feller MB (2013). Intrinsically photosensitive ganglion cells contribute to plasticity in retinal wave circuits. Proc Natl Acad Sci U S A
+110, 12090–12095. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Kirschfeld K, Franceschini N, and Minke B (1977). Evidence for a sensitising pigment in fly photoreceptors. Nature
+269, 386–390. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Koyanagi M, Kubokawa K, Tsukamoto H, Shichida Y, and Terakita A (2005). Cephalochordate melanopsin: evolutionary linkage between invertebrate visual cells and vertebrate photosensitive retinal ganglion cells. Current Biology
+15, 1065–1069. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Ksendzovsky A, Pomeraniec IJ, Zaghloul KA, Provencio JJ, and Provencio I (2017). Clinical implications of the melanopsin-based non-image-forming visual system. Neurology
+88, 1282–1290. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Kuffler SW (1953). Discharge patterns and functional organization of mammalian retina. J Neurophysiol
+16, 37–68. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+La Morgia C, Carelli V, and Carbonelli M (2018). Melanopsin Retinal Ganglion Cells and Pupil: Clinical Implications for Neuro-Ophthalmology. Frontiers in Neurology
+9, 1047. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Lall GS, Revell VL, Momiji H, Al Enezi J, Altimus CM, Güler AD, Aguilar C, Cameron MA, Allender S, Hankins MW, et al. (2010). Distinct contributions of rod, cone, and melanopsin photoreceptors to encoding irradiance. Neuron
+66, 417–428. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Lamb TD (1995). Photoreceptor spectral sensitivities: common shape in the long-wavelength region. Vision Res
+35, 3083–3091. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Lamb TD, and Pugh EN Jr. (2004). Dark adaptation and the retinoid cycle of vision. Prog Retin Eye Res
+23, 307–380. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Laughlin SB (1992). Retinal information capacity and the function of the pupil. Ophthalmic Physiol Opt
+12, 161–164. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Lazzerini Ospri L, Prusky G, and Hattar S (2017). Mood, the Circadian System, and Melanopsin Retinal Ganglion Cells. Annu Rev Neurosci
+40, 539–556. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+LeGates TA, Altimus CM, Wang H, Lee HK, Yang S, Zhao H, Kirkwood A, Weber ET, and Hattar S (2012). Aberrant light directly impairs mood and learning through melanopsin-expressing neurons. Nature
+491, 594–598. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Li JY, and Schmidt TM (2018). Divergent projection patterns of M1 ipRGC subtypes. The Journal of Comparative Neurology
+526, 2010–2018. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Li S, Yang C, Zhang L, Gao X, Wang X, Liu W, Wang Y, Jiang S, Wong YH, Zhang Y, et al. (2016). Promoting axon regeneration in the adult CNS by modulation of the melanopsin/GPCR signaling. Proc Natl Acad Sci U S A
+113, 1937–1942. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Liao HW, Ren X, Peterson BB, Marshak DW, Yau K-W, Gamlin PD, and Dacey DM (2016). Melanopsin-expressing ganglion cells in macaque and human retinas form two morphologically distinct populations. The Journal of Comparative Neurology. 542, 2845–2872. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Lin B, Koizumi A, Tanaka N, Panda S, and Masland RH (2008). Restoration of visual function in retinal degeneration mice by ectopic expression of melanopsin. Proc Natl Acad Sci U S A
+105, 16009–16014. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Lucas RJ (2006). Chromophore regeneration: melanopsin does its own thing. Proc Natl Acad Sci U S A
+103, 10153–10154. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Lucas RJ, Douglas RH, and Foster RG (2001). Characterization of an ocular photopigment capable of driving pupillary constriction in mice. Nat Neurosci
+4, 621–626. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Lucas RJ, Freedman MS, Munoz M, Garcia-Fernandez JM, and Foster RG (1999). Regulation of the mammalian pineal by non-rod, non-cone, ocular photoreceptors. Science
+284, 505–507. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Lucas RJ, Hattar S, Takao M, Berson DM, Foster RG, and Yau K-W (2003). Diminished pupillary light reflex at high irradiances in melanopsin-knockout mice. Science
+299, 245–247. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Lucas RJ, Peirson SN, Berson DM, Brown TM, Cooper HM, Czeisler CA, Figueiro MG, Gamlin PD, Lockley SW, O’Hagan JB, et al. (2014). Measuring and using light in the melanopsin age. Trends Neurosci
+37, 1–9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Luo D-G, Kefalov V, and Yau K-W (2008). 1.10 - Phototransduction in retinal rods and cones
+In The Senses: A Comprehensive Reference, Basbaum AI, ed. (Elsevier/Academic Press; ). [ Google Scholar ]
+
+Lupi D, Oster H, Thompson S, and Foster RG (2008). The acute light-induction of sleep is mediated by OPN4-based photoreception. Nature Neuroscience
+11, 1068–1073. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Masland RH, Rizzo JF 3rd, and Sandell JH (1993). Developmental variation in the structure of the retina. J Neurosci
+13, 5194–5202. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Masri RA, Percival KA, Koizumi A, Martin PR, and Grunert U (2016). Survey of retinal ganglion cell morphology in marmoset. The Journal of Comparative Neurology
+527, 236–258. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Mathes A, Engel L, Holthues H, Wolloscheck T, and Spessert R (2007). Daily profile in melanopsin transcripts depends on seasonal lighting conditions in the rat retina. Journal of Neuroendocrinology
+19, 952–957. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Matsuyama T, Yamashita T, Imamoto Y, and Shichida Y (2012). Photochemical Properties of Mammalian Melanopsin. Biochemistry
+51, 5454–5462. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+McDougal DH, and Gamlin PD (2010). The influence of intrinsically-photosensitive retinal ganglion cells on the spectral sensitivity and response dynamics of the human pupillary light reflex. Vision Res
+50, 72–87. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mederos S, Hernandez-Vivanco A, Ramirez-Franco J, Martin-Fernandez M, Navarrete M, Yang A, Boyden ES, and Perea G (2019). Melanopsin for precise optogenetic activation of astrocyte-neuron networks. Glia
+67, 19. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Melyan Z, Tarttelin EE, Bellingham J, Lucas RJ, and Hankins MW (2005). Addition of human melanopsin renders mammalian cells photoresponsive. Nature
+433, 741–745. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Mendez A, Burns ME, Roca A, Lem J, Wu LW, Simon MI, Baylor DA, and Chen J (2000). Rapid and reproducible deactivation of rhodopsin requires multiple phosphorylation sites. Neuron
+28, 153–164. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Menet JS, and Rosbash M (2011). When brain clocks lose track of time: cause or consequence of neuropsychiatric disorders. Current Opinion in Neurobiology
+21, 849–857. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Milner ESM, and Do MTH (2017). A Population Representation of Absolute Light Intensity in the Mammalian Retina. Cell
+171, 865–876. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Milosavljevic N, Storchi R, Eleftheriou CG, Colins A, Petersen RS, and Lucas RJ (2018). Photoreceptive retinal ganglion cells control the information rate of the optic nerve. Proc Natl Acad Sci U S A
+115, E11817–E11826. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Morin LP, and Studholme KM (2014). Retinofugal projections in the mouse. The Journal of Comparative Neurology
+522, 3733–3753. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mouland JW, Stinchcombe AR, Forger DB, Brown TM, and Lucas RJ (2017). Responses to Spatial Contrast in the Mouse Suprachiasmatic Nuclei. Curr Biol
+27, 1633–1640 e1633. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mrosovsky N, and Hattar S (2003). Impaired masking responses to light in melanopsin-knockout mice. Chronobiology International
+20, 989–999. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Muindi F, Zeitzer JM, Colas D, and Heller HC (2013). The acute effects of light on murine sleep during the dark phase: importance of melanopsin for maintenance of light-induced sleep. Eur J Neurosci
+37, 1727–1736. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Müller LP, Do MTH, Yau K-W, He S, and Baldridge WH (2010). Tracer coupling of intrinsically photosensitive retinal ganglion cells to amacrine cells in the mouse retina. The Journal of Comparative Neurology
+518, 4813–4824. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mure LS, Cornut PL, Rieux C, Drouyer E, Denis P, Gronfier C, and Cooper HM (2009). Melanopsin bistability: a fly’s eye technology in the human retina. PLoS ONE
+4, e5991. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mure LS, Hatori M, Ruda K, Benegiamo G, Demas J, and Panda S (2018). Sustained Melanopsin Photoresponse Is Supported by Specific Roles of b-Arrestin 1 and 2 in Deactivation and Regeneration of Photopigment. Cell Reports
+25, 2497–2509 e2494. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mure LS, Hatori M, Zhu Q, Demas J, Kim IM, Nayak SK, and Panda S (2016). Melanopsin-Encoded Response Properties of Intrinsically Photosensitive Retinal Ganglion Cells. Neuron
+90, 1016–1027. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Mure LS, Rieux C, Hattar S, and Cooper HM (2007). Melanopsin-dependent nonvisual responses: evidence for photopigment bistability in vivo. Journal of Biological Rhythms
+22, 411–424. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Naarendorp F, Esdaille TM, Banden SM, Andrews-Labenski J, Gross OP, and Pugh EN Jr. (2010). Dark light, rod saturation, and the absolute and incremental sensitivityof mouse cone vision. J Neurosci
+30, 12495–12507. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Nasir-Ahmad S, Lee SC, Martin PR, and Grunert U (2017). Melanopsin-expressing ganglion cells in human retina: Morphology, distribution, and synaptic connections. The Journal of Comparative Neurology
+527, 312–327. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Nelson DE, and Takahashi JS (1991). Sensitivity and integration in a visual pathway for circadian entrainment in the hamster (Mesocricetus auratus). Journal of Physiology
+439, 115–145. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Newman LA, Walker MT, Brown RL, Cronin TW, and Robinson PR (2003). Melanopsin forms a functional short-wavelength photopigment. Biochemistry
+42, 12734–12738. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Nguyen NT, and Fisher DE (2018). MITF and UV responses in skin: From pigmentation to addiction. Pigment Cell & Melanoma Research
+32, 224–236. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Nikonov SS, Kholodenko R, Lem J, and Pugh EN Jr. (2006). Physiological features of the S- and M-cone photoreceptors of wild-type mice from single-cell recordings. J Gen Physiol
+127, 359–374. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ondrusova K, Fatehi M, Barr A, Czarnecka Z, Long W, Suzuki K, Campbell S, Philippaert K, Hubert M, Tredget E, et al. (2017). Subcutaneous white adipocytes express a light sensitive signaling pathway mediated via a melanopsin/TRPC channel axis. Scientific Reports
+7, 16332. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ostrin LA, Strang CE, Chang K, Jnawali A, Hung LF, Arumugam B, Frishman LJ, Smith EL 3rd, and Gamlin PD (2018). Immunotoxin-Induced Ablation of the Intrinsically Photosensitive Retinal Ganglion Cells in Rhesus Monkeys. Frontiers in neurology
+9, 1000. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Pack W, Hill DD, and Wong KY (2015). Melatonin modulates M4-type ganglion-cell photoreceptors. Neuroscience
+303, 178–188. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Panda S, Nayak SK, Campo B, Walker JR, Hogenesch JB, and Jegla T (2005). Illumination of the melanopsin signaling pathway. Science
+307, 600–604. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Panda S, Provencio I, Tu DC, Pires SS, Rollag MD, Castrucci AM, Pletcher MT, Sato TK, Wiltshire T, Andahazy M, et al. (2003). Melanopsin is required for non-image-forming photic responses in blind mice. Science
+301, 525–527. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Panda S, Sato TK, Castrucci AM, Rollag MD, DeGrip WJ, Hogenesch JB, Provencio I, and Kay SA (2002). Melanopsin (Opn4) requirement for normal light-induced circadian phase shifting. Science
+298, 2213–2216. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Peng YR, Shekhar K, Yan W, Herrmann D, Sappington A, Bryman GS, van Zyl T, Do MTH, Regev A, and Sanes JR (2019). Molecular Classification and Comparative Taxonomics of Foveal and Peripheral Cells in Primate Retina. Cell
+176, 1222–1237. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Perez-Fernandez V, Milosavljevic N, Allen AE, Vessey KA, Jobling AI, Fletcher EL, Breen PP, Morley JW, and Cameron MA (2019). Rod Photoreceptor Activation Alone Defines the Release of Dopamine in the Retina. Curr Biol
+29, 763–774 e765. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Phelps J (2016). A powerful non-pharmacologic treatment for mania - virtually. Bipolar Disorders
+18, 379–382. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Pienaar A, Walmsley L, Hayter E, Howarth M, and Brown TM (2018). Commissural communication allows mouse intergeniculate leaflet and ventral lateral geniculate neurons to encode interocular differences in irradiance. The Journal of Physiology
+596, 5461–5481. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Pilorz V, Tam SK, Hughes S, Pothecary CA, Jagannath A, Hankins MW, Bannerman DM, Lightman SL, Vyazovskiy VV, Nolan PM, et al. (2016). Melanopsin Regulates Both Sleep-Promoting and Arousal-Promoting Responses to Light. PLoS Biol
+14, e1002482. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Pires SS, Hughes S, Turton M, Melyan Z, Peirson SN, Zheng L, Kosmaoglou M, Bellingham J, Cheetham ME, Lucas RJ, et al. (2009). Differential expression of two distinct functional isoforms of melanopsin (Opn4) in the mammalian retina. J Neurosci
+29, 12332–12342. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Plante DT, and Winkelman JW (2008). Sleep disturbance in bipolar disorder: therapeutic implications. The American Journal of PSsychiatry
+165, 830–843. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Prigge CL, Yeh PT, Liou NF, Lee CC, You SF, Liu LL, McNeill DS, Chew KS, Hattar S, Chen SK, et al. (2016). M1 ipRGCs Influence Visual Function through Retrograde Signaling in the Retina. J Neurosci
+36, 7184–7197. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Procyk CA, Eleftheriou CG, Storchi R, Allen AE, Milosavljevic N, Brown TM, and Lucas RJ (2015). Spatial receptive fields in the retina and dorsal lateral geniculate nucleus of mice lacking rods and cones. J Neurophysiol
+114, 1321–1330. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Provencio I, Jiang G, De Grip WJ, Hayes WP, and Rollag MD (1998). Melanopsin: An opsin in melanophores, brain, and eye. Proc Natl Acad Sci U S A
+95, 340–345. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Provencio I, Rodriguez IR, Jiang G, Hayes WP, Moreira EF, and Rollag MD (2000). A novel human opsin in the inner retina. Journal of Neuroscience
+20, 600–605. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Provencio I, Rollag MD, and Castrucci AM (2002). Photoreceptive net in the mammalian retina. This mesh of cells may explain how some blind mice can still tell day from night. Nature
+415, 493. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Qiu X, Kumbalasiri T, Carlson SM, Wong KY, Krishna V, Provencio I, and Berson DM (2005). Induction of photosensitivity by heterologous expression of melanopsin. Nature
+433, 745–749. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Quattrochi LE, Stabio ME, Kim I, Ilardi MC, Michelle Fogerson P, Leyrer ML, and Berson DM (2018). The M6 cell: A small-field bistratified photosensitive retinal ganglion cell. The Journal of Comparative Neurology. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ramsey DJ, Ramsey KM, and Vavvas DG (2013). Genetic advances in ophthalmology: the role of melanopsin-expressing, intrinsically photosensitive retinal ganglion cells in the circadian organization of the visual system. Seminars in Ophthalmology
+28, 406–421. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Rao S, Chun C, Fan J, Kofron JM, Yang MB, Hegde RS, Ferrara N, Copenhagen DR, and Lang RA (2013). A direct and melanopsin-dependent fetal light response regulates mouse eye development. Nature
+494, 243–246. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Reifler AN, Chervenak AP, Dolikian ME, Benenati BA, Li BY, Wachter RD, Lynch AM, Demertzis ZD, Meyers BS, Abufarha FS, et al. (2015). All spiking, sustained ON displaced amacrine cells receive gap-junction input from melanopsin ganglion cells. Curr Biol
+25, 2763–2773. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Renna JM, Weng S, and Berson DM (2011). Light acts through melanopsin to alter retinal waves and segregation of retinogeniculate afferents. Nat Neurosci
+14, 827–829. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Rheaume BA, Jereen A, Bolisetty M, Sajid MS, Yang Y, Renna K, Sun L, Robson P, and Trakhtenberg EF (2018). Single cell transcriptome profiling of retinal ganglion cells identifies cellular subtypes. Nature Communications
+9, 2759. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ritter E, Elgeti M, and Bartl FJ (2008). Activity switches of rhodopsin. Photochem Photobiol
+84, 911–920. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Roecklein KA, Wong PM, Miller MA, Donofry SD, Kamarck ML, and Brainard GC (2013). Melanopsin, photosensitive ganglion cells, and seasonal affective disorder. Neuroscience and Biobehavioral Reviews
+37, 229–239. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Roenneberg T, and Foster RG (1997). Twilight times: light and the circadian system. Photochem Photobiol
+66, 549–561. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Ruby NF, Brennan TJ, Xie X, Cao V, Franken P, Heller HC, and O’Hara BF (2002). Role of melanopsin in circadian responses to light. Science
+298, 2211–2213. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Rupp AC, Ren M, Altimus CM, Fernandez DC, Richardson M, Turek F, Hattar S, and Schmidt TM (2019). Distinct ipRGC subpopulations mediate light’s acute and circadian effects on body temperature and sleep. eLife
+8: e44358. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sahar S, and Sassone-Corsi P (2009). Metabolism and cancer: the circadian clock connection. Nature Reviews Cancer
+9, 886–896. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Saito M, Miyamoto K, Uchiyama Y, and Murakami I (2018). Invisible light inside the natural blind spot alters brightness at a remote location. Scientific Reports
+8, 7540. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sakamoto K, Liu C, and Tosini G (2004). Classical photoreceptors regulate melanopsin mRNA levels in the rat retina. J Neurosci
+24, 9693–9697. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sanes JR, and Masland RH (2015). The types of retinal ganglion cells: current status and implications for neuronal classification. Annu Rev Neurosci
+38, 221–246. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Schmidt TM, Alam NM, Chen S, Kofuji P, Li W, Prusky GT, and Hattar S (2014). A role for melanopsin in alpha retinal ganglion cells and contrast detection. Neuron
+82, 781–788. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Schmidt TM, Chen SK, and Hattar S (2011). Intrinsically photosensitive retinal ganglion cells: many subtypes, diverse functions. Trends in Neurosciences. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Schmidt TM, and Kofuji P (2009). Functional and morphological differences among intrinsically photosensitive retinal ganglion cells. Journal of Neuroscience
+29, 476–482. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Schmidt TM, and Kofuji P (2011). Structure and function of bistratified intrinsically photosensitive retinal ganglion cells in the mouse. Journal of Comparative Neurology
+519, 1492–1504. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Schnapf JL, Kraft TW, Nunn BJ, and Baylor DA (1988). Spectral sensitivity of primate photoreceptors. Vis Neurosci
+1, 255–261. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Schroeder MM, Harrison KR, Jaeckel ER, Berger HN, Zhao X, Flannery MP, St Pierre EC, Pateqi N, Jachimska A, Chervenak AP, et al. (2018). The Roles of Rods, Cones, and Melanopsin in Photoresponses of M4 Intrinsically Photosensitive Retinal Ganglion Cells (ipRGCs) and Optokinetic Visual Behavior. Frontiers in Cellular Neuroscience
+12, 203. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sekaran S, Lupi D, Jones SL, Sheely CJ, Hattar S, Yau K-W, Lucas RJ, Foster RG, and Hankins MW (2005). Melanopsin-dependent photoreception provides earliest light detection in the mammalian retina. Curr Biol
+15, 1099–1107. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sexton TJ, Bleckert A, Turner MH, and Van Gelder RN (2015). Type I intrinsically photosensitive retinal ganglion cells of early post-natal development correspond to the M4 subtype. Neural Development
+10, 17. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sexton TJ, Golczak M, Palczewski K, and Van Gelder RN (2012). Melanopsin is highly resistant to light and chemical bleaching in vivo. Journal of Biological Chemistry
+287, 20888–20897. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Shichida Y, and Matsuyama T (2009). Evolution of opsins and phototransduction. Philosophical Transactions of the Royal Society of London Series B, Biological sciences
+364, 2881–2895. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Siegert S, Cabuy E, Scherf BG, Kohler H, Panda S, Le YZ, Fehling HJ, Gaidatzis D, Stadler MB, and Roska B (2012). Transcriptional code and disease map for adult retinal cell types. Nat Neurosci
+15, 487–495, S481–482. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Sikka G, Hussmann GP, Pandey D, Cao S, Hori D, Park JT, Steppan J, Kim JH, Barodka V, Myers AC, et al. (2014). Melanopsin mediates light-dependent relaxation in blood vessels. Proc Natl Acad Sci U S A
+111, 17977–17982. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Snodderly DM, Auran JD, and Delori FC (1984). The macular pigment. II. Spatial distribution in primate retinas. Invest Ophthalmol Vis Sci
+25, 674–685. [ PubMed ] [ Google Scholar ]
+
+Sodhi P, and Hartwick AT (2014). Adenosine modulates light responses of rat retinal ganglion cell photoreceptors througha cAMP-mediated pathway. The Journal of physiology
+592, 4201–4220. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Solessio E, and Engbretson GA (1993). Antagonistic chromatic mechanisms in photoreceptors of the parietal eye of lizards. Nature
+364, 442–445. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Somasundaram P, Wyrick GR, Fernandez DC, Ghahari A, Pinhal CM, Simmonds Richardson M, Rupp AC, Cui L, Wu Z, Brown RL, et al. (2017). C-terminal phosphorylation regulates the kinetics of a subset of melanopsin-mediated behaviors in mice. Proc Natl Acad Sci U S A
+114, 2741–2746. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sonoda T, Lee SK, Birnbaumer L, and Schmidt TM (2018). Melanopsin Phototransduction Is Repurposed by ipRGC Subtypes to Shape the Function of Distinct Visual Circuits. Neuron
+99, 754–767 e754. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Sonoda T, and Schmidt TM (2016). Re-evaluating the Role of Intrinsically Photosensitive Retinal Ganglion Cells: New Roles in Image-Forming Functions. Integrative and Comparative Biology
+56, 834–841. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Spitschan M, Aguirre GK, and Brainard DH (2015). Selective stimulation of penumbral cones reveals perception in the shadow of retinal blood vessels. PLoS One
+10, e0124328. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Spitschan M, Bock AS, Ryan J, Frazzetta G, Brainard DH, and Aguirre GK (2017). The human visual cortex response to melanopsin-directed stimulation is accompanied by a distinct perceptual experience. Proc Natl Acad Sci U S A
+114, 12291–12296. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Spitschan M, Jain S, Brainard DH, and Aguirre GK (2014). Opponent melanopsin and S-cone signals in the human pupillary light response. Proc Natl Acad Sci U S A
+111, 15568–15572. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Spoida K, Eickelbeck D, Karapinar R, Eckhardt T, Mark MD, Jancke D, Ehinger BV, Konig P, Dalkara D, Herlitze S, et al. (2016). Melanopsin Variants as Intrinsic Optogenetic On and Off Switches for Transient versus Sustained Activation of G Protein Pathways. Curr Biol
+26, 1206–1212. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Stabio ME, Sabbah S, Quattrochi LE, Ilardi MC, Fogerson PM, Leyrer ML, Kim MT, Kim I, Schiel M, Renna JM, et al. (2018). The M5 Cell: A Color-Opponent Intrinsically Photosensitive Retinal Ganglion Cell. Neuron
+97, 251. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Storchi R, Bedford RA, Martial FP, Allen AE, Wynne J, Montemurro MA, Petersen RS, and Lucas RJ (2017). Modulation of Fast Narrowband Oscillations in the Mouse Retina and dLGN According to Background Light Intensity. Neuron
+93, 299–307. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Storchi R, Milosavljevic N, Eleftheriou CG, Martial FP, Orlowska-Feuer P, Bedford RA, Brown TM, Montemurro MA, Petersen RS, and Lucas RJ (2015). Melanopsin-driven increases in maintained activity enhance thalamic visual response reliability across a simulated dawn. Proc Natl Acad Sci U S A
+112, E5734–5743. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Takahashi JS, DeCoursey PJ, Bauman L, and Menaker M (1984). Spectral sensitivity of a novel photoreceptive system mediating entrainment of mammalian circadian rhythms. Nature
+308, 186–188. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Takahashi JS, Hong HK, Ko CH, and McDearmon EL (2008). The genetics of mammalian circadian order and disorder: implications for physiology and disease. Nature Reviews Genetics
+9, 764–775. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Tarttelin EE, Bellingham J, Bibb LC, Foster RG, Hankins MW, Gregory-Evans K, Gregory-Evans CY, Wells DJ, and Lucas RJ (2003). Expression of opsin genes early in ocular development of humans and mice. Exp Eye Res
+76, 393–396. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Tennigkeit SA, Karapinar R, Rudack T, Dreier MA, Althoff P, Eickelbeck D, Surdin T, Grommke M, Mark MD, Spoida K, et al. (2019). Design of an ultra-fast G protein switch based on a mouse melanopsin variant. Chembiochem
+10.1002/cbic-201900110. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Thompson S, Foster RG, Stone EM, Sheffield VC, and Mrosovsky N (2008). Classical and melanopsin photoreception in irradiance detection: negative masking of locomotor activity by light. The European Journal of Neuroscience
+27, 1973–1979. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Tikidji-Hamburyan A, Reinhard K, Storchi R, Dietter J, Seitter H, Davis KE, Idrees S, Mutter M, Walmsley L, Bedford RA, et al. (2017). Rods progressively escape saturation to drive visual responses in daylight conditions. Nature Communications
+8, 1813. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Torii M, Kojima D, Nishimura A, Itoh H, and Fukada Y (2015). Light-dependent activation of G proteins by two isoforms of chicken melanopsins. Photochemical & Photobiological Sciences
+14, 1991–1997. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Torii M, Kojima D, Okano T, Nakamura A, Terakita A, Shichida Y, Wada A, and Fukada Y (2007). Two isoforms of chicken melanopsins show blue light sensitivity. FEBS Lett
+581, 5327–5331. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Tsai JW, Hannibal J, Hagiwara G, Colas D, Ruppert E, Ruby NF, Heller HC, Franken P, and Bourgin P (2009). Melanopsin as a sleep modulator: circadian gating of the direct effects of light on sleep and altered sleep homeostasis in Opn4 −/− mice. PLoS Biology
+7, e1000125. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Tsukamoto H, Kubo Y, Farrens DL, Koyanagi M, Terakita A, and Furutani Y (2015). Retinal Attachment Instability Is Diversified among Mammalian Melanopsins. The Journal of Biological Chemistry
+290, 27176–27187. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Tsunematsu T, Tanaka KF, Yamanaka A, and Koizumi A (2013). Ectopic expression of melanopsin in orexin/hypocretin neurons enables control of wakefulness of mice in vivo by blue light. Neuroscience Research
+75, 23–28. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Tu DC, Zhang D, Demas J, Slutsky EB, Provencio I, Holy TE, and Van Gelder RN (2005). Physiologic diversity and development of intrinsically photosensitive retinal ganglion cells. Neuron
+48, 987–999. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Van Gelder RN, and Buhr ED (2016). Ocular Photoreception for Circadian Rhythm Entrainment in Mammals. Annual Review of Vision Science
+2, 153–169. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Van Hook MJ, Wong KY, and Berson DM (2012). Dopaminergic modulation of ganglion-cell photoreceptors in rat. Eur J Neurosci
+35, 507–518. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+van Oosterhout F, Fisher SP, van Diepen HC, Watson TS, Houben T, VanderLeest HT, Thompson S, Peirson SN, Foster RG, and Meijer JH (2012). Ultraviolet light provides a major input to non-image-forming light detection in mice. Curr Biol
+22, 1397–1402. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Viney TJ, Balint K, Hillier D, Siegert S, Boldogkoi Z, Enquist LW, Meister M, Cepko CL, and Roska B (2007). Local retinal circuits of melanopsin-containing ganglion cells identified by transsynaptic viral tracing. Curr Biol
+17, 981–988. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Vuong HE, Hardi CN, Barnes S, and Brecha NC (2015). Parallel Inhibition of Dopamine Amacrine Cells and Intrinsically Photosensitive Retinal Ganglion Cells in a Non-Image-Forming Visual Circuit of the Mouse Retina. J Neurosci
+35, 15955–15970. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Walker MT, Brown RL, Cronin TW, and Robinson PR (2008). Photochemistry of retinal chromophore in mouse melanopsin. Proc Natl Acad Sci U S A
+105, 8861–8865. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Walmsley L, and Brown TM (2015). Eye-specific visual processing in the mouse suprachiasmatic nuclei. The Journal of Physiology
+593, 1731–1743. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Walmsley L, Hanna L, Mouland J, Martial F, West A, Smedley AR, Bechtold DA, Webb AR, Lucas RJ, and Brown TM (2015). Colour as a signal for entraining the mammalian circadian clock. PLoS Biol
+13, e1002127. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Wang Q, Yue WWS, Jiang Z, Xue T, Kang SH, Bergles DE, Mikoshiba K, Offermanns S, and Yau K-W (2017). Synergistic Signaling by Light and Acetylcholine in Mouse Iris Sphincter Muscle. Curr Biol
+27, 1791–1800 e1795. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Warren EJ, Allen CN, Brown RL, and Robinson DW (2006). The light-activated signaling pathway in SCN-projecting rat retinal ganglion cells. The European Journal of Neuroscience
+23, 2477–2487. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Warthen DM, and Provencio I (2012). The role of intrinsically photosensitive retinal ganglion cells in nonimage-forming responses to light. Eye and Brain
+4, 43–48. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Weng S, Wong KY, and Berson DM (2009). Circadian modulation of melanopsin-driven light response in rat ganglion-cell photoreceptors. Journal of Biological Rhythms
+24, 391–402. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Wong KY (2012). A retinal ganglion cell that can signal irradiance continuously for 10 hours. Journal of Neuroscience
+32, 11478–11485. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Wong KY, Dunn FA, and Berson DM (2005). Photoreceptor adaptation in intrinsically photosensitive retinal ganglion cells. Neuron
+48, 1001–1010. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Wong KY, Dunn FA, Graham DM, and Berson DM (2007). Synaptic influences on rat ganglion-cell photoreceptors. The Journal of Physiology
+582, 279–296. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Xue T, Do MTH, Riccio A, Jiang Z, Hsieh J, Wang HC, Merbs SL, Welsbie DS, Yoshioka T, Weissgerber P, et al. (2011). Melanopsin Signalling in Mammalian Iris and Retina. Nature
+479, 67–73. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Yamakawa M, Tsujimura SI, and Okajima K (2019). A quantitative analysis of the contribution of melanopsin to brightness perception. Scientific Reports
+9, 7568. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Yasin B, Kohn E, Peters M, Zaguri R, Weiss S, Schopf K, Katz B, Huber A, and Minke B (2017). Ectopic Expression of Mouse Melanopsin in Drosophila Photoreceptors Reveals Fast Response Kinetics and Persistent Dark Excitation. The Journal of Biological Chemistry
+292, 3624–3636. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Yau K-W, and Hardie RC (2009). Phototransduction motifs and variations. Cell
+139, 246–264. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Ye H, Daoud-El Baba M, Peng RW, and Fussenegger M (2011). A synthetic optogenetic transcription device enhances blood-glucose homeostasis in mice. Science
+332, 1565–1568. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Zaidi FH, Hull JT, Peirson SN, Wulff K, Aeschbach D, Gooley JJ, Brainard GC, Gregory-Evans K, Rizzo JF 3rd, Czeisler CA, et al. (2007). Short-wavelength light sensitivity of circadian, pupillary, and visual awareness in humans lacking an outer retina. Current Biology
+17, 2122–2128. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Zele AJ, Adhikari P, Feigl B, and Cao D (2018a). Cone and melanopsin contributions to human brightness estimation. Journal of the Optical Society of America A
+35, B19–B25. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+Zele AJ, Feigl B, Adhikari P, Maynard ML, and Cao D (2018b). Melanopsin photoreception contributes to human visual detection, temporal and colour processing. Scientific reports
+8, 3842. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Zhang DQ, Wong KY, Sollars PJ, Berson DM, Pickard GE, and McMahon DG (2008). Intraretinal signaling by ganglion cell photoreceptors to dopaminergic amacrine neurons. Proc Natl Acad Sci U S A
+105, 14181–14186. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Zhao X, Pack W, Khan NW, and Wong KY (2016). Prolonged Inner Retinal Photoreception Depends on the Visual Retinoid Cycle. J Neurosci
+36, 4209–4217. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Zhao X, Stafford BK, Godin AL, King WM, and Wong KY (2014). Photoresponse diversity among the five types of intrinsically photosensitive retinal ganglion cells. The Journal of Physiology
+592, 1619–1636. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+Zhu Y, Tu DC, Denner D, Shane T, Fitzgerald CM, and Van Gelder RN (2007). Melanopsin-dependent persistence and photopotentiation of murine pupillary light responses. Investigative Ophthalmology and Visual Science
+48, 1268–1275. [ DOI ] [ PubMed ] [ Google Scholar ]
+
+ACTIONS
+
+View on publisher site
+
+PDF (1.9 MB)
+
+Cite
+
+Collections
+
+Permalink
+
+PERMALINK
+
+Copy
+
+RESOURCES
+
+Similar articles
+
+Cited by other articles
+
+Links to NCBI Databases
+
+Cite
+
+Copy
+
+Download .nbib
+.nbib
+
+Format:
+
+AMA
+
+APA
+
+MLA
+
+NLM
+
+Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection
+*
+
+Choose a collection
+
+Unable to load your collection due to an error
+
+Please try again
+
+Add
+
+Cancel
+
+Follow NCBI
+
+NCBI on X (formerly known as Twitter)
+
+NCBI on Facebook
+
+NCBI on LinkedIn
+
+NCBI on GitHub
+
+NCBI RSS feed
+
+Connect with NLM
+
+NLM on X (formerly known as Twitter)
+
+NLM on Facebook
+
+NLM on YouTube
+
+National Library of Medicine
+
+8600 Rockville Pike
+Bethesda, MD 20894
+
+Web Policies
+
+FOIA
+
+HHS Vulnerability Disclosure
+
+Help
+
+Accessibility
+
+Careers
+
+NLM
+
+NIH
+
+HHS
+
+USA.gov
+
+Back to Top

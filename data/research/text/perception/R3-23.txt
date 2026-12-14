@@ -1,0 +1,779 @@
+Visual Perception in Migraine: A Narrative Review
+
+Skip to Content
+
+Journals
+
+Active Journals
+
+Journal Finder
+
+Proceedings Series
+
+Propose a Journal
+
+Transferred & Acquired Journals
+
+Discontinued Titles
+
+Topics
+
+Our Topics
+
+All Topics
+
+About Topics
+
+Topics Awards
+
+Subject Editors
+
+Propose a Topic
+
+By Subjects
+
+Biology & Life Sciences
+
+Chemistry & Materials
+
+Computer Science &
+
+Mathematics
+
+Engineering
+
+Environmental &
+
+Earth Sciences
+
+Medicine &
+
+Pharmacology
+
+Public Health &
+
+Healthcare
+
+Social Sciences, Arts
+
+& Humanities
+
+Author Services
+
+Information
+
+General Content
+
+Open Access Policy
+
+Editorial Process
+
+Publication Ethics
+
+Special Issues Guidelines
+
+Article Processing Charge
+
+Guidelines
+
+For Authors
+
+For Reviewers
+
+For Editors
+
+For Librarians
+
+Partnerships
+
+Institutional Open
+
+Access Program
+
+Societies
+
+Conferences
+
+Publishing Services
+
+About
+
+Company
+
+About Us
+
+Mission
+
+Impact
+
+History
+
+Leadership
+
+Office Locations
+
+Careers
+
+Awards
+
+Products
+
+Accessibility
+
+Media
+
+News
+
+Blog
+
+Press
+
+Contact
+
+Support
+
+Send Feedback
+
+This Journal
+
+Search
+
+Advanced
+Toggle search box
+Search
+
+Sign in
+Submit
+
+Open mobile navigation
+
+Home
+
+Journals
+
+Vision
+
+Volume 5
+
+Issue 2
+
+https://doi.org/10.3390/vision5020020
+
+VisionVision
+
+CiteCite
+
+ShareShare
+
+Get Alerted Get Alerted
+
+Download PDF PDF
+
+Abstract
+
+Introduction
+
+The Excitable Migraine Brain: With Aura or without Aura, That Is the Question
+
+What Patients with Migraine See and Do Not See
+
+Confusing Terminology: Retinal Migraine, Ophthalmic Migraine, Ocular Migraine
+
+A Riddle behind Retinal Migraine
+
+Visual Aura and Blindness
+
+Interictal Visual Symptoms
+
+Visual Stimuli as Migraine Triggers
+
+Vision and the Neural Underpinnings of the Migraine Related Visual Phenomena
+
+Conclusions
+
+Funding
+
+Conflicts of Interest
+
+References
+
+Article Metrics
+
+Review
+
+28 April 2021
+
+15 Pages
+
+Visual Perception in Migraine: A Narrative Review
+
+Nouchine Hadjikhani 1,2,* and
+
+Maurice Vincent 3
+
+1
+Martinos Center for Biomedical Imaging, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02129, USA
+
+2
+Gillberg Neuropsychiatry Centre, Sahlgrenska Academy, University of Gothenburg, 41119 Gothenburg, Sweden
+
+3
+Eli Lilly and Company, Indianapolis, IN 46285, USA
+
+*
+Author to whom correspondence should be addressed.
+
+Vision2021, 5(2), 20;https://doi.org/10.3390/vision5020020
+This article belongs to the Special Issue The Visual Aura in Migraine
+
+Version Notes
+
+Order Reprints
+
+Abstract
+
+Migraine, the most frequent neurological ailment, affects visual processing during and between attacks. Most visual disturbances associated with migraine can be explained by increased neural hyperexcitability, as suggested by clinical, physiological and neuroimaging evidence. Here, we review how simple (e.g., patterns, color) visual functions can be affected in patients with migraine, describe the different complex manifestations of the so-called Alice in Wonderland Syndrome, and discuss how visual stimuli can trigger migraine attacks. We also reinforce the importance of a thorough, proactive examination of visual function in people with migraine.
+
+Keywords:
+
+migraine aura; vision; Alice in Wonderland Syndrome
+
+1. Introduction
+
+Vision consumes a substantial portion of brain processing in humans. Migraine, the most frequent neurological ailment, affects vision more than any other cerebral function, both during and between attacks. Visual experiences in patients with migraine vary vastly in nature, extent and intensity, suggesting that migraine affects the central nervous system (CNS) anatomically and functionally in many different ways, thereby disrupting several components of visual processing. Migraine visual symptoms are simple (positive or negative), or complex, which involve larger and more elaborate vision disturbances, such as the perception of fortification spectra and other illusions [1]. Based on the physiology of vision, migraine visual manifestations may serve as clues to a better understanding of the mechanisms underlying this intriguing condition. Here we provide a narrative review of visual manifestation associated with migraine.
+
+2. The Excitable Migraine Brain: With Aura or without Aura, That Is the Question
+
+It appears that susceptibility to migraine is related to an imbalance between excitatory and inhibitory systems. The origins of this imbalance have not been totally elucidated. Several hypotheses, however, can be put forward: (1) Abnormal function of ion channels—genes that have been associated with certain types of migraine, including the familial hemiplegic migraine CACNA1A, ATP1A2, and SCN1A genes [2], alter this balance in favor of increased excitability; (2) Abnormalities in the thalamus, which plays a major role in cortical excitability control [3]—in a study where we examined thalamus microstructure using a multiparametric approach, we showed microstructural differences in the lateroposterior and the pulvinar nuclei of patients with migraine compared with healthy control participants. Because both these thalamic nuclei are highly connected with visual striate and extrastriate cortices, these differences could be associated with an altered modulation of excitability in the visual cortex, facilitating the occurrence of cortical spreading depression (CSD) and visual aura. Finally, (3) sex hormones play a complex role in cortical excitability. It has been shown in an animal model that increased susceptibility to CSD is reduced after ovariectomy, casting light on the much higher prevalence of migraine in females compared to males [4].
+
+Differences in visual processing outside of migraine attacks have been studied for many years, using different techniques such as the recording of electrical/magnetic activity (electro-encephalography, EEG with visual evoked potential (VEP) also known as event-related potential (ERP), and magneto-encephalography, MEG). The electrical signal, recorded at the scalp, is expressed as positive (P) or negative (N) inflections at a certain time. For example, N270 is a negative signal peaking at 270 milliseconds that is typically seen in the occipito-temporal region in response to the perception of faces. Different studies have, on the other hand, provoked activation or deactivation of the cortex using transcranial magnetic stimulation (TMS) and compared brain excitability between groups. They tend to suggest a hyperexcitable brain and habituation deficits. We list below a series of findings revealed by these different methods.
+
+TMS, a non-invasive technique that uses magnetic fields to stimulate the brain, has been used to probe brain excitability. Aurora et al. [5] found that their patients who had migraine with aura (MWA) showed a lower threshold excitability over the occipital cortex compared to healthy control participants, a finding that was replicated by Mullener and colleagues [6]. Batelli et al. [7] applied their stimulations more anteriorly and laterally, and examined visual cortical excitability by stimulating over area MT/V5 (an area involved with motion processing) in their MWA and migraine without aura (MWoA) patients. They found that both migraine types had hyperexcitability over this region, compared to healthy control participants. More recently, Brigo et al. [7] performed a meta-analysis of the TMS literature in migraine that included ten trials. They reported that both MWA and MWoA had statistically lower phosphene thresholds compared to healthy control participants using a circular coil for the stimulation, further supporting the hypothesis of a hyperexcitable visual cortex in migraine.
+
+Visual processing starts in the retina, where axons of the ganglion cells form the optic nerve and project to the thalamus (lateral geniculate nucleus (LGN) and pulvinar) and the superior colliculus. The LGN sends its projections to the primary visual cortex—or V1—where the information is arranged in columns of specific orientation, as described by Hubel and Wiesel at the end of the 1950s [8]. As information moves up in the visual system’s hierarchy, area V2 is organized to respond to contours, textures and location, and thereafter it is distributed into different attributes such as color, face perception, etc. The different visual phenomena in migraine are closely related to the organization and function of the visual system.
+
+Electrical recordings (VEP/ERPs) have revealed abnormalities in the processing of patterns, color, and face processing, in people with migraine between attacks.
+
+2.1. Patterns
+
+Afra and colleagues [9] compared VEP during long periods (15 min) of repetitive pattern-reversal stimulation in MWA and MWoA patients interictally, as well as in healthy control participants. While habituation (i.e., a reduction in neural response to continuous stimuli) could be observed in healthy control participants, the signal remained stable in both groups of patients, showing an interictal habituation deficit in cortical information processing.
+
+More recently, Fong et al. [10] used striped patterns of specific spatial frequencies (0.5, 3, and 13 cycles-per-degree) in MWA and MWoA subjects and healthy control participants. They found that people with migraine had a significantly increased N2 amplitude for stimuli with 13 cpd gratings and proposed that this is in support of the cortical hyperexcitation hypothesis in migraine.
+
+2.2. Color
+
+Color signals in V1 are treated in color cell clusters named blobs, which project to V2 where they form thin stripes before sending projections to the brain’s color selective area in the inferior occipito-temporal region, which also has a specific retinotopic organization and a distinct foveal representation [11]. Haigh et al. [12] compared the behavioral and neural responses to chromatic patterns of increasing separation in migraine groups with and without aura and in healthy control participants. In addition, they asked the participants to rate their level of discomfort during data acquisition. They found that while greater chromaticity separation increased neural excitation in both migraine and healthy control groups, only the migraine group rated gratings as being disproportionately uncomfortable, and they exhibited greater effects of chromaticity separation in ERP amplitude across occipital and parietal electrodes, consistent with a hyperexcitability of the visual system.
+
+2.3. Face Processing
+
+Face processing is a complex system that involves a network of brain areas, comprising the occipital face area (OFA) and the fusiform face area (FFA) (for review, see [13]). One of the neural signature of face processing is the N170 [14]. Akdeniz and colleagues [15] used ERP and measured the neural correlates underlying face and face pareidolia processing in migraine groups with and without aura and in a healthy control group, by examining the N170, Vertex Positive Potential (VPP) and N250 mean amplitudes and latencies, which were generally greater in the migraine groups. In line with the evidences discussed above, they concluded that patients with migraine demonstrate visual cortical hyperexcitability.
+
+3. What Patients with Migraine See and Do Not See
+
+The most remarkable migraine visual experiences are related to the aura (from the Greek αύρα—breeze). Aura consists of fully reversible neurological dysfunctions, isolated or in successive combinations, that develop gradually, typically before the headache phase of a migraine attack [16]. Beyond visual symptoms (the visual aura—VA—characterized by varying visual perceptions, such as scintillating zig-zag patterns), aura can include sensory and/or language disturbances in isolation or combined, but vision is the most frequent CNS dysfunction, present in 98–99% of the aura episodes [1,17]. Interestingly, “mental efficiency” has been reported as impaired during VA progression [18], suggesting a temporarily dysfunctional cortical processing during aura. Although migraine predominates in women, male and female MWA patients present aura to the same ~33–38% proportion. In a retrospective study including 952 patients, migraine auras lasted on average ~27 min. [19]. This is in accordance with a prospective analysis of 216 diary-recorded auras, in which the average duration was 30 min. [1] Queiroz et al. found retrospectively that 65.5% of specifically visual auras lasted 5 to 30 min [20].
+
+The archetype of VA is the fortification spectra, or teichopsia (from the Greek “town wall” and “vision”, as coined by Airy in 1870) [20,21] which accounts for ca. 40% of the reports [20]. This phenomenon—so characteristic that it may be considered almost as pathognomonic of migraine—is characterized by a series of complex interlacing angulated black-and-white (less frequently colorful) flickering and scintillating lines and bars that start as a small greyish spot in the visual field, more often paracentrally, less frequently at the center [21,22], growing over time from near the center towards the periphery, leaving a scotoma behind.
+
+In the majority of the cases the visual phenomenon appears at the visual field contralateral to the headache, which appears from 0 to 60 min after the VA [21]. According to Queiroz et al., the gap between the end of the VA and the headache onset is less than 30 min in 65% of the cases [20]. The VA can occur always at the same side of the visual field (33%), vary from side to side (26%), be always bilateral (36%), or sometimes unilateral and bilateral (5%) [1]. This abnormality, which initially impairs the vision at a certain region of the visual field, expands progressively for 20 min or so to the periphery, assuming a “c” or a horseshoe shape, edged by typically bright and dark zigzag lines with bars and corners [21,23]. The inner angle in this c-shaped serration pattern, close to its center, was estimated as ~45°, increasing progressively until ~70° at the periphery [24]. A bean-shaped area, characterized by low visual acuity inside this zig-zag phenomenon, follows the expanding visual scintillation.
+
+Edward Hare, self-observing 12 of his fortification spectra attacks, reported that the change in diameter of the “spectral figures” increased with time logarithmically, while the rate of oscillation diminished [25]. Another carefully self-observed and detailed collection of 1000 VAs of the fortification spectra type drawn over 20 years by a 71-year-old male suffering from migraine provided important insights on the propagation of the aura phenomenon. According to this databank, attacks originated mostly within 10° eccentricity in the visual field, propagating first predominantly in the lower nasal fields and spreading to the upper temporal fields [26]. The VA progression from the center to the periphery is more frequent then the opposite [27].
+
+Other simpler aura visual patterns, isolated or in combination, include flashes of bright light, phosphenes (small bright dots), white spots described as “falling stars”, focal visual field defects, hemianopia, foggy or blurred vision, “visual snow” [28], or dimness of vision [1,22]. Most aura symptoms present more than one of these symptoms, with blurred vision (25%) and bright flashes of light (25%) being the most frequent patterns [1].
+
+Color changes have been reported less frequently in migraine. Colorful auras were identified by 40% of the subjects studied by Queiroz et al., 18.0% of them presenting VAs in color exclusively [20]. Apart from shorter duration (1–2 min), round and multicolored image perceptions have traditionally supported the diagnosis of visual partial epileptic seizures, contrary to angular, zig-zagged, frequently black-and-white longer perceptions, supposedly more frequent in migraine VA [29]. Colorful aura perceptions included rather small than large dots, lines, or the fortification spectrum [30,31]. In a retrospective study of VA in 122 patients with migraine, the patterns were described as black-and-white, black-and-silver, always colorful, both colorful and black-and-white, and without color in 30.3%, 20.5%, 18.0%, 22.2%, and 9.0%, respectively [20].
+
+Photophobia, a sign of hyperexcitability, is one of the distinctive symptoms of migraine, including during the interictal phase [32]. Color perception changes and hypersensitivity have been reported in migraine, which theoretically could simply result from photophobia itself, or from a direct migraine effect on color processing [33]. Color perimetry has shown abnormal perceptions of red and blue in patients with migraine. In one study, the dysfunction in red perception was greater in MWA patients, who also present higher levels of photophobia [34]. During migraine attacks, green light reduced headache intensity in ~20% of the subjects, contrary to white, blue, amber, and red lights, which exacerbated the pain. According to the authors, these findings, associated with thalamic, visual evoked potentials, and electroretinographic studies suggest that photophobia and specific color aversions originate in the retina and thalamus rather than in cortical visual processing areas [35].
+
+Color processing dysfunctions may be involved in migraine-induced visual misperceptions [36] as suggested by patients referring to dimmed colors/achromatopsia [37] or, more frequently, color exaggeration in general [38]. One of our patients claimed the red color becomes so aggressive that “it seems to attack me”. Others describe vision as “if someone presses the color saturation button in a TV remote all way up”.
+
+Complex Visual Manifestations and the Alice in Wonderland Syndrome
+
+The psychiatrist John Todd wrote that, “While there is wide appreciation of the fact that epileptic subjects, and their blood relatives, are prone to experience bizarre disturbances of the body image, few realize that essentially similar disorders affect migraine subjects and their families. As a result, many of these patients are unjustifiably dubbed ‘neurotic’ and referred to a psychiatrist, while others torture themselves with secret misgivings concerning their sanity” (page 701 of [39]). To group these altered bizarre misperceptions in size, shape or proportions of patient’s bodies and other objects he proposed the expression “the syndrome of Alice in Wonderland” (AIWS), according to Lewis Carrol’s book Alice’s Adventures in Wonderland [39]. AIWS may occur as a manifestation of different diseases, such as migraine, epilepsy, infections, cerebrovascular, and psychiatric disorders [40]. Nonvisual AIWS phenomena and the occurrence in diseases other than migraine are beyond the scope of the present work.
+
+AIWS, which most probably originates from dysfunctions at the temporo-parieto-occipital carrefour [41], involves different complex perceptions including the sensation of changes to the passage of time [42]. As illustrated by Sacks (pp. 94–95), “the term cinematographic vision denotes the nature of visual experience when the illusion of motion has been lost. At such times, the patient sees only a rapidly-flickering series of ‘stills’, as in a film run too slowly. The rate of flickering is of the same order as the scintillation-rate of migrainous scotomata or paresthesia (6 to 12 per second), but may accelerate during the course of the aura to restore the appearance of normal motion, or (in a particularly severe, delirious aura) the appearance of a continuously-modulated visual hallucination”. The same author described mosaic vision like “the fracture of the visual image into irregular, crystalline, polygonal facets, dovetailed together as in a mosaic” [43].
+
+Anatomically close to the temporo-parieto-occipital carrefour is the inferior right parietal lobule. This cortical area in the nondominant hemisphere and its connections with temporal and ventrolateral frontal cortices have been implicated in unilateral spatial neglect [44,45]. Interestingly, unilateral spatial neglect was reported in two patients with sporadic hemiplegic migraine. First, a 13-year-old girl experienced flickering light and blurred vision to the left hemifield occurring before the onset of a contralateral occipital headache, which was accompanied by mild left hemiparesis, left hemihypesthesia, and dysarthria. She collided frequently with obstacles on her left side and had a positive left neglect drawing test. All symptoms disappeared in 24 h [46]. Second, a 20-year-old woman with migraine with typical visual aura since the age of 15: during one of her attacks, she presented short-lasting scintillations in the right visual field, followed by a right-sided headache (14 h duration), together with left-sided paresthesia and hemiparesis, both persisting for four hours. Drawing tests confirmed a left unilateral spatial neglect that disappeared with the resolution of the neurological symptoms [47]. We speculate that transient visual neglect and attention deficits may be part of migraine aura more often than hitherto supposed. These phenomena could be overlooked because of short duration, subtle and difficult to recognize or describe symptomatology, and lack of proactive search among physicians. In this context, it is remarkable that patients with migraine presented interictally lower BOLD-fMRI activation of the right temporal parietal junction on visual attention tasks [48], which is in line with interictal findings that patients perform worse than control subjects in visuospatial tasks with shift in attention to the right [49]. Other nonvisual cortical dysfunctions documented during migraine aura, such as apraxias, are not within the scope of this review.
+
+As many as 42 different visual phenomena have been related to AIWS, in which the symptomatology is characterized by distortions of real sensory perceptions, contrary to hallucination, typically considered to be constructions independent from real stimuli [40]. Many of these complex visual symptoms have been recognized as part of possible migraine visual symptoms (Table 1). A likely mechanistic account links migraine sight dysfunctions to secondary and tertiary cortical vision processing areas and their connections.
+
+In a prospective study, auras with visual perception disturbances were characterized exclusively by complex symptoms (37%), experienced also with either one positive or one negative symptom (54%), or both (9%) [1]. More recently, a prospective study targeting AIWS symptoms with an ad hoc questionnaire revealed that up to 19% of patients in a tertiary referral headache unit reported symptoms related to AIWS [50].
+
+Among bizarre visual temporary dysfunctions associated with migraine is prosopagnosia, or the inability to distinguish human faces. Face identity recognition is a specialized neurological ability that plays a crucial surviving function in mammals. It involves a dedicated cortical circuitry that includes parts of the inferior occipital gyrus and the occipital and temporal fusiform gyrus [51]. A series of reports indicate that patients with migraine may present difficulties in recognizing other people’s faces to various degrees [37,38,52,53]. We have observed two patients who presented “hemiprosopagnosia” as part of their migraine attacks (unpublished). One of these patients described a transitory prosopagnosia as part of her migraine aura that was restricted to one side of people’s faces. She noticed this in other people, in her own image in a mirror, as well as in faces on a computer screen. The affected half face looked to her swirled, scrambled. Migraine-related prosopagnosia may be not restricted to MWA and perhaps is present in mild forms interictally, too [38,54].
+
+Table 1.
+Migraine-related visual complex and unusual visual phenomena.
+
+Table 1.
+Migraine-related visual complex and unusual visual phenomena.
+
+Abnormality
+
+Reference
+
+Lilliputian or Brobdingnagian vision (micropsia or macropsia): Objects or people perceived as too small or too large
+
+[55]
+
+Metamorphopsia: Objects or people are distorted, “monstrous faces in others” (MV), half of the observed face shifting upwards or downwards, or changes in lines or angles of the features of objects or faces
+
+[1,56]
+
+Misperceptions of body parts: segments of the body seen gigantically, transparent, perception of the body being split in two, vision of the hair growing quickly “to cover all the floor” (MV)
+
+[55,56]
+
+Teleopsia: Seeing objects as much farther. It may refer to walls, “giving the impression of a much larger ambient, or just one object in particular” (MV)
+
+[1]
+
+Pelopsia: Seeing objects as much nearer
+
+[1]
+
+Allesthesia: Objects are viewed inverted or at the opposite homonymous field
+
+[55]
+
+Polyopia: perception of objects or faces in many copies
+
+[56]
+
+Mononuclear diplopia
+
+[57]
+
+Tunnel vision
+
+[22,30]
+
+Prosopagnosia
+
+[37,38,52,53]
+
+Increased or decreased misperception in the rate of movement: “book pages passing too quickly”, “lights in a tunnel succeeding in astonishing speed” (MV)
+
+[56]
+
+Apparent movement of stationary objects
+
+[56]
+
+Waviness of linear contours
+
+[56]
+
+Objects with sharper contours, with exaggerated perspective or without a third dimension, looking diagrammatic
+
+[43]
+
+Corona phenomena: perception of colored or shining border around objects
+
+[1,56]
+
+Oscillopsia
+
+[1]
+
+Fragmented visual perception resembling “cracked glass” Kaleidoscope-like, mosaic vision
+
+[43]
+
+Impression of seeing through water heat waves, like “looking at a distance close to the asphalt pavement in a very hot day” (MV)
+
+[1]
+
+“Like a negative of film”
+
+[22,30]
+
+Complex hallucinations
+
+[22,30]
+
+Anopia—transient cortical blindness
+
+[30]
+
+MV: personal observations.
+
+4. Confusing Terminology: Retinal Migraine, Ophthalmic Migraine, Ocular Migraine
+
+Different terms have been used to address visual symptoms in migraine. Appropriate terminology is critical because inaccurate descriptions have clinical and pathophysiological implications. “Ophthalmic migraine”, “ocular migraine”, “anterior visual pathway migraine”, and “monocular migraine” are confusing and not listed in the current version of the international classification of headache disorders (ICHD-3) [16]. The appropriate name to describe migraine cases associated with aura characterized by visual symptoms is migraine with aura, coded as 1.2, or in case of a more specific diagnosis, migraine with typical aura, coded as 1.2.1. Aura is mechanistically a cortical phenomenon, retrochiasmatic in nature, affecting, therefore, both visual fields as homonymous phenomena. “Ophthalmic” or “ocular” are inappropriate terms in this context because they imply an origin related to the eye.
+
+Retinal migraine (RM), which likewise is often mistakenly termed, is listed in the ICHD-3 under the code 1.2.4. To fulfill these diagnostic criteria, patients must present fully reversible, monocular, positive and/or negative visual phenomena during an attack confirmed by clinical visual field examination and/or the patient’s drawing of a monocular field defect. In practice, however, almost every patient tends to explain a homonymous visual field deficit as monocular. Physicians must confirm the nature of the visual defect by a careful history taking, particularly when dealing with patients with migraine. Because the distinction between a hemi-field deficit from a monocular visual deficit is particularly difficult, the physician must instruct the patient to alternately cover one and the opposite eye to address the putative unilaterality of the symptom.
+
+The confirmation of RM diagnosis, which is characterized by monocular visual loss, is both difficult and rare, involving circulatory mechanisms. It is possible that the majority of RM cases published so far are not related to migraine at all [58]. The diagnostic confusion increases, for example, by RM reports without headache. In a review of 60 articles describing 142 patients with visual symptoms attributed to retinal migraine, 39 cases had had persistent visual loss because of central retinal artery occlusion (11 cases), cilioretinal artery occlusion (4 cases), focal retinal ischemia (1 case), central retinal vein occlusion (2 cases), ischemic optic neuropathy (6 cases), optic atrophy (5 cases), or no explanation (1 case). Among the 103 patients with transient visual loss considered as RM, only 16 had compatible clinical pictures. Furthermore, among transient monocular visual losses attributed to RM (or equivalent terms for this condition), 12 patients had segmental retinal vasospasm of arteries or veins, among which only one had headache, during or immediately after the visual loss, that did not satisfy the diagnostic criteria for migraine [59].
+
+Other authors describe monocular teichopsias or spreading negative visual losses as blurring, “grey-outs”, and “black-outs”, leading partial (altitudinal, quadrantic, central, or arcuate) or complete blindness [60]. Once a visual deficit is confirmed as monocular, the differential diagnosis must involve causes of prechiasmatic lesions affecting the optic nerve, retina, blood vessels, or any tissue possibly involved with visual losses. After excluding all alternative possible causes, the ICHD-3 RM diagnostic criteria must be checked for final confirmation.
+
+5. A Riddle behind Retinal Migraine
+
+Spreading depression (SD), the cortical neurophysiological counterpart of migraine aura, has been observed in retinas in vitro. Isolated chick retina is a reliable, avascular, commonly studied retina SD model, in which the SD phenomenon changes the retina color, allowing visual observation of the slow SD propagation (typically 2–3 mm/min) [61,62]. Retinal SD has been addressed in other species, since the original observation in amphibians [63], including fish [64], mammals [65]—rat [66] and possibly cat [67]. One of the most important features of SD is its slow progression. Should retinal SD underlie the RM phenomenon, the monocular visual clinical deficit would probably mirror the SD slow spread and be characterized by an expanding, slowly progressing monocular visual deficit, edged by a scintillation or some kind of positive visual phenomenon. This is incompatible with RM cases described as sudden monocular total darkness [68].
+
+In the case published by El Youssef et al. [69], the RM monocular changes are described as “seeing a curtain moving in nasal to temporal direction, disappearing gradually, followed by a left periorbital pulsatile headache lasting 10 min”, but details on the progression, its pace and duration are not provided. The ictal fundus showed multiple vasoconstrictions at the left central retina, which disappeared after attack resolution. No evidence of a “spreading” pattern was documented [69]. It is possible that retinal vasospasm provokes retinal SD which in turn leads to retinal migraine symptoms.
+
+Documentation on spreading depression in human retinas and its possible relation with retinal migraine, either in conjunction with transitory retinal ischemic events or not, is lacking. RM remains as a very rare and controversial disorder, not to be confused with migraine with aura.
+
+6. Visual Aura and Blindness
+
+VA does not depend on visual input, as it can remain with one or both eyes closed [31]. Visual auras can also be seen with eyes opened in complete darkness. Self-observing one of his own occasional visual fortification spectra progressions in a complete dark environment manifested as a typical expanding black-and-white flickering zig-zag “C” shape (never suffered a migraine headache), one of the authors (MV) remarked that the black components appear vividly and as distinguished from the dark background as the white parts, suggesting that both black and white perceptions are positive phenomena of equal intensity.
+
+Because the visual physiology is intimately involved with migraine expression, VA and photophobia have been addressed in visually impaired patients with migraine (VIPM). We investigated the presence of migraine and VA manifestations in blind adult patients [70]. In our series of 200 visually impaired patients, 63 (32.7%) fulfilled the International Classification of Diseases (ICD-10) code H54—bilateral blindness criteria corresponding to visual acuity impairment categories 3 (worse than 20/400 or 0.05; equal or better than 20/1200), 4 (worse than 5/300 or 0.02; equal or better than light perception), or 5 (no light perception). (WHO Study Group on the Prevention of Blindness, Geneva, 6–10 November l972, WHO Technical Report Series No. 518, 1973).
+
+Among those, 23 (37%) presented migraine, 8 of whom with aura, among which 7 of the were VA type (one subject presented aura exclusively as auditory perceptions). All patients became blind after birth (from age 5 to 51. Migraine started before blindness in 6 patients, right after blindness in one, and much later in one—the subject with “auditory aura”). Three patients presented typical VA, contrary to four with atypical presentations. VA symptoms were atypical because of length (too short, i.e., less than 5 min according to ICHD-3 [16], color (blue, silver, or fire-like, contrasting to usual descriptions in migraine), and/or shape (round shapes) patterns. Among the six amaurotic patients with previous VA, four failed to present aura after the onset of blindness. In one, the VA remained clinically unchanged. In the last patient the aura perception modified as vision deteriorated, and eventually disappeared (before blindness: scintillations; after blindness: perception of “waves colored as fire” and “sparks crossing the air”). Interestingly, the patient who became blind by the age of five and started experiencing migraine during adolescence, reported an “auditory aura” perceived as an uncharacteristic noise and no visual phenomena. Auditory manifestations suggesting an aura-like phenomenon are rarely described in migraine [71]. Our “auditory aura” case, similarly to other observations in VIPMs [72], suggests that acoustic aura could be more frequent among blind subjects, possibly as a result of overactivation and/or reorganization of cortical areas related to hearing in blind subjects.
+
+A constant normal visual input is probably necessary for the phenotypical construct of the migraine VA, as indicated by the fact that the majority of the aura phenomena disappeared and/or were atypical in our VIPM. Although the patients in our series did not report photophobia after blindness onset (present in all but one previous to vision loss), sensitivity to light has been documented in blind patients with migraine [73]. This discrepancy can be related to methodological issues or to the fact that photophobia in these patients may depend on the integrity of non-image forming visual pathways originating in melanopsin-rich retinal ganglion cells which converge on thalamic trigeminal sensory pathways that carry pain signals during migraine attacks [35]. Therefore, the integrity of the optic nerve is necessary for the presence of photophobia in blind people with migraine. Contrary to subjects with complete optic nerve damages, blind patients with intact optic nerves may present light-induced headache exacerbation [74].
+
+Temporary binocular blindness can rarely be present in people with migraine, usually as a single, isolated, totally reversible episode, not related with other aura symptoms. The duration can vary from seconds to 2 h. The mechanisms underlying bilateral blindness during migraine attacks remain obscure [75].
+
+7. Interictal Visual Symptoms
+
+Migraine is usually conceived as a paroxysmal disease characterized by headache attacks separated by asymptomatic interictal phases. However, clinical, physiological, and neuroimaging data indicate that the interictal phase differs from healthy control subjets in many aspects, including vision. Sensory processing is significantly different in people with migraine, who are more sensitive to visual, acoustic, odoriferous, and somatosensorial stimuli [76].
+
+Afterimages consist of physiological positive or negative visual perceptions that persist following visual stimulation, according to ON and OFF activity in visual receptive fields [77]. Afterimages in people with migraine are shorter interictally as compared to healthy control participants, increase progressively during the two days immediately prior to an attack and reach the maximum on the headache day [78]. This suggests changes in visual processing at different points during the migraine cycle. Transient and steady-state visual-evoked potentials suggest a particular imbalance between excitation and inhibition in the visual cortex that occurs interictally [79].
+
+7.1. Photophobia
+
+During migraine attacks, photophobia is usually defined as exacerbation of the headache secondary to ambient light exposure. Other components of photophobia outside migraine attacks include aversion to light, and attacks triggered by light. People with MWA and MWoA report more interictal aversion to light, have more photophobia symptoms (such as wearing sunglasses) and lower mean visual stress thresholds as measured by grating pattern induced unpleasantness (grating patterns that are bothersome, painful to look at, or irritating to the eyes) than control participants [80,81].
+
+Migraine interictal photophobia may correlate with anxiety, depression and sleep disorders [82], possibly pointing to a higher severity within the migraine phenotype spectrum. Mechanistically, bright light enhances the activity of thalamic trigeminovascular neurons that transmit pain from the meninges. Dura-sensitive thalamic neurons that receive direct input from melanopsin-containing photosensitive retinal ganglion cells project to cortical areas involved with pain processing and visual perception. This convergence of retina originating photic pathway onto the trigeminovascular thalamo-cortical pathway may provide an anatomo-pathophysiological substrate for light-induced migraine headache exacerbation [74].
+
+Motivated by the angle-rich visual fortification pattern in the classic migraine visual aura, we used a fMRI-specific paradigm and found that activations in the visual cortex interictally were clearly distinct in people with migraine, indicating that the migrainous occipital cortex is especially responsive to vision of angles. In this study, visual stimuli consisted of 8 rows of 12 parallel oblique (30 degrees inclination) white bright bars on a black background, alternating rhythmically every half second with similar bars orientated 30 degrees to the opposite direction. In the control condition, all bars were parallel to each other. In the main conditions, a column of bars, either on the left or right side, was orientated towards the opposite direction, forming 60-degree angles with the remaining bars [83]. The stimulation threshold to induce phosphenes when transcranial magnetic stimulation is applied over the occipital cortex is lower in patients with migraine than in control participants [84]. Taken together, these data suggest that the visual cortex is relatively hyperexcitable in migraine on a constant basis, and during an attack, light enhances migraine headache severity.
+
+7.2. Visual Discomfort
+
+Marcus and colleagues reported that 82% of the people with migraine have an aversion to striped patterns [85]. In fact, a series of visual stimuli such as flicker, glares or stripes can trigger migraine and/or elicit discomfort or aversion [86]. In addition, Shepherd and colleagues reported that patients with migraine experience a greater number of visual illusions for black and white patterns, which may be associated with an imbalance between the excitatory and the inhibitory systems [86]. Patients with migraine report more illusions than control participants, regardless of the size of the stimulus; they also experience more discomfort when viewing the patterns [87,88]
+
+7.3. Motion Sickness
+
+The symptoms of motion sickness are related to a conflict between the visual system and the vestibular system. The brainstem also plays an important role in this phenomenon [89]. The incidence of motion sickness is higher in children with migraine (up to 45%, compared with 5% to 7% in children with nonmigraine headache, seizure disorders, or learning disabilities) [90], and a history of motion sickness is predictive of childhood migraine [91]. Later on, people with migraine have greater motion sickness susceptibility [92,93] because more than half are prone to it [94]. Although the exact reasons for increased susceptibility to motion sickness in migraine are not known [89], it is interesting to note that serotonin synthesis reduction (by tryptophan depletion) increases motion sickness and sensitivity to light, possibly through an imbalance between the inhibitory and the excitatory systems [95].
+
+A recently recognized syndrome, persistent postural-perceptual dizziness—PPPD, refers to individuals who present non-spinning vertigo and a sense of unsteadiness [96]. A relationship between PPPD and migraine has been suggested [97]. Interestingly, PPPD can be visually triggered [98], as can motion sickness. Most likely motion sickness and PPPD intermingle. Further observations will cast light on the actual distinction between these two phenomena. People with migraine are also more susceptible than the general population to symptoms evoked by visual stimulation of movement [99,100].
+
+8. Visual Stimuli as Migraine Triggers
+
+Environmental trigger studies in migraine are greatly limited by methodological constraints related to patients’ subjective interpretations. Objective, clear-cut stimuli are easier to address and allow firmer conclusions to be drawn. These include visual stimuli, which are recognized as some of the most frequent attack triggers. In addition, migraine-triggering visual stimuli are similar to patterns that trigger seizures, such as flickering/intermittent light and repetitive geometric patterns, or repetitive figures such as stripes [101,102], which is in line with the increased interictal photophobia possibly related to cortical hyperexcitability.
+
+We have examined patients who had attacks induced by stripes, flickering, particular bright colors (e.g., an orange couch, a red wall), and visual patterns (e.g., a curtain with big red roses motifs). A frequent report as a trigger in our patients is driving during the night at a constant speed, staring successive, intermittent sources of light [103]. One of our cases, a young female migraine with aura patient, had attacks with aura triggered specifically by reading. She needed to stop reading every so often to avoid constant migraine attacks. In this patient, patterns having the same light intensity, or a meaningless sequence of random letters would not trigger any aura or headache, suggesting that the reading was the actual trigger factor. The reading discomfort in migraine can also be related to the visual characteristics of the text [86].
+
+Up to 60% of people with migraine vs. 15% of control participants (subjects with headache not fulfilling IHS diagnostic criteria for migraine) report that visual patterns may trigger attacks [104]. Shepherd et al. used a comprehensive approach to study visual processing interictally in 28 migraine (14 migraine with aura, 14 migraine without aura) and 14 headache-free control participants. They assessed visual discomfort (also termed pattern sensitivity or pattern glare) by gauging experiences of discomfort, illusions or distortions while viewing repetitive patterns such as stripes. They also assessed sensitivity to achromatic and chromatic patterns. They included a visual discomfort questionnaire, a hue test, a contrast sensitivity test, a migraine trigger inventory, and a stereopsis test [86]. In their study, MWA patients had more headaches triggered by visual stimuli than control participants. The most frequent triggers were flicker, followed by computer use, stripes, patterns of light and shade, television, cinema, and bright fluorescent pink and green color contrasts. In the MWoA group, computer use or overuse was the most frequent trigger, followed by flicker, patterns of light and shade, stripes, cinema, television, and high contrasts (abrupt transitions from light to dark, driving at night with oncoming car headlights). Visual discomfort was greater among patients, which was reduced by using colored gratings rather than achromatic (black-and-white).
+
+For both patients and clinicians, it is relevant to explore possible visual triggers apart from the more frequently reported sunlight. Migraine aura and without aura are equally affected by possible visual triggers. Geometric patterns, sharp contrasts, colorful or black-and-white may trigger migraine attacks in sensitive subjects.
+
+9. Vision and the Neural Underpinnings of the Migraine Related Visual Phenomena
+
+The visual cortex represents a large portion of the brain, as it extends from the occipital cortex to the temporal and parietal cortices. Small lesions in the visual system can readily translate into symptoms such as a loss of part of the visual field. This may be one of the reasons why so many auras have visual manifestations. According to Aristides Leão, who discovered cortical spreading depression (CSD) in 1944 [105], “it seems well established that an essential part of the mechanism of CSD is transmission of a disturbance of cell membrane function, from one cell to its neighbors by diffusion of substances in the extracellular fluid. Therefore, close proximity of the cells certainly facilitates CSD. The density of packing of the cells varies with the region of the cortex, and is by far highest in the visual area. Thus, one would expect this area to be the most liable to suffer from CSD, and in fact visual symptoms are the most frequent in the migraine aura” [106] (p. 20).
+
+In the first paper that related visual cortex organization with visual percept in migraine [107], we noticed that the symptoms experienced by participants with migraine—akin to TV visual snow—corresponded to the type of stimuli that are processed in the area where the origin of the CSD was located, namely V3A [108]. It is very possible, although it has never been demonstrated, that classical fortification spectra may relate to CSD initiating in V1, whereas other types of visual percepts such as flashes of color may start in area V8 [11], or difficulties with face recognition may be associated with activity in the fusiform face area, FFA [109].
+
+Other more cognitively elaborate percepts such as the AIWS micro/macro/metamorphopsias may on the other hand come from associations area such as the parietal/temporal cortices. Interestingly, abnormal perfusion or metabolism were identified in the parietal lobes of patients with visual distortion of size or shape of objects, and in the temporal lobe of a patient with color misrecognition [74].
+
+10. Conclusions
+
+Migraine is a common neurological condition associated with visual processing abnormalities and various visual misperceptions across all of its phases, including the interictal phase. Such phenomena encompass rich, sometimes bizarre symptoms much beyond the frequently recognized aura and photophobia complaints. For some patients, migraine affect mostly vision, in the sense that the impact of the visual symptoms is much greater than the headache itself. A better understanding of what triggers their migraine may help them reduce the number of migraine attacks by avoiding these triggers. Most visual disturbances associated with migraine can be justified by increased neural hyperexcitability, as suggested by clinical, physiological and neuroimaging evidence. This is still debate because there may be distinct changes at different stages of the visual system. Therefore, it may be more appropriate to consider VA as dysfunctions in visual processing [110]. Clinicians are encouraged to proactively search, correctly identify, classify and interpret migraine-related visual problems, which may help expand the present knowledge on the disease and optimize migraine care.
+
+Funding
+
+This research received no external funding.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest relative to this particular work. Maurice Vincent is a full employee and a minor shareholder at Eli Lilly and Company.
+
+References
+
+Viana, M.; Sances, G.; Linde, M.; Ghiotto, N.; Guaschino, E.; Allena, M.; Terrazzino, S.; Nappi, G.; Goadsby, P.J.; Tassorelli, C. Clinical features of migraine aura: Results from a prospective diary-aided study. Cephalalgia 2017, 37, 979–989. [Google Scholar] [CrossRef] [Scilit]
+
+Russell, M.B.; Ducros, A. Sporadic and familial hemiplegic migraine: Pathophysiological mechanisms, clinical characteristics, diagnosis, and management. Lancet Neurol. 2011, 10, 457–470. [Google Scholar] [CrossRef] [Scilit]
+
+Granziera, C.; Daducci, A.; Romascano, D.; Roche, A.; Helms, G.; Krueger, G.; Hadjikhani, N. Structural abnormalities in the thalamus of migraineurs with aura: A multiparametric study at 3 T. Hum. Brain Mapp. 2014, 35, 1461–1468. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Chauvel, V.; Schoenen, J.; Multon, S. Influence of ovarian hormones on cortical spreading depression and its suppression by L-kynurenine in rat. PLoS ONE 2013, 8, e82279. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Aurora, S.K.; Ahmad, B.K.; Welch, K.M.; Bhardhwaj, P.; Ramadan, N.M. Transcranial magnetic stimulation confirms hyperexcitability of occipital cortex in migraine. Neurology 1998, 50, 1111–1114. [Google Scholar] [CrossRef] [Scilit]
+
+Mulleners, W.M.; Chronicle, E.P.; Palmer, J.E.; Koehler, P.J.; Vredeveld, J.W. Visual cortex excitability in migraine with and without aura. Headache 2001, 41, 565–572. [Google Scholar] [CrossRef] [Scilit]
+
+Brigo, F.; Storti, M.; Nardone, R.; Fiaschi, A.; Bongiovanni, L.G.; Tezzon, F.; Manganotti, P. Transcranial magnetic stimulation of visual cortex in migraine patients: A systematic review with meta-analysis. J. Headache Pain 2012, 13, 339–349. [Google Scholar] [CrossRef] [Scilit]
+
+Hubel, D.H.; Wiesel, T.N. Receptive fields of single neurones in the cat’s striate cortex. J. Physiol. 1959, 148, 574–591. [Google Scholar] [CrossRef] [Scilit]
+
+Afra, J.; Cecchini, A.P.; De Pasqua, V.; Albert, A.; Schoenen, J. Visual evoked potentials during long periods of pattern-reversal stimulation in migraine. Brain 1998, 121, 233–241. [Google Scholar] [CrossRef] [Scilit]
+
+Fong, C.Y.; Law, W.H.C.; Braithwaite, J.J.; Mazaheri, A. Differences in early and late pattern-onset visual-evoked potentials between self- reported migraineurs and controls. Neuroimage Clin. 2020, 25, 102122. [Google Scholar] [CrossRef] [Scilit]
+
+Hadjikhani, N.; Liu, A.K.; Dale, A.M.; Cavanagh, P.; Tootell, R.B.H. Retinotopy and color sensitivity in human visual cortical area V8. Nat. Neurosci. 1998, 1, 235–241. [Google Scholar] [CrossRef] [Scilit]
+
+Haigh, S.M.; Chamanzar, A.; Grover, P.; Behrmann, M. Cortical Hyper-Excitability in Migraine in Response to Chromatic Patterns. Headache 2019, 59, 1773–1787. [Google Scholar] [CrossRef] [Scilit]
+
+Grill-Spector, K.; Weiner, K.S.; Kay, K.; Gomez, J. The Functional Neuroanatomy of Human Face Perception. Annu. Rev. Vis. Sci. 2017, 3, 167–196. [Google Scholar] [CrossRef] [Scilit]
+
+Rossion, B. Understanding face perception by means of human electrophysiology. Trends Cogn. Sci. 2014, 18, 310–318. [Google Scholar] [CrossRef] [Scilit]
+
+Akdeniz, G.; Gumusyayla, S.; Vural, G.; Bektas, H.; Deniz, O. Changes in face and face pareidolia processing in patients with migraine: An ERP study. J. Neurophysiol. 2020, 123, 876–884. [Google Scholar] [CrossRef] [Scilit]
+
+Headache Classification Committee of the International Headache Society (IHS). The International Classification of Headache Disorders, 3rd edition. Cephalalgia 2018, 38, 1–211. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Russell, M.B.; Olesen, J. A nosographic analysis of the migraine aura in a general population. Brain 1996, 119 Pt 2, 355–361. [Google Scholar] [CrossRef] [Scilit]
+
+Aring, C.D. The migrainous Scintillating Scotoma. JAMA 1972, 220, 519–522. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Kelman, L. The aura: A tertiary care study of 952 migraine patients. Cephalalgia 2004, 24, 728–734. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Queiroz, L.P.; Friedman, D.I.; Rapoport, A.M.; Purdy, R.A. Characteristics of migraine visual aura in Southern Brazil and Northern USA. Cephalalgia 2011, 31, 1652–1658. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Russell, M.B.; Iversen, H.K.; Olesen, J. Improved description of the migraine aura by a diagnostic aura diary. Cephalalgia 1994, 14, 107–117. [Google Scholar] [CrossRef] [Scilit]
+
+Queiroz, L.P.; Rapoport, A.M.; Weeks, R.E.; Sheftell, F.D.; Siegel, S.E.; Baskin, S.M. Characteristics of migraine visual aura. Headache 1997, 37, 137–141. [Google Scholar] [CrossRef] [Scilit]
+
+Schott, G.D. Exploring the visual hallucinations of migraine aura: The tacit contribution of illustration. Brain 2007, 130, 1690–1703. [Google Scholar] [CrossRef] [Scilit]
+
+Richards, W. The fortification illusions of migraines. Sci. Am. 1971, 224, 89–96. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Hare, E.H. Personal observations on the spectral march of migraine. J. Neurol. Sci. 1966, 3, 259–264. [Google Scholar] [CrossRef] [Scilit]
+
+Hansen, J.M.; Baca, S.M.; Vanvalkenburgh, P.; Charles, A. Distinctive anatomical and physiological features of migraine aura revealed by 18 years of recording. Brain 2013, 136, 3589–3595. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Aleci, C.; Liboni, W. Perceptive aspects of visual aura. Neurol. Sci. 2009, 30, 447–452. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Hodak, J.; Fischer, U.; Bassetti, C.L.A.; Schankin, C.J. Episodic Visual Snow Associated with Migraine Attacks. JAMA Neurol. 2020, 77, 392–393. [Google Scholar] [CrossRef] [Scilit]
+
+Panayiotopoulos, C.P. Elementary visual hallucinations in migraine and epilepsy. J. Neurol. Neurosurg. Psychiatry 1994, 57, 1371–1374. [Google Scholar] [CrossRef] [Scilit]
+
+Viana, M.; Tronvik, E.A.; Do, T.P.; Zecca, C.; Hougaard, A. Clinical features of visual migraine aura: A systematic review. J Headache Pain 2019, 20, 64. [Google Scholar] [CrossRef] [Scilit]
+
+van Dongen, R.M.; Haan, J. Symptoms related to the visual system in migraine. F1000Research 2019, 8. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Vanagaite, J.; Pareja, J.A.; Storen, O.; White, L.R.; Sand, T.; Stovner, L.J. Light-induced discomfort and pain in migraine. Cephalalgia 1997, 17, 733–741. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Shepherd, A.J. Color vision but not visual attention is altered in migraine. Headache 2006, 46, 611–621. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+De Marinis, M.; Rinalduzzi, S.; Accornero, N. Impairment in color perception in migraine with and without aura. Headache 2007, 47, 895–904. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Noseda, R.; Bernstein, C.A.; Nir, R.R.; Lee, A.J.; Fulton, A.B.; Bertisch, S.M.; Hovaguimian, A.; Cestari, D.M.; Saavedra-Walker, R.; Borsook, D.; et al. Migraine photophobia originating in cone-driven retinal pathways. Brain 2016, 139, 1971–1986. [Google Scholar] [CrossRef] [Scilit]
+
+Tibber, M.S.; Guedes, A.; Shepherd, A.J. Orientation discrimination and contrast detection thresholds in migraine for cardinal and oblique angles. Investig. Ophthalmol. Vis. Sci. 2006, 47, 5599–5604. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Lawden, M.C.; Cleland, P.G. Achromatopsia in the aura of migraine. J. Neurol. Neurosurg. Psychiatry 1993, 56, 708–709. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Vincent, M.B.; Hadjikhani, N. Migraine aura and related phenomena: Beyond scotomata and scintillations. Cephalalgia 2007, 27, 1368–1377. [Google Scholar] [CrossRef] [Scilit]
+
+Todd, J. The syndrome of Alice in Wonderland. Can. Med. Assoc. J. 1955, 73, 701–704. [Google Scholar]
+
+Blom, J.D. Alice in Wonderland syndrome: A systematic review. Neurol. Clin. Pract. 2016, 6, 259–270. [Google Scholar] [CrossRef] [Scilit]
+
+Mastria, G.; Mancini, V.; Viganò, A.; Di Piero, V. Alice in Wonderland Syndrome: A Clinical and Pathophysiological Review. Biomed. Res. Int. 2016, 2016, 8243145. [Google Scholar] [CrossRef] [Scilit]
+
+Farooq, O.; Fine, E.J. Alice in Wonderland Syndrome: A Historical and Medical Review. Pediatr. Neurol. 2017, 77, 5–11. [Google Scholar] [CrossRef] [Scilit]
+
+Sacks, O. Migraine aura and classical migraine. In Migraine; Sacks, O., Ed.; Faber and Faber, Ltd.: London, UK, 1991; pp. 94–95. [Google Scholar]
+
+Vallar, G. Extrapersonal visual unilateral spatial neglect and its neuroanatomy. Neuroimage 2001, 14, S52–S58. [Google Scholar] [CrossRef] [Scilit]
+
+Karnath, H.O.; Rorden, C. The anatomy of spatial neglect. Neuropsychologia 2012, 50, 1010–1017. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Enoki, H.; Takeda, S.; Hirose, E.; Matsubayashi, R.; Matsubayashi, T. Unilateral spatial neglect in a child with hemiplegic migraine. Cephalalgia 2006, 26, 1165–1167. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Di Stefano, F.; Floris, G.; Vacca, M.; Serra, G.; Cannas, A.; Borghero, G.; Marrosu, M.G.; Marrosu, F. Transient unilateral spatial neglect during aura in a woman with sporadic hemiplegic migraine. Cephalalgia 2013, 33, 1194–1197. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Mickleborough, M.J.; Ekstrand, C.; Gould, L.; Lorentz, E.J.; Ellchuk, T.; Babyn, P.; Borowsky, R. Attentional Network Differences Between Migraineurs and Non-migraine Controls: fMRI Evidence. Brain Topogr. 2016, 29, 419–428. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Kriegler, C.; Cruz, M.T.; Sun, G.; Friedrich, T.E.; Elias, L.J.; Mickleborough, M.J.S. Evidence for abnormal visuospatial attentional processes in the interictal migraineur. Laterality 2020, 25, 583–598. [Google Scholar] [CrossRef] [Scilit]
+
+Mastria, G.; Mancini, V.; Cesare, M.D.; Puma, M.; Alessiani, M.; Petolicchio, B.; Vigano, A.; Piero, V.D. Prevalence and characteristics of Alice in Wonderland Syndrome in adult migraineurs: Perspectives from a tertiary referral headache unit. Cephalalgia 2020, 41. [Google Scholar] [CrossRef] [Scilit]
+
+Haxby, J.V.; Hoffman, E.A.; Gobbini, M.I. The distributed human neural system for face perception. Trends Cogn. Sci. 2000, 4, 223–233. [Google Scholar] [CrossRef] [Scilit]
+
+Sandor, P.; Morath, G.; Hess, K.; Kaube, H.; Agosti, R.; Regard, M. Prosopagnosia as symptom of migraine with aura: A case report. Cephalalgia 2006, 26, 345–348. [Google Scholar] [CrossRef] [Scilit]
+
+Martins, I.P.; Cunha e Sa, M. Loss of topographic memory and prosopagnosia during migraine aura. Cephalalgia 1999, 19, 841–843. [Google Scholar] [CrossRef] [Scilit]
+
+Yetkin-Ozden, S.; Ekizoglu, E.; Baykan, B. Face recognition in patients with migraine. Pain Pract. 2015, 15, 319–322. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Matsuura, K.; Ishikura, R.; Oguri, M.; Saito, Y. Atypical Symptoms in Migraine-Related Alice in Wonderland Syndrome: Expansion of the Phenotype and Reflection on the Pathomechanism. Yonago Acta Med. 2019, 62, 163–165. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Klee, A.; Willanger, R. Disturbances of visual perception in migraine. Review of the literature and a report of eight cases. Acta Neurol. Scand. 1966, 42, 400–414. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Drake, M.E., Jr. Migraine as an organic cause of monocular diplopia. Psychosomatics 1983, 24, 1024–1027. [Google Scholar] [CrossRef] [Scilit]
+
+Winterkorn, J.M. “Retinal Migraine” is an oxymoron. J. Neuroophthalmol. 2007, 27, 1–2. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Hill, D.L.; Daroff, R.B.; Ducros, A.; Newman, N.J.; Biousse, V. Most cases labeled as “retinal migraine” are not migraine. J. Neuroophthalmol. 2007, 27, 3–8. [Google Scholar] [CrossRef] [Scilit]
+
+Grosberg, B.M.; Solomon, S.; Lipton, R.B. Retinal migraine. Curr. Pain Headache Rep. 2005, 9, 268–271. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Martins-Ferreira, H.; De Oliveira Castro, G. Spreading depression in isolated chick retina. Vis. Res. 1971, 11, 171–184. [Google Scholar] [CrossRef] [Scilit]
+
+Martins-Ferreira, H.; De Oliveira Castro, G.; Struchiner, C.J.; Rodrigues, P.S. Circling spreading depression in isolated chick retina. J. Neurophysiol. 1974, 37, 773–784. [Google Scholar] [CrossRef] [Scilit]
+
+Gouras, P. Spreading depression of activity in amphibian retina. Am. J. Physiol. 1958, 195, 28–32. [Google Scholar] [CrossRef] [Scilit]
+
+Higashida, H.; Sakakibara, M.; Mitarai, G. Spreading depression in isolated carp retina. Brain Res. 1977, 120, 67–83. [Google Scholar] [CrossRef] [Scilit]
+
+Martins-Ferreira, H.; Nedergaard, M.; Nicholson, C. Perspectives on spreading depression. Brain Res. Brain Res. Rev. 2000, 32, 215–234. [Google Scholar] [CrossRef] [Scilit]
+
+Srienc, A.I.; Biesecker, K.R.; Shimoda, A.M.; Kur, J.; Newman, E.A. Ischemia-induced spreading depolarization in the retina. J. Cereb. Blood Flow Metab. 2016, 36, 1579–1591. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Ripps, H.; Mehaffey, L., 3rd; Siegel, I.M. “Rapid regeneration” in the cat retina: A case for spreading depression. J. Gen. Physiol. 1981, 77, 335–346. [Google Scholar] [CrossRef] [Scilit]
+
+Evans, R.W.; Grosberg, B.M. Retinal migraine: Migraine associated with monocular visual symptoms. Headache 2008, 48, 142–145. [Google Scholar] [CrossRef] [Scilit]
+
+El Youssef, N.; Maalouf, N.; Mourad, A.; Saade, J.; Khoury, M. Teaching NeuroImages: Retinal migraine in action. Neurology 2018, 90, e992. [Google Scholar] [CrossRef] [Scilit]
+
+Silva, G.C.; Goes, C.P.; Vincent, M.B. Aura-like features and photophobia in sightless migraine pateints. Arq. Neuropsiquiatr. 2014, 72, 949–953. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Van der Feltz-Cornelis, C.M.; Biemans, H.; Timmer, J. Hearing voices: Does it give your patient a headache? A case of auditory hallucinations as acoustic aura in migraine. Neuropsychiatr. Dis. Treat. 2012, 8, 105–111. [Google Scholar] [CrossRef] [Scilit]
+
+Kowacs, P.A.; Piovesan, E.J.; Lange, M.C.; Werneck, L.C.; Tatsui, C.E.; Ribas, L.C.; Scapucin, L.; Marques, L.E.; Moreira, A.T. Prevalence and clinical features of migraine in a population of visually impaired subjects in Curitiba, Brazil. Cephalalgia 2001, 21, 900–905. [Google Scholar] [CrossRef] [Scilit]
+
+Noseda, R.; Kainz, V.; Jakubowski, M.; Gooley, J.J.; Saper, C.B.; Digre, K.; Burstein, R. A neural mechanism for exacerbation of headache by light. Nat. Neurosci. 2010, 13, 239–245. [Google Scholar] [CrossRef] [Scilit]
+
+Noseda, R.; Burstein, R. Migraine pathophysiology: Anatomy of the trigeminovascular pathway and associated neurological symptoms, CSD, sensitization and modulation of pain. Pain 2013, 154, S44–S53. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Rozen, T.D. Migraine with binocular blindness: A clinic-based study. Headache 2011, 51, 1529–1536. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Harriott, A.M.; Schwedt, T.J. Migraine is associated with altered processing of sensory stimuli. Curr. Pain Headache Rep. 2014, 18, 458. [Google Scholar] [CrossRef] [Scilit]
+
+Westheimer, G. The ON-OFF dichotomy in visual processing: From receptors to perception. Prog. Retin. Eye Res. 2007, 26, 636–648. [Google Scholar] [CrossRef] [Scilit]
+
+Luedtke, K.; Schulte, L.H.; May, A. Visual processing in migraineurs depends on the migraine cycle. Ann. Neurol. 2019, 85, 280–283. [Google Scholar] [CrossRef] [Scilit]
+
+Coppola, G.; Parisi, V.; Di Lorenzo, C.; Serrao, M.; Magis, D.; Schoenen, J.; Pierelli, F. Lateral inhibition in visual cortex of migraine patients between attacks. J. Headache Pain 2013, 14, 20. [Google Scholar] [CrossRef] [Scilit]
+
+Mulleners, W.M.; Aurora, S.K.; Chronicle, E.P.; Stewart, R.; Gopal, S.; Koehler, P.J. Self-reported photophobic symptoms in migraineurs and controls are reliable and predict diagnostic category accurately. Headache 2001, 41, 31–39. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Main, A.; Dowson, A.; Gross, M. Photophobia and phonophobia in migraineurs between attacks. Headache 1997, 37, 492–495. [Google Scholar] [CrossRef] [Scilit]
+
+Llop, S.M.; Frandsen, J.E.; Digre, K.B.; Katz, B.J.; Crum, A.V.; Zhang, C.; Warner, J.E. Increased prevalence of depression and anxiety in patients with migraine and interictal photophobia. J. Headache Pain 2016, 17, 34. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Vincent, M.; Pedra, E.; Mourao-Miranda, J.; Bramati, I.E.; Henrique, A.R.; Moll, J. Enhanced interictal responsiveness of the migraineous visual cortex to incongruent bar stimulation: A functional MRI visual activation study. Cephalalgia 2003, 23, 860–868. [Google Scholar] [CrossRef] [Scilit]
+
+Afra, J.; Mascia, A.; Gerard, P.; Maertens de Noordhout, A.; Schoenen, J. Interictal cortical excitability in migraine: A study using transcranial magnetic stimulation of motor and visual cortices. Ann. Neurol. 1998, 44, 209–215. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Marcus, D.A.; Soso, M.J. Migraine and stripe-induced visual discomfort. Arch. Neurol. 1989, 46, 1129–1132. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Shepherd, A.J.; Hine, T.J.; Beaumont, H.M. Color and spatial frequency are related to visual pattern sensitivity in migraine. Headache 2013, 53, 1087–1103. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Khalil, N.M. Investigations of Visual Function in Migraine Using Visual Evoked Potentials and Visual Psychophysical Tests. Ph.D. Thesis, University of London, London, UK, 1991. [Google Scholar]
+
+Khalil, N.M.; Legg, N.J. Pathophysiology of migraine: A study using VEP and contrast sensitivity. In New Advances in Headache Research: Proceedings of the 7th Migraine Trust International Symposium; Rose, F.C., Ed.; Smith-Gordon: London, UK, 1989; pp. 57–61. [Google Scholar]
+
+Cuomo-Granston, A.; Drummond, P.D. Migraine and motion sickness: What is the link? Prog. Neurobiol. 2010, 91, 300–312. [Google Scholar] [CrossRef] [Scilit]
+
+Barabas, G.; Matthews, W.S.; Ferrari, M. Childhood migraine and motion sickness. Pediatrics 1983, 72, 188–190. [Google Scholar] [PubMed]
+
+Jan, M.M. History of motion sickness is predictive of childhood migraine. J. Paediatr. Child Health 1998, 34, 483–484. [Google Scholar]
+
+Murdin, L.; Chamberlain, F.; Cheema, S.; Arshad, Q.; Gresty, M.A.; Golding, J.F.; Bronstein, A. Motion sickness in migraine and vestibular disorders. J. Neurol. Neurosurg. Psychiatry 2015, 86, 585–587. [Google Scholar] [CrossRef] [Scilit]
+
+Kuritzky, A.; Ziegler, D.K.; Hassanein, R. Vertigo, motion sickness and migraine. Headache 1981, 21, 227–231. [Google Scholar] [CrossRef] [Scilit]
+
+Marcus, D.A.; Furman, J.M.; Balaban, C.D. Motion sickness in migraine sufferers. Exp. Opin. Pharmacother. 2005, 6, 2691–2697. [Google Scholar] [CrossRef] [Scilit]
+
+Drummond, P.D. Effect of tryptophan depletion on symptoms of motion sickness in migraineurs. Neurology 2005, 65, 620–622. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Popkirov, S.; Staab, J.P.; Stone, J. Persistent postural-perceptual dizziness (PPPD): A common, characteristic and treatable cause of chronic dizziness. Pract. Neurol. 2018, 18, 5–13. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Seemungal, B.M.; Passamonti, L. Persistent postural-perceptual dizziness: A useful new syndrome. Pract. Neurol. 2018, 18, 3–4. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Mucci, V.; Meier, C.; Bizzini, M.; Romano, F.; Agostino, D.; Ventura, A.; Bertolini, G.; Feddermann-Demont, N. Combined Optokinetic Treatment and Vestibular Rehabilitation to Reduce Visually Induced Dizziness in a Professional Ice Hockey Player After Concussion: A Clinical Case. Front. Neurol. 2019, 10, 1200. [Google Scholar] [CrossRef] [Scilit]
+
+Conforto, A.B.; Lois, L.A.; Amaro, E., Jr.; Paes, A.T.; Ecker, C.; Young, W.B.; Gamarra, L.F.; Peres, M.F. Migraine and motion sickness independently contribute to visual discomfort. Cephalalgia 2010, 30, 161–169. [Google Scholar] [CrossRef] [Scilit]
+
+Imaizumi, S.; Honma, M.; Hibino, H.; Koyama, S. Illusory visual motion stimulus elicits postural sway in migraine patients. Front. Psychol. 2015, 6, 542. [Google Scholar] [CrossRef] [Scilit]
+
+Harle, D.E.; Shepherd, A.J.; Evans, B.J. Visual stimuli are common triggers of migraine and are associated with pattern glare. Headache 2006, 46, 1431–1440. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Poleon, S.; Szaflarski, J.P. Photosensitivity in generalized epilepsies. Epilepsy Behav. 2017, 68, 225–233. [Google Scholar] [CrossRef] [Scilit]
+
+Salvaia, J.; Elias, S.; Shepherd, A. Symptoms of visual discomfort from automobile lights and their correlation with headache in night-time taxi drivers. Light. Res. Technol. 2014, 46, 354–363. [Google Scholar] [CrossRef] [Scilit]
+
+Shepherd, A.J. Visual Stimuli, Light and Lighting are Common Triggers of Migraine and Headache. J. Light Vis. Environ. 2010, 34, 94–100. [Google Scholar] [CrossRef] [Scilit]
+
+Leao, A.A. Further observations on the spreading depression of activity in the cerebral cortex. J. Neurophysiol 1947, 10, 409–414. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Leao, A.A. On the inferred relationship of migraine and spreading depression. In Advances in Headache Research; London, John Libbey & Co.: London, UK, 1987; pp. 19–24. [Google Scholar]
+
+Hadjikhani, N.; Sanchez del Rio, M.; Wu, O.; Schwartz, D.; Bakker, D.; Fischl, B.; Kwong, K.K.; Cutrer, F.M.; Rosen, B.R.; Tootell, R.B.H.; et al. Mechanisms of migraine aura revealed by functional MRI in human visual cortex. Proc. Natl. Acad. Sci. USA 2001, 98, 4687–4692. [Google Scholar] [CrossRef] [Scilit]
+
+Tootell, R.B.; Mendola, J.D.; Hadjikhani, N.K.; Ledden, P.J.; Liu, A.K.; Reppas, J.B.; Sereno, M.I.; Dale, A.M. Functional analysis of V3A and related areas in human visual cortex. J. Neurosci. 1997, 17, 7060–7078. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Kanwisher, N.; McDermott, J.; Chun, M.M. The fusiform face area: A module in human extrastriate cortex specialized for face perception. J. Neurosci. 1997, 17, 4302–4311. [Google Scholar] [CrossRef] [Scilit] [PubMed]
+
+Shepherd, A.J. Tracking the Migraine Cycle Using Visual Tasks. Vision 2020, 4, 23. [Google Scholar] [CrossRef] [Scilit]
+
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+© 2021 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).
+
+Article Metrics
+
+Citations
+
+Article Access Statistics
+
+Journal Statistics
+
+Multiple requests from the same IP address are counted as one view.
+
+Preoperative Variables Associated with Surgical Outcome for the Correction of Exodeviation
+Previous
+The Sternberg Paradigm: Correcting Encoding Latencies in Visual and Auditory Test Designs
+Next
+
+Discover
+
+Articles
+
+Journals
+
+Research Awards
+
+Open Access Policy
+
+Services
+
+Author Services
+
+Conferences
+
+Societies
+
+Products & Solutions
+
+Books
+
+Guidelines
+
+For Authors
+
+For Reviewers
+
+For Editors
+
+For Librarians
+
+Company
+
+About Us
+
+Careers
+
+Office Locations
+
+Press Office
+
+Blog
+
+Support
+
+Pay an Invoice
+
+Processing Charges
+
+Discount Policy
+
+Contact Us
+
+© 2026 MDPI (Basel, Switzerland) unless otherwise stated.
+AccessibilityTerms and ConditionsTerms of UseLegal NoticePrivacy Policy Privacy Settings Disclaimer

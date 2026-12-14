@@ -1,0 +1,2313 @@
+Description and
+Characterization of
+Interference Pigments
+Werner Rudolf Cramer
+info@wrcramer.de
+Alicante 5th July, 2006
+
+Introduction
+
+insufficient effort devoted to their
+optical properties and the lack of
+
+Interference pigments are employed in
+
+suitable metrological instrumentation.
+
+many automotive and industrial paint
+formulations. Their high popularity is
+due to their fascinating interplays of
+colors and to effects due to the various
+
+Angular Relationships of the
+Metrological Setups Employed
+
+materials employed in their layered
+structures. Refractions and reflections
+
+Interference
+
+pigments
+
+manipulate
+
+of light at, and within, those layers
+
+incident light by means of refractions
+
+cause interferences yielding selected
+
+and reflections such that the resultant
+
+colors.
+
+refracted and reflected light generates
+color perceptions in the human eye and
+
+Interference pigments may be classified
+
+brain. That refracted and reflected
+
+by either the method employed for their
+
+light is selectively affected by two
+
+manufacture or by their structure.
+
+major factors. For one thing, the
+
+Substances, such as titanium dioxide
+
+thicknesses of their layers and the
+
+or iron oxide, that have high indices
+
+materials
+
+of refraction, may, for example, be
+
+determine their “base colors”. For
+
+deposited on a transparent substrate,
+
+example, depositing layers of titanium
+
+such as mica, as in the case of Iriodin,
+
+dioxide having different thicknesses on
+
+silicon dioxide, as in the case of
+
+a mica plate yields silvery-white,
+
+Colorstream, or aluminum oxide, as in
+
+yellow, red, blue, or green.
+
+constituting
+
+the
+
+latter
+
+the case of Xirallic. Such pigments are
+produced using wet-chemical processes,
+
+The reflectance curves of such pigments
+
+while those having an aluminum layer
+
+for a particular geometry, e.g., 45°/
+
+as an internal reflector (Variochrom,
+
+120° (illumination/observing), exhibit
+
+ChromaFlair, and SpectraFlair) are
+
+a readily discernible shift in their
+
+manufactured in high vacuum. Liquid
+
+respective reflectance maxima toward
+
+crystals
+
+longer wavelengths. The reflectance
+
+are
+
+also
+
+classed
+
+as
+
+interference pigments.
+
+minimum of the silvery-white pigment
+will be shifted from the UV to the blue
+
+Although
+
+development
+
+on
+
+spectral range as layer thicknesses
+
+to
+
+increase, while, in this particular
+
+significant advances over recent years,
+
+case, the plateau of its reflectance
+
+progress in the areas of visual and
+
+maximum spans the green, yellow, and
+
+instrumental
+
+their
+
+red spectral ranges and leads to a gold-
+
+characterization and testing methods has
+
+yellow color. Further increases in layer
+
+failed to keep pace with those advances.
+
+thickness will shift that plateau toward
+
+Among the reasons for that failure are
+
+even
+
+interference
+
+pigments
+
+methods
+
+work
+
+has
+
+for
+
+led
+
+longer
+
+wavelengths,
+
+and
+
+simultaneously
+
+next
+
+maximum will be shifted toward shorter
+
+reflectance maximum from the UV to the
+
+wavelengths as the angle of illumination
+
+blue-violet spectral range. The latter
+
+is
+
+maximum will then be responsible for
+
+incidence
+
+its blue color, as well as the green
+
+incidence. That key feature is peculiar
+
+color that arises when the thickness
+
+to the particular pigment involved, and
+
+of its layers is further increased, when
+
+thus
+
+viewed
+
+characterization and identification.
+
+at
+
+the
+
+shift
+
+angle
+
+of
+
+the
+
+specular
+
+reflection. The ostensibly unusual
+
+varied
+
+may
+
+from
+to
+
+be
+
+steep,
+flat,
+
+near-normal
+
+near-grazing
+
+utilized
+
+for
+
+its
+
+[fig. 2]
+
+ordering, yellow, red, blue, and green,
+of colors for increasing thickness of
+
+If those particular optical properties
+
+the layers of titanium dioxide is thus
+
+of interference pigments are to be
+
+due to its reflectance maxima being
+
+utilized for their visual and instru-
+
+shifted toward longer wavelengths. [fig.
+
+mental assessment, the first thing that
+
+1]
+
+will be necessary is addressing the
+matter of geometries to be employed.
+
+The
+
+other
+
+factor
+
+involved
+
+is
+
+If a semicircle graduated from 0° to
+
+attributable to one of the key features
+
+180°, inclusive is set upright on the
+
+of interference pigments. The laws of
+
+test panel, practical considerations
+
+optics dictate that their reflectance
+
+dictate that the angle of illumination
+
+Fig. 1
+Compared to transparent mica
+pigments, reflectance maxima shift
+toward longer wavelengths as the
+thicknesses of titanium-dioxide
+layers are increased.
+350
+
+Color shift with increasing thickness
+
+R [%]
+300
+
+9205
+250
+
+9215
+200
+
+9219
+150
+
+9235
+100
+
+9225
+
+50
+
+0
+330nm
+
+430nm
+
+530nm
+
+630nm
+
+wavelength [λ]
+
+800
+
+Color shift with flatter angle of illumination
+
+R [%]
+700
+
+25°/140°
+
+600
+
+45°/120°
+70°/95°
+
+500
+
+400
+
+300
+
+200
+
+100
+
+0
+400nm
+
+500nm
+
+600nm
+
+700nm
+
+wavelength [ ]
+
+Fig. 2
+Reflectance maxima shift toward
+shorter wavelengths as the
+illumination is varied from steep to
+flat angle.
+
+should range from 0° to 90° and that
+
+The
+
+the
+
+interference pigments vary with the
+
+associated
+
+angles
+
+of
+
+specular
+
+resultant
+
+colors
+
+exhibited
+
+reflection should range from 90° to 180°.
+
+geometries
+
+For example, if the angle of illumination
+
+accurate definitions of, and accurate
+
+is 60°, the angle of specular reflection
+
+statements respecting, the latter are
+
+will be 120°, i.e., the angles of
+
+essential. Defining the angles involved
+
+illumination and specular reflection
+
+utilizing the semicircle method will
+
+will be displaced + 30° and – 30° from
+
+greatly
+
+the
+
+particular situations. Although stating
+
+local
+
+normal
+
+to
+
+the
+
+surface,
+
+involved,
+
+simplify
+
+why
+
+comprehension
+
+be made at angles differing from the
+
+observation
+
+as
+
+angle of specular reflection, another
+
+respectively,
+
+is
+
+factor
+
+the
+
+aspecular angle of 15° may occur for
+
+the
+
+various angles of illumination, which
+
+aspecular angle, i.e., the difference
+
+is why one should not allow themselves
+
+between the angle of specular reflection
+
+to
+
+and the angle of observation. For
+
+confined to the difference in the angles
+
+example, if, in the case of the example
+
+of specular reflection and observation.
+
+mentioned above, measurements are made
+
+Two
+
+at 105°, the aspecular angle will be
+
+comparable angular relationships will
+
+15°. [Fig. 3]
+
+not necessarily occur in such cases.
+
+geometries
+
+specifying
+
+involved
+
+will
+
+be
+
+become
+
+illumination
+
+of
+
+the
+
+for
+
+of
+
+is
+
+respectively. Since measurements will
+
+needed
+
+angles
+
+which
+
+by
+
+45°
+
+will
+
+120°,
+
+unambiguous,
+
+confused
+
+examples
+
+and
+
+and
+
+by
+
+a
+
+statements
+
+indicate
+
+that
+
+105° viewing
+15° aspecular
+
+60° illumination
+
+120° specular
+
+°
+60
+
+70°
+
+80°
+
+90°
+
+100°
+110
+°
+
+12
+0°
+
+13
+0°
+
+0°
+
+170° 180°
+
+10°
+
+°
+160
+
+20°
+
+0°
+15
+
+30
+°
+
+0°
+14
+
+40
+°
+
+°
+50
+
+Fig. 3
+A semicircile on the panel
+demonstrates the relationship of
+angles. At the angle of illumination
+of 60°, specular angle will be at
+120°. The angle of viewing of 105°
+leads to an aspecular angle of 15°.
+
+In the case of the first example,
+
+a difference of 15° in the angles of
+
+measurements are made at 120°, 110°,
+
+specular reflection and observation.
+
+90°, 60°, and 25° for a constant 45°
+
+However, in this case, observation will
+
+angle of illumination. The respective
+
+be from the trans-side, i.e., from the
+
+aspecular angles involved will then be
+
+opposite
+
+15°, 25°, 45°, 75°, and 110°, referred
+
+reflection, referred to the incident
+
+to the 135° angle of specular reflection.
+
+illumination. Subsequent geometries
+
+In
+
+cover angles of illumination of 110°,
+
+this
+
+particular
+
+case,
+
+all
+
+side
+
+of
+
+the
+
+specular
+
+measurements are taken from the cis-
+
+90°,
+
+side, i.e., from the same side of the
+
+illumination of 60° and 25°, the angles
+
+specular reflection as the incident
+
+of specular reflection will be 120° and
+
+illumination.
+
+155°, respectively. In both of those
+
+60°,
+
+and
+
+25°.
+
+At
+
+angles
+
+of
+
+cases, the angles of observation will
+In the case of the second example,
+
+on the cis-side. [Table 1]
+
+observation is at a constant 45° and
+the angle of illumination is initially
+
+However, measurements on interference
+
+120°. The associated angle of specular
+
+pigments clearly indicate that the
+
+reflection will then be 60°, which yields
+
+results of measurements made from the
+
+illumination [°]
+
+specular [°]
+
+viewing [°]
+
+aspecular [°]
+
+side
+
+45
+
+135
+
+120
+
+15
+
+cis
+
+45
+
+135
+
+110
+
+25
+
+cis
+
+45
+
+135
+
+90
+
+45
+
+cis
+
+45
+
+135
+
+60
+
+75
+
+cis
+
+45
+
+135
+
+25
+
+110
+
+cis
+
+illumination [°]
+
+specular [°]
+
+viewing [°]
+
+aspecular [°]
+
+side
+
+120
+
+60
+
+45
+
+15
+
+trans
+
+110
+
+70
+
+45
+
+25
+
+trans
+
+90
+
+90
+
+45
+
+45
+
+trans/cis
+
+60
+
+120
+
+45
+
+75
+
+cis
+
+25
+
+155
+
+45
+
+110
+
+cis
+
+Table 1
+The table points up the differences
+that arise in the case of
+measurements made at the same
+aspecular angle for differing angles
+of illumination. No comparative
+statements on the results of
+measurements may be made if the
+respective angles of illumination
+involved are left unspecified.
+
+cis-side and the trans-side will differ,
+
+observation of 45° would yield the same
+
+which is why distinguishing between them
+
+aspecular angle, observation would be
+
+is essential. Although the absolute
+
+from the trans-side, and, since the
+
+values of the aspecular angles involved
+
+colors
+
+may
+
+respective,
+
+pigments vary with the angle at which
+
+associated angles of illumination and
+
+they are illuminated, no comparisons
+
+observation indicate that no comparisons
+
+of measurements made at 110° and 45°
+
+can be made for any, given, angular
+
+are possibly for the same aspecular
+
+relationship. If, for example, the angle
+
+angle. [Fig. 4]
+
+be
+
+identical,
+
+the
+
+of illumination is 45° and the angle of
+observation is 110°, the aspecular angle
+will be 25°. Although an angle of
+illumination of 110° and an angle of
+
+exhibited
+
+by
+
+interference
+
+Choosing the Geometries to be
+Involved
+
+for three or four aspecular angles are
+frequently regarded as sufficient,
+although they cover, and employ, merely
+
+The geometries needed for evaluating
+
+a fraction of the colorimetric data
+
+and observing interference pigments may
+
+available. Since the color shift toward
+
+be derived from their interference
+
+shorter
+
+properties.
+
+Paints
+
+containing
+
+peculiar to the interference pigment
+
+interference
+
+pigments
+
+are
+
+involved, it should be employed in
+
+usually
+
+wavelengths
+
+a
+
+property
+
+treated in the same manner as metallic
+
+visually
+
+paints.
+
+at
+
+characterizing interference pigments.
+
+specified angular intervals, referred
+
+Starting at a steep, near-normal angle
+
+to the angle of specular reflection,
+
+of
+
+which yields a series of measured
+
+illumination is varied through the
+
+spectral data. Analyses of data acquired
+
+traditional 45° to the case of flat,
+
+Measurements
+
+are
+
+made
+
+and
+
+is
+
+illumination,
+
+instrumentally
+
+the
+
+angle
+
+of
+
+Fig. 4
+Geometries cannot be interchanged in
+the case of interference pigments
+because their resultant colors vary
+with angle of illumination.
+Comparable geometries are shown in
+the a*b*-coordinate system.
+
+60
+
+Reverse geometries
+50
+
+40
+
+30
+
+20
+
+25°/145°
+
+35°/155°
+
+10
+
+0
+-80
+
+-60
+
+-40
+
+-20
+
+0
+
+20
+
+40
+
+60
+
+-a*
+-10
+10° cis aspecular; illumination 25° - 70°
+
+-20
+
+10° trans aspecular; illumination 35° - 85°
+45° illumination; cis aspecular 10° - 70°
+
+-30
+
+45° illumination; trans aspecular 10° - 20°
+60° illumination; cis aspecular 10° - 40°
+
+-b*
+-40
+85°/105°
+
+60° illumination; trans aspecular 10° - 35°
+-50
+
+70°/95°
+
+80
+
+near-grazing incidence. It has been
+
+illumination of 75° and a aspecular angle
+
+found sensible and practicable to employ
+
+of 15°, measurements will be made at
+
+a flat angle of illumination of 25°,
+
+90°. However, the light source and
+
+for which illumination presents no
+
+detector head might interfere with one
+
+particular problems. Employing flatter
+
+another for smaller aspecular angles.
+
+angles of illumination might lead to
+
+Furthermore, at an angle of illumination
+
+erroneous results. In the case of steeper
+
+of 75°, the observation angle will be
+
+angles of illumination, illumination at
+
+identical to that for an angle of
+
+70° or 75° has been found to be the
+
+illumination of 45°, since the aspecular
+
+best
+
+the
+
+angle, 45°, will be identical to the
+
+differences between measurement results
+
+15° aspecular angle employed in the case
+
+obtained for the two choices will be
+
+of a 75° angle of illumination.
+
+choice,
+
+since,
+
+firstly,
+
+slight, and, secondly, employing a
+steeper angle of illumination might be
+
+Hypothetically,
+
+impossible due to limitations imposed
+
+statement for just two, different,
+
+by the setup employed. For an angle of
+
+angles of illumination (a steep angle
+
+Fig. 5
+A typical anchor formed by the
+interference line and the aspecular
+line.
+The interference line is based on
+three angles of illumination at the
+same aspecular angle and
+characterizes this pigment as
+Pearlgreen 9235.
+
+30
+
+20
+75°/90°
+
+45°/120°
+
+10
+
+25°/140°
+0
+-50
+
+-40
+
+-30
+
+-20
+
+-10
+
+0
+
+-a*
+
+9235 aspecular
+9235 interference
+
+-10
+
+-b*
+-20
+
+although
+
+making
+
+a
+
+at near-normal and flat angle at near-
+
+problems due to artifacts. Measurements
+
+grazing incidence) would be feasible,
+
+made at aspecular angles under 10°
+
+employing a third angle of illumination
+
+frequently exhibit irregularities and
+
+would
+
+disagreements, particularly in the case
+
+predict
+
+the
+
+shape
+
+of
+
+the
+
+interference line, which might well
+
+of
+
+extend over three quadrants of the a*b*-
+
+lacquers. According to the laws of
+
+coordinate system in the case of pigments
+
+physics, the intervals between maxima
+
+that exhibit colors that are strongly
+
+will increase as the angle of observation
+
+dependent upon angle of illumination.
+
+approaches
+
+[Fig. 5]
+
+reflection. If the intervals between
+
+samples
+
+overcoated
+
+the
+
+angle
+
+with
+
+of
+
+clear
+
+specular
+
+maxima for aspecular angles of 10° and
+When considering suitable choices of
+
+15° should be less than those for
+
+metrological geometries, there arises
+
+aspecular angles of 15° and 20°, the
+
+the question of how close to the angle
+
+decreases observed will most likely be
+
+of specular reflection measurements can,
+
+artifacts. [Fig. 6]
+
+and should, be made. Based on my perso-
+
+Another reason for making measurements
+
+nal experience, it may be stated that a
+
+for a aspecular angle of 15° is that
+
+minimum displacement of 15° will be
+
+interference pigments exhibit their full
+
+sufficient, as well as present no
+
+range of interference colors at angles
+
+Fig. 6
+The intervals between neighboring
+maxima increase with decreasing
+aspecular angle. Departures from that
+rule are indicative of measurement
+errors (artifacts).
+
+150
+
+Near specular results: Xirallic Galaxy Blue + solid_5
+
+R [%]
+
+45°/130°
+100
+
+45°/135°
+
+45°/125°
+50
+
+45°/120°
+
+45°/90°
+0
+400 nm
+
+500 nm
+
+600 nm
+
+700 nm
+
+wavelength [ ]
+
+of observation close to the angle of
+
+If transparent interference pigments
+
+specular reflection. Observing and
+
+(Iriodin or Xirallic), or similarly
+
+making measurements at angles farther
+
+formulated paints, are applied to a white
+
+to the angle of specular reflection will
+
+background,
+
+cause shifts to the transmission co-
+
+interference pigment involved may be
+
+lor. The green of pigments, such as
+
+determined from the overall impression
+
+Skarabaeus Red, displayed when viewed
+
+of the color it yields. [Fig.7] The
+
+at the angle of specular reflection,
+
+color that it exhibits when viewed in
+
+will change to orange-brown when viewed
+
+and near reflected light will change
+
+at displacements of 20° from the angle
+
+to
+
+of specular reflection.
+
+transmission color when the aspecular
+
+the
+
+the
+
+proportion
+
+respective
+
+of
+
+complementary
+
+angle is varied between 25° and 30°.
+
+Fig. 7
+Modern paints are regarded as color
+systems composed of interference
+pigments and absorbing pigments that
+yield visual impressions that vary
+with viewing angle. At small
+aspecular angles, interference
+pigments largely determine perceived
+colors. The effects of absorption
+predominate for aspecular angles of
+30° and greater.
+
+Color system
+Interference pigments
+
+Absorption pigments
+
+illumination 75°
+illumination 45°
+illumination 25°
+
+20°
+
+30°
+
+aspecular
+
+<180°
+
+For example, at a aspecular angle of
+
+In summary, it may be concluded that
+
+15°, the blue color reflected by the
+
+three, different, angles of illumination
+
+outer surface of the pigment will be
+
+are necessary, and that measurements
+
+observed. At larger aspecular angles,
+
+close
+
+the yellow transmission color reflected
+
+reflection, at a aspecular angle of 15°,
+
+by the white background will be observed.
+
+should be conducted for each of them.
+
+From that behavior, it may be concluded
+
+Additional measurements for a constant
+
+that interference pigments contained in
+
+45° angle of illumination and various
+
+paint admixtures determine the overall
+
+aspecular angles will be necessary in
+
+impressions of the latter at aspecular
+
+order
+
+angles under 25°. At aspecular angles
+
+impressions. Aspecular angles of 25°,
+
+greater than 25° or 30°, the overall
+
+45°, 75°, and 110°, referred to the
+
+impressions they create are largely
+
+angle of specular reflection, 135°, are
+
+determined by the absorbing pigments
+
+commonly employed. However, it should
+
+to
+
+to
+
+the
+
+angle
+
+acquire
+
+of
+
+specular
+
+overall
+
+color
+
+contained therein. [Fig. 8, 9]
+
+Fig. 8
+Overcoating white backgrounds with
+transparent interference pigments
+will allow observing transitions from
+the reflection colors to transmission
+colors. Those transitions, which
+occur at aspecular angles of 20° to
+30°, indicate that the effects of
+interference pigments and absorbing
+pigments vary with the geometries
+involved.
+
+40
+
+b* - data
+
+b*
+30
+
+20
+
+10
+
+0
+15
+
+20
+
+25
+
+30
+
+35
+
+40
+
+45
+
+-10
+
+-20
+
+-30
+
+-40
+
+-50
+
+-60
+
+50
+
+55
+
+60
+
+65
+
+aspecular [°]/45° illumination
+
+Xirallic Galaxy Blue SW
+Iriodin Pearlblue 9225
+
+30
+
+a* - data
+
+a*
+20
+
+10
+
+0
+15
+
+20
+
+25
+
+30
+
+35
+
+40
+
+45
+
+50
+
+55
+
+-10
+
+-20
+
+60
+
+65
+
+aspecular [°]/45° illumination
+
+Xirallic T60-24 SW Stellar Green
+Iriodin Pearlgreen 9235
+
+-30
+
+-40
+
+-50
+
+Fig. 9
+Since the ranges of aspecular angles,
+within which transparent interference
+pigments exhibit transitions between
+displaying those colors that appear
+when viewed in reflection and those
+that appear when viewed in
+transmission, differ, measurements
+obtained at aspecular angles falling
+within their respective transition
+zones must be critically analyzed.
+
+be noted that the last aspecular angle
+
+they would have to be standing with
+
+mentioned, 110°, will frequently yield
+
+their back to the window. There is thus
+
+measurements that are seemingly in
+
+need
+
+disagreement with one another, which
+
+results
+
+is why that particular aspecular angle
+
+therefrom.
+
+should not be employed.
+
+for
+
+further
+that
+
+investigation
+
+would
+
+be
+
+of
+
+obtained
+
+The detector
+
+signals involved will also be extremely
+
+Measurements made at various angles of
+
+weak. Furthermore, most users will
+
+illumination for the same aspecular
+
+presume that visual observations, where
+
+angle yield an interference line that
+
+viewing takes place at that particular
+
+is
+
+aspecular angle, while holding the panel
+
+interference
+
+in front of a window, are desired. If
+
+Measurements made at a constant angle
+
+one were to accurately reproduce the
+
+of illumination, e.g., 45°, for various
+
+angular relationships involved there,
+
+angles of observation and aspecular
+
+they would be observing from a vantage
+
+angles
+
+point situated in their own shadow, since
+
+Together, those two lines resemble an
+
+peculiar
+
+yield
+
+to
+
+the
+
+particular
+
+pigment
+
+involved.
+
+an
+
+aspecular
+
+line.
+
+Employment of the geometries
+involved
+
+anchor, where neither is necessarily a
+straight line. [Fig.5]
+Particularly “traveler” pigments, which
+exhibit
+
+much
+
+more
+
+extensive
+
+color
+
+Several of the numerous, feasible,
+
+changes
+
+than
+
+so-called
+
+“shifter”
+
+metrological setups have been found to
+
+pigments, may exhibit highly complex
+
+be at least essential for measuring
+
+interference lines. Although aspecular
+
+interference
+
+lines usually all have an uniform shape,
+
+pigmented with them. [Table 2, 3]
+
+they might well extend over several
+
+As mentioned above, the interference
+
+quadrants of the a*b*-coordinate system
+
+lines of the pigments involved reflect
+
+in the case of diffraction pigments.
+
+their
+
+pigments
+
+optical
+
+and
+
+paints
+
+properties.
+
+Their
+
+Table 2
+The geometries that should be chosen
+for a laboratory version of a
+metrological instrument are marked in
+the table. Interference pigments may
+be ideally characterized by
+measurements made for three,
+different, angles of illumination.
+
+90°
+105°
+
+75°
+
+120°
+
+45°
+
+135°
+
+15°
+
+140°
+15°
+25°
+155°
+
+15°
+
+0°
+
+180°
+
+Illumination
+
+Specular
+
+Viewing
+
+aspecular
+
+75°
+
+105°
+
+90°
+
++15° (cis)
+
+45°
+
+135°
+
+120°
+
++15° (cis)
+
+25°
+
+155°
+
+140°
+
++15° (cis)
+
+90°
+105°
+
+75°
+
+120°
+
+45°
+
+135°
+
+15°
+15°
+
+150°
+
+-15°
+
+0°
+
+180°
+
+Illumination
+
+Specular
+
+Viewing
+
+aspecular
+
+75°
+
+105°
+
+90°
+
++15° (cis)
+
+45°
+
+135°
+
+120°
+
++15° (cis)
+
+45°
+
+135°
+
+150°
+
+-15° (trans)
+
+Table 3
+Illumination at flat angles may be
+deleted in the case of portable
+instruments, in which case,
+measurement results obtained at the
+negative of the aspecular angle at
+45° illumination are employed as the
+third data point.
+
+interference lines are often curved,
+
+forgotten that the choice of the angles
+
+which is why at least three data points
+
+to be involved, e.g., illumination at
+
+obtained
+
+of
+
+45°, is both arbitrary and dependent
+
+illumination will be necessary for
+
+upon the designs of the instrumentation
+
+defining them. [Fig. 10]
+
+to be employed. The matter of whether
+
+Since another three or four data points
+
+the results obtained agree with visual
+
+will be needed for defining their
+
+assessments
+
+aspecular lines, the optical properties
+
+windows or in light booths is initially
+
+of
+
+ignored.
+
+for
+
+differing
+
+interference
+
+angles
+
+pigments
+
+may
+
+be
+
+adequately described using measurements
+obtained for a total of five or six
+geometries, where it should not be
+
+conducted
+
+in
+
+front
+
+of
+
+aspecular 45°/15° - 45°/110°
+
+30
+
+30
+
+aspecular 45°/15° - 45°/110°
+interference 45°/-15 +15; 75°/+15°
+interference 25° 45° 75°/+15°
+
+25
+
+25
+
+20
+
+20
+
+15
+
+15
+
+10
+
+10
+
+5
+
+5
+
+0
+-50
+
+-a*
+
+-45
+
+-40
+
+-35
+
+-30
+
+-25
+
+-20
+
+-15
+
+-10
+
+-5
+
+0
+0
+
+-60
+
+-50
+
+-40
+
+-30
+
+-20
+
+-10
+
+0
+
+-a*
+
+-b*
+
+-5
+
+-5
+
+-10
+
+-10
+
+-b*
+
+-15
+
+-15
+
+Fig. 10
+Comparisons of the results of
+measurements clearly indicate the
+differences between those conducted
+using a laboratory instrument and a
+portable instrument. Both are
+designed for making measurements at
+75°/90° and 45°/120°, while the
+laboratory instrument can also handle
+25°/140°, and the portable instrument
+45°/150°.
+
+Discussion of the Application Areas
+Involved
+Multi-angle spectrophotometers that
+
+industry, to the pigment-manufacturing
+
+employ
+
+of
+
+industry. Additional geometries are
+
+illumination and several angles of
+
+employed in all industries that utilize
+
+either
+
+observation,
+
+a
+
+or
+
+fixed
+
+vice
+
+angle
+
+versa ,
+
+are
+
+either interference pigments or paints
+
+currently employed for measuring the
+
+pigmented
+
+properties of interference pigments.
+
+interference
+
+Data obtained for at most three, and
+
+determining the optical properties of
+
+sometimes just two, of the various,
+
+interference pigments. They also yield
+
+feasible, geometries is taken into
+
+key representations of the courses of
+
+account in the subsequent analyses. The
+
+color curves in the a*b*-coordinate
+
+application
+
+the
+
+system. Distinguishing between two
+
+automotive and manufacturing industries,
+
+pigments, such as Viola Fantasy, whose
+
+through
+
+color varies from red-violet, through
+
+the
+
+areas
+
+range
+
+from
+
+paint-manufacturing
+
+with
+
+them.
+
+In
+
+general,
+
+measurements
+
+allow
+
+70
+
+Viola Fantasy vs. Tropic Sunrise
+60
+
+50
+
+40
+
+30
+
+25°/140°
+
+20
+
+10
+
+25°/140°
+-a*
+
+0
+-60
+
+-50
+
+-40
+
+-30
+
+-20
+
+-10
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+-10
+
+-20
+
+aspecular line
+
+-b*
+
+aspecular line
+
+-30
+
+interference line Tropic S.
+interference line Viola F.
+
+-40
+
+Fig. 11
+Interference colors of Viola Fantasy
+and Tropic Sunrise shift in opposite
+directions. Without measurements at
+different angles of illumination, it
+is impossible to get the
+informations.
+
+yellow, to green, and Tropic Sunrise,
+
+Since overall impressions of the colors
+
+whose color varies over the same spectral
+
+exhibited by interference pigments
+
+range, but in the reverse order, would
+
+consist of several components, admixture
+
+be impossible without such measurements.
+
+formulations
+
+In the case of refinishing operations
+
+rapidly, and thus at lower cost. In
+
+and OEMs, unknown paint formulations
+
+many cases, the total numbers of paint
+
+may be determined must faster, more
+
+admixtures required and constituents of
+
+simply, and more reliably utilizing the
+
+paint formulations may be reduced if
+
+results of interference measurements.
+
+both the interference and absorption
+
+Every interference pigment has a unique
+
+contributions are measured employing
+
+“fingerprint” ascribable to measurements
+
+this “holistic” method.
+
+conducted
+
+for
+
+various
+
+angles
+
+of
+
+illumination at a constant aspecular
+angle.
+
+may
+
+be
+
+devised
+
+more
+
+References
+W. R. Cramer: „Farbmessung an
+Glimmerpigmenten,“ Technisches Messen
+5/1992, p.229.
+W. R. Cramer: „Nieuwe lakken onder de
+loep,“ Verfkroniek 4/1993, p.28.
+W. R. Cramer: „How do pearl lustre
+pigments show different colours?,“
+ECJ 6/1999, p.72.
+W. R. Cramer: „Magical Mixtures,“
+Paint&Coatings Industry 9/1999, p.72.
+W. R. Cramer: „Examples of
+interference and the color-pigment
+mixtures green with red and red with
+green,“ Color Research 8/2002, p.276.
+W. R. Cramer and P. Gabel:
+„Effektvolles messen,“ Farbe&Lack 1/
+2001, p.42.
+W. R. Cramer and P. Gabel: „Measuring
+special effects,“ Paint&Coatings
+Industry 9/2001, p.36.
+W. R. Cramer: „Effekte sichten und
+beziffern,“ Farbe&Lack 3/2002, p.48.
+W. R. Cramer: „Ohne Glimmer, aber mit
+Glitzer,“ Farbe&Lack 4/2003, p.132.
+
+

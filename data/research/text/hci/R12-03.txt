@@ -1,0 +1,131 @@
+Semantic colors: Using abstraction to create scalable design systems
+
+World Journal of Advanced Engineering Technology and Sciences
+
+International, Peer reviewed, Referred, Open access | ISSN Approved Journal
+
+Main navigation
+
+Toggle main menu
+
+Home
+
+About Us
+About Us sub-navigation
+
+Journal Information
+
+Abstracting and Indexing
+
+Editorial Board Members
+
+Reviewer Panel
+
+Journal Policies
+
+WJAETS CrossMark Policy
+
+Publication Ethics
+
+Author's Guidelines
+Author's Guidelines sub-navigation
+
+Instructions for Authors
+
+Article processing fee
+
+Track Manuscript Status
+
+Get Publication Certificate
+
+View Articles
+View Articles sub-navigation
+
+Issue in Progress
+
+Current Issue
+
+Past Issues
+
+Join Us
+Join Us sub-navigation
+
+Become a Reviewer panel member
+
+Join as Editorial Board Member
+
+Contact us
+
+Downloads
+
+ISSN: 2582-8266 (Online) || UGC Compliant Journal || Google Indexed || Impact Factor: 9.48 || Crossref DOI
+
+Fast Publication within 2 days || Low Article Processing charges || Peer reviewed and Referred Journal
+
+Research and review articles are invited for publication in Volume 21, Issue 3 (December 2026).... Submit articles
+
+Semantic colors: Using abstraction to create scalable design systems
+
+Breadcrumb
+
+Home
+
+Semantic colors: Using abstraction to create scalable design systems
+
+Pratyush Tewari *
+
+Human-Computer Interaction Institute, Carnegie Mellon University, 5000 Forbes Ave, Pittsburgh, USA.
+
+Review Article
+
+World Journal of Advanced Engineering Technology and Sciences, 2025, 15(03), 1626–1632
+
+Article DOI: 10.30574/wjaets.2025.15.3.1083
+
+DOI url: https://doi.org/10.30574/wjaets.2025.15.3.1083
+
+Publication history
+
+Received on 05 May 2025; revised on 12 June 2025; accepted on 14 June 2025
+
+Abstract
+
+This article examines the foundational principles and systematic application of color within large-scale design systems through semantic abstraction. It details a methodology for leveraging color tokens to ensure scalability, maintainability, and consistent brand identity across diverse digital platforms. The system's core is a semantically structured color palette, categorized for specific UI purposes, including Brand, Text and Icon, Background, Border, and General UI elements. A critical aspect of this color system is its inherent commitment to accessibility, with color pairings designed to meet WCAG guidelines, ensuring usability for a wide range of users. The article explores how such a semantically designed and accessibility-conscious color system not only reinforces brand identity but also streamlines the design and development process, leading to more coherent and inclusive user experiences. This approach offers a robust model for developing comprehensive color strategies in complex product ecosystems.
+
+Keywords
+
+Semantic color systems; Design tokens; Accessibility integration; Scalable design; Cross-platform consistency
+
+Download Article PDF
+
+https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-1083.pdf
+
+Preview Article PDF
+
+Your browser does not support iframes, but you can visit <a href="https://journalwjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-1083.pdf">Preview Article PDF</a>
+
+How to cite this article
+
+Pratyush Tewari. Semantic colors: Using abstraction to create scalable design systems. World Journal of Advanced Engineering Technology and Sciences, 2025, 15(03), 1626-1632. Article DOI: https://doi.org/10.30574/wjaets.2025.15.3.1083.
+
+Get Certificates
+
+Get Publication Certificate
+
+Download LoA
+
+Check Corssref DOI details
+
+Issue details
+
+Issue Cover Page
+
+Editorial Board
+
+Table of content
+
+Copyright © Author(s). All rights reserved. This article is published under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0), which permits use, sharing, adaptation, distribution, and reproduction in any medium or format, as long as appropriate credit is given to the original author(s) and source, a link to the license is provided, and any changes made are indicated.
+
+Copyright © 2026 World Journal of Advanced Engineering Technology and Sciences
+
+Developed & Designed by VS Infosolution

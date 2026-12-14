@@ -1,0 +1,236 @@
+Metamer Mismatch Bodies: Foundations, Methods, and Applications in Color Science - IOPscience
+
+Skip to content
+
+IOP Science home
+
+Accessibility Help
+
+Search
+
+Search all IOPscience contentSearch
+
+Article Lookup
+
+Journals
+
+Journals listBrowse more than 100 science journal titles
+
+Subject collectionsRead the very best research published in IOP journals
+
+Publishing partnersPartner organisations and publications
+
+Open accessIOP Publishing open access policy guide
+
+IOP Conference SeriesRead open access proceedings from science conferences worldwide
+
+Books
+
+Publishing Support
+
+Login
+
+IOPscience login / Sign Up
+
+Journal of Physics: Conference Series
+
+Purpose-led Publishing is a coalition of three not-for-profit publishers in the field of physical sciences: AIP Publishing, the American Physical Society and IOP Publishing.
+
+Together, as publishers that will always put purpose above profit, we have defined a set of industry standards that underpin high-quality, ethical scholarly communications.
+
+We are proudly declaring that science is our only shareholder.
+
+Paper
+        •
+    The following article is Open access
+
+Metamer Mismatch Bodies: Foundations, Methods, and Applications in Color Science
+
+Alexander Forsythe and Brian Funt
+
+       	  Published under licence by IOP Publishing Ltd
+
+Journal of Physics: Conference Series,
+	Volume 3128,
+6th London Imaging Meeting (LIM 2025) 09/09/2025 - 10/09/2025 London, United KingdomCitation Alexander Forsythe and Brian Funt 2025 J. Phys.: Conf. Ser. 3128 012011DOI 10.1088/1742-6596/3128/1/012011
+
+PDF Opens in a new tab.
+
+Authors
+
+Alexander Forsythe
+
+AFFILIATIONS
+
+Simon Fraser University, Vancouver, Canada
+
+Academy of Motion Picture Arts and Sciences, Los Angeles, United States
+
+EMAIL
+
+[email protected]
+
+Brian Funt
+
+AFFILIATIONS
+
+Simon Fraser University, Vancouver, Canada
+
+Figures
+
+Skip to each figure in the article
+
+Tables
+
+Skip to each table in the article
+
+References
+
+Citations
+
+Article data
+
+                                        Skip to each data item in the article
+
+What
+                                        is article data?
+
+Open science
+
+Authors
+
+Alexander Forsythe
+
+AFFILIATIONS
+
+Simon Fraser University, Vancouver, Canada
+
+Academy of Motion Picture Arts and Sciences, Los Angeles, United States
+
+EMAIL
+
+[email protected]
+
+Brian Funt
+
+AFFILIATIONS
+
+Simon Fraser University, Vancouver, Canada
+
+Article metrics
+
+363 Total downloads
+
+0 Video abstract views
+
+Share this article
+
+Article information
+
+Buy this article in print
+
+Journal RSS
+
+            Sign up for new issue notifications
+
+1742-6596/3128/1/012011
+Abstract
+
+Metameric object matching is an intrinsic characteristic of trichromatic color measurement where spectrally distinct object reflectances produce identical color signals under a given viewing condition. However, when the viewing conditions change, the previously identical color signals may diverge in a phenomenon known as metamer mismatching. In this paper we review the conceptual foundations, evolving computational methods, and practical applications of Metamer Mismatch Bodies (MMBs), which characterize the range of color signals produced by a metamer set with a change in viewing conditions. We outline advancements in models of metamer mismatching from early statistical estimates and linear programming to modern algorithms capable of computing precise mismatch boundaries without assumptions about reflectance smoothness or transition count. We review the use of MMBs in practice for light source design and evaluation, digital camera sensor design and color appearance modeling. And finally, we present an optimized MATLAB implementation of the Logvinenko et al. five-transition approximation algorithm enabling large-scale spectral analysis and broader integration into imaging pipelines. By consolidating theoretical developments and practical advances, this survey positions MMBs as a foundational tool for understanding and quantifying color variation across changing conditions.
+
+Export citation and abstractBibTeXRIS
+
+Previous article in issue
+
+Next article in issue
+
+ Content from this work may be used under the terms of the Creative Commons Attribution 4.0 licence. Any further distribution of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI.
+
+Show References
+
+Please wait… references are loading.
+
+Back to top
+
+10.1088/1742-6596/3128/1/012011
+
+You may also like
+
+Journal articles
+
+Object Color Relighting with Progressively Decreasing Information
+
+Colour Corrected Smoothest Reflectance Estimation
+
+Study on the key technology of spectral reflectance reconstruction based on the weighted measurement matrix
+
+A method for selecting training samples based on camera response
+
+Measuring color differences in gonioapparent materials used in the automotive industry
+
+Quality Engineer - Specialist, Berkshire, UK
+AWE
+
+Faculty Positions at the Advanced Attosecond Laser Infrastructure (AALI), Institute of Physics (IOP)
+Institute of Physics, Chinese Academy of Sciences
+
+Physics Faculty Positions at Westlake University
+Westlake University
+
+More jobsPost a job
+
+IOPscience
+
+Journals
+
+Books
+
+IOP Conference Series
+
+About IOPscience
+
+Contact Us
+
+Developing countries access
+
+IOP Publishing open access policy
+
+Accessibility
+
+IOP Publishing
+
+Copyright notice
+
+Terms and Conditions
+
+Disclaimer
+
+Privacy and Cookie Policy
+
+Text and Data mining policy
+
+Publishing Support
+
+Authors
+
+Reviewers
+
+Conference Organisers
+
+About IOP Publishing
+
+                    IOP Publishing, the publishing arm of the Institute of Physics, is a purpose-led, not-for-profit, society-owned scientific publisher. We publish high-quality, trusted, peer-reviewed research in over 100 scientific journals on our IOPscience platform, providing visibility, recognition, and impact for work across the physical sciences.
+
+IOP Publishing Facebook page
+
+IOP Publishing LinkedIn page
+
+IOP Publishing Youtube page
+
+IOP Publishing WeChat QR code
+
+IOP Publishing Weibo page
+
+IOP Publishing Bluesky page
+
+IOP Publishing Threads page

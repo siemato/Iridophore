@@ -1,0 +1,723 @@
+A Simple and Efficient Error-Diffusion Algorithm
+Victor Ostromoukhov
+Université de Montréal 
+
+Abstract
+In this contribution, we introduce a new error-diffusion scheme that
+produces higher quality results. The algorithm is faster than the
+universally used Floyd-Steinberg algorithm, while maintaining its
+original simplicity. The efficiency of our algorithm is based on a
+deliberately restricted choice of the distribution coefficients. Its
+pleasing nearly artifact-free behavior is due to the off-line minimization process applied to the basic algorithm’s parameters (distribution coefficients). This minimization brings the Fourier spectra
+of the selected key intensity levels as close as possible to the corresponding “blue noise” spectra. The continuity of the algorithm’s
+behavior across the full range of intensity levels is achieved thanks
+to smooth interpolation between the distribution coefficients corresponding to key levels. This algorithm is applicable in a wide range
+of computer graphics applications, where a color quantization algorithm with good visual properties is needed.
+Keywords: Halftoning, Error-Diffusion, Image Quality, Color
+Quantization
+
+1
+
+Introduction
+
+Since its introduction in 1975 by Floyd and Steinberg [7], the errordiffusion (E-D) algorithm has attracted much attention in the graphics community (see for example [10, 13, 25]. The main advantage
+of the initial version of the algorithm is its simplicity combined with
+the fairly good overall visual quality of the produced binary images.
+In addition, it is a public domain algorithm. For all these reasons, it
+became very popular in various graphics applications where color
+quantization is combined with spatial distribution, such as display
+visualization using a limited color palette.
+Let us recall the initial Floyd-Steinberg E-D algorithm (see Fig
+1). Pixels are processed according to a processing path, which is
+a simple sequence of scan-lines in the original version of the algorithm. The input signal intensity level is compared to a fixed
+threshold, and the output binary signal is generated according to
+this comparison. The difference between the input and the output
+signals (quantization error) is distributed to the 8-connected neighbors which have not yet been processed, according to distribution
+coefficients (7/16, 3/16, 5/16 and 1/16 in the original version).
+Still, the Floyd-Steinberg E-D algorithm contains a number of
+inherent drawbacks. First, this algorithm produces clearly identifiable visually harmful artifacts in highlights and in dark areas,
+ http://www.iro.umontreal.ca/˜ostrom
+
+To appear in Proceedings of
+SIGGRAPH 2001
+
+sometimes referred to as worm artifacts (see in [4, 21, 23], also detailed analysis in [13]). Second, at certain intensity levels, close to
+1/2, 1/3, 2/3, 1/4, 3/4 etc. patches of regular structure may appear.
+Not only are such patches visually disturbing, but also the uneven
+transition between “structured” and “unstructured” areas may be
+clearly visible and undesirable (see Fig 4). This phenomenon can
+be greatly amplified by the dot gain when the visualization media
+is printed paper. In some extreme cases analyzed in [19], it may be
+questionable whether Floyd-Steinberg E-D algorithm could ever be
+used for printing purposes. Computer displays have much smaller
+inter-pixel dependency. Nevertheless, harmful visual perturbations
+due to uneven patches of regular structures should be avoided whenever possible.
+In order to cope with the major drawbacks mentioned above, various solutions have been proposed. Let us enumerate some simple
+improvements to basic E-D algorithm reported in the literature:
+
+ modification of the processing path: usage of serpentine path
+instead of scanlines [23], or space-filling curves [28, 26, 27].
+Usually, this improves the behavior for some intensity levels,
+and worsens it for others. Nevertheless, the serpentine path
+became a standard. The algorithm described in [27] shows
+the best results in this category; still, it shows some visually
+perturbing artifacts (see Fig 3).
+ modification of the distribution range and distribution coefficients: distribution to second-level unprocessed neighbors
+(neighbors of neighbors) [9, 22] or use of different distribution coefficients [21]. Eschbach suggested applying two distinct sets of distribution coefficients, one set for highlights and
+dark areas, and another set for the rest [4]. It was an excellent
+idea, but unfortunately a visually disturbing discontinuity appears on the boundary between two areas where two distinct
+sets of coefficients are applied. Clearly, we build our algorithm upon Eschbach’s idea, solving the problem of discontinuity. We propose a simple and straightforward method for
+calculating the distribution coefficients that provide satisfactory visual quality.
+ variation of the threshold: usage of an input-dependent threshold instead of a constant one. Eschbach and Knox [6] propose
+inversely-proportional dependence. This permits the control
+of inherent edge enhancement, but has little impact on the
+structure-artifact effect.
+None of the proposed methods in this family of simple improvements can be considered as fully satisfactory. Usually, they show
+their drawbacks in a true torturous test that contains patches of all
+intensity levels, big enough to show the artifact structure proper to
+each intensity level (see Fig 4 bottom).
+The best visual quality, in our personal evaluation, has been
+achieved using the algorithm proposed by Shiau and Fan [21]. Alas,
+like many other proprietary algorithms, it is covered by a patent
+[20]. For various reasons, a considerable part of research in halftoning has been done as part of industrial research, and its usage is
+restricted by patents and intellectual property laws.
+In the family of sophisticated improvements, the output is sometimes better than that of the simple improvements enumerated
+
+above. Nevertheless, these algorithms usually suffer from two big
+drawbacks: they are too computationally costly to be implemented
+in simple and fast visualization software (e.g. see Eschbach’s
+pulse-density modulation [5], Allebach’s direct binary search-based
+halftoning [2, 14], or Marcu’s roadmap [15]), and they are often
+proprietary, which considerably limits their potential application for
+the computer graphics community. The best implementation of the
+DBS-based halftoning is approximately 10 times slower than a typical error-diffusion, according to Jan Allebach’s estimation [1].
+Yet another solution consists in building threshold matrices such
+as Ulichney’s “void-and-cluster” technique [24], or Mitsa and Parker’s “blue noise mask” [16]. In both cases, a threshold matrix is
+built to be used with standard dithering, in such a way that its output mimics the behavior of a typical error-diffusion having “blue
+noise” spectrum. These solutions are inherently fast. Nevertheless,
+once again, they suffer from two drawbacks. First, the matrices
+are not publically available. Secondly, the output of either “voidand-cluster” or “blue noise mask” techniques appear less sharp, i.e.
+a bit blurry when compared with that produced with a typical ED technique. The phenomenon of additional sharpness of E-D is
+due to its inherent edge enhancement, which is well studied in the
+literature [11, 12]. It has been shown that the effect of edge enhancement of E-D is very close to the effect of a simple Laplacian
+or a similar sharpening filter [6, 12]. Consequently, an equivalent
+edge enhancement in point-processes can be achieved by appropriate pre-filtering. Still, such a pre-filtering may be prohibitive for
+real-time visualization, due to its extra cost.
+It is generally accepted that E-D algorithms achieve better quality at low resolution, compared to other fast halftoning methods:
+dispersed or clustered dithering, blue-noise-based point-processes
+without pre-filtering [10, 13, 23]. It is important to mention that
+practically all public domain quantizers do use the Floyd-Steinberg
+E-D algorithm.
+
+2
+
+Proposed error-diffusion algorithm
+
+The algorithm we propose in this contribution is as simple as the
+original Floyd-Steinberg E-D algorithm; however it incorporates
+a few crucial differences: we use a serpentine processing path,
+we distribute errors to three instead of four neighbors (only to
+N10  N;11 and N01 as shown in Fig 1), and we use 256 different
+distribution coefficient sets for each of the 256 input intensity levels (in this section we suppose, without loss of generality that the
+input one-channel signal is sampled on 8 bits, i.e. it has 256 distinct
+levels of intensity). The choice of three distribution coefficients instead of four was deliberate in order to reduce the number of dimensions for the optimization (see below), as well as to increase
+the algorithm’s execution speed. Two coefficients would be even
+better; unfortunately, we did not find satisfactory solutions in the
+two-dimensional parametric space.
+It is obvious that in this form the proposed algorithm conserves
+the simplicity and the efficiency of the original Floyd-Steinberg
+error-diffusion algorithm. In fact, it is even faster, thanks to a
+smaller number of arithmetical operations and memory accesses.
+The fact that it uses input-dependent distribution coefficients does
+not imply any conceptual or programming sophistication, because
+the distribution coefficients can be hardcoded in the program.
+In the rest of this section we shall present the method that we
+used in order to determine 256 input-dependent distribution coefficient sets. We based our research on the following empirical assumptions:
+A1 The E-D algorithm’s output is considered to be good when its
+Fourier spectrum is close to the “blue noise” [23, 12]. An aperiodic structure is said to have the blue noise property when its
+Fourier spectrum is radially symmetric, and does not possess
+
+energy at low frequencies, as shown in Fig 2e. The characteristic frequency fg of the blue noise is determined by the mean
+distance between black pixels of a patch for a given intensity
+level.
+A2 If in our algorithm we have a set of distribution coefficients
+1  d 1  d 1 g for input intensity level g1 , and another
+D1 = fd10
+;11 01
+2
+2  d 2  d 2 g for input intensity level g2 , which
+set D = fd10
+;11 01
+generate two distinct artifact structures, then for all intermediate intensity levels gi between g1 and g2 , the artifact structure varies very smoothly when the distribution coefficients
+i  di
+i
+Di = fd10
+;11  d01 g are calculated as a smooth interpolation
+1
+between D and D2 . The simplest case is a linear interpolation between D1 and D2 . For any intensity level gi , the sum
+of the distribution coefficients must be 1, in order to preserve
+i + di
+i
+the tone reproduction fidelity: d10
+;11 + d01 = 1.
+A3 There are intensity levels that are potentially problematic.
+The original Floyd-Steinberg E-D algorithm produces more or
+less strong artifacts at intensity levels 1/255, 64/255, 85/255,
+127/255. We call them key levels.
+A4 Artifact structures for input intensity levels gj and g255; j are
+identical, with black and white values inverted. This permits
+us to restrict our search to half-range [0..127], then extend it
+symmetrically around 127.5.
+Based on these assumptions, we propose a method for finding all
+i  d i  d i g:
+256 sets of distribution coefficients Di = fd10
+;11 01
+Step 1. For each intensity level among potentially problematic
+ones (key levels in assumption A3) we look for a set of distribukey key
+key
+tion coefficients Dkey = fd10  d;11  d01 g that produce the output
+having Fourier spectrum as close as possible to blue noise (assumption A1). This is a classical minimization problem [18]. We start
+with an arbitrary set of distribution coefficients, say f1/3,1/3,1/3g,
+then vary them by trying to minimize the total error term between
+the obtained Fourier spectrum and the known blue-noise spectrum.
+The cost function, used in the minimization, contains two components: (1) the correlation between the achieved Fourier spectrum,
+and the radially-symmetrical “ideal” blue-noise spectrum calculated for this intensity (see [23, 25]), and (2) a weighted sum of
+all Fourier picks in the range of low frequencies, which are responsible for low-frequency artifacts, such as alignments or worms. The
+proportion between these two components has been chosen experimentally. For calculations, we use relatively big (1024x1024) uniform patches of constant input intensity.
+Step 2. Between two key intensity levels g1 and g2 having distribution coefficient sets D1 and D2 , we apply a linear interpolation
+between corresponding distribution coefficients (assumption A2).
+The algorithm behaves smoothly between g1 and g2 , but not necessarily well. For some intermediate input levels, it may produce
+visually unpleasant structure. If this is the case, we add this “bad”
+intermediate level to the initial set of key intensity levels, and we
+repeat the whole process starting from Step 1. The key intensity
+levels as used in this paper are highlighted in Fig 4.
+Step 3. We extend the half-range [0..127] symmetrically around
+127.5 (assumption A4): D0 = D255 ; D1 = D254 ; :::; D127 = D128 :
+All calculations presented above are done off-line. Once all 256
+distribution coefficients are found, they can be statically used in the
+proposed variable-coefficient E-D algorithm. Appendix I enumerates the set of proposed distribution coefficients. Fig 4 compares
+the output of the proposed E-D algorithm to the serpentine-path
+Floyd-Steinberg and Shiau-Fan E-D algorithms.
+Extension of the proposed algorithm to color (separate color
+channels) and to multiple-level output are analogous to that of the
+Floyd-Steinberg E-D algorithm [10].
+
+The proposed algorithm may be combined with the threshold
+modulation introduced in [6], in order to control inherent edge enhancement, when needed. With a constant threshold, our algorithm produces visually appealing output images, with the degree
+of sharpness appropriate for most of visualization tasks.
+
+3
+
+Conclusions and Future Work
+
+We have presented a simple and efficient variable-coefficient errordiffusion algorithm. It solves important visual problems inherent
+to the original Floyd-Steinberg algorithm. At the same time, it is
+faster than most other error-diffusion algorithms, and it produces
+sharp, visually pleasing output.
+The efficiency of our algorithm is based on a deliberately restricted choice of the distribution coefficients. Its attractive nearly
+artifact-free behavior is due to the off-line minimization process
+applied to the set of the basic algorithm’s parameters (distribution
+coefficients). This minimization brings the Fourier spectra of the
+selected key intensity levels as close as possible to the corresponding “blue noise” spectra. The continuity of the algorithm’s behavior across the full range of intensity levels is achieved thanks to the
+smooth interpolation between the key level distribution coefficients.
+Although our algorithm produces fairly satisfactory output, we
+hope to improve these results in the future. A study of a more sophisticated cost function for the minimization process is under way.
+Ideally, all structure anomalies, even very local and non-repetitive
+ones, should be taken into account in the minimization process. We
+expect that oriented multi-resolution feature-detecting filters will
+provide better support for the cost function than actual Fourier amplitude spectra. Another promissing research direction would be a
+more systematic study of influence of distribution of key levels on
+the achieved quality.
+Our algorithm has been developed in an academic framework.
+It is our firm intention to put it into the public domain, and provide a core implementation, publicly available from our web site 1 .
+Further improvements will be available at the same location.
+This error-diffusion algorithm belongs to a family of fundamental algorithms for computer graphics since it can be applied to a
+large variety of applications where the visual quality of the output with a restricted palette plays an important role. It may be efficiently used in general-purpose visualization, in network-based
+imaging, in printing, in quantizers attached to compression algorithms, etc.
+Computers become faster and faster; but this does not mean that
+considerations of speed become unimportant in digital halhtoning.
+With today’s proliferation of small and portable devices, the visualization software may run on a cheap device having restricted resources. We believe that a simple and efficient halftone algorithm
+may be particularly useful in such devices.
+The algorithm presented in this article is very simple, and we
+believe this to be one of its main virtues. For anyone who might
+think that it is too simple, let us cite Karl Menger, a famous Austrian
+mathematician, who once said that “one should never reason that an
+idea is too simple to be correct” [8].
+We hope that the simplicity of the presented algorithm, along
+with its visual quality and public availability, will lead to its adoption by the computer graphics community.
+
+4
+
+Acknowledgements
+
+The author would like to express his acknowledgements to many
+people who were involved at different degree in discussions related to the present paper. I would like to thank especially Frédo
+1 http://www.iro.umontreal.ca/˜ostrom/varcoeffED
+
+Durand, Bob Ulichney, Jan Allebach, Gabriel Marcu, Reiner Eschbach, Justin Legakis, Julie Dorsey, Shlomo Gortler, Roger Hersch, Isaac Amidror, Byong Mok Oh, Max Chen, Neil Stewart,
+Jean Vaucher, Sebastien Roy, Ovarith Troeung, Aurelien Calais and
+Pierre-Marc Jodoin.
+Thanks to Bob Ulichney, Jan Allebach, Gabriel Marcu, Luiz
+Velho and Kevin Parker for providing sample images of their original halftoning techniques.
+
+References
+[1] J. P. Allebach. Private communication, 2001.
+[2] M. Analoui and J. P. Allebach. Model based halftoning using direct binary
+search. SPIE, 1666:96–108, 1992.
+[3] B. E. Bayer. An optimum method for two-level rendition of continuous-tone
+pictures. IEEE Intl. Conf. on Communications, 1:2611–2615, 1973.
+[4] R. Eschbach. Reduction of artifacts in error diffusion by mean of inputdependent weights. JEI, 2(4):352–358, 1993.
+[5] R. Eschbach and R. Hauck. A 2-D pulse density modulation by iteration for
+halftoning. Optics Communications, 62(5):300–304, 1987.
+[6] R. Eschbach and K. T. Knox. Error-diffusion algorithm with edge enhancement.
+JOSA (A), 8(12):1844–1850, 1991.
+[7] R. W. Floyd and L. Steinberg. An adaptive algorithm for spatial grey scale. Proc.
+Soc. Inf. Display, 17:75–77, 1976.
+[8] L. Golland and K. Sigmund. Exact thought in a demented time: Karl Menger and
+his viennese mathematical colloquium. Math. Intelligencer, 22(1):34–45, 2000.
+[9] J. F. Jarvis, C. N. Judice, and W. H. Ninke. A survey of techniques for the display
+of continuous tone pictures on bilevel displays. Computer Graphics and Image
+Processing, 5:13–40, 1976.
+[10] H.R. Kang. Digital Color Halftoning. SPIE Press, 1999.
+[11] K. T. Knox. Edge enhancement in error diffusion. In Advance Printing of Paper
+Summaries, SPSE’s 42nd Annual Conference, pages 310–313, Boston, MA, May
+1989.
+[12] K. T. Knox. Error diffusion: A theoretical view. SPIE, 1913:326–331, 1993.
+[13] K. T. Knox. Evolution of error diffusion. JEI, 8(4):422–429, 1999.
+[14] D. J. Lieberman and J. P. Allebach. A dual interpretation for direct binary search
+and its implications for tone reproduction and texture quality. IEEE Trans. on
+Image Processing, 9:1950–1963, 2000.
+[15] G. Marcu. An error diffusion algorithm with output position constraints for homogeneous highlights and shadow dot distribution. JEI, 9(1):46–51, 2000.
+[16] T. Mitsa and K. J. Parker. Digital halftoning using a blue-noise mask. Journal of
+the Optical Society of America A, 9(11):1920–1929, 1992.
+[17] V. Ostromoukhov, R. D. Hersch, and I. Amidror. Rotated dispersion dither: a
+new technique for digital halftoning. Proceedings of SIGGRAPH 94, pages 123–
+130, 1994.
+[18] W. H. Press, B. P. Flannery, S. A. Teukolsky, and W. T. Vetterling. Numerical
+Recipes. Cambridge University Press, 1989.
+[19] C. I. Rosenberg. Measurement-based evaluation of a printer dot model for
+halftone algorithm tone correction. JEI, 2(3):205–212, 1993.
+[20] J. Shiau and Z. Fan. Method for quantization gray level pixel data with extended
+distribution set, 1994. US patent 5,353,127.
+[21] J. Shiau and Z. Fan. A set of easily implementable coefficients in error diffusion
+with reduced worm artifacts. SPIE, 2658:222–225, 1996.
+[22] P. Stucki. Mecca-a multiple-error correcting computation algorithm for bilevel
+image hardcopy reproduction, 1981. Research Report RZ1060, IBM Res. Lab.
+[23] R. Ulichney. Digital Halftoning. MIT Press, 1987.
+[24] R. Ulichney. The void-and-cluster method for dither array generation. SPIE,
+1913:332–343, 1993.
+[25] R. Ulichney. A review of halftoning techniques. SPIE, 3963:378–391, 2000.
+[26] L. Velho and J. Gomes. Digital halftoning with space filling curves. Computer
+Graphics (Proceedings of SIGGRAPH 91), 25(4):81–90, 1991.
+[27] L. Velho and J. Gomes. Stochastic screening dithering with adaptive clustering.
+Proceedings of SIGGRAPH 95, pages 273–276, 1995.
+[28] I. H. Witten and R. M. Neal. Using peano curves for bilevel display of
+continuous-tone images. IEEE Computer Graphics & Appl., 2:47–52, 1982.
+
+APPENDIX I
+This table shows the distribution coefficients in form of i : A10  A;11  A01 for the input levels i in the interval [0..127].
+d10 (i) = A10 (i)=M (i); d;11 (i) = A;11 (i)=M (i); d01 (i) = A01 (i)=M (i); M (i) = (A10 (i)+ A;11 (i)+ A01 (i)), and
+D(i) = fd10 (i) d;11 (i) d01 (i)g == D(255 ; i). Highlighted are the key levels.
+0:
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+8:
+9:
+10:
+11:
+12:
+13:
+14:
+15:
+16:
+17:
+18:
+19:
+20:
+21:
+22:
+23:
+24:
+25:
+26:
+27:
+28:
+29:
+30:
+31:
+
+32:
+33:
+34:
+35:
+36:
+37:
+38:
+39:
+40:
+41:
+42:
+43:
+44:
+45:
+46:
+47:
+48:
+49:
+50:
+51:
+52:
+53:
+54:
+55:
+56:
+57:
+58:
+59:
+60:
+61:
+62:
+63:
+
+13, 0,
+5
+13, 0,
+5
+21, 0,
+10
+7,
+0,
+4
+8,
+0,
+5
+47, 3,
+28
+23, 3,
+13
+15, 3,
+8
+22, 6,
+11
+43, 15, 20
+7,
+3,
+3
+501, 224, 211
+249, 116, 103
+165, 80, 67
+123, 62, 49
+489, 256, 191
+81, 44, 31
+483, 272, 181
+60, 35, 22
+53, 32, 19
+237, 148, 83
+471, 304, 161
+3,
+2,
+1
+481, 314, 185
+354, 226, 155
+1389,866, 685
+227, 138, 125
+267, 158, 163
+327, 188, 220
+61, 34, 45
+627, 338, 505
+1227,638, 1075
+
+64:
+65:
+66:
+67:
+68:
+69:
+70:
+71:
+72:
+73:
+74:
+75:
+76:
+77:
+78:
+79:
+80:
+81:
+82:
+83:
+84:
+85:
+86:
+87:
+88:
+89:
+90:
+91:
+92:
+93:
+94:
+95:
+
+20, 10, 19
+1937,1000,1767
+977, 520, 855
+657, 360, 551
+71, 40, 57
+2005,1160,1539
+337, 200, 247
+2039,1240,1425
+257, 160, 171
+691, 440, 437
+1045,680, 627
+301, 200, 171
+177, 120, 95
+2141,1480,1083
+1079,760, 513
+725, 520, 323
+137, 100, 57
+2209,1640,855
+53, 40, 19
+2243,1720,741
+565, 440, 171
+759, 600, 209
+1147,920, 285
+2311,1880,513
+97, 80, 19
+335, 280, 57
+1181,1000,171
+793, 680, 95
+599, 520, 57
+2413,2120,171
+405, 360, 19
+2447,2200,57
+
+Floyd-Steinberg
+error-diffusion
+direction
+
+3/16
+
+N-11
+
+Error-diffusion
+by Shiau and Fan
+
+N10
+
+processing
+
+direction
+
+N01
+
+1/16
+
+N11
+
+96: 5,
+3,
+2
+97: 5,
+3,
+2
+98: 5,
+3,
+2
+99: 5,
+3,
+2
+100: 5,
+3,
+2
+101: 5,
+3,
+2
+102: 5,
+3,
+2
+103: 5,
+3,
+2
+104: 5,
+3,
+2
+105: 5,
+3,
+2
+106: 5,
+3,
+2
+107: 5,
+3,
+2
+108: 305, 176, 119
+109: 155, 86, 59
+110: 105, 56, 39
+111: 80, 41, 29
+112: 65, 32, 23
+113: 55, 26, 19
+114: 335, 152, 113
+115: 85, 37, 28
+116: 115, 48, 37
+117: 35, 14, 11
+118: 355, 136, 109
+119: 30, 11, 9
+120: 365, 128, 107
+121: 185, 62, 53
+122: 25, 8,
+7
+123: 95, 29, 26
+124: 385, 112, 103
+125: 65, 18, 17
+126: 395, 104, 101
+127: 4,
+1,
+1
+
+Our algorithm
+
+N10
+
+processing
+
+7/16
+5/16
+
+11, 10, 0
+158, 151, 3
+178, 179, 7
+1030,1091,63
+248, 277, 21
+318, 375, 35
+458, 571, 63
+878, 1159,147
+5,
+7,
+1
+172, 181, 37
+97, 76, 22
+72, 41, 17
+119, 47, 29
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+4,
+1,
+1
+65, 18, 17
+95, 29, 26
+185, 62, 53
+30, 11, 9
+35, 14, 11
+85, 37, 28
+55, 26, 19
+80, 41, 29
+155, 86, 59
+5,
+3,
+2
+
+8/16
+
+1/16
+
+1/16
+
+2/16
+
+4/16
+
+N-31
+
+N-21
+
+N-11
+
+N01
+
+N10
+
+processing
+direction
+
+d-11
+N-11
+
+d10
+d01
+N01
+
+Figure 1: Distribution coefficients as in Floyd-Steinberg error-diffusion algorithm (left), in Shiau and Fan’s algorithm (middle), and in the
+proposed variable-coefficients error-diffusion algorithm (right).
+
+(b) Fourier amplitude spectrum
+
+(a) Floyd-Steinberg ED
+
+(d) Fourier amplitude spectrum
+
+(c) Our Algorithm
+
+(e) blue
+noise
+profile
+fg
+
+frequency
+
+Figure 2: A light gray uniform patch halftoned with the serpentine-path Floyd-Steinberg E-D algorithm (left) and with the proposed algorithm
+(right). The blue noisie profile is taken from [23].
+
+Figure 3: A grayscale sample produced with different halftoning techniques, printed at 100 dpi. Top row, left: clustered-dot dither, cluster
+size = 32 pixels; middle: Bayer’s dispersed dither [3]; right: Rotated dispersed dither by Ostromoukhov et al. [17]. Second row, left: ShiauFan E-D [21]; middle: Floyd-Steinberg E-D [7]; right: our new E-D method. Third row, left: halftoning with space-filling curves by Velho
+and Gomes [26, 27], cluster size=1 (Courtesy of Luiz Velho); middle: Floyd and Steinberg filter with 50% random weights processed on a
+serpentine raster [23] (Courtesy of Robert Ulichney); right: Marcu’s roadmap halftoning [15] (Courtesy of Gabriel Marcu). Bottom row,
+left: DBS-based halftoning [2] (Courtesy of Jan Allebach); middle: void-and-cluster [24] (Courtesy of Robert Ulichney); right: blue noise
+mask [16] (Courtesy of Kevin Parker).
+
+Floyd-Steinberg
+Our algorithm
+Shiau-Fan
+Floyd-Steinberg
+Our algorithm
+Shiau-Fan
+
+Floyd-Steinberg
+
+Our algorithm
+
+Shiau-Fan
+
+Figure 4: Grayscale ramps produced with our method, compared with very good E-D algorithms: Floyd-Steinberg E-D [7] (public domain)
+and Shiau-Fan E-D [20, 21], (proprietary). Images are shown here at typical display resolutions: 75 dpi (above) and 100 dpi (below).
+Highlighted are the key levels.
+
+

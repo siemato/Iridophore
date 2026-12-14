@@ -1,0 +1,1439 @@
+PALETTE-BASED COLOR HARMONIZATION
+
+1
+
+Palette-based color harmonization
+Jianchao Tan, Jose Echevarria, Yotam Gingold
+
+Abstract—We present a palette-based framework for color
+composition for visual applications and three large-scale, wideranging perceptual studies on the perception of color harmonization. We abstract relationships between palette colors
+as a compact set of axes describing harmonic templates over
+perceptually uniform color wheels. Our framework provides
+a basis for interactive color-aware operations such as color
+harmonization of images and videos. Because our approach
+to harmonization is palette-based, we are able to conduct the
+first controlled perceptual experiments evaluating preferences
+for harmonized images and color palettes. In a third study,
+we compare preference for archetypical harmonic palettes. In
+total, our studies involved over 1000 participants. We found that
+participants do not prefer harmonized images and that some
+archetypal palettes are reliably viewed as less harmonious than
+random palettes. These studies raise important questions for
+research and artistic practice.
+Index Terms—Palette, Color, Harmonization, Recoloring
+
+I. I NTRODUCTION
+Color composition is critical in visual applications in art,
+design, and visualization. Over the centuries, different theories about how colors interact with each other have been
+proposed [2]. While it is arguable whether a universal and
+comprehensive color theory will ever exist, most previous
+proposals share in common the use of a color wheel (with
+hue parameterized by angle) to explain pleasing color combinations in geometric terms. In the digital world, the color
+wheel often serves as a user interface to visualize and manipulate colors. This has been explored in the literature for
+specific applications in design [3] and image editing [4]. Apart
+from hue, some authors have described harmony in terms of
+lightness and chroma as well [5, 6, 7]. Note that the harmony
+we describe is distinct from image harmonization [8], which
+aims to adjust the colors of an object for seamless insertion
+into an image (Figure 3). Instead, the color harmonization we
+study aims to apply concepts from color theory to a single
+image.
+In this paper, we embrace color wheels to present a new
+framework where color composition concepts are easy and
+intuitive to formulate, solve for, visualize, and interact with;
+for applications in art, design, or visualization (Figure 1). Our
+approach is based on palettes and makes use of palette-based
+image decomposition and recoloring algorithms.
+We define our color relationships in the CIE LCh color
+space (the cylindrical projection of CIE Lab). Contrary to
+previous work using HSV color wheels, the LCh color space
+ensures that perceptual effects are accounted for with no
+additional processing. For example, a simple global rotation of
+hue in LCh-space (but not HSV-space) preserves the perceived
+lightness or saturation in color themes and images.
+Jianchao Tan and Yotam Gingold are with George Mason University. Jose
+Echevarria is with Adobe research.
+
+To represent color information, we adopt the powerful
+palette-oriented point of view [9] and propose to work with
+color palettes of arbitrary numbers of swatches. Unlike hue
+histograms, color palettes or swatches can come from a larger
+variety of sources (extracted from images, directly from user
+input, or from generative algorithms) and capture the 3D
+nature of LCh in a compact way. They provide intuitive
+interfaces and visualizations as well.
+Color palettes also simplify the modelling and formulation
+of relationships between colors. This last point enables the
+simplification of harmonic templates and other relationships
+into a set of a few 3D axes that capture color structure in
+a meaningful and compact way. This can be useful for other
+color-aware tasks beyond color harmonization, such as color
+transfer. Instead of using the sector-based templates from
+Matsuda [7] (appropriate for hue histograms) we derive our
+harmonic templates from classical color theory [10, 6] (see
+Figures 2 and 8). We also propose new color operations using
+this axes-based representation. Our proposed framework can
+be used by other palette-based systems and workflows, either
+for palette improvement or image editing.
+To date, perceptual evaluations of color harmony have been
+limited to evaluations of color palettes [11, 12, 13], not images
+like photographs or paintings where such palettes may have
+been applied. Our framework allows us to conduct the first perceptual studies evaluating preference for harmonized images in
+a controlled manner. We describe three large-scale perceptual
+studies (N > 1200) on the perception of color harmony in
+images and palettes in a controlled manner. Our first two
+experiments evaluate perceptual preferences for harmonized
+images and their harmonized palettes, respectively. Finally,
+to disentangle algorithmic harmonization from the percept of
+color harmony, we conducted a study evaluating the perception
+of archetypal harmonic color schemes.
+In summary, we make the following contributions:
+• A new palette-based color harmonization framework,
+general enough to model classical harmonic relationships, new color composition operations, and a compact
+structure for other color-aware applications, applicable to
+images and videos.
+• Three large-scale perceptual studies (N > 1200) on the
+perception of harmonized images, the corresponding harmonized palettes, and archetypal harmonic color palettes.
+II. R ELATED W ORK
+A. Color Harmonization
+Many existing works have applied different concepts from
+traditional color theory for artists to improve the color composition of digital images. In their seminal paper, Cohen-Or et
+al. [4] use hue histograms and harmonic templates defined as
+
+PALETTE-BASED COLOR HARMONIZATION
+
+A)
+
+Original
+
+2
+
+Monochrome
+
+Complementary
+
+Triad
+
+B)
+
+C)
+
+Fig. 1. Our framework is able to express harmonization and various other color operations in a concise manner via color-space axes (black lines). A) Different
+harmonic templates can be enforced over an input image. B) Our methods can automatically determine the best fitting one. C) New operators like warm-cool
+contrast can be easily expressed. Image in (C) is from [1].
+       
+( i type )
+
+           
+( I type)
+
+           /   
+( Y type)
+
+
+
+       /    
+( X type)
+
+α2
+
+α2
+
+L type
+
+N type
+
+α1
+
+      
+( V type)
+
+T type
+
+α2
+α2
+
+Fig. 2. Comparison between the sector-based hue harmonic templates from [7]
+(shaded in grey), and our new axis-based ones. We use two different types
+of axes: the dashed ones attract colors towards them; the solid ones define
+sectors between them, so colors inside remain in the same position, but colors
+outside are attracted towards them. We found this distinction helps handling
+templates like analogous properly. Note that our templates derived from [10]
+separate Y type into single split and triad, and the same for X type. These
+templates are popular among creatives, but they are also in agreement with the
+definitions of similarity and ambiguity by Moon and Spencer [5]. Although
+we don’t use it in our results, our approach can also describe hybrid templates
+like L type. Each template can be modeled by a single global rotation α1 ,
+although some of them have a secondary degree of freedom α2 that enforces
+symmetry. In this paper we focus on monochrome, complementary, single
+split, triad, double split, square and analogous.
+
+sectors of hue-saturation in HSV color space [7], to model and
+manipulate color relationships. They fit a template (optimal or
+arbitrary) over the image histogram, so they can shift hues
+accordingly to harmonize colors or composites from several
+sources. Additional processing is needed to ensure spatial
+smoothness. Several people have built on top of this work,
+extending or improving parts of their proposed framework.
+Sawant and Mitra [14] extended it to video, focusing on
+temporal coherence between successive frames. Improvements
+to the original fitting have been proposed based on the number
+of pixels for each HSV value [15], the visual saliency [16], the
+extension and visual weight of each color. [16], or geodesic
+distances [17]. Tang et al. [18] improves some artifacts during
+the recoloring of [4]. We share the same motivation as this
+family of approaches, but base our algorithm on the more
+modern palette-based machinery. This leads to simpler template definitions and editing smoothness that derives from
+
+weight smoothness. It also eliminates the expensive graph cut
+computation. Chamaret et al. [19] defines and visualizes a perpixel harmony measure to guide interactive user edits. Lin
+et al. [20] applied harmonic templates to colorize vector icons.
+Instead of using hue histograms from images, our framework is built on top of color palettes, independently of their
+source. Given the higher level of abstraction of palettes, we
+simplify harmonic templates to arrangements of 3D axes in
+LCh, interpreted and derived directly from classical color
+theory [10, 6]. Color harmony is achieved then by finding the
+best fitting template for the given color palette, to make the
+colors move towards the closest axes. This more general and
+simpler representation makes for more intuitive metrics, is easier to solve, and enables a wider range of applications. When
+working with images, this approach fits perfectly with palettebased image recoloring methods [21, 22, 23, 24, 25, 26, 27].
+Working with palettes, Mellado et al. [9] is general enough
+to support harmonization as a set of constraints within their optimization framework. Our new templates, posed in LCh space,
+could be added as additional constraints. O’Donovan [12]
+studied two large datasets of designer-created palettes/themes
+of 5 colors. They performed perceptual studies and used
+machine learning to create a computational model of color
+compatibility. They applied this to extract themes from images,
+optimize given ones, or suggest colors to complete a theme.
+Our approach can handle an arbitrary number of colors,
+and could be used to model some of the new harmonic
+distributions they found. Like our perceptual study, their work
+did not find that well-liked color themes follow equi-angular
+hue distributions. Harmonic palettes can be obtained from
+statistical distributions [28], or based on hue rhythm and the
+orthogonality of the HSL color space [29]. Lu et al. [30, 31]
+are able to compute a harmony score for a given color image.
+Yang et al. [32] examined whether color harmony can be
+predicted from pairs of colors in a palette. These works cannot
+enforce harmony.
+B. Image Harmonization
+Many recent deep learning methods focus on a different
+problem called image harmonization, which aims to create a
+visually coherent appearance when inserting an object from
+one image into another in terms of contrast, brightness, hue,
+
+PALETTE-BASED COLOR HARMONIZATION
+
+Output
+
+Original
+
+Monochrome
+
+Complementary
+
+Triad
+
+Square
+
+Analogous
+
+Single split
+
+Double split (Optimal)
+
+Wang et al. [44]
+
+Peng et al. [43]
+
+Hu et al. [42]
+
+Xu et al. [34]
+
+Input
+
+3
+
+Fig. 3. In the problem of image harmonization, the colors of a foreground
+object pasted atop a scene are modified to better match the background image
+[34, 42, 43, 44]. Inspecting the distribution of hues (left, right), we see that
+these modifications are unrelated to the color harmony templates we explore
+(Figures 4 and 5).
+
+texture, noise, or blur [8]. Such works focus on an orthogonal
+set of goals and challenges to the color harmonization work
+discussed above (Figure 3). Tsai et al. [33] proposed an
+end-to-end deep learning framework for image harmonization, emphasizing the role of context and semantics in the
+harmonization process. Xu et al. [34] introduced a cameraindependent color space for image harmonization.
+The adoption of self-supervised learning by Jiang et al. [35]
+and Xue et al. [36] reduced the dependency on large annotated
+datasets, effectively capturing real-world image harmonization
+nuances. Cong et al. [37] and Chen et al. [38] addressed highresolution image harmonization to enable high-fidelity image
+compositing and editing. Ke et al. [39] streamlined the image harmonization process through an image-level regression
+framework to learn white-box whole-image filter parameters.
+Cong et al. [40] introduced a dataset of synthesized composite
+images to train a deep learning approach with a domain
+verification discriminator. Wang et al. [41] addressed the gap
+between synthetic and real-world data with a semi-supervised
+parametric approach trained on unpaired real-world composites. Hu et al. [42] introduced an approach that estimates
+spatially varying illumination in the background image and
+intrinsic parameters for the foreground object. Peng et al. [43]
+introduced a two-stage approach that first performs a coarsegrained adjustment to the entire foreground object and then
+clusters the output and performs fine-grained adjustments on
+each cluster. Wang et al. [44] introduced an approach for
+painterly image composition in which adversarial networks
+(discriminators) supervise the composition.
+In summary, these deep learning-based image harmonization
+methods all aim to achieve a visually coherent foreground
+and background when compositing images. This is entirely
+different from our work which investigates color theory-driven
+harmonization of a single image.
+
+Fig. 4. Results of our harmonic templates fit to an input image. We can see
+how each of them is able to provide a balanced and pleasing look when the
+harmonization is fully enforced. In an interactive application, the user can
+control the strength of harmonization, which interpolates the hue rotation of
+each palette color.
+
+III. C OLOR H ARMONIZATION
+In the following we describe our palette-based approach to
+color harmonization and color composition, and its application
+to images. Our work is inspired by the same concepts and
+goals as related previous work [4]. However, we also aim for
+a simpler and more compact representation that can express
+additional operations and be applied directly to palettes. First,
+we explain how we fit and enforce our axis-based classical
+harmonic templates. Next, we describe how our framework
+can be used for other color composition operations. In the
+supplementary materials, we also describe an approach for
+template-based color transfer and video harmonization.
+Our algorithm consists of three steps: palette-based image
+decomposition (III-A), template fitting (III-B), and harmonization (III-C). Harmonization is achieved by interpolating palette
+colors towards their axes (III-B) and then recoloring based on
+the palette-based image decomposition (III-A).
+
+A. Palette Extraction and Image Recoloring
+Our algorithms make use of recent works on palette-based
+image recoloring. These algorithms extract the color palette
+of an existing image and provide a way to programmatically
+recolor that image given an altered palette. We use the approach of Tan et al. [26] to automatically extract both a color
+palette and “layers” or per-pixel mixing weights that represent
+each image pixel in terms of the palette. Unlike approaches
+to palette extraction based on clustering [21, 45, 24], our
+preferred approach extracts a compact and primal color palette
+capturing the totality of colors in the image, even in the
+presence of many mixed pixels.
+
+PALETTE-BASED COLOR HARMONIZATION
+
+4
+
+Input
+
+Monochrome
+
+Complementary
+
+Triad
+
+B. Template fitting
+Figure 2 shows our new axis-based templates compared
+to the sector-based ones from Tokumaru et al. [7]. For our
+results in this paper we use seven templates Tm , m = 1...7. A
+j
+template is defined by Tm
+(α), where j is the index of each
+axis (the total number of axes varies between templates), and α
+is an angle of rotation in hue. While our templates are valid in
+any circular (or cylindrical) color space (e.g. HSV), we apply
+them in LCh-space (Lightness, Chroma, and hue) to match
+human perception.
+Given an image I and its extracted color palette P , we seek
+to find the Tm (α) that is closest to the colors in P in the Ch
+plane. For that, we find the closest axis to each color, and
+solve for the global rotation and additional angles that define
+the template. We define the distance D between a palette P
+and a template Tm (α) as:
+D(P, Tm (α)) =
+
+|P |
+X
+
+Fig. 5. Enforcing our harmonization templates (Figure 4) produces the
+expected distribution of hues.
+β=0
+
+β=0.3
+
+β=0.7
+
+β=1.0
+
+β=1.5
+
+∗
+
+j
+W (Pi ) · L(Pi ) · C(Pi ) · H(Pi ) − Tm
+(α)
+
+i=1
+
+(1)
+∗
+
+j = arg min
+j=1...#axes
+∗
+
+j
+H(Pi ) − Tm
+(α)
+
+where j is the axis of template Tm (α) that is closest to palette
+color Pi . |·| measures the difference in Hue angle. Note that for
+the analogous template, any palette color inside that arc area
+will be zero distance to the template. W (Pi ) is the contribution
+of color Pi to all the pixels in image, computed as the sum of
+all the weights for layer i and normalized by the total number
+of pixels in the image. W (Pi ) promotes the template to be
+better aligned with the relevant colors of the image. When
+using color palettes that do not come from images, W (Pi ) is
+the same for each color and can be discarded. The lightness
+L(Pi ) and chroma C(Pi ) of the color are also used as weights
+so that we measure the arc distance around the color wheel
+(the angular change scaled by radius). The darker the color
+or the less saturated, the smaller the perceived change per
+hue degree. Because we work in the LCh color-space, this is
+consistent with previous studies on visual weight based on size
+and color [46].
+We use the distance D as the harmonization score. The
+smaller this distance, the more harmonized the palette. We
+consider a palette to be harmonized when the distance is
+zero. This palette-based distance serves as a proxy for color
+harmony in an image. Automatic image quality assessment
+approaches such as the Inception Score (IS) [47], Fréchet
+inception distance (FID) [48], or NIMA [49] do not capture
+color harmony. This is because they are designed to measure
+deviations from natural images (FID), the recognizability of
+objects in a set (IS), or trained against human ratings of general
+attractiveness (NIMA). Color harmony, while desired by artists
+[50, 51], is not a phenomenon correlated with natural images.
+It is one of many factors that may contribute to attractiveness.
+In Section IV, we investigate perceptual preferences related to
+color harmony.
+Since the search space is a finite range in 1D, we can simply
+use a brute-force search to find the optimal global rotation
+∗
+angle αm
+fitting a template Tm (α) to a palette P :
+
+Fig. 6. Results from enforcing a given template Tm (α∗ ) with varying degrees
+of strength β. Bottom left shows the consistent palette interpolation across
+β = [0, 1.5]. Even beyond β = 1 (full harmonization), results remain
+predictable.
+
+∗
+αm
+= arg min D(P, Tm (α))
+
+(2)
+
+α
+
+Monochrome, complementary, triad and square templates
+have only one degree of freedom, so we search the global
+rotation every 1 degree in [0, 360]. For analogous, single split
+and double split we allow an additional degree of freedom
+(angle between axes), which we allow [−15, 15] degrees. In
+∗
+∗
+∗
+∗
+= [αm,1
+, αm,2
+]. With αm,1
+being the optimal
+this case, αm
+∗
+global rotation, and αm,2 the optimal angle between axes.
+Given that palettes are typically small (less than 10 colors), our
+brute force search is typically very fast (less than a second).
+C. Harmonization
+Once a template is fit, we harmonize the input image by
+∗
+using Tm (αm
+) to move the colors in P closer to the axis
+assignment that minimizes equation 1. We leverage the image
+decomposition to recolor the image. Because we use a spatially
+coherent image decomposition, no additional work is needed
+to prevent discontinuous recoloring as in Cohen-Or et al. [4].
+Figure 4 shows different harmonic templates enforced over
+the same input image. Figure 5 validates our harmonization
+by visualizing the distribution of hues. Users can control
+the strength of harmonization via an interpolation parameter,
+where β = 0 leaves the palette unchanged and β = 1 fully
+rotates each palette color to lie on its matched axis (Figure 6).
+In the LCh color space, this affects hue alone.
+Depending on the colors in P , some templates are a better
+fit than others as measured by Equation 1. We can determine
+∗
+the optimal template Tm
+automatically:
+∗
+∗
+Tm
+= arg min D(P, Tm (αm
+))
+Tm
+
+(3)
+
+ɛ
+LC1
+0
+
+LC2
+
+C
+
+PALETTE-BASED COLOR HARMONIZATION
+
+5
+
+ɛ
+
+ɛ
+Original
+
+Harmonized
+
+L=1
+
+ɛ
+
+LC5,6
+
+LC3,4
+
+0.5
+
+ɛ
+LC1
+0
+
+ɛ
+
+ɛ
+
+C
+
+LC3,4
+
+Fig. 7. Examples of optimal templates for different images, and the fully
+harmonized results they produce. Top row image ©Anne Deister.
+
+D. Beyond hue
+Our compact representation using palettes and axis-based
+templates allows to formulate full 3D color harmonization
+operations easily.
+a) LC harmonization: Apart from hue, some authors
+have described harmony in terms of lightness and chroma as
+well [5, 6, 7]. While histogram-based approaches may be nontrivial to extend to these additional dimensions, our approach
+generalizes to them easily. Figure 8 shows our interpretation
+of the most typical LC templates defined in the literature.
+Analogous to our hue templates, we use W (Pi ) to find the
+optimal ϵ∗n for each template LCn , n = 1...6, and the best
+fitting template LCn∗ .
+Snapping colors to a template LCn requires finding the 2D
+line that fits best the LC distribution of the colors over a
+narrow hue band. To do that we minimize a weighted sum
+of all the perpendicular distances from each color to the axis
+of LCn , weights are the same W (Pi ) from Subsection III-B.
+Specifically:
+
+ɛi
+
+ɛj
+LC7 C
+
+LC5,6
+
+Fig. 8. Our LC templates derived from classical color theory. Template fitting
+solves for ϵn for each ɛcase. From left to right, top to bottom: LC1 aligns colɛj
+i
+ors vertically so hue and
+chroma remain
+constant, and places them separated
+by uniform lightness steps. LC2 enforces constant hue and lightness, and does
+the uniform distribution for chroma. LC3 and LC4 are alternative diagonal
+distributions C
+that pivot around 0LC = C
+{0, 0} and 1LC = {1, 0} respectively.
+LC5 fits colors to a diagonal with an angle of 45◦ that displaces horizontally.
+LC6 is the mirrored version of LC5 . For complementary and multi-axis hue
+templates, LC3 pivots around NLC = {0.5, 0} for each axis. Additional
+optional constrains specified in [6], enforce one of the colors to have a neutral
+lightness of 0.5. We implement this as a global offset to make the closest color
+to L = 0.5 snap into it (blue dotted line), as seen in template LC1 . When
+P includes pure white or black, leaving them out of the harmonization works
+best. Circles show original colors, stars indicate their harmonized location.
+
+For LC1 , the optimal position
+for the vertical axis after
+P
+the optimization is ϵ∗1 = W (Pi ) ∗ C(Pi ). P
+∗
+• For LC2 , the optimal horizontal axis is ϵ2 =
+W (Pi ) ∗
+L(Pi ).
+• For LC3 and LC4 , we look for the axis pivoting from
+0LC = {0, 0} and 1LC = {1, 0}. We search for the
+axis rotation by brute force every 1◦ to find the optimal
+min(ϵ∗3 , ϵ∗4 )
+• For LC5 , the diagonal line equation is x − y − d = 0,
+wherePx is C and y is L. Then optimal displacement
+ϵ∗5 = W (Pi ) ∗ (C(Pi ) − L(Pi ))
+• For LC6 , the line equation is x+y −d = 0. Then optimal
+P
+displacement ϵ∗6 = W (Pi ) ∗ (C(Pi ) + L(Pi )).
+For all templates, after line fitting we find the two extreme
+colors for the axis, and space the remaining ones evenly
+between those.
+As can be seen, LCn are defined primarily for a single
+axis, and so they are directly applicable to monochromatic and
+analogous hue templates. For multi-axis templates, specific
+arrangements are described by Munsell [6] for complementary
+schemes, in terms of visual balance between the two axes,
+pivoting around a neutral point. We implement this idea by
+applying LC3,4 pivoting around NLC = {0.5, 0} for each
+axis. This approach can handle an arbitrary number of axis,
+although for palettes of optimal size, sometimes it is difficult to
+find more than one color per axis. Figure 9 shows examples
+of LC harmonization. It is worth mentioning that while our
+hue harmonization is always able to produce colorful results
+that preserve shading and contrast, harmonizing lightness
+and chroma may produced unwanted loss of contrast when
+enforcing templates other than the optimal LCn∗ .
+b) Color-based contrast: As part of his seminal work on
+color composition for design, Itten [10] described additional
+pleasing color arrangements to create contrast. In contrast with
+sector-based templates, it is straightforward to model them
+•
+
+Depending on the palette size or its distribution, some axes
+may end up without any color assigned to them. We deem
+those cases not compliant with the intended balance of the
+harmonic template and remove them from this automatic
+selection.
+Figure 7 shows the best fitting template for a set of images,
+and the fully harmonized result. We compare our results with
+harmonizations from previous works in Figure 11. While
+our result is clearly different, it arguably produces a more
+balanced result. Cohen-Or et al. [4] demonstrated harmonization between different parts of an image using masks or
+harmonization of image composites. We provide comparisons
+for this scenario in Figure 12.
+
+LC2
+
+C
+
+PALETTE-BASED COLOR HARMONIZATION
+
+6
+
+Original
+Hue harmonization
+LC harmonization
+
+Input
+
+Ours
+
+Mellado et al. 2017
+
+Cohen-Or et al. 2006
+
+Hue harmonization
+
+LC harmonization
+
+LC1
+
+LC2
+
+LC4
+
+LC7
+
+LC6
+
+Fig. 9. LC harmonization examples. From top to bottom: Extracted palette
+from input image. Palette hue harmonization for the monochromatic and
+complementary (last column only) template. Palette LC harmonizations as
+seen in Figure 8. Image hue harmonization. Image LC harmonization applied
+on top of the previous hue harmonization. Changes from LC harmonization
+are more apparent between the palettes, and more subtle on the recolored
+∗ is applied to each image, producing
+images. This is expected because LCn
+more subtle results. Left column image ©Michelle Lee. Fourth column image
+©Joseph Thornton CC-BY-SA.
+
+original
+
+warm-cool
+
+Fig. 11. Comparison of harmonizations using the best fitting template from
+different methods. Cohen-Or et al. [4] fit a complementary (I type) template in
+HSV space, producing unexpected changes in lightness for some colors. Mellado et al. [9] formulated the same harmonic template using their framework,
+again in HSV but including additional constraints to preserve lightness. Our
+rotations in LCh-space directly preserve lightness. For comparison, we also
+show our harmonization with a complementary template. Our result in this
+example looks different but was perceived as more harmonic in a perceptual
+∗ is a
+study (χ2 = 6, p = 0.01). Our optimal template according to Tm
+single split, which was perceived as similarly harmonic to Cohen-Or et al.’s
+result. This image harmonized via our other templates can be found in the
+supplementary material.
+Our whole image harmonization
+
+Original
+
+Cohen-Or et al. 2006
+
+Optimal template chosen by our metric
+
+Background harmonization
+
+Fig. 10. Examples from the warm-cool contrast operator.
+Optimal template chosen by user ratings
+
+with our axis-based representation. Here is the exhaustive list
+of Itten’s additional contrasting color arrangements and how
+they fit into our framework:
+Hue: Triad template aligned with the RGB primaries. No
+need to solve for α∗ .
+• Light-dark: analogous or monochrome template, plus
+LC1 .
+• Complementary: same as complementary hue template.
+• Simultaneous: complementary template, plus the axis
+with the smaller overall W scales down its chroma
+proportionally to β.
+• Saturation: analogous or monochrome template, plus
+LC2 .
+• Extension:
+solve for L so the total sum of
+j
+L(Pi )C(Pi )W (Pi ) for each axis j in Tm
+(α∗ ) is
+the same.
+• Cold-warm: a complementary template whose axis is
+aligned perpendicular to the cold-warm divide. The coldwarm divide is the complementary axis from red to cyan
+as seen in Figure 10.
+•
+
+Fig. 12. Comparison with masked results from Cohen-Or et al. [4]. In the top
+row, Cohen-Or et al. harmonized the background to match the colors of the
+masked foreground person. We achieve comparable results without masking,
+and better preserve the background’s luminance. With the optimal template
+(Equation 3), the harmonized image received similar scores in our perceptual
+study to the result shown in Cohen-Or et al. Below we show the harmonization
+which received the highest score in the perceptual study (higher than CohenOr et al.’s result).
+
+E. Performance
+The computation complexity of our approach is O(T M +
+M N + N log(N )), where T is the number of templates (7
+in our case), M is the palette size (usually smaller than 10),
+and N is the total number of pixels in the image. The T M
+term is the complexity of assigning palette colors to template
+axes. The M N term is the complexity of applying the color
+transformation, a weighted average of palette colors per pixel.
+The N log(N ) term is the cost of palette decomposition. In
+contrast, the computational complexity of Cohen-Or et al. [4]’s
+approach is O(T N + V 2 log(V )), where V is the number of
+pixels outside the boundary of the color sectors. The T N term
+is the complexity of assigning colors to sectors. The V 2 log(V )
+term is the complexity of graph cut.
+
+PALETTE-BASED COLOR HARMONIZATION
+
+7
+
+Image Harmonization
+Evaluate the images.
+A set of images will be displayed.
+The purpose of this experiment, which will take about 10 minutes to complete, is to measure the harmony between colors in an image. Harmonic colors “go well together.”
+We are not asking how much you like the colors, but whether they are balanced or have a harmonious relationship. The relationship could be contrasting or consonant, but
+not dissonant. In music, chords sound harmonious, as opposed to the sound produced when banging randomly on a piano or strumming an un-tuned guitar.
+During the experiment, you will see pairs of images. You will be asked to evaluate which image has more color harmony.
+
+Question 26 of 54
+
+Which of the following has the most harmonic colors?
+
+This image
+
+This image
+
+Next
+
+Palette Harmonization
+This image
+
+This image
+
+Archetypal vs Random Palettes
+This image
+
+This image
+
+Fig. 13. Instructions and sample stimuli from our three perceptual experiments. All stimuli can be seen in the supplemental materials.
+
+The real-world performance of our technique is dominated
+by palette extraction. The technique we use [26] could be replaced with a faster algorithm [21, 52]. Our template matching
+approach is written in unoptimized Python.
+IV. P ERCEPTUAL S TUDY
+We conducted a set of wide-ranging perceptual studies on
+harmonic colors and our harmonization algorithm. In our first
+study, we performed an end-to-end evaluation of algorithmic
+color harmonization in images (using our methodology and
+Cohen-Or et al. [4] for validation). The content of images may
+influence the perception of color and color appropriateness. To
+disentangle image content from color, we conducted a second
+evaluation on our harmonized palettes alone. This allowed
+participants to evaluate our color harmonization as a purely
+color phenomenon. Finally, to disentangle our algorithm from
+the percept of color harmony, we conducted a study evaluating
+the perception of archetypal harmonic color schemes. This
+allowed us to evaluate whether harmonic color schemes are
+preferred to random ones, independent of our algorithm. These
+studies were approved by our university ethics board.
+N = 616 participants took part in our pilot studies with
+31% self-reporting as having some knowledge in color theory.
+We obtained between 1000 and 3000 ratings per template,
+depending on the study. With feedback from colleagues, we
+then adjusted the wording of our central question and added
+an explicit test for color blindness.1 (Our pilot study asked
+individuals with impaired color vision to self-screen.) We then
+re-ran all of our studies using identical data analysis with
+an additional N = 649 participants. (35% self-reported as
+having some knowledge in color theory.) The second study
+obtained effectively identical results. Self-reported knowledge
+did not reliably predict preferences between the two studies,
+so we do not mention it further. A total of N = 1212 unique
+1 We used six Ishihara stimuli as a test to prevent individuals with impaired
+
+color vision from participating in the study.
+
+individuals participated across the original and revised study.
+Our second studies can be viewed as a successful replication of
+our pilot studies. This shows that the perceptual phenomenon
+our studies query is, for the most part, unaffected by the
+precise wording.
+In our experiments, we avoided the use of Likert scales,
+because the anchoring or range is unclear. While a given
+harmonic scheme can be applied with varying strength (β in
+Section III-B), different harmonic schemes are incomparable.
+If shown all harmonized images in a gallery, participants may
+develop anchors for the Likert scale between templates. If
+shown harmonized images one-at-a-time in sequence, the same
+phenomenon would occur, but the anchors would develop
+dynamically across the sequence.
+Therefore, we based all of our experiments on 2-alternative
+forced-choice (2AFC) questions [53]. Participants were shown
+two images and asked to choose which of two images had
+more color harmony (Figure 13). Our goal was to evaluate
+harmony rather than personal preferences [11]. Participants
+were instructed: Harmonic colors “go well together.” We are
+not asking how much you like the colors, but whether they are
+balanced or have a harmonious relationship. The relationship
+could be contrasting or consonant, but not dissonant. In music,
+chords sound harmonious, as opposed to the sound produced
+when banging randomly on a piano or strumming an untuned guitar. For each pair of images, participants were asked,
+“Which of the following has more color harmony?” 2 In all
+experiments, a participant saw every stimulus (pair of images)
+twice. We used blockwise randomization so that, for each
+image, all stimuli were seen once before they were seen a
+second time. We used rejection sampling to guarantee that
+no stimuli was seen twice back-to-back. The initial left/right
+arrangement of the pair was random. For balance, the second
+time the pair was shown in the opposite arrangement. We did
+not discard data from participants who answer inconsistently.
+If a participant cannot decide, they are expected to choose
+randomly.
+All stimuli and study data can be found in the supplemental
+materials. Our experiments were approved by an Institutional
+Review Board. Informed Consent was obtained from all participants.
+
+A. Image and Palette Harmonization
+In our first experiment, we evaluated the output of image
+harmonization. Each survey compared an unmodified image to
+various harmonization algorithms: our monochromatic, complementary, single split, triad, double split, square, analogous,
+and two LC harmonization algorithms (monochromatic and
+complementary), and the output of Cohen-Or et al. [4]. For
+all algorithms, we compared the unmodified image to the
+harmonized. For our harmonization output, we also compared
+the unmodified image to the harmonization applied 50% (β =
+0.5), and the harmonization applied 50% to the harmonization
+2 In the initial study, participants were instructed, “Harmonic colors are
+often perceived as balanced or pleasing to the eye.” For each pair of images,
+they were asked, “Which of the following has the most harmonic colors?”
+
+PALETTE-BASED COLOR HARMONIZATION
+
+8
+
+Preference (%) versus original image
+
+Preference for original versus harmonization
+Image
+
+Palette
+
+monochromatic
+
+monochromatic LC
+
+complementary
+
+complementary LC
+
+triad
+
+square
+
+analogous
+
+single split
+
+double split
+
+28.2% – 32.5%
+
+51.2% – 55.6%
+
+28.4% – 32.8%
+
+52.5% – 56.8%
+
+32% – 36.5%
+
+50.4% – 54.7%
+
+29.6% – 34%
+
+44.4% – 48.7%
+
+33.2% – 37.8%
+
+48.8% – 53.1%
+
+Our approach (optimal template Tm* )
+
+41.852 ± 3.534
+
+Our approach (perceptually preferred)
+
+46.111 ± 6.622
+
+Cohen-Or et al. [2006]
+
+47.678 ± 7.289
+
+20
+
+35.7% – 40.3%
+
+45.7% – 50%
+
+31.9% – 36.3%
+
+51.4% – 55.8%
+
+37.4% – 42%
+
+48.6% – 53%
+
+37.7% – 42.3%
+
+45% – 49.4%
+
+Fig. 14. Across the set of all 25 images, the harmonized images for any given
+template were not judged to be more harmonic than original image, whereas
+the palettes often were. The colorful intervals have 95% confidence.
+
+applied 100% (β = 1). We did not compare different templates
+directly.
+We hypothesized that the harmonized images would be preferred, perhaps weakly, by viewers. We further hypothesized
+that this preference would vary by template, and that the
+preference would decrease when applying templates which
+lead to smaller changes in the output. If the palette change
+to match the metric is small, then the harmonized image may
+be indistinguishable from the original. In 2AFC experiments,
+this causes participants to choose randomly, so the preference
+tends towards 50/50.
+We ran on our experiment on 25 images, 9 of which had
+output from Cohen-Or et al. [4]. We recruited N = 402 participants3 via Amazon Mechanical Turk. We sought 1000 ratings
+per template in order to detect an effect size of approximately
+55% with a factor-of-10 correction for multiple comparisons
+(Šidák or Bonferroni) due to our 10 harmonization algorithms.
+To obtain 1000 or more ratings per pair of images, we obtained
+ratings from 20 individuals for each of the harmonizations of
+the 16 images without Cohen-Or et al. [4]’s output, and from
+60 individuals for each of the harmonizations of each of the
+9 images with Cohen-Or et al. [4]’s output. (Each individual
+rated each pair twice.)
+The most notable observation about this first study is that
+participants overall preferred the original images to harmonizations and a preference for β = 0.5 partial to β = 1 full harmonization (Figure 14, left). While any given harmonization
+was not preferred to the original across all images, there was
+substantial variation per-image. For example, an analogous
+template fared better on some images versus others.
+3 N = 350 in our pilot study
+
+25
+
+30
+
+35
+
+40
+
+45
+
+50
+
+55
+
+60
+
+65
+
+Fig. 15. Across a set of 9 images used in Cohen-Or et al. [4], we compare
+the rate of preference versus unmodified images for Cohen-Or et al. [4]’s
+technique and for the “best” harmonized output of our technique in two senses:
+∗ (Equation 3) and using
+using the template chosen by our optimal metric Tm
+the template most liked by participants in the perceptual study. The differences
+between these distributions are not statistically significant.
+
+In addition to our 9 harmonization templates, we also
+evaluated Cohen-Or et al. [4]’s harmonization result on a
+subset of 9 images. Because we only have Cohen-Or et
+al. [4]’s optimal harmonization result, we compared preference
+∗
+rates to our automatically-chosen optimal harmonization Tm
+(Equation 3) and to the harmonization template most preferred
+by participants in the perceptual study (Figure 15).
+Harmonizing the colors of natural images was noted as a
+limitation by Cohen-Or et al. [4] due to our expectations.
+In their output, they used masks to avoid, for example,
+affecting human skin. (We do not.) However, several of the
+images in our study were not natural images with no apparent
+effect on ratings (for our technique and Cohen-Or’s). To
+investigate whether the image content was biasing partipants’
+perception [54], we performed a second perceptual study
+that repeated the experiment, replacing every image with its
+palette. For this study, we recruited N = 208 participants4
+via Amazon Mechanical Turk. Because Cohen-Or et al. [4]
+is not palette-based, we omitted it from the study since there
+are no before/after palettes to evaluate. Therefore, to obtain
+1000 ratings per comparison, we obtained ratings from 20
+individuals for each of the harmonizations for all 25 images. In
+this experiment, the harmonizations were judged significantly
+better than when displaying images (Figure 14, left). The
+harmonizations, on average, were preferred equally to the
+original palettes.
+We expected all of our harmonized results to be judged
+more harmonic than the input. Since many harmonizations of
+the same image or palette were shown to participants, there
+may have been a familiarity bias towards the more common
+original image or palette. To eliminate this as well as any
+biases stemming from the complexity of the image palettes,
+we performed an additional study.
+B. Perception of Archetypal Color Harmony
+To evaluate whether color harmony can be perceived in an
+archetypal setting, we evaluated the following basic templates
+4 N = 200 in the pilot study
+
+PALETTE-BASED COLOR HARMONIZATION
+
+9
+
+Preference for random versus archetypal harmonic palettes
+monochromatic
+
+square
+
+complementary
+
+triad
+
+67% – 70.3%
+
+58.1% – 61.6%
+
+40.7% – 44.2%
+
+40.5% – 44%
+
+Fig. 16. Monochromatic and square archetypal harmonic color templates were
+perceived to be more harmonic than random palettes, whereas complementary
+and triad palettes were not.
+
+jecture that the complementary and triad templates created the
+most contrast, which may have been the primary phenomena
+participants considered when evaluating harmony; in other
+words, strong contrast was perceived to be disharmonious.
+This experiment suggests that perceptual uniformity in hue
+intervals may not be consciously perceived as “balanced
+or pleasing to the eye.” This is consistent with [11], who
+found harmony ratings were higher for monochromatic and
+analogous schemes, decreasing with bigger differences in hue.
+Contrary to classical theory, complementary or contrasting
+hues are not perceived as harmonious. Like the golden ratio
+[55], some notions of color harmony may be of inspirational
+use to artists and designers, even without perceptual evidence
+favoring it [12].
+V. C ONCLUSION
+
+in a controlled manner: monochromatic, complementary, triad,
+and square. We generated random monochromatic, complementary, triad, and square palettes with one, two, three and
+four colors, respectively. For the complementary, triad, and
+square palettes, we randomly generated one color and then
+spaced the rest 180◦ , 120◦ , and 90◦ around the color wheel.
+We used the LCh color-space, which is a cylindrical parameterization of Lab color-space. To avoid bias due to size and
+visual weight [46] or lightness/desaturation [11], all colors
+were shown at the same size, with lightness 60 and chroma 33
+to stay within the sRGB gamut. The monochromatic template
+consisted of two colors. The first color had luminance 60,
+chroma 33, and randomly chosen hue. The second color was
+obtained by scaling the luminance and chroma of the first by
+two random factors in the range [0.5, 0.75]. We generated 15
+palettes for each of the four categories.
+To eliminate any familiarity bias, each of the 60 palettes
+were paired with a unique, random palette. Each palette was
+shown exactly twice with the same pairing. The random
+palettes shared the first color with their paired harmonic
+palette. For random palettes, we obtained the remaining
+color(s) by randomly sampling hues. We ordered the remaining
+colors according to their hue relative to the first color around
+the color wheel. For random palettes paired with complementary, triad, or square palettes, luminance and chroma were
+uniform across the entire palette. For random palettes paired
+with monochromatic palettes, the remaining color shared the
+same luminance and chroma as the second color in the
+monochromatic palette. We used rejection sampling to ensure
+that we didn’t accidentally generate a palette fitting one of
+the harmonic templates. (No two colors can be less than 23
+units apart in Lab space, which is 10 times the just noticeable
+difference.)
+We recruited N = 100 participants via Amazon Mechanical
+Turk. Each participant saw all pairs of palettes with the
+aforementioned randomization scheme (120 questions) and
+presentation (Figure 13). Each of the four templates therefore
+received 3000 evaluations versus a random palette.
+The monochromatic and square templates were perceived
+to be significantly more harmonic than random palettes (Figure 16). However, random templates were perceived as more
+harmonic than complementary and triad templates. We con-
+
+Color harmony is a basic tool in art, design, and visual
+communication that creatives around the globe use everyday
+to produce compelling artwork and designs. We have presented
+a very efficient, intuitive and capable framework for color
+composition. It allows us to formulate previous and novel
+approaches to color harmonization with very robust results.
+Our palette manipulations can be plugged into any palettebased system. With the presented framework and methods,
+we are able to directly apply the concepts found in color
+theory over palettes, images, and videos. Some of the highest
+rated color palettes in Adobe Color CC are extremely well
+aligned with our compact axis-based templates, even when
+they were created manually and deviating from their built-in
+set of templates. At the same time, our perceptual study—
+impossible to perform without our framework—discovered
+a more complex picture than uniform clear preferences for
+harmonized images and palettes.
+Perhaps the lack of a consistent parameterization of hue
+means only monochromatic, analogous, and complementary
+colors are grounded in the human visual system. Triad, square,
+and complementary arrangements are dependent on the colorspace. Moreover, similar to prior work [11, 12], our perceptual study did not find that well-liked color themes follow
+equi-angular hue distributions. Our archetypal study found
+complementary (180◦ ) and triad (120◦ ) arrangements were
+disfavored. Square arrangements were favored (90◦ ), perhaps
+simply because they are colorful.
+ACKNOWLEDGMENTS
+This work was supported by the United States National
+Science Foundation (IIS-1453018), a Google research award,
+and a gift from Adobe Systems Inc.
+R EFERENCES
+[1] V. Bychkovsky, S. Paris, E. Chan, and F. Durand, “Learning photographic global tonal adjustment with a database
+of input / output image pairs,” in Computer Vision and
+Pattern Recognition (CVPR), 2011.
+[2] S. Westland, K. Laycock, V. Cheung, P. Henry, and
+F. Mahyar, “Colour harmony,” JAIC-Journal of the International Colour Association, vol. 1, 2007.
+
+PALETTE-BASED COLOR HARMONIZATION
+
+[3] Adobe, “Adobe color cc,” 2018. [Online]. Available:
+http://color.adobe.com
+[4] D. Cohen-Or, O. Sorkine, R. Gal, T. Leyvand, and
+Y.-Q. Xu, “Color harmonization,” ACM Trans. Graph.,
+vol. 25, no. 3, p. 624–630, Jul. 2006. [Online]. Available:
+https://doi.org/10.1145/1141911.1141933
+[5] P. Moon and D. E. Spencer, “Geometric formulation of
+classical color harmony∗,” J. Opt. Soc. Am., vol. 34,
+no. 1, pp. 46–59, Jan 1944. [Online]. Available: http://
+www.osapublishing.org/abstract.cfm?URI=josa-34-1-46
+[6] F. Birren and T. Cleland, A grammar of color: a basic
+treatise on the color system of Albert H. Munsell.
+Van Nostrand Reinhold Co., 1969. [Online]. Available:
+https://books.google.com/books?id=LnUaAAAAMAAJ
+[7] M. Tokumaru, N. Muranaka, and S. Imanishi, “Color
+design support system considering color harmony,” in
+Fuzzy Systems (FUZZ-IEEE), vol. 1. IEEE, 2002.
+[8] L. Niu, W. Cong, L. Liu, Y. Hong, B. Zhang,
+J. Liang, and L. Zhang, “Making Images Real Again: A
+Comprehensive Survey on Deep Image Composition,”
+Mar. 2024, arXiv:2106.14490 [cs]. [Online]. Available:
+http://arxiv.org/abs/2106.14490
+[9] N. Mellado, D. Vanderhaeghe, C. Hoarau, S. Christophe,
+M. Brédif, and L. Barthe, “Constrained palette-space
+exploration,” ACM Transactions on Graphics (TOG),
+vol. 36, no. 4, p. 60, 2017.
+[10] J. Itten, The elements of color. John Wiley & Sons,
+1970.
+[11] K. B. Schloss and S. E. Palmer, “Aesthetic response to
+color combinations: preference, harmony, and similarity,”
+Attention, Perception, & Psychophysics, vol. 73, no. 2,
+pp. 551–571, 2011.
+[12] P. O’Donovan, A. Agarwala, and A. Hertzmann, “Color
+compatibility from large datasets,” ACM Transactions on
+Graphics (TOG), vol. 30, no. 4, p. 63, 2011.
+[13] S. E. Palmer and K. B. Schloss, “An ecological
+valence theory of human color preference,” Proceedings
+of the National Academy of Sciences, vol. 107,
+no. 19, pp. 8877–8882, 2010. [Online]. Available:
+https://www.pnas.org/content/107/19/8877
+[14] N. Sawant and N. J. Mitra, “Color harmonization for
+videos,” in Indian Conference on Computer Vision,
+Graphics and Image Processing, 2008, pp. 576–582.
+[15] X. Huo and J. Tan, “An improved method for color
+harmonization,” in Image and Signal Processing (CISP).
+IEEE, 2009, pp. 1–4.
+[16] Y. Baveye, F. Urban, C. Chamaret, V. Demoulin, and
+P. Hellier, “Saliency-guided consistent color harmonization.” in CCIW, 2013, pp. 105–118.
+[17] X. Li, H. Zhao, G. Nie, and H. Huang, “Image recoloring using geodesic distance based color harmonization,”
+Computational Visual Media, vol. 1, no. 2, pp. 143–155,
+2015.
+[18] Z. Tang, Z. Miao, and Y. Wan, “Image composition with
+color harmonization,” in 25th International Conference
+of Image and Vision Computing New Zealand, 2010.
+[19] C. Chamaret, F. Urban, and L. Oisel, “Harmony-guided
+image editing,” in Image Processing (ICIP). IEEE, 2014,
+
+10
+
+pp. 2171–2173.
+[20] M. Lin, I. Shen, H. Chin, R. Chen, and B. Chen,
+“Palette-Based and Harmony-Guided Colorization for
+Vector Icons,” Computer Graphics Forum, vol. 42,
+no. 7, p. e14950, Oct. 2023. [Online]. Available:
+https://onlinelibrary.wiley.com/doi/10.1111/cgf.14950
+[21] H. Chang, O. Fried, Y. Liu, S. DiVerdi, and A. Finkelstein, “Palette-based photo recoloring,” ACM Trans.
+Graph., vol. 34, no. 4, Jul. 2015.
+[22] J. Tan, J.-M. Lien, and Y. Gingold, “Decomposing
+images into layers via RGB-space geometry,” ACM
+Trans. Graph., vol. 36, no. 1, pp. 7:1–7:14, Nov. 2016.
+[Online]. Available: http://doi.acm.org/10.1145/2988229
+[23] S. Lin, M. Fisher, A. Dai, and P. Hanrahan, “LayerBuilder: Layer decomposition for interactive image and
+video color editing,” arXiv preprint arXiv:1701.03754,
+vol. 1, 2017.
+[24] Q. Zhang, C. Xiao, H. Sun, and F. Tang, “Palette-based
+image recoloring using color decomposition optimization,” IEEE Transactions on Image Processing, vol. 26,
+no. 4, pp. 1952–1964, 2017.
+[25] J. Tan, S. DiVerdi, J. Lu, and Y. Gingold, “Pigmento:
+Pigment-based image analysis and editing,” IEEE Transactions on Visualization and Computer Graphics, vol. 25,
+no. 9, pp. 2791–2803, 2018.
+[26] J. Tan, J. Echevarria, and Y. Gingold, “Efficient palettebased decomposition and recoloring of images via
+RGBXY-space geometry,” ACM Transactions on Graphics (TOG), vol. 37, no. 6, pp. 262:1–262:10, Nov. 2018.
+[27] Q. Zhang, Y. Nie, L. Zhu, C. Xiao, and W.-S. Zheng, “A
+Blind Color Separation Model for Faithful Palette-based
+Image Recoloring,” IEEE Transactions on Multimedia,
+pp. 1–1, 2021.
+[28] C. Lara-Alvarez and T. Reyes, “A geometric approach to harmonic color palette design,” arXiv preprint
+arXiv:1709.02252, 2017.
+[29] G. Hu, Z. Pan, M. Zhang, D. Chen, W. Yang, and J. Chen,
+“An interactive method for generating harmonious color
+schemes,” Color Research & Application, vol. 39,
+no. 1, pp. 70–78, 2012. [Online]. Available: https:
+//onlinelibrary.wiley.com/doi/abs/10.1002/col.21762
+[30] P. Lu, X. Peng, R. Li, and X. Wang, “Towards
+aesthetics of image: A bayesian framework for
+color harmony modeling,” Signal Processing: Image
+Communication, vol. 39, pp. 487 – 498, 2015,
+aesthetically-Aware Image and Video Analysis. [Online].
+Available: http://www.sciencedirect.com/science/article/
+pii/S0923596515000569
+[31] P. Lu, X. Peng, C. Yuan, R. Li, and X. Wang,
+“Image color harmony modeling through neighbored cooccurrence colors,” Neurocomputing, vol. 201, pp. 82 –
+91, 2016. [Online]. Available: http://www.sciencedirect.
+com/science/article/pii/S0925231216301308
+[32] B. Yang, T. Wei, X. Fang, Z. Deng, F. W. B.
+Li, Y. Ling, and X. Wang, “A Color-Pair Based
+Approach for Accurate Color Harmony Estimation,”
+Computer Graphics Forum, vol. 38, no. 7, Oct. 2019.
+[Online]. Available: https://durham-repository.worktribe.
+
+PALETTE-BASED COLOR HARMONIZATION
+
+com/output/1286282
+[33] Y.-H. Tsai, X. Shen, Z. Lin, K. Sunkavalli, X. Lu,
+and M.-H. Yang, “Deep Image Harmonization,” in
+IEEE Conference on Computer Vision and Pattern
+Recognition (CVPR). Honolulu, HI: IEEE, Jul. 2017,
+pp. 2799–2807. [Online]. Available: http://ieeexplore.
+ieee.org/document/8099782/
+[34] K. Xu, G. P. Hancke, and R. W. H. Lau, “Learning image
+harmonization in the linear color space,” pp. 12 570–
+12 579, 2023.
+[35] Y. Jiang, H. Zhang, J. Zhang, Y. Wang, Z. Lin,
+K. Sunkavalli, S. Chen, S. Amirghodsi, S. Kong,
+and Z. Wang, “SSH: A Self-Supervised Framework
+for Image Harmonization,” in IEEE/CVF International
+Conference on Computer Vision (ICCV). Montreal,
+QC, Canada: IEEE, Oct. 2021, pp. 4812–4821. [Online].
+Available: https://ieeexplore.ieee.org/document/9710760/
+[36] B. Xue, S. Ran, Q. Chen, R. Jia, B. Zhao, and X. Tang,
+“DCCF: Deep Comprehensible Color Filter Learning
+Framework for High-Resolution Image Harmonization,”
+Jul. 2022, arXiv:2207.04788 [cs]. [Online]. Available:
+http://arxiv.org/abs/2207.04788
+[37] W. Cong, X. Tao, L. Niu, J. Liang, X. Gao,
+Q. Sun, and L. Zhang, “High-Resolution Image
+Harmonization via Collaborative Dual Transformations,”
+in IEEE/CVF Conference on Computer Vision and
+Pattern Recognition (CVPR). New Orleans, LA, USA:
+IEEE, Jun. 2022, pp. 18 449–18 458. [Online]. Available:
+https://ieeexplore.ieee.org/document/9880229/
+[38] H. Chen, Z. Gu, Y. Li, J. Lan, C. Meng, W. Wang, and
+H. Li, “Hierarchical Dynamic Image Harmonization,” in
+Proceedings of the 31st ACM International Conference
+on Multimedia. Ottawa ON Canada: ACM, Oct. 2023,
+pp. 1422–1430. [Online]. Available: https://dl.acm.org/
+doi/10.1145/3581783.3611747
+[39] Z. Ke, C. Sun, L. Zhu, K. Xu, and R. W. H. Lau,
+“Harmonizer: Learning to Perform White-Box Image
+and Video Harmonization,” Jul. 2022, arXiv:2207.01322
+[cs]. [Online]. Available: http://arxiv.org/abs/2207.01322
+[40] W. Cong, J. Zhang, L. Niu, L. Liu, Z. Ling, W. Li,
+and L. Zhang, “DoveNet: Deep Image Harmonization
+via Domain Verification,” in IEEE/CVF Conference
+on Computer Vision and Pattern Recognition (CVPR).
+Seattle, WA, USA: IEEE, Jun. 2020, pp. 8391–8400.
+[Online]. Available: https://ieeexplore.ieee.org/document/
+9156327/
+[41] K. Wang, M. Gharbi, H. Zhang, Z. Xia, and
+E. Shechtman, “Semi-Supervised Parametric Real-World
+Image Harmonization,” in IEEE/CVF Conference on
+Computer Vision and Pattern Recognition (CVPR).
+Vancouver, BC, Canada: IEEE, Jun. 2023, pp. 5927–
+5936. [Online]. Available: https://ieeexplore.ieee.org/
+document/10204424/
+[42] Z. Hu, J. Li, X. Wang, and Q. Wang, “SpatiallyVarying Illumination-Aware Indoor Harmonization,”
+International Journal of Computer Vision, vol. 132,
+no. 7, pp. 2473–2492, Jul. 2024. [Online]. Available:
+https://link.springer.com/10.1007/s11263-024-01994-z
+
+11
+
+[43] J. Peng, Z. Luo, L. Liu, and B. Zhang, “FRIH:
+Fine-Grained Region-Aware Image Harmonization,”
+Proceedings of the AAAI Conference on Artificial
+Intelligence, vol. 38, no. 5, pp. 4478–4486, Mar. 2024,
+number: 5. [Online]. Available: https://ojs.aaai.org/index.
+php/AAAI/article/view/28246
+[44] X. Wang, L. Niu, J. Cao, Y. Hong, and
+L. Zhang, “Painterly Image Harmonization via
+Adversarial Residual Learning,” in IEEE/CVF
+Winter Conference on Applications of Computer
+Vision (WACV).
+Waikoloa, HI, USA: IEEE,
+Jan. 2024, pp. 5129–5138. [Online]. Available:
+https://ieeexplore.ieee.org/document/10483968/
+[45] H. Phan, H. Fu, and A. Chan, “Color orchestra: Ordering
+color palettes for interpolation and prediction,” IEEE
+Transactions on Visualization and Computer Graphics,
+vol. 24, no. 6, pp. 1942–1955, 2017.
+[46] C. E. Nothelfer, K. B. Schloss, and S. E. Palmer, “The
+role of spatial composition in preference for color pairs,”
+Journal of Vision, vol. 9, no. 8, pp. 342–342, 2009.
+[47] T. Salimans, I. Goodfellow, W. Zaremba, V. Cheung,
+A. Radford, X. Chen, and X. Chen, “Improved
+Techniques for Training GANs,” in Advances
+in
+Neural
+Information
+Processing
+Systems,
+vol.
+29,
+2016.
+[Online].
+Available:
+https:
+//proceedings.neurips.cc/paper files/paper/2016/hash/
+8a3363abe792db2d8761d6403605aeb7-Abstract.html
+[48] M. Heusel, H. Ramsauer, T. Unterthiner, B. Nessler, and
+S. Hochreiter, “GANs Trained by a Two TimeScale Update Rule Converge to a Local Nash
+Equilibrium,” in Advances in Neural Information
+Processing Systems, vol. 30, 2017. [Online]. Available:
+https://proceedings.neurips.cc/paper/2017/hash/
+8a1d694707eb0fefe65871369074926d-Abstract.html
+[49] H. Talebi and P. Milanfar, “NIMA: Neural Image
+Assessment,” IEEE Transactions on Image Processing,
+vol. 27, no. 8, pp. 3998–4011, Aug. 2018. [Online].
+Available: http://arxiv.org/abs/1709.05424
+[50] Joanna Kustra, “Secrets of color-grading in photography,”
+Aug. 2020. [Online]. Available: https://www.youtube.
+com/watch?v=mC8ol2-V7Ck
+[51] James Popsys, “Colour Theory Photographers Should
+know.” Feb. 2021. [Online]. Available: https://www.
+youtube.com/watch?v=4CToisr1SkQ
+[52] C.-K. T. Chao, J. Klein, J. Tan, J. Echevarria, and
+Y. Gingold, “ColorfulCurves: Palette-aware lightness
+control and color editing via sparse optimization,”
+ACM Transactions on Graphics (TOG), vol. 42, no. 4,
+Jul. 2023. [Online]. Available: https://doi.org/10.1145/
+3592405
+[53] D. W. Cunningham and C. Wallraven, Experimental
+design: From user studies to psychophysics. CRC Press,
+2011.
+[54] S. E. Palmer, K. B. Schloss, and J. Sammartino, “Visual aesthetics and human preference,” Annual review of
+psychology, vol. 64, pp. 77–107, 2013.
+[55] M. Livio, “The golden ratio and aesthetics,” Plus Magazine, vol. 22, 2002.
+
+PALETTE-BASED COLOR HARMONIZATION
+
+Jianchao Tan works on AutoML, Graphics, and
+Vision problems. He obtained his Ph.D. degree in
+2019 from the Computer Science Department at
+George Mason University. He obtained his B.S.
+degree in 2013 from the Electronic Engineering and
+Information Science Department at University of
+Science and Technology of China.
+
+Jose Echevarria is a Senior Research Scientist at
+Adobe Research. His research touches on different
+areas in computer graphics, computer vision and
+human-computer interaction; with the goal of developing novel creative tools for professional and
+novice users alike. He received his Computer Science Ph.D. (2016), M.Sc. (2012) and B.Sc. (2010)
+degrees from University of Zaragoza.
+
+Yotam Gingold is an Associate Professor in the
+Department of Computer Science at George Mason University (GMU). He directs the Computational Reality, Creativity and Graphics Lab (CraGL),
+whose mission is to solve challenging visual, geometry, and design problems and pursue foundational
+research into human creativity. His research spans
+computer graphics, computer vision, and perceptual
+psychology.
+
+12
+
+

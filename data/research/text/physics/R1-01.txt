@@ -1,0 +1,325 @@
+CIE 1931 colour-matching functions, 2 degree observer | CIE
+
+      Skip to main content
+
+Main navigation
+
+                                    About the CIE
+
+                                    CIE’s Objectives
+
+                                    How it is organized
+
+                                    General Assembly
+
+                                    Governing Board
+
+                                    Technical Management Board
+
+                                    Central Bureau
+
+                                    Membership
+
+                                    National Committees
+
+                                    Associate National Committees
+
+                                    Supportive Members
+
+                                    Affiliate Members
+
+                                    Network Members
+
+                                    CIE Organizational Documents
+
+                                    CIE Gold Pin Awardees
+
+                                    Liaisons
+
+                                    Light for Public Health
+
+                                    BIPM - International Bureau of Weights and Measures
+
+                                    CEN - European Committee for Standardization
+
+                                    EURAMET - European Association of National Metrology Institutes
+
+                                    GLA - Global Lighting Association
+
+                                    IALD - International Association of Lighting Designers
+
+                                    IEC - International Electrotechnical Commission
+
+                                    ISO -  International Standardization Organization
+
+                                    LUCI - Lighting Urban Community International
+
+                                    CIE GLOBAL NETWORK
+
+                                    Newsletter
+
+                                    Contact
+
+                                    Technical Work
+
+                                    Divisions
+
+                                    Division 1: Vision and Colour
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Division 2: Physical Measurement of Light and Radiation
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Division 3: Interior Environment and Lighting Design
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Division 4: Transportation and Exterior Applications
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Division 6: Photobiology and Photochemistry
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Division 8: Image Technology
+
+                                    Division Officers
+
+                                    Official Division Members
+
+                                    Technical Committees
+
+                                    Reporterships
+
+                                    Liaisons and Correspondences
+
+                                    Division Publications
+
+                                    Events and News
+
+                                    Technical Committees
+
+                                    Getting Involved in Technical Work
+
+                                    Publications
+
+                                    Proceedings of the CIE
+
+                                    Technical Reports
+
+                                    International Standards
+
+                                    Draft International Standards
+
+                                    Technical Notes
+
+                                    Open Access Datasets
+
+                                    CIE Position Statements
+
+                                    Open Access Publications
+
+                                    Corrigenda
+
+                                    Superseded and Archived Publications
+
+                                    Research Strategy
+
+                                    Research Fora
+
+                                    Research Strategy 2023-2027
+
+                                    News and Events
+
+                                    News
+
+                                    CIE Events
+
+                                    CIE NC Events
+
+                                    Past Events
+
+                                    Education
+
+                                    E-ILV
+
+                                    Webshop
+
+          Search
+
+Search
+
+        Home
+
+CIE 1931 colour-matching functions, 2 degree observer
+
+Data set
+
+CIE_xyz_1931_2deg.csv
+
+Description
+
+CIE 1931 colour-matching functions (x_bar, y_bar, z_bar), 2 degree observer, 1 nm wavelength steps, original source: CIE 018:2019, Table 6
+
+Metadata file
+
+CIE_xyz_1931_2deg.csv_metadata.json
+
+Related CIE publication 1
+
+ISO/CIE 11664-1:2019 Colorimetry — Part 1: CIE standard colorimetric observers
+
+Related CIE publication 2
+
+CIE 018:2019 The Basis of Physical Photometry, 3rd Edition
+
+Related CIE publication 3
+
+CIE 015:2018 Colorimetry, 4th Edition
+
+Checksum (md5)
+
+17cca777db64b17170f06f67ce9d3ab7
+
+How to link to this page by DOI
+
+10.25039/CIE.DS.xvudnb9b
+
+How to cite this data set
+
+CIE 2019, Colour-matching functions of CIE 1931 standard colorimetric observer, International Commission on Illumination (CIE), Vienna, AT, DOI: 10.25039/CIE.DS.xvudnb9b
+
+CIE Webshop
+
+Welcome to the official CIE Online Standards Store!
+(Other distributors are not authorized)
+
+Members receive a 66,7 % discount!
+Why not join the NC in your country today?
+
+To the Webshop
+
+           News and Events
+
+           Publications
+
+CIE 2027 Call for Contributions: Submission System Now Open
+
+Read more
+
+CIE Midterm Meeting Vienna, Austria 2025
+
+Read more
+
+CIE Project: "Understanding Science - Understanding Light"
+
+Read more
+
+CIE 2029 Midterm Meeting, Berlin, Germany
+
+Read more
+
+CIE Australia Lighting Research Conference 2027
+
+Read more
+
+View All
+
+CIE PS 003:2025(fr) Déclaration de Position de la CIE sur la Lumière Intempestive et la Pollution Lumineuse:  1ère édition
+
+This document is a translation from the English language original…
+ more
+
+CIE 259:2026 Visual Ergonomics, Lighting and Visual Display Equipment
+
+Existing recommendations for the use and design of display screens no longer sufficiently reflect advances in display and computing technologies. Newer personal devices, such as tablets,…
+ more
+
+CIE 258:2026 Adaptive Road Lighting
+
+Reducing energy consumption and greenhouse gas emissions while maintaining road safety and limiting the environmental impact of artificial light are increasingly important considerations in…
+ more
+
+CIE 249:2022-Cor1 Visual Aspects of Time-Modulated Lighting Systems (incl. Corrigendum 1)
+
+This publication corrects and replaces CIE 249:2022 Visual Aspects of Time-Modulated Lighting Systems…
+ more
+
+Copyright © 2026 CIE
+
+Footer bottom menu
+
+                linkedin
+
+                CIE Newsletter
+
+                Vimeo
+
+                Collaboration Platform
+
+                Contact
+
+                Imprint

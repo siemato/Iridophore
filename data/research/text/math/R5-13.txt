@@ -1,0 +1,917 @@
+Unique Hue Data for Colour Appearance
+Models. Part I: Loci of Unique Hues and
+Hue Uniformity
+Kaida Xiao,1* Sophie Wuerger,1 Chenyang Fu,1
+Dimosthenis Karatzas2
+1
+
+School of Psychology, University of Liverpool, United Kingdom
+
+2
+
+Computer Vision Centre, Barcelona, Spain
+
+Received 3 February 2010; revised 3 May 2010; accepted 7 May 2010
+
+Abstract: Psychophysical experiments were conducted to
+assess unique hues on a CRT display for a large sample of
+colour-normal observers (n ¼ 185). These data were then
+used to evaluate the most commonly used colour appearance model, CIECAM02, by transforming the CIEXYZ tristimulus values of the unique hues to the CIECAM02 colour
+appearance attributes, lightness, chroma and hue angle.
+We report two ﬁndings: (1) the hue angles derived from our
+unique hue data are inconsistent with the commonly used
+Natural Color System hues that are incorporated in the
+CIECAM02 model. We argue that our predicted unique hue
+angles (derived from our large dataset) provide a more
+reliable standard for colour management applications
+when the precise speciﬁcation of these salient colours is important. (2) We test hue uniformity for CIECAM02 in all
+four unique hues and show signiﬁcant disagreements for all
+hues, except for unique red which seems to be invariant
+under lightness changes. Our dataset is useful to improve
+the CIECAM02 model as it provides reliable data for
+benchmarking. Ó 2010 Wiley Periodicals, Inc. Col Res Appl,
+00, 000 – 000, 2010; Published online in Wiley Online Library
+(wileyonlinelibrary.com). DOI 10.1002/col.20637
+
+Key words: unique hues; colour appearance models;
+CIECAM02; hue uniformity
+
+*Correspondence to: Kaida Xiao (e-mail: kaidaxiao@yahoo.co.uk).
+Contract grant sponsor: Wellcome Trust; contract grant numbers: GR/
+047019, GR/058027.
+Contract grant sponsor: Spanish Research Project; contract grant number: TIN2008-04998.
+Contract grant sponsor: TruColour Ltd.
+C
+V
+
+2010 Wiley Periodicals, Inc.
+
+Volume 00, Number 0, Month 2010
+
+INTRODUCTION
+
+Recently, interest in colour appearance models has grown
+because of the increased need of cross-media colour
+reproduction. CIE TC8-01 recommended the use of the
+CIECAM02 colour appearance model for colour management,1,2 which is capable of accurately predicting the
+appearance of colours under a wide range of viewing conditions. Generally, colour appearance models consist of
+three stages: a chromatic adaptation transform, a dynamic
+response function and the transformation into a uniform
+colour space.3
+Unique hues were originally deﬁned by Hering4 as the
+hues of four fundamental chromatic percepts regardless of
+saturation and lightness: unique red (UR) and unique
+green (UG) are deﬁned as colours for which the yellowblue opponent channel is at equilibrium; unique yellow
+(UY) and unique blue (UB) are deﬁned as colours where
+the red-green opponent channel is at equilibrium. Experimentally, UR is obtained by asking observers to select the
+reddish stimulus that contains neither yellow nor blue;
+similarly, a greenish light is called ‘UG’ if it contains neither yellow nor blue. A stimulus is called ‘UY’ or ‘UB’
+if it contains neither red nor green. Most colour appearance models include the loci of unique hues; in CIECAM02, four system unique hues are deﬁned based on
+unique hues in the Natural Color System.5
+The ﬁrst goal of our study is to investigate whether the
+four system unique hues adopted in CIECAM02 are accurate. Second, we will test whether hue uniformity holds in
+CIECAM02; hue uniformity is important as it affects performance of image reproduction and enhancement.
+A number of studies have been performed to identify
+the loci of unique hues and the intra- and inter-observer
+variability for a range of different stimuli: monochromatic
+1
+
+lights,6–8 stimuli displayed on CRTs or Munsell Chips.9–13
+However, none of these datasets was appropriate to test the
+validity of colour appearance models. The primary focus of
+this article is to deﬁne the loci of the unique hues in a
+widely used colour appearance model, namely CIECAM02,
+and to evaluate the validity of CIECAM02 itself, in particular its hue invariance properties under different lightness
+and chroma settings.
+
+EXPERIMENTS
+
+CRT Characterisation
+A 21-inch Sony GDM-F520 CRT driven by a ViSaGe
+system and a Dell computer was used for stimulus presentation. The CRT was calibrated and characterized by using
+the ColourCal calibration device (Cambridge Research
+System, Kent, UK). The CRT monitor had a correlated
+colour temperature of about 9300 K with a peak luminance
+of 120 cd/m2. The CIE chromaticity coordinates (x, y, luminance) of the phosphors at peak output were as follows: red
+¼ 0.627, 0.342, 28.12; green ¼ 0.287, 0.608, 80.96; blue ¼
+0.151, 0.074, 14.16, respectively. As there was some initial
+monitor drift, the monitor was switched on at least 1 h
+before the start of the experiment.
+Experimental Interface
+A GUI interface was designed to fully control the display of the colour patches on the CRT by using Matlab
+7.4 and the CRS Matlab toolbox by Cambridge Research
+Systems. As shown in Fig. 1(a), 10 colour patches
+arranged along an annulus at constant eccentricity are displayed on the screen. Each patch had a diameter of 28 of
+visual angle and was presented at an eccentricity of 48.
+The background was always set to a mid-grey with a
+lightness (L*) of 50,14 that is, at a luminance of 23.9 cd/
+m2 corresponding to 20% of the peak white.
+Hue Selection Task
+A modiﬁed hue selection task15,16 was used in this
+study to obtain unique hue data. On a particular trial, the
+colour patches [Fig. 1(a)] always had the same lightness
+and chroma but different hue angles. The task of the observer was to select, by using a button box, the patch that
+was neither yellow nor blue (to obtain UR and UG). UY
+(blue) was obtained by selecting from a selection of yellowish (bluish) patches that contained neither red nor
+green.
+In this particular implementation, the colour patches
+appear in an ordered fashion as shown in Fig. 1(a). With
+a subset of participants (30 observers), we performed the
+same experiment using a random arrangement of colours
+within the annulus to make sure that the orderly arrangement of the colours does not introduce any bias in the
+selection (e.g., the automatic assumption that the ﬁnal
+unique hue setting cannot be the near either end of the
+2
+
+FIG. 1. (a) Viewing patterns used in the experiment. (b)
+The 360 colours selected to investigate unique hue data in
+the CIELUV space, u* versus v*.
+
+sequence). The mean hue angles derived from the random
+arrangement did not differ from the angles derived from
+the orderly arranged colours, but the variability of the hue
+settings was higher in the random arrangement. Observers
+perceived the task for the random arrangement as more
+difﬁcult and took more time to respond. Therefore, we
+decided to use the ordered annulus for the experiment
+described here.
+In addition, the subjects were allowed to skip over a
+particular hue judgment (by pressing a button labeled
+‘NONE OF THESE’) if they do not consider that any of
+the colours displayed are representative of a true unique
+COLOR research and application
+
+TABLE I. Lightness and chroma of testing samples
+for each unique hue.
+Red
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Yellow
+
+Green
+
+Blue
+
+L*
+
+Cuv
+
+L*
+
+Cuv
+
+L*
+
+Cuv
+
+L*
+
+Cuv
+
+32
+32
+50
+50
+50
+50
+63
+63
+76
+
+37
+65
+37
+67
+95
+115
+67
+95
+37
+
+32
+32
+50
+50
+50
+76
+76
+76
+76
+
+20
+30
+30
+40
+60
+40
+60
+80
+100
+
+32
+32
+50
+50
+50
+76
+76
+76
+76
+
+18
+25
+18
+30
+45
+18
+30
+45
+67
+
+32
+32
+50
+50
+50
+63
+76
+76
+76
+
+24
+29
+24
+45
+50
+60
+24
+45
+60
+
+hue. Previously, we have experimented with different
+ways of obtaining the unique hue settings,15 such as going
+from a coarse scale (an annulus that covers a wide hue
+range) to a ‘zoomed-in’ version of the annulus (that covers a smaller hue range derived from the previous
+response). In our experience, the particular range of hues
+presented in the annulus on a particular trial did not
+induce a signiﬁcant bias in the ﬁnal unique hue settings.
+Test Colour Samples
+The test colour patches were equally spaced in terms of
+CIELUV hue angles [Fig. 1(b)].14 The range of hue angles
+used in the main experiment was based on the results
+obtained in previous experiments.15 To test hue uniformity,
+we assessed all four unique hues at different lightness and
+chroma levels. The nine particular chroma and lightness
+levels were chosen for each unique hue in CIELUV uniform colour space to maximize the available gamut as listed
+in Table I. For each level, pilot studies ensured that the
+chosen hue differences between patches were small enough
+to determine the intra- and inter-observer variability. In
+total, 360 test colours (4 unique hues 3 9 combinations of
+different chroma–lightness levels 3 10 colour patches per
+test) were selected, which are all inside of the CRT colour
+gamut. They are transformed to CIE XYZ tristimulus values
+and relative RGB luminance for the CRT.
+Subjects
+One hundred eighty-ﬁve paid subjects (82 males and
+103 females; mean age: 32 years; age range: 18–75 years)
+participated in the experiment. Except for the authors, all
+subjects were naı̈ve in regard to the aim of the experiment. The experiments were approved by the Ethics Committee of the School of Psychology, University of Liverpool. All observers had normal or corrected-to-normal
+acuity and normal colour vision (assessed with the Cambridge Colour Test17).
+Experimental Procedures
+The data reported here are part of a more extensive series of experiments including the effect of ambient illumiVolume 00, Number 0, Month 2010
+
+nation on unique hue settings. In this article, we report
+the experimental procedures and data obtained under dark
+viewing conditions. Observers were seated in a dark,
+sound-attenuated room; the only source of light in the
+room was the CRT monitor used to display the stimuli.
+At the beginning of the experiment, observers adapted to
+the grey CRT background for 5 min. Ten colour patches
+[as in Fig. 1(a)] were shown on the CRT until the observer responded (hue selection task; see above).
+Responses were collected using a button box (CT6, Cambridge Research System). Once the button was pressed,
+the next trial started automatically. Each observer made
+36 different hue judgments (4 unique hues 3 9 different
+lightness–chroma levels), and the set of 36 judgments was
+repeated three times in a single session. Each session
+lasted 20 min.
+RESULTS AND DISCUSSION
+
+After each experiment, the colour patches selected as
+unique hues, were re-displayed on the CRT and measured
+with a Photo Research PR-650 tele-spectroradiometer,
+under identical illumination conditions. Note that the TSR
+was placed in the same position of observer when they
+conducted visual assessment. Subsequently, each observer’s selected unique hue stimulus was recorded in
+CIE XYZ tristimulus values under the unit of cd/m2 based
+on a 28 standard observer. Based on these measurements,
+observer variability was calculated in terms CIEDE2000
+colour difference units.18 To relate unique hue data to
+colour appearance models, their colour appearance attributes were calculated by using CIECAM02.
+Observer Variability
+In the course of this experiment, 19,980 unique hue settings were obtained (185 subjects 3 9 lightness–chroma
+levels 3 4 unique hues 3 3 repetitions). We ﬁrst evaluate
+how reliable the settings are by calculating the inter- and
+the intra-observer variability. Inter-observer variability
+indicates the extent to which individual observers agree
+with the average observer, whereas intra-observer variability indicates how consistent the individual observer is across
+different trials. The CIEDE2000 colour difference formula
+was used to calculate the mean colour difference to the
+mean value,19 for both inter- and intra-observer variability
+for each of the four unique hues. The mean value for interobserver variability is calculated by averaging results of the
+185 observers; the mean value used to calculate intra-observer variability is the average across the three repetitions
+for each individual observer. The inter- and intra-observer
+variability results are listed in Table II. Note that although
+the observer variability is expressed in CIEDE2000 (DE00)
+colour difference units, it should be really interpreted as a
+pure hue difference (DH) as the lightness and chroma parameters of all colour patches displayed on the screen for
+any particular unique hue judgement are always the same in
+CIELUV colour space.
+3
+
+TABLE II. Observer variability.
+CIEDE2000
+
+UR
+
+UY
+
+UG
+
+UB
+
+Mean
+
+Inter-observer
+Intra-observer
+
+2.30
+0.97
+
+1.92
+1.07
+
+1.17
+0.66
+
+1.97
+1.06
+
+1.84
+0.94
+
+Table II shows that the largest inter-observer variability
+occurs for red (2.30 DE00), whereas the maximum intraobserver variability is 1.07 DE00. This variability is in
+line with our previously reported results15 but lower than
+estimates reported by other groups (for a review see
+Ref. 12). In our dataset, the intra-observer variability is
+roughly 50% of the inter-observer variability, which is
+higher than that reported for the unique hue data of Hinks
+et al.,12 in which the percentage of intra- to inter-observer
+variability is about 15%. Using the CIEDE2000 as a distance metric, we ﬁnd the lowest observer variability for
+UG; for the other three unique hues, the observer variability is similar. In terms of wavelength, it is known that the
+largest spread occurs for UG, ranging from about 487 to
+567 (Kuehni’s dataset11), that is, a range of about 60 nm;
+the wavelength range for UY is rather small, about
+20 nm, and the wavelength range for UB is larger than
+for UY, about 40 nm. It is not meaningful to compare
+directly the wavelength range with the variability based
+on the CIEDE2000 distance metric (see also Ref. 15). As
+we are interested in the variability of unique hue settings
+in relation to perceived colour differences, we chose units
+that are approximately perceptually uniform.
+To provide a baseline for unique hue predictions in the
+CIECAM02 colour space, the inter-observer variability is
+also calculated by using the CIECAM02 colour difference
+formula as described in Eq. (1).
+DECAM02 ¼
+
+qﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+ðJ1  J2 Þ2 þðac1  ac2 Þ2 þðbc1  bc2 Þ2 (1)
+
+The inter-observer variability in DECAM02 units is 4.73,
+2.61, 2.55 and 2.74 for UR, UY, UG and UB, respectively. These values will be used in the next section to
+evaluate the performance of the unique hue predictions
+assuming the CIECAM02 model.
+
+mate of the perceived hue. Colour appearance models are
+important for colour management to ensure good colour
+reproduction across different media. Hue uniformity,
+that is, the extent to which perceived hue is independent of lightness and chroma, is an important feature of
+colour appearance models due to its importance in
+colour image reproduction and enhancement. Typical
+gamut mapping algorithms20 tend to preserve the perceptual attribute of hue while altering chroma and lightness if necessary. In the next sections, we will use the
+experimentally obtained unique hue data to examine the
+uniformity of hue representation in the CIECAM02
+colour appearance model.
+To identify unique hues in CIECAM02, the unique hue
+data are transformed to the three CIECAM02 colour
+appearance attributes, lightness (J), chroma (C) and hue
+angle (h). The input parameters used for CIECAM02 are
+listed in Table III. They reﬂect the viewing conditions
+during the experiment. Lw refers to the absolute luminance of the reference white in cd/m2, whereas Yb is the
+relative luminance of the background. The ‘‘Dim’’ surrounding setting is deﬁned to be used for conditions similar to ‘‘viewing television,’’ which match the conditions
+of our experiment (dark room, with the only source of
+light being the CRT monitor).
+Loci of Unique Hues in CIECAM02. First, we plot the
+loci of the unique hues in the CIECAM02 acbc chromatic
+diagram [Fig. 2(a)]. Each point in the diagram represents
+the grand mean obtained for a particular unique hue
+judgment (under speciﬁc lightness and chroma settings)
+across all 185 subjects and three repetitions per observer,
+calculated as explained before. As each hue was assessed
+at nine lightness–chroma levels, each unique hue line is
+deﬁned by the best-ﬁt line of nine points by using Eq.
+(2); the best-ﬁt line was derived by a linear least-squares
+ﬁtting [dashed line in Fig. 2(a)]. The coefﬁcients K and C
+for each unique hue line are listed in Table IV. The scatter (S) for each unique hue line is deﬁned as the average
+distance between the line and the individual data points
+as deﬁned in Eq. (3) and indicates the goodness of the
+model ﬁtting.
+
+S¼
+
+Unique Hue Data
+In the following analysis, we ﬁrst averaged over the
+three repetitions for each of the 36 hue judgments for
+each observer; then the grand mean over all 185 subjects
+was calculated, obtaining a single set of 36 judgments for
+the entire sample. These data will be referred to as the
+unique hue data in the following analysis.
+Unique Hues in the CIECAM02 Colour
+Appearance Model
+The loci of the unique hues constitute a good test for
+colour appearance models as they provide a direct esti4
+
+bc ¼ Kac þ C
+
+(2)
+
+9
+X
+jKaci  bci þ Cj
+pﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+9 K2 þ 1
+i¼1
+
+(3)
+
+While comparing scatters with the inter-observer variability expressed in DECAM02 [see Eq. (1)] for each
+unique hue, it can be seen that the ﬁtting performance is
+much better than the error due to inter-observer variability,
+
+TABLE III. Viewing parameters of CIECAM02 for
+unique hue prediction.
+Parameters
+
+Xw
+
+Yw
+
+Zw
+
+Lw
+
+Yb
+
+Surrounding
+
+CIECAM02
+
+98.0
+
+100.0
+
+139.7
+
+114.6
+
+20
+
+Dim
+
+COLOR research and application
+
+FIG. 2.
+
+(a) Unique hues in the chromatic diagram for CIECAM02. (b) Unique hue lines and NCS hue lines in CIECAM02.
+
+which indicates each unique hue lines ﬁt the data well. The
+largest scatter is obtained for UY (1.3); this scatter does not
+reﬂect inter-observer variability (as the grand mean over all
+observers was used to ﬁt the line) but reﬂects the lack of
+hue uniformity. If UY settings were independent of chroma
+and lightness, all UY settings would lie on a single line
+(see discussion below). Furthermore, the four unique hue
+lines do not converge to the same neutral point, which is
+mainly due to the yellow settings.
+Since Hunt and Pointer’s colour appearance model,21
+four pre-deﬁned system unique hues derived from the
+Natural Color System (NCS) are used to provide predictions for unique hues as well as for intermediate hues.
+The unique hue angles derived from the NCS system are
+20.1, 90.0, 164.3 and 237.5 for UR, UY, UG and UB,
+respectively, and are shown as white lines in the CIECAM02 acbc chromatic diagram in Fig. 2(b). The comparison of unique hue data obtained in our experiments
+[replotted as solid black lines in Fig. 2(b)] with the NCSderived unique hue lines [white lines in Fig. 2(b)] reveals
+a clear discrepancy, and we conclude that the current use
+of the NCS-derived hue angles in the CIECAM02 appearance model is not a good representation of these perceptu-
+
+TABLE IV. Coefﬁcients and scatters for unique hue
+lines in CIECAM02.
+CIECAM02
+
+UR
+
+UG
+
+UY
+
+UB
+
+K
+C
+S
+
+0.33
+23.05
+0.37
+
+20.47
+24.89
+0.81
+
+26.35
+41.18
+1.28
+
+1.05
+28.60
+0.79
+
+Volume 00, Number 0, Month 2010
+
+ally salient hue mechanisms. Therefore, either the NCS
+hue angles or the transformation mapping CIE XYZ values into a uniform colour space (CIECAM02 model) need
+to be modiﬁed to represent accurately the colour appearance data (unique hues).
+Hue Uniformity. Hue uniformity represents the extent to
+which perceived hue is independent from the other two perceptual attributes, lightness and chroma. As we obtained
+unique hue data at nine different lightness–chroma levels,
+we can test whether the hue data depend on the levels of
+these two other attributes. First, the mean hue value over all
+nine lightness and chroma settings and the associated standard deviation for each of the four unique hues is calculated
+(Table V) in terms of hue angle in CIECAM02. If hue was
+uniform across different settings, then all the obtained hue
+angles should almost be identical for all chroma–lightness
+levels, and hence resulting in small standard deviations. Table V shows that UR yields the smallest standard deviation,
+whereas UY yields the largest one. Even in the best case,
+the standard deviation calculated indicates nonuniform hue
+behavior across different lightness and chroma settings.
+If hue uniformity holds, then the hue angle should be
+the same for the nine different lightness–chroma levels,
+and hence all data point should lie on a single line
+through the origin.
+
+TABLE V. Unique hues in CIECAM02.
+Hue (CIECAM02)
+
+UR
+
+UY
+
+UG
+
+UB
+
+Grand mean
+Standard deviation
+
+14.19
+1.89
+
+83.64
+6.63
+
+164.56
+4.53
+
+235.41
+2.70
+
+5
+
+FIG. 3.
+
+Hue angles as a function of chroma (a–d) and lightness (e–h).
+
+To investigate how unique hues are affected by lightness and chroma in CIECAM02, we calculate the
+observed hue shifts as a function of changes in chroma
+(Table AI) with a ﬁxed lightness and as a function of
+changes in lightness (Table AII) with a ﬁxed chroma. To
+6
+
+that end, we ﬁrst divided stimuli into three lightness categories (low, medium and high lightness; Table AI) and
+into three different chroma categories (low, medium,
+high; Table AII). We then calculated the hue difference
+as a function of chroma changes for the three different
+COLOR research and application
+
+lightness ranges (Table AI, columns 7–9). Similarly, Table AII (columns 6–7) shows the calculated hue differences as function of a change in lightness for the three different chroma levels. For each unique hue (UR, UG, UY,
+UB), we performed a one-way ANOVA to test whether
+hue angles are different for the nine lightness–chroma levels. For all four unique hues, the ANOVA revealed significant differences in hue angle (P \ 0.05). Then, we used
+posthoc comparisons (P \ 0.05) to test which lightness or
+chroma changes lead to violations of hue uniformity. The
+signiﬁcant hue changes are speciﬁed by a ‘*’ sign in
+Tables AI and AII. In summary, chroma changes induce
+changes in hue angles for all four colours (Table AI); a
+change in lightness leads to signiﬁcant hue changes for
+all hues except red (Table AII).
+To visualize the effects of chroma and lightness on
+hue, hue angles are plotted as a function of chroma for
+different lightness levels [Figs. 3(a)–3(d), left panel]
+and as a function of lightness for different chroma levels [Figs. 3(e)–3(h); right panel]. Perfect hue invariance
+predicts that all lines should be horizontal, and the
+lines associated with different parameters (lightness or
+chroma levels) should lie on top of each other; if there
+is an interaction between lightness and chroma in the
+way they affect hue, the lines should cross over, or at
+least, not be parallel. In Figs. 3(a)–3(d), hue angles for
+three different lightness levels are plotted (white solid
+line: higher lightness level; dashed line: medium lightness level; black solid line: lower lightness level) as a
+function of chroma. For UR [Fig. 3(a)], hue angles are
+increasing with chroma, and these effects are signiﬁcant
+at the lower lightness level (cf. Table AI). A similar
+hue change is seen for UY [Fig. 3(b); Table AI]; hue
+uniformity is violated at all lightness levels. For UG
+[Fig. 3(c)], an increase in chroma leads to a decrease
+in hue angle, which is signiﬁcant at both higher lightness levels (Table AI). The hue angle for UB [Fig.
+3(d)] also changes with an increase in chroma, and
+these effects are signiﬁcant at several lightness levels
+
+(Table AI). Similar hue changes are observed when the
+hue angles are plotted as a function of lightness [Figs.
+3(e)–3(h)] at different chroma levels. White solid lines
+represent colours with a high chroma level; dashed
+lines represent colours with a medium chroma level and
+black solid lines represent colours with a lower chroma
+level. It can be seen that signiﬁcant violations of hue
+uniformity are found for all hues (Table AII), except
+for UR which seems to be invariant under changes in
+lightness.
+
+CONCLUSIONS
+
+Unique hue judgments from a large set of colour-normal observers (n ¼ 185) were obtained under dark
+viewing conditions using a CRT display. We used these
+data to test the validity of a commonly used colour
+appearance model, CIECAM02. We ﬁrst plotted the loci
+of our unique hue data in the CIECAM02 chromaticity
+diagram and compared the unique-hue lines derived from
+our dataset with the built-in NCS hues. We ﬁnd a large
+discrepancy between these two sets of hue lines; we
+argue that our unique hue lines provide a more reliable
+representation of the perceptually salient and unique hue
+mechanisms than the built-in NCS hue lines. We then
+evaluated hue uniformity for CIECAM02 by comparing
+hue angles at different lightness and chroma levels. Overall, we ﬁnd signiﬁcant deviations for all hues with the
+exception of UR, which is invariant under changes in
+lightness. We conclude that the CIECAM02 model needs
+to be modiﬁed to reﬂect accurately the hue data of colour-normal observers.
+ACKNOWLEDGMENT
+
+The unique hue data (CIE XYZ) will be made available
+at the website of the Colour Group (Great Britain).
+APPENDIX
+
+TABLE AI. Speciﬁcation of chroma in different lightness ranges in CIECAM02 and the corresponding
+observed hue shift.
+
+UR
+Low lightness
+Medium lightness
+High lightness
+UY
+Low lightness
+Medium lightness
+High lightness
+UG
+Low lightness
+Medium lightness
+High lightness
+UB
+Low lightness
+Medium lightness
+High lightness
+
+Col. 1
+
+Col. 2
+
+Col. 3
+
+Col. 4
+
+Dh1,2
+
+Dh2,3
+
+Dh3,4
+
+C ¼ 35.6
+C ¼ 27.5
+C ¼ 43.5
+
+C ¼ 58.5
+C ¼ 48.0
+C ¼ 60.0
+
+C ¼ 66.6
+
+C ¼ 80.6
+
+23.3*
+22.6*
+21.4
+
+21.4
+
+0.8
+
+C ¼ 12.8
+C ¼ 15.7
+C ¼ 17.1
+
+C ¼ 21.2
+C ¼ 22.5
+C ¼ 28.1
+
+C ¼ 39.3
+C ¼ 41.3
+
+C ¼ 58.9
+
+26.0*
+20.8
+21.0
+
+23.8*
+22.4*
+
+22.2
+
+C ¼ 19.7
+C ¼ 18.9
+C ¼ 17.3
+
+C ¼ 27.2
+C ¼ 28.7
+C ¼ 25.9
+
+C ¼ 40.9
+C ¼ 36.1
+
+C ¼ 50.9
+
+3.0
+6.1*
+6.6*
+
+3.0
+4.1*
+
+2.7
+
+C ¼ 31.0
+C ¼ 27.4
+C ¼ 26.0
+
+C ¼ 37.1
+C ¼ 44.4
+C ¼ 40.4
+
+C ¼ 55.6
+C ¼ 50.5
+
+2.6*
+3.3*
+0.7
+
+1.1
+1.9*
+
+Volume 00, Number 0, Month 2010
+
+7
+
+TABLE AII. Speciﬁcation of lightness in different
+chroma ranges in CIECAM02 and the corresponding
+observed hue shift.
+Col. 1
+UR
+Low chroma
+Medium chroma
+High chroma
+UY
+Low chroma
+Medium chroma
+High chroma
+UG
+Low chroma
+Medium chroma
+High chroma
+UB
+Low chroma
+Medium chroma
+High chroma
+
+Col. 2
+
+Col. 3
+
+J ¼ 29.1 J ¼ 42.8 J ¼ 65.2
+J ¼ 43.4 J ¼ 54.4
+J ¼ 29.6 J ¼ 43.9 J ¼ 55.0
+
+Dh1,2
+20.2
+20.9
+
+Dh2,3
+1.2
+0.5
+0.6
+
+J ¼ 28.6 J ¼ 42.3 J ¼ 64.6 213.4* 22.0
+J ¼ 28.7 J ¼ 42.4 J ¼ 64.8 28.2* 22.1
+J ¼ 42.5 J ¼ 64.9
+20.7
+J ¼ 28.2 J ¼ 41.8 J ¼ 63.9
+J ¼ 28.1 J ¼ 41.6 J ¼ 63.6
+J ¼ 41.3 J ¼ 63.4
+
+24.2* 24.9*
+21.2 24.4*
+23.3
+
+J ¼ 27.9 J ¼ 41.6 J ¼ 63.7
+J ¼ 27.8 J ¼ 41.0 J ¼ 63.2
+J ¼ 40.6 J ¼ 62.7
+
+3.6*
+0.9
+4.3* 21.7
+21.0
+
+1. CIE Publ 159:2004. A Color Appearance Model for Color Management Systems. Vienna, Austria: CIE Central Bureau; 2004.
+2. Fairchild MD. Color Appearance Models, 2nd edition. Reading:
+Wiley; 2005.
+3. Luo MR, Hunt RWG. The structure of the CIE 1997 Colour Appearance Model (CIECAM97s). Color Res Appl 1998;23:138–146.
+4. Hering E. Outlines of a Theory of the Light Sense (translated by
+Hurvich LM and Jameson D). Cambridge: Harvard University Press;
+1964.
+5. Hård A, Sivik L, Tonnquist G. NCS, natural color system – From
+concept to research and applications. Part I. Color Res Appl
+1996;21:180–205.
+6. Ayama M, Nakatsue T, Kaiser PE. Constant hue loci of unique hue
+binary balanced hues at 10, 100, and 1000 Td. J Opt Soc Am A
+1987;4:1136–1144.
+
+8
+
+7. Schefrin BE, Werner JS. Loci of spectral unique hues throughout the
+life span. J Opt Soc Am A 1990;7:305–317.
+8. Nerger J, Vollbrecht VJ, Ayde CJ. Unique hue judgments as a function of test size in the fovea and at 20-deg temporal eccentricity. J
+Opt Soc Am A 1995;12:1225–1232.
+9. Pridmore R. Unique and binary hues as functions of luminance and
+illuminant color temperature, and relations with invariant hues.
+Vision Res 1999;39:3892–3908.
+10. Webster MA, Miyahara E, Malkoc G, Raker VE. Variations in normal
+color vision. II. Unique hues. J Opt Soc Am A 2000;17:1545–1555.
+11. Kuehni RG. Variability in unique hue selection: A surprising phenomenon. Color Res Appl 2004;29:158–162.
+12. Hinks D, Cardenas LM, Kuehni RG, Shamey R. Unique-hue stimulus selection using Munsell color chips. J Opt Soc Am A
+2007;24:3371–3378.
+13. Malkoc G, Kay P, Webster MA. Variations in normal color vision. IV.
+Binary hues and hue scaling. J Opt Soc Am A 2005;22:2154–2168.
+14. CIE Publ 15:2004. Colorimetry, ISBN 3–901-906–33-9. Vienna, Austria:
+CIE Central Bureau; 2004.
+15. Wuerger SM, Atkinson P, Cropper S. The cone inputs to the uniquehue mechanisms. Vision Res 2005;45:3210–3223.
+16. Wuerger SM, Xiao K, Fu C, Karatzas D. Colour-opponent mechanisms are not affected by age-related sensitivity changes. Ophthalmic
+Physiol Opt (in press).
+17. Goulart PRK, Bandeira ML, Tsubota D, Oiwa NN, Costa MF, Ventura DF. A computer-controlled color vision test for children based
+on the Cambridge Colour Test. Vis Neurosci 2008;25:445–450.
+18. Luo MR, Cui G, Rigg B. The development of the CIE 2000 Colour
+Difference Formula. Color Res Appl 2001;26:340–350.
+19. Billmeyer FW, Jr, Alessi PJ. Assessment of color-measuring instruments. Color Res Appl 1981;6:195–202.
+20. Morovic J. Colour Gamut Mapping. Reading: Wiley; 2008.
+21. Hunt RWG, Pointer MR. A colour-appearance transform for the CIE
+1931 standard colorimetric observer. Color Res Appl 1985;10:165–179.
+
+COLOR research and application
+
+

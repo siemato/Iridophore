@@ -1,0 +1,352 @@
+Survey on Van Gogh’s early painting technique through the non-invasive and multi analytical study of Head of peasant | npj Heritage Science
+
+    Skip to main content
+
+        Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+            and JavaScript.
+
+            Advertisement
+
+                                View all journals
+
+                                Saved research
+
+                                Search
+
+    Account
+
+    Log in
+
+                                        Content
+                                        Explore content
+
+                                        About the journal
+
+                                            Publish with us
+
+                                        Sign up for alerts
+
+                                            RSS feed
+
+                    nature
+
+                                npj heritage science
+
+                                articles
+
+                                    article
+
+                            Survey on Van Gogh’s early painting technique through the non-invasive and multi analytical study of Head of peasant
+
+                Download PDF
+
+                Download PDF
+
+        Research article
+
+            Open access
+
+                            Published: 22 October 2020
+
+                        Survey on Van Gogh’s early painting technique through the non-invasive and multi analytical study of Head of peasant
+                        Catherine Defeyt
+            ORCID: orcid.org/0000-0002-0972-23471,2, Dominique Marechal2, Francisca Vandepitte2 & …David Strivay1 Show authors
+
+                            npj Heritage Science
+                            volume 8,  Article number: 104 (2020) Cite this article
+
+                    Save article
+
+                View saved research
+
+                        9268 Accesses
+
+                        4 Citations
+
+                            1 Altmetric
+
+                        Metrics details
+
+                    AbstractThe strong lighting of the face against a dark background, the bold brushstroke and the model’s expressiveness that characterize Van Gogh’s Head of peasant, belonging to the Royal Museums of Fine Arts of Belgium collections, are typical features found in the peasant heads studies painted in Nuenen, in March–April 1885, in prevision of the well-known The Potato Eaters. However, this oil painting additionally testifies of Van Gogh’s early experiments in regards with the laws of colors, the flesh rendering and portraying models under artificial light. In order to collect material and technical information revealing how the painter practically handled these issues, the Brussels peasant head has been investigated in situ by complementary non-invasive imaging and analytical methods. While the identified pigments strictly reflect Van Gogh’s palette in Nuenen, relevant outcomes regarding the flesh tones composition, the rendered forceful expression of the figure, the effect of a face painted by lamplight, and the use of simultaneous color contrasts were achieved.
+
+                Similar content being viewed by others
+
+                                        Congregation leaving the Reformed Church in Nuenen by Vincent van Gogh: a combined multi-instrumental approach to analyse the painting’s stratigraphy in support of varnish removal
+
+                                        Article
+                                         Open access
+                                         22 October 2022
+
+                                        Portrait of an artist at work: exploring Max Ernst’s surrealist techniques
+
+                                        Article
+                                         Open access
+                                         05 September 2022
+
+                                        Bridging tradition and technology: digital oil painting creation using advanced image processing techniques and generative adversarial network
+
+                                        Article
+                                         Open access
+                                         04 December 2025
+
+        Explore related subjects
+        Discover the latest articles and news in related subjects.
+
+                        Historical Perspectives on Emotions and Cultural Identity
+
+                            IntroductionThe Head of peasant (inv.4910/F163/JH687), acquired by the Royal Museums of Fine Arts of Belgium (RMFAB) in 1931 through J.-B. De La Faille, belongs to the significant series of peasant character studies Vincent Van Gogh made in Nuenen (Fig. 1). The strong lighting of the face against a dark background, the bold brushstroke and the rendered expressive figure are typical features found in the peasant heads painted in March-April 1885, in prevision of The Potato Eaters, the masterpiece of the artist’s Dutch period, completed in May 1885.Fig. 1Full size imageHead of peasant by Vincent Van Gogh. Vincent Van Gogh, Head of peasant (F163/JH687), April 1885, oil on canvas, 39 × 30 cm, Inv. 4910, RMFAB, BrusselsMoreover, according to Jan Hulsker, author of the Catalogue Raisonné, the young man portrayed here in full face and the sitter shown in profile in The Potato Eaters (Fig. 2), are possibly one and the same [1]. Several physiognomic details, for instance the protruding ears surmounted by spiky fair hair, the bulging cheekbones and the mouth with full lips support this assumption. However, the prognathous maxillary characterizing the profile sitter in The Potato Eaters cannot be ascertained from the front view adopted in the Brussels’s portrait. Although the hypothesis concerning the model’s identity could not be confirmed, it has been suggested it could be Gordina De Groot’s brother [1]. Gordina De Groot is the young woman shown in frontal view in The Potato Eaters [1]. This peasant woman is actually the model of multiple studies of heads Van Gogh made during his Nuenen period [1, 2]. Fig. 2Full size imageDetail of The Potato Eaters by Vincent Van Gogh. Detail of the sitting young man in Vincent Van Gogh, The Potato Eaters (F82/JH764), April 1885–May 1885, oil on canvas, 82 × 114 cm, Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)In any case, the RMFAB’s Head of peasant perfectly illustrates Van Gogh’s concerns of that time, in regard to the lighting (Letters to Theo van Gogh [3]: Nieuw-Amsterdam, Friday, 12 or Saturday, 13 October 1883 (395); Nuenen, Wednesday, 30 April 1884 (445); Nuenen, Thursday, 9 April 1885 (492)), the flesh rendering (Letters to Theo van Gogh [3]: Nuenen, between about Thursday, 5 and about Thursday, 26 February 1885 (483); Nuenen, on or about Saturday, 2 May 1885 (499); Nuenen, on or about Saturday, 10 October 1885(534)) and the laws of colors (Letters to Theo van Gogh [3]: Nuenen, on or about Friday, 6 June 1884 (494); Nuenen, on or about Saturday, 2 May 1885 (499); Nuenen, between about Friday, 25 and about Tuesday, 29 September 1885 (532); Nuenen, on or about Tuesday, 20 October 1885 (536); Nuenen, on or about Wednesday, 28 October 1885 (537); Antwerp, Monday, 14 December 1885 (547)). During this period, Van Gogh color perception is changing from paintings using local colors in the autumn of 1882 in The Hague to a freer, coloristic use during the Nuenen period [4,5,6,7]. Van Gogh tried to follow the works of Charles Blanc on Delacroix [8] who had attempted to put Chevreul’s laws of simultaneous contrast [9] into practice. Blanc followed the laws of simultaneous contrast and the possibilities for optical mixtures. He proposed the color system is defined by a circle containing six opposing triangles in which the additive primaries of red, yellow and blue alternate with the subtractive primaries of orange, green and violet. In the autumn of 1884, Van Gogh finds practical methods for his coloristic goals by linking to Blanc’s account of tons rompus, halftones achieved by mixing complementary colors. Van Gogh introduced a fourth scale consisting of completely neutral color tones, from black to white, where white is the lightest possible and black the darkest possible three-color mixture.In order to gain relevant information on how the painter practically handled these issues in the present portrait, this one has been investigated through complementary non-destructive imaging and analytical methods. The methods used for this purpose include infrared reflectography (IRR), X-ray radiography (XRR), high-resolution photography, Raman spectroscopy (RS), digital microscopy, and scanning X-ray fluorescence (MA-XRF). This paper presents an overview of the collected material and technical information revealing Van Gogh’s tricks to render lighting, expressiveness and flesh tones, and to create simultaneous contrasts.ExperimentalA high-resolution photographic documentation has been performed. The full size images in visible light and under ultra violet light have been acquired by using the homemade scanning system of the CEA [10] and a D7500 Nikon® camera with an AF-S Micro Nikkor 105mm Nikon® objective. Each close-up is recording a 4cm × 3cm area of the painting. The images are then stitched as a panorama view with PTGui software®. X-ray radiography was performed using a mobile X-ray radiography system with an X-ray source at 40kV (X-ray side window Oxford-Intrument® Series 5000) and an Alpha-R-4000 digital detector (40cm × 40cm) from Teleoptic®. Infrared reflectography was acquired using an Osiris camera (Opus Instruments®) sensitive in the 0.9–1.7 \(\mu \hbox {m}\) and halogen lamps. Additionally, the painting surface has been examined with a digital microscope (Dino-Lite®). The multispectral images are reported in Fig. 3.Fig. 3Full size imageHead of peasant: multispectral imaging. Detail of Head of peasant: a Photography. b photography with raking light. c photography using UV light.  d UV induced luminescence photography . e Infrared reflectography.  f    X-ray radiographyIn order to obtain to get a better understanding of the pigments distribution through elemental maps, XRF (X-ray fluorescence) spectroscopy was used in macro scanning mode (MA-XRF). The XRF scan (180mm x 185mm) of the painting has been completed in approximately 4h by using the AAP translation stage and XRF system [11, 12], made of a Moxtek® Magnum X-ray tube (50kV) (with an Ag anode), a detector X-123SDD Amptek® (25 \(\hbox {mm}^2\)), with a resolution of 130 eV at 5.9 keV. Scanning step was set to 1mm with a dwell time of 300 \(\mu \hbox {s}\). X-ray tube was set to a voltage of 40kV and a current of 100 \(\mu \hbox {A}\). Spectra were treated in batch mode using PyMCA [13], allowing separation of the signals from the different chemical elements.The analyses by Raman spectroscopy (RS) were performed with the Enwave Optronics® setup (portable Raman analyzer I-Dual-G), using a laser at 785 nm [14]. Three Raman spectra were acquired for each of the twelve investigated sites, with the lowest laser power necessary to obtain valuable results (ca. 30mW). The recorded spectra were treated using GRAMS®. Unfortunately, because of the thick varnish layer present on the painting only a few of the Raman spectra were useful.Data and images were all acquired on the museum site thanks to our mobile laboratory.Results and discussionFlesh renderingFirst of all, the examination of paint losses under microscope revealed the presence of a single white ground layer without visible colored particles. The elemental composition outlined by the MA-XRF analysis (Fig. 4), supports the use of a lead white ground without calcite and/or barite contents, such as those found out in the grounds of Van Gogh’s later paintings [7, 15]. Fig. 4Full size imageHead of peasant: MA-XRF imaging. MA-XRF imaging: a Visible photography, b Phosphorus distribution, c Calcium distribution. d Manganese distribution. e Iron distribution. f Zinc distribution. g Antimony distribution (K-ray). h Mercury distribution (L-ray).  i Lead distribution (L-ray). j Lead distribution (M-ray). k Bismuth distribution (L-ray)On the basis of the obtained Raman and MA-XRF results, flesh tones are basically made from iron oxide/hydroxide pigments and lead white mixtures, admixed with variable proportions of lead white, zinc white, Naples yellow, vermilion and an organic red (detected by Raman), throughout the model’s face. A close examination of the paint layers implementation also allowed concluding the brightest colors, which include the light flesh tones and the highlights in the eyes, the nose, the lips, the proper left ear, the buttons, the collar and the cap, have been lastly applied. These accents of light readily stand out from the Zn map because of their high zinc white contents. Indeed, while the scans of Pb (L-ray and M-ray), show the even and significant presence of lead white in the whole scanned region, except in the pupil and the sclera in the eyes, the Zn map indicates a more restricted use of zinc white.The dark areas of the face are the richest in ferrous pigments. Thanks to the MA-XRF analysis and the IRR method it was possible to outline the use of at least three different iron oxide/hydroxide pigments, notably for rendering shadows (Fig. 5): (1) manganese free appearing transparent in the IRR, (2) manganese free, appearing dark in the IRR, (3) containing manganese and appearing dark in the IRR. The brown color using a ferrous pigment, without Mn contents and transparent to IR, can be visualized by comparing the visible and the IRR images, chiefly on a level with the eyes. This brown must have been posed at an early stage of the making process, since it is lying beneath the iris, the pupil, the sclera of the eyes, but also beneath the flesh tones from all around. The iron pigment without Mn contents, but absorbing IR, is associated with the reddish brown brushstrokes visible in the mouth, the left temple and the nose tip. The Fe pigment associated with Mn, presumably umber [16], is correlated with the darkest colors. The Fe, Mn, Ca and P distribution maps suggest the combined use of umber and ivory black in the iris of the eyes, in the eyebrows and in the blackish outlines of the cap and the garment. Neither of the two pigments, though, was detected from the iron based black touches used for depicting nostrils.Fig. 5Full size imageHead of peasant: IRR-Fe-Mn distribution. Superposition of the infrared reflectography (Green color: \(\hbox {G}=100\) if transparent to IR and \(\hbox {G}=0\) if opaque), Iron distribution (Red color: \(\hbox {R}=100\) if Fe signal is maximum and \(\hbox {R}=0\) if Fe is minimum) and Manganese distribution (Blue color: \(\hbox {B}=100\) if Mn signal is maximum and \(\hbox {B}=0\) if Mn is minimum)The illuminated parts of the face differ from the shadows through the decreasing intensity of the Fe signals and more intense signals of Zn and Sb ascribed to zinc white and Naples yellow, respectively. The Hg distribution map, makes readily visible the vermilion based brushstrokes in the eyes, the mouth and the right cheek, and points out the little use of this red pigment elsewhere. It is interesting to note that similar proportions of Naples yellow and vermilion were unveiled in the flesh tones of the woman head, probably made in April 1885 hidden behind Patch of Grass, 1887 [17, 18]. However, the pinkish particles observed in the lightest flesh tones of our young man, such as the highlights on the nose tip, support the use of another red pigment. The related Raman spectra recorded from the proper left cheek share an absorption band at ca. 1260 \(\hbox {cm}^{-1}\), which could be induced by an organic red, such as Carmine [19].Simultaneous contrastsThe very dark background surrounding the young man can be found in other Van Gogh’s Dutch paintings [20]. However, here, simultaneous color contrasts, but also tonal contrasts, emerge from the bright reddish flesh tones presented against the green-brown shades of the background, the cap and the garment.Several letters addressed to Theo and dated between 1884 and 1885 [3], for instance letters 494 (Nuenen, on or about Saturday, 18 April 1885) and 538 (Nuenen, Tuesday, 3 or Wednesday, 4 November 1885), are very explicit about the painter’s growing interest for the laws of colors. Moreover, certain works from that period, such as Head of a woman of April 1885 (Van Gogh Museum, Amsterdam, F160), within the red cap and the green dress create simultaneous contrasts, clearly testify of his attempts to put them into practice (Nuenen, on or about Tuesday, 20 October 1885 (536)). In view of this, the Brussels painting cannot be dissociated from Van Gogh’s colors experiments, driven by the theory of complementary colors.The distributions of Fe, Mn, Sb, Pb, Zn, Ca and P elements in the background, the cap and the garment regions, unveil complex mixtures made from iron oxide/hydroxide pigments with and without Mn contents, Naples yellow, lead white, zinc white and ivory black, in variable proportions. Despite appearances, no green pigment was found out. Even if Van Gogh did already use Emerald green at that time [7], the absence of green pigment is not so surprising if one considers Van Gogh’s early palette principally consisted of primary colors (red, blue, yellow), used in different ways and varying proportions (letter to Theo van Gogh, The Hague, Saturday, 5 August 1882 (253)). Consequently, the observed green shades should result from the low-level presence of Naples yellow and a blue pigment made of light elements, such as Ultramarine blue, in the mixtures. The darkest areas displayed in the background, the cap and the garment are the richest in umber and in ivory black, just as in the face.The zinc white based highlights, placed in the eyes, the collar, the buttons and the cap, equally appear greenish. The blue, presumably Ultramarine, and yellow particles observed under digital microscope seem to be responsible for the light green shade they similarly exhibit. It must be noted here that the circulation of a same color throughout a picture will become recurrent in Van Gogh’s later works. One more time only Naples yellow was successfully identified, but here weak signals of bismuth were additionally detected. Whereas, Naples yellow could easily explain the detection of this element, the Bi distribution map appears more correlated with the one of Zn than with the one of Sb [21, 22]. In any case, the light green features painted against dark colors create strong color contrasts.Forceful expressionAs mentioned above, zinc white is especially prominent in the bright colors applied at the end of the making process, for instance the accents of light in the face, the cap and the garment. These surface painted layers are also characterized by a more vigorous and more apparent brushstroke, which certainly emphasizes the angular face and the penetrating eyes of the model. In comparison, the dark colors seem more smoothly brushed. Furthermore, one can see from the transmitted light image that they were spread out into thinner layer. These findings support the assumption about how and for which reasons Van Gogh did employ zinc white and lead white within a same painting [7, 23]. Indeed, according to these authors, the painter would have taken advantage of specific properties of zinc white, such as its effectiveness for creating impastos, but would have preferentially used it in the surface layers for a reason of drying time, he considered too slow (Arles, on or about Sunday, 1 April 1888 (591)). Moreover, zinc white has a brighter and more neutral tone than lead white, and results in a more transparent paint layer [7, 23].Regarding the expressiveness, it must be noted that the small greenish touches in the sclera of the eyes, and the tear duct painted with vermilion, are positioned side by side (Fig. 6, right). The simultaneous contrasts created by juxtaposing red and green colors within the eyes, should contribute greatly to the forceful expression of the figure. The examination of the eyes under microscope pointed out another significant detail. That is the tiny blue dot painted probably with ultramarine on the top of the left pupil, which is likely to stress the penetrating gaze of the model (Fig. 6, left). In the future, it would be of course relevant to verify the presence or absence of such tiny detail in the eyes of further peasant heads by Van Gogh. Fig. 6Full size imageSample figure title. Detail of the left eye making (center) showing the tiny blue dot placed on the pupil and (left) and the simultaneous contrasts created by juxtaposing red and green colors side by side (right)LightingThe strong light falling on the model’s face against a very dark background is compliant with a work painted by lamplight. Moreover, we know from his correspondence Van Gogh did paint peasants by lamplight in Nuenen cottages (Letters to Theo van Gogh: Nuenen, on or about Monday, 2 March 1885 (484); Nuenen, Thursday, 9 April 1885 (492); Nuenen, on or about Saturday, 2 May 1885 (499); Nuenen, on or about Tuesday, 14 July 1885 (515)), notably in the one of Gordina De Groot. In March 1885, the painter wrote in letter 484:
+                  At present I’m painting not just as long as there’s light, but even in the evening by lamplight in the cottages, if I can somehow make things out on my palette, in order to capture if possible something of the singular effects of lighting at night, for instance with a large shadow cast on the wall.
+                As previously described the illuminated parts of the face are characterized by higher contents in zinc white. Though, there is another important point regarding the advantages of zinc white compared with lead white: in mixtures it better allows conserving the brightness of the colors [7, 24]. One can therefore assume the preferential use of zinc white in the brightest colors was not achieved by accident but aimed at promoting the emergence of strong tonal contrasts, giving the impression of a head painted at night, by lamplight.ConclusionIn conclusion, the palette disclosed for the RMFAB’s Head of peasant incorporates lead white, zinc white, Naples yellow, at least three different iron oxide/hydroxide pigments, possibly ultramarine, vermilion, an organic red and ivory black. These pigments strictly reflect Van Gogh’ palette in Nuenen; that is to say a limited palette based on the primary colors [7, 25, 26]. An interesting outcome in respect of flesh tones is that Naples yellow and vermilion were used in the same way as for the 1885 head of the peasant woman, lying underneath Patch of Grass, 1887.The Brussels’ painting display tonal contrasts and different degrees of simultaneous color contrasts, revealing Van Gogh’s great enthusiasm for the theory of complementary colors, he had freshly discovered through Blanc’s books. The preferential use of zinc white in the illuminated parts of the face should be at least partly responsible for the impression of a head painted under artificial light. The presence of zinc white in surface layers, the bolder brushstrokes associated with, and the circulation of a same color throughout the picture, a very light green in the present case, are all technical specificities commonly encountered in Van Gogh’s later works.In regards with the forceful expression of the figure, the tiny blue dot painted on the top of the left pupil and the simultaneous color contrasts arising within the eyes, most probably play a key role in the rendered penetrating glaze. In the same way, the more visible and more vigorous brushstrokes associated with the brighter colors, reinforce the angular face of the model.
+
+                        Availability of data and materials
+
+              The datasets used and/or analysed during the current study are available from the corresponding author on reasonable request.
+            ReferencesHulsker J. The complete Van Gogh: paintings, drawings. USA: Sketches. H.N. Abrams; 1980.
+                    Google Scholar
+                De La Faille JB. The works of Vincent van Gogh: his paintings and drawings (rev., augmented and annotated ed.) ed. Weidenfeld and Nicolson, London 1970.Gogh VV. The Letters. http://vangoghletters.org/vg/.Derkert C. Theory and practice in van gogh’s dutch painting. Konsthistorisk tidskrift. J Art History. 1946;15(3–4):97–120. https://doi.org/10.1080/00233604608603418.Article
+
+                    Google Scholar
+                Hummelen I, Peres C. The painting technique of the potato eaters. The Potato eaters by Vincent van Gogh. Cahier Vincent. Zwolle: Waanders Publishers; 1993.
+                    Google Scholar
+                Van Dijk, M. Van Gogh and the laws of colour: an introduction. In: Vellekoop M, Geldof M, Hendriks E, Jansen L, de Tagle A. (eds.) Van Gogh’s Studio Practice. Mercatorfonds Series. Mercatorfonds, Brussels. 2013. pp. 216–225.Geldof M, Megens L. Van Gogh’s Dutch palette. In: Vellekoop M, Geldof M, Hendriks E, Jansen L, de Tagle A, editors. Van Gogh’s studio practice. Mercatorfonds Series. Mercatorfonds: Brussels; 2013. pp. 226–37.
+                    Google Scholar
+                Blanc C. Grammaire des Arts Décoratifs : architecture, Sculpture, Peinture. Paris: Librairie Renouard; 1867.
+                    Google Scholar
+                Chevreul M-E. De la Loi du Contraste Simultané des Couleurs et de L’assortiment des Objets Colorés. Paris: Pitois-Levrault; 1839.
+                    Google Scholar
+                Strivay D, Clar M, Rakkaa S, Hocquet F-P, Defeyt C. Development of a translation stage for in situ noninvasive analysis and high-resolution imaging. Appl Phys A. 2016;122(11):950.Article
+
+                    Google Scholar
+                Hocquet F-P, Garnir H-P, Marchal A, Clar M, Oger C, Strivay D. A remote controlled xrf system for field analysis of cultural heritage objects. X-Ray Spectrometry. 2008;37(4):304–8.Article
+    CAS
+
+                    Google Scholar
+                Hocquet F-P, del Castillo CH, Cervera Xicotencatl A, Bourgeois C, Oger C, Marchal A, Clar M, Rakkaa S, Micha E, Strivay D. Elemental 2d imaging of paintings with a mobile edxrf system. Anal Bioanal Chem. 2011;399(9):3109–16.Article
+    CAS
+
+                    Google Scholar
+                Solé VA, Papillon E, Cotte M, Walter P, Susini J. A multiplatform code for the analysis of energy-dispersive x-ray fluorescence spectra. Spectrochimica Acta Part B Atomic Spectroscopy. 2007;62(1):63–8.Article
+
+                    Google Scholar
+                Lauwers D, Hutado AG, Tanevska V, Moens L, Bersani D, Vandenabeele P. Characterisation of a portable raman spectrometer for in situ analysis of art objects. Spectrochimica Acta Part A Mol Biomol Spectroscopy. 2014;118:294–301.Article
+    CAS
+
+                    Google Scholar
+                Hendriks E, Geldof M. Van gogh’s antwerp and paris picture supports (1885–1888); reconstructing choices. Art Matters Netherlands Tech Studies Art. 2005;2:39–74.
+                    Google Scholar
+                Eastaugh N. Pigment compendium : a dictionary and optical microscopy of historical pigments. Amsterdam: Elsevier; 2004.
+                    Google Scholar
+                Dik J, Janssens K, Van Der Snickt G, van der Loeff L, Rickers K, Cotte M. Visualization of a lost painting by vincent van gogh using synchrotron radiation based x-ray fluorescence elemental mapping. Anal Chem. 2008;80(16):6436–42. https://doi.org/10.1021/ac800965g.Article
+    CAS
+
+                    Google Scholar
+                Alfeld M, Janssens K, Dik J, de Nolf W, van der Snickt G. Optimization of mobile scanning macro-xrf systems for the in situ investigation of historical paintings. J Anal At Spectrom. 2011;26:899–909. https://doi.org/10.1039/C0JA00257G.Article
+    CAS
+
+                    Google Scholar
+                Burgio L, Clark RJH. Library of ft-raman spectra of pigments, minerals, pigment media and varnishes, and supplement to existing library of raman spectra of pigments with visible excitation. Spectrochimica Acta Part A Mol Biomol Spectroscopy. 2001;57(7):1491–521. https://doi.org/10.1016/S1386-1425(00)00495-9.Article
+    CAS
+
+                    Google Scholar
+                Vellekoop M, Geldof M, Hendriks E, Jansen L, de Tagle A. Van Gogh’s studio practice., Mercatorfonds SeriesBrussels: Mercatorfonds; 2013.
+                    Google Scholar
+                Bersch J. The manufacture of mineral and Lake Pigments. London: Scott Greenwood & Co.; 1901.
+                    Google Scholar
+                Wainwright INM, Taylor JM, Harley RD. Lead Antimony Yellow. In: Feller RL, editor. Artists’ Pigments, a handbook of their history and characteristics, vol. 1. London: Archetype Publications Ltd; 1986.
+                    Google Scholar
+                Salvant J. Characterizations of chemical properties of van gogh’s painting materials : white paints. Theses, Université Pierre et Marie Curie 2012. https://tel.archives-ouvertes.fr/tel-00834371.Buxbaum G, Gerhard P. Industrial Inorganic Pigments, 3rd. edn. Wiley-VCH, Germany 2005.Hendriks E, Jansen L, Salvant J, Ravaud E, Eveno M, Menu M, Fiedler I, Geldof M, Megens L, Bommel MR, Jr C, Johnson D. A comparative study of Vincent van Gogh’s Bedroom series. In: Spring, M. (ed.) Studying Old Master Paintings: technology and practice. Archetype Publications Ltd, 2011. pp. 237–243.Hendriks E, Geldof M. Van Gogh’s working practice: a technical study’. In: Hendriks E, van Tilborgh L, editors. Vincent Van Gogh Paintings 2: Antwerp & Paris, 1885–1888. London: Lund Humphries Publishers Ltd; 2011. p. 90–143.
+                    Google Scholar
+                Download referencesAcknowledgementsThe authors sincerely thank Michel Draguet, General Director of the RMFAB for his commitment that greatly assisted this research. The authors would like also to express their gratitude to Ludovic Godfrin, Modern painting collection keeper at the RMFAB, for his technical assistance.Author informationAuthors and AffiliationsUR Art, Archéologie, Patrimoine, Université de Liège, Liège, BelgiumCatherine Defeyt & David StrivayRoyal Museums of Fine-Arts of Belgium, Brussels, BelgiumCatherine Defeyt, Dominique Marechal & Francisca VandepitteAuthorsCatherine DefeytView author publicationsSearch author on:PubMed Google ScholarDominique MarechalView author publicationsSearch author on:PubMed Google ScholarFrancisca VandepitteView author publicationsSearch author on:PubMed Google ScholarDavid StrivayView author publicationsSearch author on:PubMed Google ScholarContributionsCD and DS have realized the in situ measurements (imaging, XRF and Raman), CD, DM, DS and FV have interpreted the results of the analysis. All authors read and approved the final manuscript.Corresponding authorCorrespondence to
+                Catherine Defeyt.Ethics declarations
+
+                Competing interests
+                The authors declare that they have no competing interests.
+
+                Funding
+                The authors acknowledge support from the Belgian Science Policy Office (BELSPO, Brussels) through the FED-tWIN project Face to Face (FED-tWIN2019-prf060).
+
+            Additional informationPublisher's NoteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Rights and permissions
+                Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.
+              Reprints and permissionsAbout this articleCite this articleDefeyt, C., Marechal, D., Vandepitte, F. et al. Survey on Van Gogh’s early painting technique through the non-invasive and multi analytical study of Head of peasant.
+                    Herit Sci 8, 104 (2020). https://doi.org/10.1186/s40494-020-00445-5Download citationReceived: 17 June 2020Accepted: 02 October 2020Published: 22 October 2020Version of record: 22 October 2020DOI: https://doi.org/10.1186/s40494-020-00445-5Share this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy shareable link to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsVan GoghPaintingNuenenMA-XRFTechnical art history
+
+                Download PDF
+
+            Advertisement
+
+                Explore content
+
+                                    Research articles
+
+                                    Reviews & Analysis
+
+                                    News & Comment
+
+                                    Collections
+
+                            Sign up for alerts
+
+                                RSS feed
+
+                    About the journal
+
+                                    Aims & Scope
+
+                                    Journal Information
+
+                                    Editors
+
+                                    Open Access Fees and Funding
+
+                                    Contact
+
+                                    Content Types
+
+                                    Calls for Papers
+
+                                    Editorial Policies
+
+                                    Journal Rebrand
+
+                                    Journal Metrics
+
+                    Publish with us
+
+                                    For Authors and Referees
+
+                                    Language editing services
+
+                                Open access funding
+
+                                Submit manuscript
+
+        Search
+
+            Search articles by subject, keyword or author
+
+                        Show results from
+
+                                    All journals
+                                    This journal
+
+                        Search
+
+                Advanced search
+
+        Quick links
+
+            Explore articles by subject
+            Find a job
+            Guide to authors
+            Editorial policies
+
+                        npj Heritage Science
+
+                    (npj Herit. Sci.)
+
+            ISSN 3059-3220 (online)
+
+    nature.com footer links
+
+                About Nature Portfolio
+
+                    About us
+                    Press releases
+                    Press office
+                    Contact us
+
+                Discover content
+
+                    Journals A-Z
+                    Articles by subject
+                    protocols.io
+                    Nature Index
+
+                Publishing policies
+
+                    Nature portfolio policies
+                    Open access
+
+                Author & Researcher services
+
+                    Reprints & permissions
+                    Research data
+                    Language editing
+                    Scientific editing
+                    Nature Masterclasses
+                    Research Solutions
+
+                Libraries & institutions
+
+                    Librarian service & tools
+                    Librarian portal
+                    Open research
+                    Recommend to library
+
+                Advertising & partnerships
+
+                    Advertising
+                    Partnerships & Services
+                    Media kits
+
+                    Branded
+                        content
+
+                Professional development
+
+                    Nature Awards
+                    Nature Careers
+                    Nature
+                        Conferences
+
+                Regional websites
+
+                    Nature Africa
+                    Nature China
+                    Nature India
+                    Nature Japan
+                    Nature Middle East
+
+            Privacy
+                Policy
+            Use
+                of cookies
+
+                Your privacy choices/Manage cookies
+
+            Legal
+                notice
+            Accessibility
+                statement
+            Terms & Conditions
+            Your US state privacy rights
+
+                Cancel
+                    contracts here
+
+                Withdrawal from contracts here
+
+    © 2026 Springer Nature Limited
+
+            Close banner
+
+        Close
+
+                    Sign up for the Nature Briefing newsletter — what matters in science, free to your inbox daily.
+
+                        Email address
+
+                            Sign up
+
+                            I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy.
+
+            Close banner
+
+        Close
+
+            Get the most important science stories of the day, free in your inbox.
+            Sign up for Nature Briefing

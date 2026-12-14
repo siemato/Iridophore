@@ -1,0 +1,9750 @@
+Tech 3325
+METHODS FOR THE MEASUREMENT
+OF THE PERFORMANCE OF STUDIO
+MONITORS
+
+SOURCE: VIDEO SYSTEMS
+
+Version 2.0
+
+Geneva
+January 2022
+
+This page is intentionally left blank
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Contents
+Introduction ......................................................................................................... 6
+1.
+
+Procedures ................................................................................................. 8
+1.1
+
+Measurement conditions and precautions .......................................................................8
+
+1.1.1
+
+Suitable measuring techniques.................................................................................... 8
+
+1.1.2
+
+Spectroradiometry .................................................................................................. 9
+
+1.1.3
+
+Measurement points .............................................................................................. 10
+
+1.1.4
+
+Measurement conditions ......................................................................................... 10
+
+1.1.5
+
+Measurement precautions ....................................................................................... 11
+
+2.
+
+Measurements for HDTV SDR Displays .............................................................. 12
+2.1
+
+Test patterns SDR .................................................................................................. 12
+
+2.2
+
+Luminance range ................................................................................................... 15
+
+2.2.1
+
+White level ........................................................................................................ 15
+
+2.2.2
+
+Super white level ................................................................................................. 15
+
+2.2.3
+
+Black level ......................................................................................................... 15
+
+2.3
+
+Contrast ratio ..................................................................................................... 16
+
+2.3.1
+
+Simultaneous display contrast .................................................................................. 16
+
+2.3.2
+
+Full screen contrast .............................................................................................. 17
+
+2.4
+
+Electro-Optical Transfer Function .............................................................................. 19
+
+2.4.1
+
+Measurement procedure ......................................................................................... 19
+
+2.4.2
+
+Presentation of the measurement results ..................................................................... 20
+
+2.5
+
+Grey scale reproduction .......................................................................................... 20
+
+2.5.1
+
+Measurement conditions ......................................................................................... 20
+
+2.5.2
+
+Presentation of the measurement results ..................................................................... 21
+
+2.6
+
+Colour gamut and colour reproduction ........................................................................ 22
+
+2.6.1
+
+Measurement conditions ......................................................................................... 22
+
+2.6.2
+
+Presentation of the measurement results ..................................................................... 24
+
+2.7
+
+Colour temperature and uniformity ............................................................................ 27
+
+2.7.1
+
+Definition of uniformity ......................................................................................... 27
+
+2.7.2
+
+Measurement conditions – colour temperature ............................................................... 27
+
+2.7.3
+
+Presentation of the measurement results – colour temperature ........................................... 28
+
+2.7.4
+
+Measurement procedure – luminance large area uniformity ................................................ 28
+
+2.7.5
+
+Presentation of the luminance large area uniformity measurement result ............................... 29
+
+2.7.6
+
+Measurement procedure - luminance small area uniformity ................................................ 30
+
+2.8
+
+Viewing-angle dependency ....................................................................................... 31
+
+2.8.1
+
+Measurement conditions ......................................................................................... 31
+
+2.8.2
+
+Presentation of the measurement results ..................................................................... 32
+
+2.9
+
+Motion artefacts.................................................................................................... 32
+
+3
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+2.10
+
+Screen resolution .................................................................................................. 32
+
+2.11
+
+Image scaling, de-interlacing and overscan ................................................................... 34
+
+2.12
+
+Delay time .......................................................................................................... 35
+
+2.13
+
+Mura (imperfections in LCD, LED and OLED panels) ......................................................... 36
+
+2.14
+
+Stability .............................................................................................................. 36
+
+2.15
+
+Pixel defects ........................................................................................................ 36
+
+2.16
+
+Ringing and handling of under- and over-shoots ............................................................. 37
+
+2.17
+
+Treatment of illegal signals ...................................................................................... 37
+
+2.18
+
+Image sticking (long-term after-image)........................................................................ 37
+
+2.19
+
+Signal interfaces ................................................................................................... 37
+
+2.20
+
+Acoustic Noise ...................................................................................................... 37
+
+2.21
+
+Crosstalk and Streaking ........................................................................................... 38
+
+3
+
+Measurements for HDR and WCG Displays ......................................................... 39
+3.1 Test patterns for HDR and WCG ...................................................................................... 39
+3.2
+
+Luminance range ................................................................................................... 42
+
+3.2.1
+
+White level ........................................................................................................ 42
+
+3.2.2
+
+Super white level and overrange code values ................................................................. 42
+
+3.2.3
+
+Black level ......................................................................................................... 43
+
+3.3
+
+Contrast ratio ....................................................................................................... 43
+
+3.3.1
+
+Simultaneous display contrast .................................................................................. 44
+
+3.3.2
+
+Full screen contrast .............................................................................................. 44
+
+3.4
+
+Electro-Optical Transfer Function .............................................................................. 46
+
+3.4.1
+
+Measurement procedure ......................................................................................... 46
+
+3.4.2
+
+Presentation of the measurement results ..................................................................... 47
+
+3.5
+
+Grey scale reproduction .......................................................................................... 48
+
+3.5.1
+
+Measurement conditions ......................................................................................... 48
+
+3.5.2
+
+Presentation of the measurement results ..................................................................... 49
+
+3.6
+
+Colour gamut and colour reproduction ........................................................................ 50
+
+3.6.1
+
+Measurement conditions ......................................................................................... 50
+
+3.6.2
+
+Presentation of the measurement results ..................................................................... 56
+
+3.7
+
+Colour temperature and uniformity ............................................................................ 61
+
+3.7.1
+
+Definition of uniformity ......................................................................................... 61
+
+3.7.2
+
+Measurement conditions – colour temperature ............................................................... 61
+
+3.7.3
+
+Presentation of the Measurement results for colour temperature ........................................ 62
+
+3.7.4
+
+Measurement procedure: Luminance large area uniformity ................................................ 62
+
+3.7.5
+
+Measurement procedure: Luminance small area uniformity ................................................ 64
+
+3.8
+
+Viewing-angle dependency ....................................................................................... 64
+
+3.9
+
+Motion artefacts ................................................................................................... 64
+
+3.10
+
+Screen resolution .................................................................................................. 65
+
+3.11
+
+Image scaling and overscan ...................................................................................... 65
+
+3.12
+
+Delay time .......................................................................................................... 65
+
+3.13
+
+Mura (imperfections in LCD, LED and OLED panels) ......................................................... 66
+
+3.14
+
+Stability .............................................................................................................. 66
+
+4
+
+Tech 3325 v2.0
+
+4.
+
+Performance Measurement of Studio Monitors
+
+3.15
+
+Pixel defects ........................................................................................................ 66
+
+3.16
+
+Ringing and handling of under- and over-shoots ............................................................. 67
+
+3.17
+
+Treatment of illegal signals ...................................................................................... 67
+
+3.18
+
+Image sticking (long-term after-image) ........................................................................ 67
+
+3.19
+
+Signal interfaces ................................................................................................... 67
+
+3.20
+
+Acoustic Noise ...................................................................................................... 67
+
+3.21
+
+Crosstalk and Streaking ........................................................................................... 67
+
+References ............................................................................................... 69
+
+Annex 1: Calculation procedures for Electro-Optical Transfer Function ............................. 70
+Annex 2: Calculation procedures for Chromaticities ..................................................... 71
+Annex 3: How the Code Values for test patterns were calculated .................................... 73
+Annex 4: Matrix to convert between BT.709 and BT.2020 .............................................. 87
+Annex 5: Optional HDR test colours .......................................................................... 90
+
+Acknowledgements
+Although this document is the result of much collaborative work within the EBU’s Video Systems
+group, it would not have seen the light of day without the skill and dedication of Dagmar Driesnack,
+Richard Salmon, and Birgit Schmidt-Sodingen, who we gratefully thank for their contributions.
+
+5
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Methods for the Measurement
+of the performance of
+Studio Monitors
+EBU Committee
+
+First Issued
+
+Revised
+
+TC
+
+2008
+
+2022
+
+Re-issued
+
+Keywords: Professional Video Monitor, Performance Measurement, SDR, HDR, HLG, PQ
+
+Introduction
+For the purposes of specifying and assessing the performance of a television picture monitor, it is
+necessary to measure or otherwise identify its key characteristics.
+This document describes measurement methods and procedures for High Definition and Ultra-HighDefinition1 video monitors used in broadcast environments2. The measurement methods and
+procedures are independent of the classification of video monitors, and their application areas in
+television production. § 2 deals with Standard Dynamic Range (SDR) displays, while § 3 is dedicated
+to High Dynamic Range (HDR) displays.
+This document addresses professional HDR video monitors and as such expects the display under test
+to ignore any associated metadata used to adjust the visual appearance of the image. Trade names
+used for such metadata include HDR10, HDR10+, Dolby Vision and SL-HDR. It is acceptable for
+monitors to switch transfer function based on payload signalling in e.g., SDI or SMPTE ST-2110.
+This document defines test patterns and usage descriptions to allow testing of reference monitors as
+defined in Tech 3320 v4.1 [1]. EBU Members or other measurement organisations may decide to only
+undertake a subset of these tests, however:
+1. Any report produced shall describe the limitations of the testing, including any tests not
+undertaken;
+2. A limited test shall not be used to assign EBU Grade status to a product.
+Warning: Some of the tests described in this document carry with them the possibility of
+damage to the equipment being tested. Users should seek confirmation from
+manufacturers that they consent to these tests being applied to their products. The
+EBU accepts no responsibility should any test cause damage to equipment, regardless
+of the testing method (this includes image retention).
+Modern monitors have been known to display image retention artefacts, especially where large
+contrast ratios are encountered. To reduce the risks of such artefacts the length of time that test
+images are displayed should be limited and a resetting image of mid grey or random noise should be
+used. Suggested durations for the use of such images are provided in Table 1.
+
+1 A glossary of commonly (mis)used UHDTV terminology is available at: https://tech.ebu.ch/uhdtv/glossary
+2 Procedures for Standard Definition can be found in EBU Tech 3325, version 1.0 (September 2008).
+
+6
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+Table 1: Suggested test and ‘reset’ image display durations
+to help reduce the risk of image retention.
+
+Monitor Type
+
+Maximum Test Image Display
+
+Minimum "Resetting" Image Display
+
+HDR
+
+2 mins
+
+1 min
+
+SDR
+
+5 mins
+
+1 min
+
+Signal level definitions as defined and restricted by the SDI interface:
+“Peak White” for a 10-bit digital video signal (nominal video range) is code value (CV) 940 for the
+digital luma level and 512 for the digital chroma level (i.e., R=G=B=940).
+“Super White” (109% white), for a 10-bit digital video signal (nominal video range), is 1019 for the
+luma level and 512 for the chroma level (i.e., R=G=B=1019).
+Black level is a 10-bit digital signal level of 64 for the luma and of 512 for the chroma
+(i.e., R=G=B=64).
+50% signal level is defined in 10-bit digital representation as luma 502, chroma 512 (or R=G=B=502).
+Further signal level definitions are given in EBU R 103 [2].
+Checking two sample interleave connections
+When two sample Interleave is used, EBU Tech 3373 [3] should be used to ensure that the quad 3GSDI cabling has been connected correctly.
+Expected monitor output
+The expected values of L, u’ and v’ in this publication have been calculated from the 10-bit quantized
+D’Y, D’CB, D’CR code values, with high accuracy (see Annex 3 for the details). The expected values have
+subsequently been rounded to 3 (for L) and 4 (for u’, v’) decimal places, in line with the measurement
+accuracy of commonly used spectroradiometers.
+The quantized nature of the code values and the rounding of the expected L, u’, and v’ mean the
+expected values may not be the same as the ideal values. Also note that due to the rounding alone,
+the L, u’, v’ values may not be accurate enough to make the reverse calculation result in the original
+D’Y, D’CB, D’CR. Finally note the expected L, u’, v’ may differ from the previous version of this
+publication because of differences in the accuracy used for the calculations and representation.
+8-bit signal generators
+If an 8-bit signal generator is used to perform measurements, the target values of L, u’ and v’ need
+to be recalculated, as they generally will differ from the values calculated from 10-bit quantized D’Y,
+D’CB, D’CR. Where an 8-bit generator is used, this must be shown in the measurement report.
+Note that luminance ramps must always be used in at least 10-bits.
+
+7
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 1: Signal level definitions according to EBU R 103
+
+1.
+
+Procedures
+
+1.1
+
+Measurement conditions and precautions
+
+Several methods have been developed for the measurement of a light source. It is sufficient to select
+suitable methods that can be applied to the particular characteristics of a picture monitor that has
+a discontinuous light output by reason of the scanning process and the nature of the spectral and
+temporal characteristics of the phosphor or other light source.
+
+Figure 2: The main steps of a chromaticity coordinates measurement procedure
+
+1.1.1
+
+Suitable measuring techniques
+
+All techniques involve measuring, wavelength-by-wavelength (λ), the light energy coming from the
+monitor. The spectral power distribution thus obtained (Pi), may be converted to tristimulus values
+8
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+by multiplying it by each of the colour matching functions (𝑥¯, 𝑦¯, 𝑧¯) in turn and integrating the resultant
+curves. Chromaticity coordinates may then be obtained by normalisation.
+The colour matching functions, representing the amount of each CIE XYZ primary required to match
+the individual wavelengths in the colour under test are shown in Figure 1. They are the results of
+measurement of the colour vision of numbers of observers by Wright and others before 1931 and were
+accepted by the CIE as the definition of the CIE 2°Standard Observer; they are thus uniquely defined
+and provide the only basis for an objective measurement system.
+In recent years spectroradiometers have been preferred for this work. If a Tristimulus Meter is used,
+one should be certain that the meter is accurate enough to measure the device under test.
+
+Figure 3: The colour matching functions (1931 2° Standard Observer).
+
+1.1.2
+
+Spectroradiometry
+
+Spectroradiometric equipment comprises a means of measuring the light energy, wavelength by
+wavelength, across the whole spectral range and a data processor which calculates the tristimulus
+values by multiplication of this spectrum with the colour matching functions and then integration.
+Thus, provided that the bandwidth of the wavelength-scanning device is accurately controlled, and
+its gain characteristic is known, accurate results are obtained.
+Two variations of the spectroradiometric method are now available. Simultaneous measurement uses
+a spectrum splitter and an assigned sensing cell for each wavelength. The wavelength scanning
+method uses one sensing cell at the output of a scanning spectrum splitter (monochromator).
+9
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Either method will produce the spectral radiance, Pi, of the colour. This should be measured over
+the visual part of the spectrum; 380 to 780 nm is a typical range. The instrument’s calibration must
+be traceable to a standards bureau. Tristimulus values are then derived by multiplication and
+integration as described above, using data values of the appropriate colour matching functions
+tabulated by the CIE:
+780
+
+𝑋=∫
+380
+
+780
+
+𝑃𝜆 .𝑥¯𝜆 .𝑑𝜆
+
+𝑌=∫
+380
+
+780
+
+𝑃𝜆 .𝑦¯𝜆 .𝑑𝜆
+
+𝑍=∫
+380
+
+𝑃𝜆 .𝑧¯𝜆 .𝑑𝜆
+
+When measuring narrowband light sources, using a spectroradiometer with proper spectral resolution
+and spectral bandwidth (5 nm or less is recommended for LEDs3) is of critical importance to limit the
+measurement errors.
+
+1.1.3
+
+Measurement points
+
+Measurements are made at standardised positions within the screen area defined in terms of screen
+height and width; these are indicated in Figure 4.
+Depending on the measurement, a subset of these measurement points can be defined.
+Coordinates
+(rel. to screen centre)
+Measuring Point
+
+w
+
+h
+
+1 (screen centre)
+
+0
+
+0
+
+2 and 5
+
+0
+
+±0.4 H
+
+9 and 12
+
+±0.4 W
+
+0
+
+3, 4, 6 and 7
+
+±0.2 W
+
+±0.2 H
+
+8, 10, 11 and 13
+
+±0.4 W
+
+±0.4 H
+
+Area of measurement should not be greater
+than a circle of diameter 0.1 H
+
+Figure 4: Measurement points within the screen
+
+1.1.4
+
+Measurement conditions
+
+To ensure absolute and repeatable measurements, the following conditions should be observed:
+•
+
+Measurements should be made in a darkened room (VESA FPDM2 [4] specifies this as less than
+0.01 lux room brightness).
+
+•
+
+Measurement distance is recommended to be according to the spatial resolution of the patterns
+(e.g., 3 times picture height for 1080p or 1.5x picture height for 2160p). It must be arranged
+such that the measurement window of the measuring device is entirely within the measurement
+patch on the display.
+
+•
+
+Except in the case of viewing angle, the measurements should be made perpendicular to the
+surface of the display.
+
+•
+
+Tests should be undertaken in such an order that minimizes the requirement to move the probe.
+This is not necessarily the order in which the tests are described in this publication.
+
+•
+
+The display should be placed away from surfaces that might reflect light into the measuring
+
+3 See: Obtaining Spectral Data for Colorimetry, 2003, Ohno, Yoshi, NIST
+
+10
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+equipment.
+•
+
+Equipment indicator lamps etc. should be shielded from the measuring equipment.
+
+•
+
+The monitor must be allowed to warm up until stability is achieved in accordance with the
+manufacturer’s instructions. If a manufacturer recommends a particular type of input signal be
+applied during this warm-up period, this should be used. Otherwise, a grey signal that gives a
+luminance of approximately 15 cd/m2 should be used.
+
+•
+
+For SDR, the monitor should be set for a peak white of 100 cd/m2 and adjusted in accordance
+with the manufacturer’s procedures for the white colour temperature for D65. The full image
+area should be visible (i.e., no overscan).
+
+•
+
+For HDR, the monitor should be set for a nominal peak white of at least 1000 cd/m2 for Grade 1
+and at least 600 cd/m2 for Grade 2 and 3 and adjusted to the manufacturer’s procedures for the
+white colour temperature for D65 using the EBU test pattern supplied (EBU_1 for narrow range
+and EBU_2 for full range). The full image area should be visible (i.e., no overscan).
+
+•
+
+For measurements of simultaneous display contrast (sections 2.3.1 and 3.3.1) the display should
+be set up in reference/professional viewing conditions, rather than the darkened room used for
+other tests, as specified for SDR viewing in ITU-R BT.2035 [5] and for HDR in ITU-R BT.2100 [6].
+The black level should be set on the monitor using a PLUGE test signal such as that specified in
+ITU-R BT.814-4 [7].
+
+1.1.5
+
+Measurement precautions
+
+There are several precautions that should be considered. These relate mainly to the characteristics
+of the measuring equipment used.
+•
+
+The instrument optical axis should be normal to the surface of the display. Small deviations are
+probably not significant since most detectors use integrating apertures or diffusers.
+
+•
+
+The instrument entrance aperture should be fully illuminated to prevent uneven illumination of
+the sensor(s).
+
+•
+
+For flat panel displays, with potentially large variations in light output with viewing angle, only
+equipment using relay optics can be used, rather than meters which sit on the surface of the
+screen.
+
+•
+
+The detector temporal performance must be linear. Due to the different ways in which
+different display technologies create luminance levels in time and the limited area of
+measurement, the detector may not be continuously illuminated by a constant light level. The
+temporal performance and integration characteristics must be linear and peak excitation must
+not cause overloading.
+
+•
+
+Precautions must be taken to avoid the effects of veiling glare. VESA FPDM2 A101 [4] describes
+this in detail. The simplest method is to mask the area surrounding the measurement point with
+a flat, velvet-covered card. If this might affect the temperature of the screen surface by
+preventing natural cooling, then a gloss-black frustum (cone) of 45° should be used.
+
+•
+
+Spectroradiometer slit and incremental wavelength must match each other. The slit widths
+define the effective “bandwidth” and aperture shape of the radiometer; these must match the
+incremental wavelength to resolve spectral emissions optimally. A pre–run should be performed
+
+11
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+to determine peak response and to ensure that overloading does not occur.
+
+Figure 5: Arrangement of measuring instrument and frustum to avoid veiling glare
+•
+
+Noise and zero levels should be checked. Detector sensitivity should be such that noise levels
+are not significant. Extraneous light can contribute to noise in the detected signal. Zero levels
+can be affected by electrical offsets and detector dark–current; these should be allowed for.
+
+•
+
+Repeatability of measurements should be checked, and measures such as averaging several
+readings used if found not to be repeatable enough for the required accuracy of the
+measurement.
+
+2.
+
+Measurements for HDTV SDR Displays
+
+2.1
+
+Test patterns SDR
+
+When performing measurements of a device under test, the correct set of test patterns for the
+monitor’s operating setting shall be used.
+Coordinates
+(rel. to screen centre)
+Measuring Point
+
+w
+
+h
+
+1 (screen centre)
+
+0
+
+0
+
+2 and 5
+
+0
+
+±0.4 H
+
+9 and 12
+
+±0.4 W
+
+0
+
+Each patch is a square of dimension
+H/7.5 (13.13% H)
+
+Figure 6: Test pattern EBU_1, Black, white and simultaneous contrast
+Test pattern EBU_1 (see Figure 6) consists of a peak white level patch surrounded by four black level
+patches, all set against a background of 50% grey signal. The digital references for these levels are
+defined in the preamble.
+
+12
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Test pattern EBU_2 is the same as pattern 1, except that the white patch is now 109% “Super white”.
+The pattern includes text to indicate this.
+
+Test pattern EBU_3-xx provides white patches at all 13 test points defined in Figure 7 on a black
+frame. A set of 13 patterns (pattern 3-1 to 3-13) illuminates each individual patch in turn. Pattern
+EBU_3-black is a completely black image. Pattern EBU_3-white is a completely (100%) white frame.
+
+Coordinates
+(rel. to screen centre)
+Measuring Point
+
+w
+
+h
+
+1 (screen centre)
+
+0
+
+0
+
+2 and 5
+
+0
+
+±0.4 H
+
+9 and 12
+
+±0.4 W
+
+0
+
+3, 4, 6 and 7
+
+±0.2 W
+
+±0.2 H
+
+8, 10, 11 and 13
+
+±0.4 W
+
+±0.4 H
+
+Each patch is a square of dimension
+H/7.5 (13.13% H)
+
+Figure 7: Test patterns EBU_3-1 to EBU_3-13
+Test patterns EBU_3-1_4, EBU_3-1_10, EBU_3-1_25 and EBU_3-1_81 are versions of EBU_3-1 but
+with the white patch occupying respectively 4%, 10%, 25% and 81% of the screen area.
+
+Test patterns EBU_4-xx are similar to EBU_3-1 but with the patches having the grey-scale values set
+out in Table 5: Luma levels of grey-scale test patches. Pattern EBU_4-1 is the same as EBU_3-black.
+Pattern EBU_4-19 is the same as EBU_3-1. Pattern EBU_4-20 has the patch at 109% white.
+
+13
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Test pattern EBU_5-xx is a series of patterns based on pattern EBU_3-1 but with the primaries red,
+green, blue and the 15 EBU test colours. These are patterns EBU_5-red_BT709SDR,
+EBU_5-green_BT709SDR and EBU_5-blue_BT709SDR, and EBU_5-1_BT709SDR to EBU_5-15_BT709SDR.
+The definitions of the colours are listed in Table 7.
+
+Test sequence EBU_6 is scrolling text, both horizontally and vertically, at a variety of motion rates.
+Test pattern EBU_7 is designed to enable a visual evaluation of various elements of monitor
+performance including fine gradations of colour, overscan, and filtering/scaling performance
+including filtering between YCbCr and RGB.
+
+Figure 8: Test pattern EBU_7
+Test sequence EBU_8 (interlace formats only) includes moving zone plates designed to indicate
+whether a display can indicate incorrect field order.
+Test sequences EBU_9-top and EBU_9-centre provide a 5-line flash in a single field for determining
+delay.
+Test pattern EBU_10 has a series of horizontal and vertical transitions between white, black and
+mid-grey, conditioned by the appropriate channel filter.
+Test pattern EBU_11 includes a ramp of luma from sub-black to super-white, with similar ramps for
+each chroma signal superimposed on it.
+Test pattern EBU_12-grey is a flat 50% grey frame. Test pattern 12-burn has 90% grey on the lefthand side of the screen and 10% grey on the right with a gentle transition at the join.
+These test patterns are available online, see: tech.ebu.ch/publications/tech3325-testpatterns
+
+14
+
+Tech 3325 v2.0
+
+2.2
+
+Performance Measurement of Studio Monitors
+
+Luminance range
+
+White level is set to 100 cd/m2 for SDR Grade 1, 200 cd/m2 for SDR Grade 2, and 250 cd/m² or more
+for SDR Grade 3. Black level is set using the PLUGE test signal. During the adjustment, it should be
+checked whether the sub-black of the PLUGE test signal is observable. (Note: it is not considered
+acceptable for a monitor acting as a measurement tool to electronically clip the sub-black signal).
+
+2.2.1
+
+White level
+
+The monitor is set to display Test pattern EBU_1 (Figure 6).
+Measurement point: 1 in Figure 4.
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer.
+
+Measurements are made to establish that the monitor can meet the specifications set out in EBU
+Tech 3320, and these results are reported in a table such as Table 2.
+
+2.2.2
+
+Super white level
+
+This is measured using Test pattern EBU_2, ensuring that super white can be correctly displayed over
+the range of settings described above to produce the required range of “peak white” levels.
+
+Table 2: White level measurements results (example)
+Grade
+
+Grade 1A
+
+Luminance Settings
+
+100 cd/m2
+
+Grade
+
+Grade 1B & 2
+
+Luminance Settings
+
+200 cd/m2
+
+Grade
+
+Grade 3
+
+Luminance Settings
+
+up to 400 cd/m2
+
+Measuring
+
+White
+
+109%
+
+EBU_1
+
+EBU_2
+
+99.1 cd/m²
+
+120.0 cd/m²
+
+pattern
+Luminance
+
+2.2.3
+•
+
+Black level
+
+The monitor displays Test pattern EBU_3-black.
+
+Measurement points: 2, 5, 9 and 12 in Figure 4
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer
+
+15
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Measurement result:
+Table 3: Black level measurements results (example)
+Measuring
+
+Black
+-pattern
+
+-point
+
+2.3
+
+1
+
+2
+
+0.1333 cd/m²
+
+5
+
+0.1222 cd/m²
+
+9
+
+0.1444 cd/m²
+
+12
+
+0.1666 cd/m²
+
+Average
+
+0.142 cd/m²
+
+Measurement tool:
+
+e.g., tristimulus meter,
+average of 5 readings
+
+Sub-black can be made visible:
+
+yes
+
+Contrast ratio
+
+The contrast of a display can be defined as follows:
+𝐶=
+
+𝐿max
+𝐿min
+
+Where Lmax is the luminance reproduced with peak white and L min that reproduced with black.
+Assuming that black level has been set correctly, then in a darkened room L min may be zero with no
+signal and hence contrast could theoretically be infinite. However, in the presence of ambient
+lighting, inaccurately set black level, or due to limitations of the display technology, Lmin will be nonzero thus giving rise to a wide range of values for contrast.
+Clearly, the use of separate white and black signals for the measurement of L max and Lmin can result
+in many different values for contrast, and therefore contrast must be calculated using measurements
+of white and black from within only one test. The simultaneous display contrast thus derived may
+contain an element of flare due to the presence of peak white and, again, the result will depend on
+the nature of the test signal and the way the display was set up. It is however considered a realistic
+measure of contrast under real viewing conditions for real picture content.
+For measurement conditions see § 1.1.4.
+Note:
+
+2.3.1
+
+In practice, panning and tilting of the spectroradiometer can be used as a simpler
+way of doing the contrast-measurement, but it is not the official method. If the
+values are close to the extremes of the allowable range, one could imagine
+undertaking a perpendicular measurement. This should be done after other
+measurements to prevent the possibility of the calibration of the spectroradiometer
+being affected by being moved.
+
+Simultaneous display contrast
+
+A suitable test signal for contrast measurement is Test pattern EBU_1.
+For this test, the measurement must be made under professional/operational viewing conditions, and
+the display set up with a PLUGE test signal specifically for this one measurement, as indicated in
+§ 1.1.4.
+
+16
+
+Tech 3325 v2.0
+Note:
+
+2.3.2
+
+Performance Measurement of Studio Monitors
+
+The measurement method is equivalent in result (if not in detail of calculation order
+and viewing conditions) to ITU-R BT.815-1 [8].
+
+Full screen contrast
+
+Suitable test signals for full screen contrast measurement are:
+•
+
+Test pattern EBU_3-1 i.e., a peak (100%) white patch occupying 1% of the screen area in the
+centre of a black screen.
+
+•
+
+A completely black screen, test pattern EBU_3-black, (with the set switched on and set up as
+for the other measurements) in a dark room.
+
+Further test patterns (patterns EBU_3-1_04, EBU_3-1_25 and EBU_3-1_81), with the white patch
+occupying a larger percentage of the screen area. IEC 60107-1:1997 7.1.4 [9] describes a peak
+luminance (SDR) measurement (and hence contrast) using input signals displaying different window
+sizes (1%, 4%, 25%, 81%) of white area.
+The black level Lmin should be the mean of measurements made of the five positions (1, 2, 9, 5, 12),
+the white level Lmax should be measured in the central position (1).
+"Full screen (1% patch) contrast" is defined as the ratio between the luminance of the screen when
+displaying peak white on 1% of the screen area, and the luminance measured when displaying full
+screen black.
+If a display is found to exhibit a fall-off in peak luminance with the size of the white patch, then 4%,
+25% and 81% contrast measurements should also be made. “Full screen (x% patch) contrast” is defined
+as the ratio between the luminance of the screen when displaying x% area patch of white and when
+displaying full screen black level measured in a completely dark room.
+Note:
+
+The measurement must be performed in a completely dark room. Before making
+these measurements, white is set at 100 cd/m2 for SDR or the peak luminance the
+display is capable of, and black level is set using PLUGE.
+
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer.
+
+17
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Measurement result SDR:
+Table 4: Contrast ratio measurement results (example)
+Measuring
+
+Simultaneous Display Contrast
+
+pattern
+
+Full Screen Contrast
+
+White
+
+Black
+
+Contrast
+
+White
+
+Black
+
+Contrast
+
+1
+
+1
+
+CS
+
+4-19
+
+3-black
+
+CF
+
+1
+
+99.090
+
+[cd/m2]
+
+99.617
+
+[cd/m2]
+
+2
+
+[cd/m2]
+
+[cd/m2]
+
+0.11971
+
+point
+
+5
+
+475
+
+0.10908
+
+9
+
+0.16042
+
+12
+
+0.15297
+
+Average
+
+99.090
+
+0.209
+
+Measurement
+tool:
+
+99.617
+
+735
+
+0.13555
+
+e.g., xyz tristimulus meter, average of 5 readings
+
+
+Simultaneous Display Contrast
+
+White
+
+Black
+
+cv 940
+
+cv 64
+
+Full Screen Contrast
+
+Contrast
+
+White
+
+Black
+
+cv 940
+
+cv 64
+
+CS
+
+99.090
+
+0.209
+
+2
+
+2
+
+[cd/m ]
+
+475
+
+Contrast
+
+109% White
+‘Super White’
+
+cv 1019
+CF
+
+99.617
+
+0.13555
+
+2
+
+2
+
+[cd/m ]
+
+[cd/m ]
+
+[cd/m ]
+
+(cv = “code value”)
+
+LW
+
+LB
+
+735
+
+120.024
+[cd/m2]
+
+Desired value: 99.330 cd/m²
+
+Full screen contrast fall-off luminance
+Pattern size Luminance
+Pattern no.
+(% of screen)
+(cd/m2)
+3-1-1
+1
+99.362
+3-1-4
+4
+99.723
+3-1-25
+25
+99.666
+3-1-81
+81
+99.664
+
+Figure 9: Luminance measurement vs. patch size measurement results (example)
+
+18
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+2.4
+
+Electro-Optical Transfer Function
+
+2.4.1
+
+Measurement procedure
+
+For this measurement it is essential that the measurement conditions described in § 2.2 are correctly
+set.
+When measuring the transfer function, it is required to measure the light output level over the
+complete nominal range between black (digital luma signal level of 64 in 10-bit digital representation
+and 512 for chroma), and peak white (digital luma signal level of 940 in 10-representation and 512
+for chroma).
+Testers should note that although u’v’ are not used for this test, they are required for later tests.
+The test inputs (Test patterns EBU_4-1 to EBU_4-19) are a series of test patches in measurement
+position 1 (Figure 4) in the centre of an otherwise black frame. The patch is a square of dimension
+H/7.5 (13.13% of picture height, H) having levels disposed between digital luma levels 64 and 940,
+such that there is an equal interval between each, except near black and white, according to the
+table below:
+Table 5: Luma levels of grey-scale test patches
+Grey-scale
+Measurement
+Number
+
+Luma level in 10-bit
+
+Grey-scale
+Measurement
+Number
+
+Luma level in 10-bit
+
+1
+
+64
+
+11
+
+554
+
+2
+
+86
+
+12
+
+606
+
+3
+
+138
+
+13
+
+658
+
+4
+
+190
+
+14
+
+710
+
+5
+
+242
+
+15
+
+762
+
+6
+
+294
+
+16
+
+814
+
+7
+
+346
+
+17
+
+866
+
+8
+
+398
+
+18
+
+918
+
+9
+
+450
+
+19
+
+940
+
+10
+
+502
+
+20
+
+1019
+
+Note: The brightness and contrast settings of the monitor must NOT be altered during measurement.
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a tristimulus meter or
+spectroradiometer equipment.
+
+19
+
+Performance Measurement of Studio Monitors
+
+2.4.2
+
+Tech 3325 v2.0
+
+Presentation of the measurement results
+
+Figure 10: SDR Electro Optical Transfer Function (EOTF) measurement results:
+rel. Luminance level vs. grey level (%) (example)
+
+Figure 11: SDR EOTF measurement results: EOTF value vs. grey level (%) (example)
+The method for calculating the values of the EOTF from the signal level is given in Annex 1.
+
+2.5
+
+Grey scale reproduction
+
+2.5.1
+
+Measurement conditions
+
+The test input is formed by Test patterns EBU_4-1 to EBU_4-20. It is essential that the measurement
+conditions described in § 2.2 are correctly set.
+Measurement point: 1
+Measurement equipment: Tristimulus meter or spectroradiometer equipment
+20
+
+Tech 3325 v2.0
+
+2.5.2
+
+Performance Measurement of Studio Monitors
+
+Presentation of the measurement results
+
+Measurement result:
+
+“EBU-Grade 1”: within the grey circle
+“EBU-Grade 2”: within the pink circle
+“EBU-Grade 3”: within the blue circle.
+
+Figure 12: Grey scale reproduction (centre: 100% luma level)
+measurement results (example)
+
+Figure 13: Grey scale reproduction measurement results (example)
+21
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 14: Grey scale reproduction measurement results (example)
+
+2.6
+
+Colour gamut and colour reproduction
+
+2.6.1
+
+Measurement conditions
+
+The test inputs are Test patterns EBU_5-red_BT709SDR, EBU_5-green_BT709SDR and EBU_5blue_BT709SDR. It is essential that the measurement conditions described in § 2.2 are correctly set.
+The primary colour patches should be set to the digital (10-bit) values listed in Table 1 (HD-SDI,
+ITU-R BT.709-5 part 2 [10]) calculated according to the procedure set out in ITU-R BT.1120 [11].
+
+22
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Table 6: Code values for the primary colour patches used at 100 cd/m2
+10-bit code values
+at monitor input
+
+Expected monitor output
+
+Primary
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp [cd/m²] (= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+Red
+
+250
+
+409
+
+960
+
+21.3
+
+0.213 (=YR)
+
+0.4507 0.5229
+
+Green
+
+691
+
+167
+
+105
+
+71.5
+
+0.715 (=YG)
+
+0.1250 0.5625
+
+Blue
+
+127
+
+960
+
+471
+
+7.2
+
+0.072 (=YB)4
+
+0.1754 0.1579
+
+Note: ITU-R BT.709 (-> 709-SDR); Lref = 100 cd/m²
+
+A set of 15 EBU test colours was defined in EBU Tech 3237 [12] and its supplement [13], based on
+certain Munsell chips, and these are also a useful set of test colours for characterising a display in
+ITU-R BT.709 colour space. Whilst these test colours were originally intended as camera input test
+colours, here we use these colours referred to the output of the display.
+For the measurement of the EBU test colours on SDR ITU-R BT.709 monitors (based on sample data
+given in EBU Tech 3237 [12] and its supplement [13], and assuming a display EOTF of 2.35) the
+patches should be set to the digital 10-bit Rec.709 values given in the following table.
+Table 7: 10-bit Rec. ITU-R BT.709 code values for the 15 EBU Test Colours
+defined in EBU Tech 3327 supplement 1
+10-bit code values at
+monitor input
+
+Expected monitor output
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp [cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+White point
+
+940
+
+512
+
+512
+
+100.0
+
+1.000
+
+0.1978
+
+0.4683
+
+EBU 1
+
+Dark Skin
+
+381
+
+470
+
+578
+
+9.6
+
+0.096
+
+0.2526
+
+0.5013
+
+EBU 2
+
+Light Skin
+
+636
+
+457
+
+599
+
+37.7
+
+0.377
+
+0.2365
+
+0.4931
+
+EBU 3
+
+Light Greyish Red
+
+582
+
+478
+
+592
+
+29.8
+
+0.298
+
+0.2365
+
+0.4850
+
+EBU 4
+
+Light Yellow Green
+
+577
+
+340
+
+480
+
+29.9
+
+0.299
+
+0.1805
+
+0.5453
+
+EBU 5
+
+Light Bluish Green
+
+579
+
+544
+
+411
+
+29.8
+
+0.298
+
+0.1630
+
+0.4552
+
+EBU 6
+
+Light Violet
+
+586
+
+597
+
+543
+
+30.1
+
+0.301
+
+0.2088
+
+0.4155
+
+EBU 7
+
+Foliage
+
+433
+
+443
+
+487
+
+13.4
+
+0.134
+
+0.1816
+
+0.5205
+
+EBU 8
+
+Medium Red
+
+460
+
+465
+
+703
+
+19.3
+
+0.193
+
+0.3246
+
+0.4972
+
+EBU 9
+
+Medium Green
+
+658
+
+380
+
+370
+
+43.6
+
+0.436
+
+0.1504
+
+0.5329
+
+EBU 10
+
+Medium Blue
+
+470
+
+639
+
+468
+
+17.2
+
+0.172
+
+0.1789
+
+0.3707
+
+EBU 11
+
+Dark Red
+
+319
+
+490
+
+616
+
+6.5
+
+0.065
+
+0.3047
+
+0.4898
+
+EBU 12
+
+Dark Green
+
+487
+
+422
+
+396
+
+20.0
+
+0.200
+
+0.1461
+
+0.5320
+
+EBU 13
+
+Dark Blue
+
+321
+
+617
+
+491
+
+6.0
+
+0.060
+
+0.1828
+
+0.3420
+
+EBU 14
+
+Medium Yellow Red
+
+655
+
+349
+
+673
+
+43.4
+
+0.434
+
+0.2724
+
+0.5274
+
+EBU 15
+
+Medium Purple
+
+494
+
+601
+
+593
+
+20.0
+
+0.200
+
+0.2348
+
+0.4031
+
+Sample
+
+Description
+
+Note: ITU-R BT.709 (-> 709-SDR). Lref = 100 cd/m²
+
+4
+
+When used in calculations, the full accuracy shall be maintained. In this example, the calculation would use
+YR = 0.21263900587151, YG = 0.715168678767756 and YB = 0.0721923153607337.
+
+23
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+These are provided as test patterns EBU_5-1_BT709SDR to 5-15_BT709SDR.
+Above expected monitor L, u’, v’ values have been calculated for the exact 10-bit D’Y, D’CB, D’CR
+values. These may thus differ slightly from the original EBU Tech 3237 colour definitions (from which
+the quantised D’Y, D’CB, D’CR values were derived).
+Measurement point: 1
+Measurement equipment: Tristimulus meter or spectroradiometer equipment.
+
+2.6.2
+
+Presentation of the measurement results
+
+Figure 15: Red primary measurement result (example)
+
+24
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Figure 16: Green primary measurement result (example)
+
+Figure 17: Blue primary measurement result (example)
+
+25
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 18: Colour gamut and Colour reproduction representation for ITU-R BT.709 SDR
+Table 8 shows an example of measured values for the 15 EBU colour patches. The luminance is related
+to the 100% white level.
+
+Table 8: Example of the measured Yc and the calculated
+u*, v* and E* for the 15 EBU Tech 3273 colours (calculated CIE Luv)
+EBU
+
+EBU reference values
+
+Colour Yexp
+
+u’exp
+
+v’exp
+
+Yexp/Yw Lexp/w*
+
+Measured
+u’
+
+v’
+
+Calculated CIE Luv
+Yc
+
+Yc/Yw
+
+Lc/w* L* u*
+
+v*
+
+E*
+
+1
+
+9.60 0.2526 0.5013 0.096000 37.11 0.0049 0.0000 11.3 0.113000 40.08 2.97 2.55 0.00 3.91
+
+2
+
+37.7 0.2365 0.4931 0.377000 67.80 0.0038 -0.0009 41.0 0.410000 70.18 2.38 3.47 -0.82 4.28
+
+3
+
+29.8 0.2365 0.4850 0.298000 61.48 0.0039 -0.0001 32.9 0.329000 64.08 2.60 3.25 -0.08 4.16
+
+4
+
+29.9 0.1805 0.5453 0.299000 61.57 0.0041 -0.0020 32.9 0.329000 64.08 2.51 3.42 -1.67 4.56
+
+5
+
+29.8 0.1630 0.4552 0.298000 61.48 0.0022 0.0001 32.1 0.321000 63.43 1.94 1.81 0.08 2.66
+
+6
+
+30.1 0.2088 0.4155 0.301000 61.74 0.0043 0.0050 32.5 0.325000 63.75 2.01 3.56 4.14 5.82
+
+7
+
+13.4 0.1816 0.5205 0.134000 43.36 0.0058 -0.0021 15.2 0.152000 45.91 2.55 3.46 -1.25 4.48
+
+8
+
+19.3 0.3246 0.4972 0.193000 51.04 0.0004 -0.0007 21.9 0.219000 53.92 2.88 0.28 -0.49 2.94
+
+9
+
+43.6 0.1504 0.5329 0.436000 71.96 0.0021 -0.0031 46.0 0.460000 73.55 1.59 2.01 -2.96 3.92
+
+10
+
+17.2 0.1789 0.3707 0.172000 48.51 0.0025 0.0093 18.8 0.188000 50.45 1.94 1.64 6.10 6.61
+
+11
+
+6.50 0.3047 0.4898 0.065000 30.64 0.0043 0.0011 7.70 0.077000 33.35 2.71 1.86 0.48 3.32
+
+12
+
+20.0 0.1461 0.5320 0.200000 51.84 0.0021 -0.0025 22.0 0.220000 54.03 2.19 1.47 -1.76 3.17
+
+13
+
+6.00 0.1828 0.3420 0.060000 29.41 0.0029 0.0059 6.90 0.069000 31.58 2.17 1.19 2.42 3.46
+
+14
+
+43.4 0.2724 0.5274 0.434000 71.83 0.0021 -0.0013 47.6 0.476000 74.57 2.75 2.04 -1.26 3.64
+
+15
+
+20.0 0.2348 0.4031 0.200000 51.84 0.0034 0.0061 22.3 0.223000 54.34 2.51 2.40 4.31 5.53
+
+26
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Figure 19: Deviation from the standard 15 EBU Test colours (example)
+
+2.7
+
+Colour temperature and uniformity
+
+2.7.1
+
+Definition of uniformity
+
+Uniformity is defined as the evenness of light output and chromaticity over the picture area.
+
+2.7.2
+
+Measurement conditions – colour temperature
+
+The input test signal is a test pattern having a 100% white frame, such as test pattern EBU_3-white.
+If the display is not able to maintain adequate output level with this pattern, Test pattern EBU_3, or
+test patterns EBU_3-1 to EBU_3-13, where only one patch at a time is illuminated, may be used. All
+measurements are made parallel to a line perpendicular to the centre of the display.
+Measurement points: 1 to 13 (see Figure 4)
+Measurement equipment: Tristimulus meter or spectroradiometer equipment
+27
+
+Performance Measurement of Studio Monitors
+
+2.7.3
+
+Tech 3325 v2.0
+
+Presentation of the measurement results – colour temperature
+
+Figure 20: Colour Temperature measurement results presentation (example)
+(centre of the tolerance circles: D65)
+
+2.7.4
+
+Measurement procedure – luminance large area uniformity
+
+Measurements are to be carried out at all thirteen standardised positions within the screen area and
+may be made at the same time as the chrominance measurements. The display should be driven with
+a peak white video signal across the whole frame. Suitable signals are Test patterns EBU_3-1 to
+EBU_3-13.
+Measurement points: 1 to 13 (see Figure 4).
+Measurement equipment: Tristimulus meter or spectroradiometer equipment.
+
+28
+
+Tech 3325 v2.0
+
+Presentation of the luminance large area uniformity measurement result
+Table 9: Luminance large area uniformity measurement results (example)
+Luminance (Y)
+
+centre
+
+2.7.5
+
+Performance Measurement of Studio Monitors
+
+Test point
+1
+2
+3
+4
+5
+6
+7
+8
+
+cd/m2
+99.039
+99.827
+103.999
+99.350
+83.977
+97.284
+101.392
+92.484
+
+% of point 1
+100
+100.8
+105.0
+100.3
+84.8
+98.2
+102.4
+93.4
+
+9
+
+102.942
+
+103.9
+
+10
+
+82.592
+
+83.4
+
+11
+
+92.020
+
+92.9
+
+12
+
+97.470
+
+98.4
+
+13
+
+81.202
+
+82.0
+
+BT.709 SDR
+
+Tolerance of mean luminance (%)
+
+±5
+
+Reference
+
+Maximum Luminance Deviation (%)
+
+-18.0
+
+Measured
+
+Figure 21: Uniformity
+(centre of the tolerance circles: measurement point 1)
+
+29
+
+Performance Measurement of Studio Monitors
+
+2.7.6
+
+Tech 3325 v2.0
+
+Measurement procedure - luminance small area uniformity
+
+This measurement is done using an array light measurement device (LMD) over the entire display
+screen. The output is a pseudo colour image showing the relative luminance level of small areas. The
+visual analysis of this image can provide information about the localisation of non-uniformity areas,
+rate of luminance variations, and presence of periodic and fixed patterns. The uniformity score is
+computed using the standard deviation as in:
+𝑁
+
+𝜎
+1
+Uniformity (%) = 100 ∗ (1 − ) , with 𝜎 = √ ∑(𝑥𝑖 − 𝑥¯)
+𝑥¯
+𝑁
+𝑖=1
+
+and where {x1, x2, …, xN} are the luminance samples, 𝑥¯ is the mean value of the luminance samples
+and N is the number of luminance samples.
+Measurement points: over the entire display screen
+Measurement equipment: Array LMD or DLSR camera using a method proposed by the CBC [14]
+Presentation of results:
+
+Figure 22: Uniformity Measurement representation (example)
+
+30
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+2.8
+
+Viewing-angle dependency
+
+2.8.1
+
+Measurement conditions
+
+The test input is a series of test patches in measurement position 1 (Figure 4) in the centre of an
+otherwise black frame. The patch is a square of dimension H/7.5 (13.13 % of picture height, H), with
+a level as per Table 10. Test patterns EBU_4-1, EBU_4-2, EBU_4-10 and EBU_4-19 may be used.
+
+Table 10: Code values for grey-scale test patches
+for viewing-angle dependency measurements
+Grey-scale Measurement Number
+
+Code Value @10-bit
+
+1
+
+64
+
+2
+
+86
+
+10
+
+502
+
+19
+
+940
+
+The measurements must take place in a darkened room, avoiding any extraneous light falling on the
+sensor. Luminance is measured for grey-scale measurement numbers 1 and 19. Chrominance (in CIE
+1976 u’v’) is measured for grey-scale measurement numbers 2, 10 and 19.
+A full set of viewing angle measurements is defined as:
+•
+
+A series of luminance measurements is taken over the horizontal range of viewing angles from 30° to +30° with the white patch (Test pattern EBU_4-19), with vertical inclinations of
+15 degrees below horizontal (-15°), horizontal (0°) and at 15 degrees above horizontal (+15°).
+
+•
+
+A series of luminance measurements is taken over the horizontal range of viewing angles from 45° to +45° with the black patch (Test pattern EBU_4-1), with vertical inclinations of 20°, 0°
+and +20°.
+
+•
+
+A series of luminance and chrominance measurements is taken over the horizontal range of
+viewing angles from -45° to +45° with the white patch (Test pattern EBU_4-19), with vertical
+inclinations of 20°, 0° and +20°.
+
+•
+
+A series of chrominance measurements is taken over the horizontal range of viewing angles
+from -45° to +45° with the grey patches (Test patterns EBU_4-2 and EBU_4-10) with vertical
+inclinations of 20°, 0° and +20°.
+
+For situations where viewing angle is less critical or where such measurements are not physically
+possible, only the measurement of the extremes in the horizontal domain need be undertaken.
+However, such a limitation in measurement shall be noted in any report issued and shall not be used
+to assign an EBU Grade status to a product.
+Measurement point: 1.
+Measurement equipment: Tristimulus meter or spectroradiometer equipment.
+
+31
+
+Performance Measurement of Studio Monitors
+
+2.8.2
+
+Tech 3325 v2.0
+
+Presentation of the measurement results
+
+Figure 23: Viewing Angle Dependency measurement results presentation (example)
+Figure 23 shows an example for 20°; similar diagrams are used for 15°.
+For the chrominance measurements the results should be tabulated and presented in diagrams as
+shown in Figures 24, 25 & 26.
+
+2.9
+
+Motion artefacts
+
+Metrics and methods for the quantitative measurement of motion artefacts are not available now.
+Until they are, subjective assessment shall be used as an evaluation method. To provide a visual
+check on motion rendition a test sequence with scrolling text is provided as Test sequence EBU_6.
+
+2.10
+
+Screen resolution
+
+Whilst the manufacturers’ data should indicate conformance with the requirement, a visual check of
+conformance can be performed by conducting a set of tests using (e.g.) Test pattern EBU_7, in
+1280 x 720, and 1920 x 1080 versions.
+Presentation of results:
+Table 11: Screen resolution visual check results presentation (example)
+Resolution:
+
+Manufacturers Data:
+
+‘x’
+
+32
+
+Confirmed: Yes
+
+, No
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Viewing-angle chrominance
+change at 0° vertical inclination
+
+Figure 24: Chrominance changes measurement results presentation at 3% grey-level
+with EBU tolerance circles (examples)
+
+Viewing-angle chrominance change
+at -15° vertical inclination
+
+Figure 25: Chrominance changes measurement results presentation at 50% grey-level
+with EBU tolerance circles (examples)
+
+33
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Viewing-angle chrominance change
+at +15° vertical inclination
+
+Figure 26: Chrominance changes measurement results presentation at 100% grey-level
+with EBU tolerance circles (examples)
+
+2.11
+
+Image scaling, de-interlacing and overscan
+
+Test pattern EBU_7 will also enable the visual confirmation of the scaling quality, overscan and, for
+HD progressive inputs, that the image is not inappropriately de-interlaced.
+A valid conclusion of this test might be that the monitor is not suitable for monitoring signals that
+have a pixel structure that does not scale well to the native resolution of the display.
+Test sequence EBU_6, with scrolling text, is available as an aid to assessment of de-interlacing
+quality. PSF (progressive segmented frame) versions are provided for assessment of the display’s
+ability to correctly display such material.
+To test for the presence of a field dominance problem, Test sequence EBU_8, which includes a portion
+with field lines out of order, may be used.
+This test procedure is just a visual check, no quantitative measurement is required.
+
+34
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Table 12: Image scaling, de-interlacing and overscan test results presentation (example)
+Test signal
+Scaling quality (Overscan off):
+Interlace material displayed native?
+
+1920 x 1080i
+
+1280 x 720p
+
+Appears to be unscaled - good
+
+Some slight ringing
+on horizontal edges
+
+Yes
+
+, No
+
+N/A
+
+De-interlacing modes:
+Short delay display mode:
+normal display mode:
+
+Some compromises evident
+
+N/A
+
+Good
+
+Film mode/ psf detection:
+Short delay display mode:
+
+Yes
+
+, No
+
+N/A
+
+normal display mode:
+
+Yes
+
+, No
+
+N/A
+
+Field dominance problem exhibited?
+
+Yes
+
+, No
+
+N/A
+
+Entire picture seen with overscan off?
+
+Yes
+
+, No
+
+Yes
+
+, No
+
+Overscan mode available?
+
+Yes
+
+, No
+
+Yes
+
+, No
+
+2.12
+
+Delay time
+
+A variety of methods can be used to measure the delay between the arrival of the electrical signal
+and its appearance on the screen. A scanning display will have a different characteristic from a
+display that reads a whole frame before displaying it.
+For the following measurements, Test sequences EBU_9-top and EBU_9-centre are used. These
+contain five lines of peak white in a single field (i.e., a white flash in an otherwise black signal). The
+transition between black and white is at the top of the screen (9-top) for the first measurement and
+at the middle of the centre line (9-centre) for the second measurement.
+Manufacturers are requested to explicitly state the delay time relating to the top line of the screen,
+and so the delay at this point on the screen should be measured:
+Note:
+
+The delay reported should be the time between the arrival of the timing transition
+in the serial electrical signal at the monitor input and the moment at which the light
+output from the screen has risen to 50% of its final value.
+
+The most important issue is that of lip-sync and to assess this, a second test position at the centre
+(both vertically and horizontally), of the screen is used.
+Note:
+
+The delay reported should be the time between the arrival of the timing transition
+in the serial electrical signal representing the middle line of the image at the
+monitor input and the moment at which the light output from the screen has risen
+to 50% of its final value.
+
+Any variation between these two measurements is interesting as part of the understanding of the
+delay characteristic of the screen.
+The usual test method to detect the light output from the screen will involve the use of a photodiode
+that only covers a few display lines. The time delay between the electrical and optical signals is
+determined on an oscilloscope. Since the delays concerned are of the order of ms, the ramp-up of
+the photo diode detector (of the order of hundreds of μs) as the 5 lines are illuminated in sequence
+is not significant. Any A-to-D or D-to-A converters that are included in the test arrangement should
+be tested to confirm that they have negligible delay, or that their delay is accounted for.
+35
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+A block diagram showing the possible arrangement of the equipment is given below.
+
+Figure 27: Arrangement of equipment for the measurement of a/v delay
+
+Table 13: Delay measurement results presentation (example)
+Test signal:
+Short delay display mode:
+Normal display mode:
+
+2.13
+
+1920 x 1080i/25
+
+1280 x 720p/50
+
+Top: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Mura (imperfections in LCD, LED and OLED panels)
+
+VESA FPDM2 [4], section 301-3D defines a suitable test procedure.
+Note: ‘Mura’ is a defect that looks like a small-scale crack with very small changes in luminance or
+colour. ‘Mura’ is likely to be noticeable in the flat portions of images even if the size of the Mura is
+very small. Mura will be revealed in a small area uniformity test.
+
+2.14
+
+Stability
+
+Stability of black level, white level and colour temperature should be measured regularly over the
+first 30 minutes. Results for black and white levels should be normalised to 100% and plotted against
+time. Colour temperature variations with time should be plotted on a diagram like Figure 20. Any
+variation in black level visible using PLUGE should be reported.
+
+2.15
+
+Pixel defects
+
+A high-resolution photograph (or a series of photographs covering the whole the screen area) on
+which it is possible to resolve the individual sub-pixels, should be taken on 10% and 50% signal level
+grey frames, to check for both bright and dark stuck or dead pixels. Pixel defects, classified according
+to ISO 13406 2 [15], should be reported.
+36
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Pixels which are stuck on or are stuck at a high luminance level are detected by displaying a black
+frame. Pixels which are stuck off or stuck at a low luminance level can be detected using 100% level
+red, green and blue frames.
+
+2.16
+
+Ringing and handling of under- and over-shoots
+
+A visual check at a viewing distance of 1H is made using Test pattern EBU_10. Any visible ringing or
+overshoots generated by the display should be reported.
+If sub-black and super-white patches of a test signal (for example, PLUGE) are not reproduced, this
+should be reported, since it indicates that overshoots present in the signal may be disguised.
+
+2.17
+
+Treatment of illegal signals
+
+Hyperbolic zone plates such as those in Test pattern EBU_7 provide a useful indication of the
+behaviour of a display in handling frequency components beyond the theoretical channel limit.
+A test pattern that includes out-of-range colours should be used to check how the display handles
+such colours.
+Note that signals can be within the range standardised for YCbCr but when matrixed to RGB do not
+fall within the 10-bit code value range – these are defined as out-of-range colours.
+
+2.18
+
+Image sticking (long-term after-image)
+
+The luminance levels are measured on a 50% grey frame (test pattern EBU_12-grey) at measurement
+locations 9 and 12. A test pattern having 90% grey on the left-hand side of the screen and 10% grey
+on the right (and with a gentle transition at the join – Test pattern EBU_12-burn) is displayed for 1
+hour. Then the 50% grey frame is displayed for 1 hour. At the end of that time the measurements are
+repeated, and the results tabulated.
+If image sticking or burn-in appears to be an issue, the user might, in consultation with the
+manufacturer, consider conducting a test such as that specified in VESA FPDM2 [4], section 305-2.
+Problems with image retention are discussed in EBU R 129 [16].
+
+2.19
+
+Signal interfaces
+
+Measurements of conformance to interface standards may be undertaken as specified in the relevant
+interface standards documents.
+
+2.20
+
+Acoustic Noise
+
+Acoustic noise standards used are the Noise Rating (NR) curves defined by Kosten and van Os [17] and
+standardised in now withdrawn versions of ISO 1996. An example of the presentation of results is
+shown in Figure 28.
+
+37
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 28: Noise Rating (NR) Curves
+
+2.21
+
+Crosstalk and Streaking
+
+Flat panel display devices can exhibit crosstalk between line or column circuitry, between power
+supply and line or column circuitry or from induced current in circuitry by external influences such
+as Electro-Magnetic Interference. The perceived visual artefact caused by crosstalk is known as
+streaking.
+
+38
+
+Tech 3325 v2.0
+
+3
+
+Performance Measurement of Studio Monitors
+
+Measurements for HDR and WCG Displays
+
+3.1 Test patterns for HDR and WCG
+With the introduction of HDR there are two transfer functions which must be taken account of for
+display measurement: ITU-R BT.2100 HLG and ITU-R BT.2100 PQ [6]. Furthermore, there is also the
+distinction of signal level definitions (see Introduction and EBU R 103 [2]): narrow and (SDI) full.
+ITU-R BT.2100 HLG is defined as a narrow range signal. ITU-R BT.2100 PQ is mainly used as a full
+range signal (0 to 1023 in a 10-bit environment, 4 to 1019 for SDI) but can also be used as narrow
+range. This document uses the following nomenclature: ‘Test pattern EBU_n_x_y’ where n identifies
+the test pattern number, x the test point or variation and y one of the following encoding variants:
+•
+
+_BT2100HLG: 100% signal level of HLG, SDI narrow range
+
+•
+
+_BT2100HLG75: 75% signal level of HLG, SDI narrow range
+
+•
+
+_BT2100PQ_full: 100% signal level of PQ (Lref =10.000 cd/m²), SDI full range
+
+•
+
+_BT2100PQ_narrow: 100% signal level of PQ (Lref =10.000 cd/m²), SDI narrow range
+
+•
+
+_BT2100PQ58_full: 58% signal level of PQ (Lref =203.15 cd/m²), SDI full range
+
+•
+
+_BT2100PQ58_narrow: 58% signal level of PQ (Lref =203.15 cd/m²), SDI narrow range
+
+•
+
+_BT2100PQ1000nit_full: 75.2% signal level of PQ (Lref =1000 cd/m²; reference peak luminance
+of a Grade 1 display), SDI full range
+
+•
+
+_BT2100PQ1000nit_narrow: 75.2% signal level of PQ (Lref =1000 cd/m²; reference peak
+luminance of a Grade 1 display), SDI narrow range.
+
+An example is ‘Test pattern 3_05_BT2100PQ58_full’. When performing measurements of a device
+under test, the correct set of Test patterns for the monitors operating setting shall be used.
+Coordinates
+(rel. to screen centre)
+Measuring Point
+
+w
+
+h
+
+1 (screen centre)
+
+0
+
+0
+
+2 and 5
+
+0
+
+±0.4 H
+
+9 and 12
+
+±0.4 W
+
+0
+
+Each patch is a square of dimension
+H/7.5 (13.13% H)
+
+Figure 29: Test pattern EBU_1, Black, white and simultaneous contrast
+
+Test pattern EBU_1 (see Figure 30) consists of a nominal peak white level patch surrounded by four
+black level patches (0%), all set against a background of 38.2% grey signal for ITU-R BT.2100 HLG and
+PQ (CV 399). The digital references for these levels are defined in the preamble.
+
+39
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Test pattern EBU_2 is the same as pattern 1, except that the white patch is now “Super white” (CV
+1019). The pattern includes text to indicate this.
+
+Test pattern EBU_3-xx provides white patches at all 13 test points defined in Figure 30, on a black
+frame. A set of 13 patterns (pattern EBU_3-1 to EBU_3-13) illuminates each individual patch in turn.
+Pattern EBU_3-black is a completely black image. Pattern EBU_3-white is a completely (100%) white
+frame.
+
+Coordinates
+(rel. to screen centre)
+Measuring Point
+
+w
+
+h
+
+1 (screen centre)
+
+0
+
+0
+
+2 and 5
+
+0
+
+±0.4 H
+
+9 and 12
+
+±0.4 W
+
+0
+
+3, 4, 6 and 7
+
+±0.2 W
+
+±0.2 H
+
+8, 10, 11 and 13
+
+±0.4 W
+
+±0.4 H
+
+Each patch is a square of dimension
+H/7.5 (13.13% H)
+
+Digital video signal (code value) 10-bit
+
+ITU-R BT.2020
+SDR
+
+ITU-R BT.2100
+HLG
+
+ITU-R BT.2100
+PQ58_full
+
+ITU-R BT.2100
+PQ58_narrow
+
+Black (background)
+
+64
+
+64
+
+4
+
+64
+
+White patch (HDR reference white)
+
+940
+
+721
+
+594
+
+573
+
+Figure 30: Test patterns EBU_3-1 to EBU_3-13
+
+Test patterns EBU_3-1_4, EBU_3-1_10, EBU_3-1_25 and EBU_3-1_81 are versions of EBU_3-1 but
+with the white patch occupying respectively 4%, 10%, 25% and 81% of the screen area. When running
+HDR measurements the white patch uses HDR reference white level (according to 203.15 cd/m²).
+
+40
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Test patterns EBU_4-xx are similar to EBU_3-1 but with the patches having the grey-scale values as
+set out in Table 16.
+
+Test pattern EBU_5-xx is a series of patterns based on pattern EBU_3-1 but with the corresponding
+primaries red, green, blue and the 31 EBU test colours. The definitions of the colours are listed in
+§ 3.6.1
+
+Test sequence EBU_6 is scrolling text, both horizontally and vertically, at a variety of motion rates.
+Test pattern EBU_7 is designed to enable a visual evaluation of various elements of monitor
+performance including fine gradations of colour, overscan, and filtering/scaling performance
+including filtering between YCbCr and RGB.
+
+Figure 31: Test pattern EBU_7
+
+Test sequence EBU_8 is not available for HDR.
+
+41
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Test sequences EBU_9-top and EBU_9-centre provide a 9-line flash in a single 1080p frame (18 lines
+in a 2160p frame) for determining delay.
+Test pattern EBU_10 has a series of horizontal and vertical transitions between white, black and
+mid-grey, conditioned by the appropriate channel filter.
+Test pattern EBU_11 includes a ramp of luma from sub-black to super-white, with similar ramps for
+each chroma signal superimposed on it.
+Test pattern EBU_12-grey is a flat 50% grey frame. Test pattern EBU_12-burn has 90% grey on the
+left-hand side of the screen and 10% grey on the right with a gentle transition at the join)
+These test patterns are available online, see: tech.ebu.ch/publications/tech3325-testpatterns
+
+3.2
+
+Luminance range
+
+3.2.1
+
+White level
+
+For HLG or narrow range PQ, the monitor is set to display Test pattern EBU_1 (Figure 2). For full
+range PQ Test pattern EBU_1 is available, too.
+Measurement point: 1 in Figure 4
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer.
+
+Measurements are made to establish that the monitor can meet the specifications set out in EBU
+Tech 3320, and these results are reported in a table, such as Table 14.
+
+3.2.2
+
+Super white level and overrange code values
+
+‘Super white’ describes the display’s response to code values larger than the peak of the narrow
+range signal. For HLG and narrow range PQ this is measured using Test pattern EBU_2. In the HLG
+case it ensures that super white can be correctly displayed by the monitor. For narrow range PQ the
+display is expected to indicate the signal is out of range. For more details, see EBU Tech 3320. Note:
+for full range PQ, there is no concept of super white or overrange code values.
+
+Table 14: White level measurements results
+(narrow range example using ‘Test pattern 2_BT2100HLG)
+Grade
+
+Grade 1A & 1B
+≥1000 cd/m2
+
+Luminance Settings
+Grade
+
+Grade 2
+≥600 cd/m2
+
+Luminance Settings
+Grade
+
+Grade 3
+≥500 cd/m2
+
+Luminance Settings
+Measuring
+pattern
+Luminance
+
+42
+
+White
+
+109%
+
+EBU_1
+
+EBU_2
+
+1000.7 cd/m²
+
+1020.6 cd/m²
+
+Tech 3325 v2.0
+
+3.2.3
+
+Performance Measurement of Studio Monitors
+
+Black level
+
+Prior to undertaking tests in this section, the tester should verify that the measurement device used
+can accurately measure the black level of the device under test.
+White level is set to 1000 cd/m2 for HDR Grade 1, at least 600 cd/m2 for HDR Grade 2 and at least
+500 cd/m² for HDR Grade 3. These white levels are used as Yn values for further calculations. Black
+level is set using the PLUGE test signal. During the adjustment, it should be checked whether the
+sub-black of the PLUGE test signal is observable. (Note: it is not considered acceptable for a monitor
+acting as a measurement tool to electronically clip the sub-black signal). This test uses Test pattern
+EBU_3-black.
+Measurement points: 2, 5, 9 and 12 in Figure 4.
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer
+
+Measurement result:
+Table 15: Black level measurements results (example)
+Measuring
+
+Black
+-pattern
+
+-point
+
+3.3
+
+1
+
+2
+
+0.009 cd/m²
+
+5
+
+0.017 cd/m²
+
+9
+
+0.061 cd/m²
+
+12
+
+0.059 cd/m²
+
+Average
+
+0.037 cd/m²
+
+Measurement tool:
+
+e.g., tristimulus meter,
+average of 5 readings
+
+Sub-black can be made visible:
+
+yes
+
+Contrast ratio
+
+The contrast of a display can be defined as follows:
+𝐶=
+
+𝐿max
+𝐿min
+
+Where Lmax is the luminance reproduced with nominal peak white and Lmin that reproduced with black.
+Assuming that black level has been set correctly, then in a darkened room L min may be zero with no
+signal and hence contrast could theoretically be infinite. However, in the presence of ambient
+lighting, inaccurately set black level, or due to limitations of the display technology, Lmin will be nonzero thus giving rise to a wide range of values for contrast.
+Clearly, the use of separate white and black signals for the measurement of L max and Lmin can result
+in many different values for contrast, and therefore contrast must be calculated using measurements
+of white and black from within only one test. The simultaneous display contrast thus derived may
+contain an element of flare due to the presence of nominal peak white and, again, the result will
+43
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+depend on the nature of the test signal and the way the display was set up. It is however aimed at
+providing a realistic measure of contrast under real viewing conditions for real picture content.
+Note: Large discrepancies between results for the measurements defined in § 3.3.1 and § 3.3.2 may
+indicate a limitation in the display’s ability to accurately display images with higher average picture
+levels.
+For measurement conditions see § 1.1.4.
+
+3.3.1
+
+Simultaneous display contrast
+
+A suitable test signal for contrast measurement is Test pattern EBU_1.
+For this test, the measurement must be made under professional/operational viewing conditions, and
+the display set up with a PLUGE test signal specifically for this one measurement, as indicated in
+§ 1.1.4.
+Note: The measurement method is equivalent in result (if not in detail of calculation order and
+viewing conditions) to ITU-R BT.815-1.
+
+3.3.2
+
+Full screen contrast
+
+Suitable test signals for full screen contrast measurement are:
+•
+
+Test pattern EBU_4-19 i.e., a nominal peak (100%) white patch occupying 1% of the screen area
+in the centre of a black screen.
+
+•
+
+A completely black screen, test pattern EBU_3-black, (with the set switched on and set up as
+for the other measurements) in a dark room.
+
+Further test patterns (patterns EBU_3-1_4, EBU_3-1_25 and EBU_3-1_81 as ITU-R BT.2020, ITU-R
+BT.2100 HLG or ITU-R BT.2100 PQ), with the white patch occupying a larger percentage of the screen
+area. IEC 60107-1:1997 7.1.4 [9] describes a peak luminance (SDR) or HDR reference white
+measurement (and hence contrast) using input signals displaying different window sizes (1%, 4%, 25%,
+81%) of white area.
+The black level Lmin should be the mean of measurements made of the five positions (1, 2, 9, 5, 12),
+the white level Lmax should be measured in the central position (1).
+"Full screen (1% patch) contrast" is defined as the ratio between the luminance of the screen when
+displaying nominal peak white on 1% of the screen area, and the luminance measured when displaying
+full screen black.
+If a display is found to exhibit a fall-off in peak luminance with the size of the white patch, then 4%,
+25% and 81% contrast measurements should also be made. “Full screen (x% patch) contrast” is defined
+as the ratio between the luminance of the screen when displaying x% area patch of white and when
+displaying full screen black level measured in a completely dark room.
+Note:
+
+The measurement must be performed in a completely dark room. Before making
+these measurements, white is set to the peak luminance the display is capable of
+for HDR using Test pattern EBU_2, and black level set using PLUGE.
+
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a spectroradiometer.
+44
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+Table 16: Contrast ratio measurement results (example)
+
+Measuring
+pattern
+point
+
+Simultaneous Display Contrast
+
+Full Screen Contrast
+
+White
+
+Black
+
+Contrast
+
+White
+
+Black
+
+Contrast
+
+1
+
+1
+
+CS
+
+4-19
+
+3-black
+
+CF
+
+2
+
+2
+
+1
+
+994.932
+
+[cd/m ]
+
+965.214
+
+[cd/m ]
+
+2
+
+[cd/m2]
+
+0.009
+
+[cd/m2]
+
+0.00061
+
+5
+
+0.017
+
+9
+
+0.061
+
+0.00058
+
+12
+
+0.059
+
+0.00053
+
+Average
+
+994.932
+
+27165
+
+0.00056
+
+0.037
+
+Measurement
+tool:
+
+965.214
+
+1699258
+
+0.00057
+
+e.g., xyz tristimulus meter, average of 5 readings
+
+
+Simultaneous Display Contrast
+
+White
+
+Black
+
+cv 940
+
+cv 64
+
+Full Screen Contrast
+
+Contrast
+
+White
+
+Black
+
+cv 940
+
+cv 64
+
+Contrast
+
+cv 1019
+
+CS
+994.932
+
+0.037
+
+2
+
+2
+
+[cd/m ]
+
+[cd/m ]
+
+(cv = “code value”)
+
+27165
+
+109% White
+‘Super White’
+
+CF
+965.214
+
+0.00057
+
+2
+
+2
+
+[cd/m ]
+
+[cd/m ]
+
+LW
+
+LB
+
+1699258
+
+962.394
+[cd/m2]
+
+Desired value: 197.774 cd/m²
+
+Pattern no.
+3-1-1
+3-1-4
+3-1-25
+3-1-81
+
+Full screen contrast
+fall-off luminance
+Pattern size
+Luminance
+(% of screen)
+(cd/m2)
+1
+191.750
+4
+197.733
+25
+199.096
+81
+199.323
+
+Figure 32: Luminance measurement vs. patch size (area) measurement results (example)
+
+45
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+3.4
+
+Electro-Optical Transfer Function
+
+3.4.1
+
+Measurement procedure
+
+For this measurement it is essential that the measurement conditions described in 3.1 are correctly
+set.
+When measuring a transfer function, it is required to measure the light output level over the complete
+nominal video range between black (digital luma signal level of 64 in 10-bit digital representation
+and 512 for chroma), and nominal peak white (digital luma signal level of 940 in 10-representation
+and 512 for chroma) for narrow range signals. If ITU-R BT.2100 PQ in full range is set the patches are
+identical but with a black background of code value 4.
+Testers should note that although u’v’ are not used for this test, they are required for later tests.
+The test inputs (patterns 4-1 to 4-19) are a series of test patches in measurement position 1 (Figure 4)
+in the centre of an otherwise black frame. The patch is a square of dimension H/7.5 (13.13% of
+picture height, H) having levels disposed between digital luma levels 64 and 940, such that there is
+an equal interval between each, except near black and white, according to the following table:
+
+Table 17: Luma levels of grey-scale test patches
+Grey-scale
+Measurement No.
+
+Luma level
+in 10-bit
+
+Grey-scale
+Measurement No.
+
+Luma level
+in 10-bit
+
+1
+
+64
+
+PQ-Ref (58%)
+
+594 (PQ, SDI full range)
+573 (PQ, narrow range)
+
+2
+
+86
+
+12
+
+606
+
+3
+
+138
+
+13
+
+658
+
+4
+
+190
+
+14
+
+710
+
+5
+
+242
+
+HLG-Ref (75%)
+
+721 (HLG)
+
+6
+
+294
+
+15
+
+762
+
+7
+
+346
+
+16
+
+814
+
+8
+
+398
+
+17
+
+866
+
+9
+
+450
+
+18
+
+918
+
+10
+
+502
+
+19
+
+940
+
+11
+
+554
+
+20
+
+1019
+
+The brightness and contrast settings of the monitor must not be altered during the measurements.
+The tolerances required for an HDR monitor are calculated using the Excel document EBU
+Tech 3325s2 [18]. This will generate a plottable Transfer Function curve with upper and lower
+tolerance limits. Lw in the Excel document is the peak luminance of the monitor. Calculation of
+tolerance ranges is based on the 20% and 80% HLG signal output luminance levels in cd/m 2 and
+matches for both HLG and PQ measurements.
+Measurement equipment: Luminance meter
+Note:
+
+other measurement methods are possible, for example using a tristimulus meter or
+spectroradiometer equipment
+
+46
+
+Tech 3325 v2.0
+
+3.4.2
+
+Performance Measurement of Studio Monitors
+
+Presentation of the measurement results
+Delta +
+
+Delta -
+
+Luminance cd/m2
+
+FD
+
+40
+470
+
+520
+
+570
+
+620
+
+670
+
+720
+
+Code Value
+
+Figure 33: Presentation of HLG – rel. Luminance level vs. grey level (%) (example)
+
+Figure 34: Presentation of HLG – HLG value vs. grey level (%) (example)
+
+47
+
+Performance Measurement of Studio Monitors
+FD
+
+Tech 3325 v2.0
+Delta +
+
+Delta -
+
+Luminance cd/m2
+
+12
+
+1.2
+110
+
+160
+
+0.12
+
+210
+
+260
+
+310
+
+360
+
+Code Value
+
+Figure 35: Presentation of PQ – Code Value vs. absolute luminance
+measured on the screen (example)
+
+3.5
+
+Grey scale reproduction
+
+3.5.1
+
+Measurement conditions
+
+The test input consists of Test patterns EBU_4-1 to EBU_4-20. It is essential that the measurement
+conditions described in § 3.2 are correctly set.
+Measurement point: 1
+Measurement equipment: Tristimulus meter or spectroradiometer equipment
+
+48
+
+Tech 3325 v2.0
+
+3.5.2
+
+Performance Measurement of Studio Monitors
+
+Presentation of the measurement results
+
+Measurement result:
+
+“EBU-Grade 1”: within the grey circle.
+“EBU-Grade 2”: within the pink circle.
+“EBU-Grade 3”: within the blue circle.
+
+Figure 36: Grey Scale Reproduction (example)
+(centre: 75% luma level for HLG, 58% luma level for PQ)
+
+Figure 37: Results of grey scale measurements (example)
+
+49
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 38: Grey Scale Measurements in CIE 1976 (example)
+
+3.6
+
+Colour gamut and colour reproduction
+
+3.6.1
+
+Measurement conditions
+
+The test inputs for colour gamut are test patterns EBU_5-red_xx, EBU_5-green_xx and EBU_5blue_xx. The correct primaries depend on the measurement mode (ITU-R BT.2020, ITU-R BT.2100
+HLG, ITU-R BT.2100 PQ).
+It is essential that the measurement conditions described in § 3.2 are correctly set.
+The primary colour patches should be set to following digital (10-bit) values.
+Note:
+
+Rounding to digital code values shall be performed using the method in
+ITU-R BT.2100 [6].
+
+50
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+Table 18: Code values for the primary colour patches
+
+10-bit code values
+at monitor input
+Primary
+
+D'Y
+
+D'CB
+
+Expected monitor output5
+
+D'CR
+
+Yexp [cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+BT.2020 SDR (Lref = 100 cd/m²)
+Red
+
+294
+
+387
+
+960
+
+26.3
+
+0.263 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+658
+
+189
+
+100
+
+67.8
+
+0.678 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+116
+
+960
+
+476
+
+5.9
+
+0.059 (=YB)
+
+0.1593
+
+0.1258
+
+ITU-R BT.2100 HLG (Lref = 1000 cd/m²)
+Red
+
+294
+
+387
+
+960
+
+201
+
+0.201 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+658
+
+189
+
+100
+
+627
+
+0.627 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+116
+
+960
+
+476
+
+34
+
+0.034 (=YB)
+
+0.1593
+
+0.1258
+
+BT.2100 PQ_narrow (Lref = 10000 cd/m²)
+Red
+
+294
+
+387
+
+960
+
+2623
+
+0.262 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+658
+
+189
+
+100
+
+6780
+
+0.678 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+116
+
+960
+
+476
+
+593
+
+0.059 (=YB)
+
+0.1593
+
+0.1258
+
+ITU-R BT.2100 PQ (SDI full range -> PQ_full); Lref = 10000 cd/m²
+Red
+
+269
+
+369
+
+1019
+
+2475
+
+0.248 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+694
+
+143
+
+42
+
+6780
+
+0.678 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+61
+
+1019
+
+471
+
+550
+
+0.055 (=YB)
+
+0.1593
+
+0.1258
+
+@ PQ1000nits: ITU-R BT.2100 (SDI narrow range -> PQ1000nit_narrow); Lref = 1000 cd/m²
+Red
+
+237
+
+418
+
+849
+
+263
+
+0.263 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+511
+
+269
+
+202
+
+683
+
+0.683 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+103
+
+849
+
+485
+
+59
+
+0.059 (=YB)
+
+0.1593
+
+0.1258
+
+@ PQ1000nits: ITU-R BT.2100 (SDI full range -> PQ1000nit_full); Lref = 1000 cd/m²
+Red
+
+202
+
+405
+
+897
+
+264
+
+0.264 (=YR)
+
+0.5566
+
+0.5165
+
+Green
+
+521
+
+235
+
+158
+
+676
+
+0.678 (=YG)
+
+0.0556
+
+0.5868
+
+Blue
+
+46
+
+897
+
+481
+
+60
+
+0.060 (=YB)
+
+0.1593
+
+0.1258
+
+A set of 15 EBU test colours was defined in EBU Tech 3237 [12] and its supplement [13], based on
+certain Munsell chips, and these are also a useful set of test colours for characterising a display in
+ITU-R BT.709 colour space.
+
+5
+
+Note that although rounded values are shown here, when using these values for calculations high accuracy must be
+maintained.
+
+51
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Whilst these test colours were originally intended as camera input test colours, here we use these
+colours referred to the output of the display. For HDR displays, additional colours are also tested
+(EBU_5-16 to EBU_5-31).
+The expected monitor L, u’, v’ values have been calculated for the exact 10-bit D’Y, D’CB, D’CR values.
+These may thus differ slightly from the original EBU Tech 3237 colour definitions (from which the
+quantised D’Y, D’CB, D’CR values were derived).
+For the measurement of the EBU test colours on UHD ITU-BT.2020 SDR Monitors, the patches should
+be set to the digital 10-bit ITU-R BT.2020 SDR values given in the following table.
+Table 19: 10-bit BT.2020 SDR code values for the 31 EBU Test Colours
+10-bit code values
+at monitor input
+
+Expected monitor output
+
+SDR-colours @ BT.2020 SDR → EBU_5-1_BT2020SDR to EBU_5-31_BT2020SDR. Lref = 100 cd/m²
+Description
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp
+[cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+White point
+
+940
+
+512
+
+512
+
+100.0
+
+1.000
+
+0.1978
+
+0.4683
+
+EBU 1
+
+Dark Skin
+
+391
+
+474
+
+552
+
+9.6
+
+0.096
+
+0.2537
+
+0.5011
+
+EBU 2
+
+Light Skin
+
+645
+
+463
+
+563
+
+37.7
+
+0.377
+
+0.2369
+
+0.4929
+
+EBU 3
+
+Light Greyish Red
+
+591
+
+481
+
+558
+
+29.8
+
+0.298
+
+0.2360
+
+0.4848
+
+EBU 4
+
+Light Yellow Green
+
+588
+
+377
+
+494
+
+29.9
+
+0.299
+
+0.1810
+
+0.5453
+
+EBU 5
+
+Light Bluish Green
+
+590
+
+538
+
+461
+
+29.7
+
+0.297
+
+0.1626
+
+0.4552
+
+EBU 6
+
+Light Violet
+
+593
+
+586
+
+531
+
+30.1
+
+0.301
+
+0.2087
+
+0.4154
+
+EBU 7
+
+Foliage
+
+441
+
+454
+
+498
+
+13.4
+
+0.134
+
+0.1818
+
+0.5204
+
+EBU 8
+
+Medium Red
+
+490
+
+460
+
+629
+
+19.5
+
+0.195
+
+0.3247
+
+0.4973
+
+EBU 9
+
+Medium Green
+
+676
+
+400
+
+442
+
+43.7
+
+0.437
+
+0.1504
+
+0.5329
+
+EBU 10
+
+Medium Blue
+
+480
+
+624
+
+492
+
+17.2
+
+0.172
+
+0.1791
+
+0.3705
+
+EBU 11
+
+Dark Red
+
+337
+
+488
+
+576
+
+6.5
+
+0.065
+
+0.3043
+
+0.4890
+
+EBU 12
+
+Dark Green
+
+505
+
+434
+
+456
+
+20.0
+
+0.200
+
+0.1459
+
+0.5321
+
+EBU 13
+
+Dark Blue
+
+330
+
+605
+
+503
+
+6.0
+
+0.060
+
+0.1821
+
+0.3425
+
+EBU 14
+
+Medium Yellow Red
+
+673
+
+374
+
+607
+
+43.6
+
+0.436
+
+0.2722
+
+0.5272
+
+EBU 15
+
+Medium Purple
+
+506
+
+587
+
+561
+
+20.0
+
+0.200
+
+0.2348
+
+0.4036
+
+EBU 16
+
+Luminous Bright Orange
+
+445
+
+380
+
+607
+
+15.0
+
+0.150
+
+0.3186
+
+0.5409
+
+EBU 17
+
+Carnation Pink
+
+625
+
+506
+
+551
+
+34.5
+
+0.345
+
+0.2268
+
+0.4692
+
+EBU 18
+
+Canary
+
+590
+
+330
+
+562
+
+30.7
+
+0.307
+
+0.2408
+
+0.5510
+
+EBU 19
+
+Lush Green
+
+325
+
+478
+
+454
+
+5.9
+
+0.059
+
+0.1173
+
+0.5248
+
+EBU 20
+
+Luminous Bright Red
+
+312
+
+439
+
+643
+
+6.6
+
+0.066
+
+0.4347
+
+0.5213
+
+EBU 21
+
+Luminous Green
+
+453
+
+404
+
+410
+
+16.1
+
+0.161
+
+0.1007
+
+0.5616
+
+EBU 22
+
+Blueish Purple
+
+262
+
+638
+
+617
+
+4.5
+
+0.045
+
+0.3001
+
+0.3002
+
+EBU 23
+
+Reddish Purple
+
+304
+
+563
+
+645
+
+6.5
+
+0.065
+
+0.3805
+
+0.4101
+
+EBU 24
+
+Anchusa
+
+296
+
+566
+
+462
+
+4.4
+
+0.044
+
+0.1363
+
+0.3933
+
+EBU 25
+
+True Blue
+
+215
+
+668
+
+495
+
+2.1
+
+0.021
+
+0.1647
+
+0.1999
+
+Sample
+
+52
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+For the measurement of the EBU test colours on HDR ITU-BT.2100 HLG Monitors the patches should
+be set to the digital 10-bit ITU-R BT.2100 HLG values given in the following table6.
+
+Table 20: 10-bit BT.2100 HLG code values for the 31 EBU Test Colours
+10-bit code values
+at monitor input
+
+Expected monitor output
+
+SDR-colours @ HLG75 (Lref = 203.1521 cd/m²) → provided as Test patterns EBU_5-1_BT2100HLG75 to
+EBU_5-15_BT2100HLG75
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp
+[cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+White point
+
+721
+
+512
+
+512
+
+203.2
+
+1.000
+
+0.1978
+
+0.4683
+
+EBU 1
+
+Dark Skin
+
+356
+
+472
+
+555
+
+19.5
+
+0.096
+
+0.2534
+
+0.5011
+
+EBU 2
+
+Light Skin
+
+569
+
+467
+
+551
+
+76.8
+
+0.378
+
+0.2364
+
+0.4932
+
+EBU 3
+
+Light Greyish Red
+
+529
+
+481
+
+553
+
+60.5
+
+0.298
+
+0.2359
+
+0.4851
+
+EBU 4
+
+Light Yellow Green
+
+527
+
+378
+
+495
+
+60.9
+
+0.300
+
+0.1808
+
+0.5452
+
+EBU 5
+
+Light Bluish Green
+
+529
+
+536
+
+462
+
+60.5
+
+0.298
+
+0.1631
+
+0.4552
+
+EBU 6
+
+Light Violet
+
+531
+
+571
+
+531
+
+61.1
+
+0.301
+
+0.2090
+
+0.4154
+
+EBU 7
+
+Foliage
+
+400
+
+451
+
+496
+
+27.2
+
+0.134
+
+0.1808
+
+0.5211
+
+EBU 8
+
+Medium Red
+
+437
+
+460
+
+627
+
+39.4
+
+0.194
+
+0.3246
+
+0.4974
+
+EBU 9
+
+Medium Green
+
+583
+
+411
+
+456
+
+88.6
+
+0.436
+
+0.1505
+
+0.5327
+
+EBU 10
+
+Medium Blue
+
+432
+
+618
+
+492
+
+39.9
+
+0.172
+
+0.1792
+
+0.3702
+
+EBU 11
+
+Dark Red
+
+307
+
+486
+
+581
+
+13.2
+
+0.065
+
+0.3038
+
+0.4893
+
+EBU 12
+
+Dark Green
+
+457
+
+431
+
+453
+
+40.4
+
+0.199
+
+0.1462
+
+0.5322
+
+EBU 13
+
+Dark Blue
+
+301
+
+617
+
+502
+
+12.2
+
+0.060
+
+0.1821
+
+0.3417
+
+EBU 14
+
+Medium Yellow Red
+
+581
+
+385
+
+580
+
+88.6
+
+0.436
+
+0.2732
+
+0.5271
+
+EBU 15
+
+Medium Purple
+
+457
+
+585
+
+565
+
+40.8
+
+0.201
+
+0.2353
+
+0.4037
+
+Sample
+
+Description
+
+HDR-colours @ HLG (Lref = 1000 cd/m²) → provided as Test patterns EBU_5-16_BT2100HLG to EBU_531_BT2100HLG
+White point
+
+940
+
+512
+
+512
+
+1000
+
+1.000
+
+0.1978
+
+0.4683
+
+EBU 16
+
+Luminous Bright Orange
+
+643
+
+303
+
+611
+
+150
+
+0.150
+
+0.3180
+
+0.5409
+
+EBU 17
+
+Carnation Pink
+
+794
+
+508
+
+539
+
+346
+
+0.346
+
+0.2270
+
+0.4693
+
+EBU 18
+
+Canary
+
+760
+
+281
+
+556
+
+307
+
+0.307
+
+0.2412
+
+0.5509
+
+EBU 19
+
+Lush Green
+
+507
+
+448
+
+400
+
+59
+
+0.059
+
+0.1169
+
+0.5244
+
+EBU 20
+
+Luminous Bright Red
+
+452
+
+390
+
+711
+
+66
+
+0.066
+
+0.4347
+
+0.5213
+
+EBU 21
+
+Luminous Green
+
+637
+
+354
+
+375
+
+160
+
+0.160
+
+0.1003
+
+0.5617
+
+EBU 22
+
+Blueish Purple
+
+382
+
+709
+
+703
+
+45
+
+0.045
+
+0.2999
+
+0.3001
+
+EBU 23
+
+Reddish Purple
+
+439
+
+614
+
+718
+
+65
+
+0.065
+
+0.3805
+
+0.4103
+
+EBU 24
+
+Anchusa
+
+464
+
+605
+
+412
+
+44
+
+0.044
+
+0.1362
+
+0.3938
+
+EBU 25
+
+True Blue
+
+311
+
+763
+
+484
+
+21
+
+0.021
+
+0.1651
+
+0.2001
+
+6 These values have been re-calculated using more accurate matrix parameters and therefore are more accurate than those
+
+previously published as a supplement to the previous version of Tech 3325.
+
+53
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+EBU 26
+
+Bright Saturated Red
+
+541
+
+253
+
+784
+
+228
+
+0.228
+
+0.4957
+
+0.5251
+
+EBU 27
+
+Bright Saturated Green
+
+832
+
+207
+
+407
+
+689
+
+0.689
+
+0.0985
+
+0.5777
+
+EBU 28
+
+Bright Saturated Blue
+
+365
+
+824
+
+586
+
+56
+
+0.056
+
+0.1826
+
+0.1723
+
+EBU 29
+
+Bright Saturated Cyan
+
+878
+
+528
+
+397
+
+755
+
+0.755
+
+0.1181
+
+0.4749
+
+EBU 30
+
+Bright Saturated Magenta
+
+620
+
+659
+
+734
+
+289
+
+0.289
+
+0.3653
+
+0.3786
+
+EBU 31
+
+Bright Saturated Yellow
+
+891
+
+162
+
+546
+
+874
+
+0.874
+
+0.2163
+
+0.5623
+
+For the measurement of the EBU test colours on HDR ITU-BT.2100 PQ Monitors the patches should
+be set to the digital 10-bit ITU-R BT.2100 PQ values given in the following tables7.
+
+Table 21: 10-bit BT.2100 PQ full range code values for the 31 EBU Test Colours
+SDI Full Range
+
+10-bit code values at
+monitor input
+
+Expected monitor output
+
+SDR-colours @ PQ58. SDI full range (Lref = 203.1521 cd/m²) → provided as Test patterns
+EBU_5-1_BT2100PQ58_full to EBU_5-15_BT2100PQ58_full
+Description
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp
+[cd/m²]
+(= L ∙ Lref)
+
+White point
+
+594
+
+512
+
+512
+
+202.9
+
+0.999
+
+0.1978
+
+0.4683
+
+EBU 1
+
+Dark Skin
+
+360
+
+486
+
+536
+
+19.5
+
+0.096
+
+0.2528
+
+0.5017
+
+EBU 2
+
+Light Skin
+
+491
+
+491
+
+532
+
+76.6
+
+0.377
+
+0.2366
+
+0.4930
+
+EBU 3
+
+Light Greyish Red
+
+468
+
+498
+
+532
+
+60.7
+
+0.299
+
+0.2367
+
+0.4848
+
+EBU 4
+
+Light Yellow Green
+
+465
+
+438
+
+505
+
+60.7
+
+0.299
+
+0.1806
+
+0.5454
+
+EBU 5
+
+Light Bluish Green
+
+467
+
+523
+
+489
+
+60.3
+
+0.297
+
+0.1630
+
+0.4558
+
+EBU 6
+
+Light Violet
+
+469
+
+542
+
+520
+
+61.4
+
+0.302
+
+0.2079
+
+0.4150
+
+EBU 7
+
+Foliage
+
+391
+
+475
+
+504
+
+27.2
+
+0.134
+
+0.1812
+
+0.5208
+
+EBU 8
+
+Medium Red
+
+414
+
+485
+
+568
+
+39.2
+
+0.193
+
+0.3246
+
+0.4970
+
+EBU 9
+
+Medium Green
+
+502
+
+462
+
+484
+
+88.8
+
+0.437
+
+0.1501
+
+0.5331
+
+EBU 10
+
+Medium Blue
+
+412
+
+563
+
+502
+
+34.7
+
+0.171
+
+0.1792
+
+0.3701
+
+EBU 11
+
+Dark Red
+
+321
+
+495
+
+555
+
+13.2
+
+0.065
+
+0.3047
+
+0.4892
+
+EBU 12
+
+Dark Green
+
+425
+
+468
+
+483
+
+40.6
+
+0.200
+
+0.1462
+
+0.5318
+
+EBU 13
+
+Dark Blue
+
+318
+
+569
+
+507
+
+12.2
+
+0.060
+
+0.1831
+
+0.3425
+
+EBU 14
+
+Medium Yellow Red
+
+500
+
+447
+
+548
+
+88.2
+
+0.434
+
+0.2724
+
+0.5275
+
+EBU 15
+
+Medium Purple
+
+426
+
+547
+
+536
+
+40.6
+
+0.200
+
+0.2341
+
+0.4030
+
+Sample
+
+L [0:1]
+
+u'
+
+v'
+
+HDR-colours @ PQ1000 nits. SDI full range (Lref = 1000 cd/m²) → provided as
+EBU_5-16_BT2100PQ1000nit_full to EBU_5-31_BT2100PQ1000nit_full 8
+White point
+
+769
+
+512
+
+512
+
+999
+
+0.999
+
+0.1978
+
+0.4683
+
+EBU 16
+
+Luminous Bright Orange
+
+544
+
+394
+
+570
+
+150
+
+0.150
+
+0.3172
+
+0.5409
+
+EBU 17
+
+Carnation Pink
+
+651
+
+509
+
+529
+
+347
+
+0.347
+
+0.2263
+
+0.4699
+
+EBU 18
+
+Canary
+
+629
+
+385
+
+539
+
+308
+
+0.308
+
+0.2422
+
+0.5507
+
+7 These values have been re-calculated using more accurate matrix parameters and therefore are more accurate than those
+
+previously published as a supplement to the previous version of EBU Tech 3325.
+8 PQ at 1000 cd/m² was chosen to visually perceive the same colour between HLG and PQ.
+
+54
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+EBU 19
+
+Lush Green
+
+455
+
+482
+
+456
+
+59
+
+0.059
+
+0.1173
+
+0.5241
+
+EBU 20
+
+Luminous Bright Red
+
+430
+
+434
+
+617
+
+66
+
+0.066
+
+0.4340
+
+0.5213
+
+EBU 21
+
+Luminous Green
+
+546
+
+427
+
+440
+
+160
+
+0.160
+
+0.1000
+
+0.5620
+
+EBU 22
+
+Blueish Purple
+
+372
+
+624
+
+619
+
+45
+
+0.045
+
+0.2994
+
+0.2995
+
+EBU 23
+
+Reddish Purple
+
+420
+
+565
+
+623
+
+65
+
+0.065
+
+0.3800
+
+0.4096
+
+EBU 24
+
+Anchusa
+
+428
+
+559
+
+459
+
+44
+
+0.044
+
+0.1360
+
+0.3937
+
+EBU 25
+
+True Blue
+
+329
+
+649
+
+495
+
+21
+
+0.021
+
+0.1649
+
+0.1996
+
+EBU 26
+
+Bright Saturated Red
+
+493
+
+250
+
+678
+
+229
+
+0.229
+
+0.4963
+
+0.5250
+
+EBU 27
+
+Bright Saturated Green
+
+693
+
+332
+
+443
+
+689
+
+0.689
+
+0.0986
+
+0.5777
+
+EBU 28
+
+Bright Saturated Blue
+
+383
+
+716
+
+555
+
+79
+
+0.079
+
+0.1757
+
+0.1582
+
+EBU 29
+
+Bright Saturated Cyan
+
+724
+
+521
+
+436
+
+768
+
+0.768
+
+0.1171
+
+0.4768
+
+EBU 30
+
+Bright Saturated Magenta
+
+558
+
+594
+
+646
+
+309
+
+0.309
+
+0.3735
+
+0.3849
+
+EBU 31
+
+Bright Saturated Yellow
+
+741
+
+297
+
+541
+
+924
+
+0.924
+
+0.2322
+
+0.5602
+
+Table 22: 10-bit BT.2100 PQ narrow range code values for the 31 EBU Test Colours
+SDI Narrow Range
+
+10-bit code values at
+monitor input
+
+Expected monitor output
+
+SDR-colours @ PQ58. narrow-range (Lref = 203.1521 cd/m²) → provided as test pattern
+EBU_5-1_BT2100PQ58_narrow to EBU_5-15_BT2100PQ58_narrow
+Description
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp
+[cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+White point
+
+573
+
+512
+
+512
+
+203.8
+
+1.003
+
+0.1978
+
+0.4683
+
+EBU 1
+
+Dark Skin
+
+373
+
+489
+
+533
+
+19.7
+
+0.097
+
+0.2527
+
+0.5020
+
+EBU 2
+
+Light Skin
+
+484
+
+494
+
+530
+
+76.4
+
+0.376
+
+0.2377
+
+0.4924
+
+EBU 3
+
+Light Greyish Red
+
+464
+
+500
+
+529
+
+60.1
+
+0.296
+
+0.2355
+
+0.4845
+
+EBU 4
+
+Light Yellow Green
+
+462
+
+448
+
+506
+
+60.5
+
+0.298
+
+0.1810
+
+0.5449
+
+EBU 5
+
+Light Bluish Green
+
+464
+
+522
+
+492
+
+60.3
+
+0.297
+
+0.1632
+
+0.4550
+
+EBU 6
+
+Light Violet
+
+465
+
+538
+
+519
+
+60.9
+
+0.300
+
+0.2079
+
+0.4156
+
+EBU 7
+
+Foliage
+
+399
+
+480
+
+505
+
+27.2
+
+0.134
+
+0.1813
+
+0.5203
+
+EBU 8
+
+Medium Red
+
+419
+
+488
+
+561
+
+39.4
+
+0.194
+
+0.3245
+
+0.4974
+
+EBU 9
+
+Medium Green
+
+494
+
+468
+
+488
+
+88.8
+
+0.437
+
+0.1509
+
+0.5331
+
+EBU 10
+
+Medium Blue
+
+417
+
+557
+
+503
+
+34.9
+
+0.172
+
+0.1788
+
+0.3694
+
+EBU 11
+
+Dark Red
+
+339
+
+497
+
+550
+
+13.2
+
+0.065
+
+0.3057
+
+0.4894
+
+EBU 12
+
+Dark Green
+
+428
+
+473
+
+487
+
+40.6
+
+0.200
+
+0.1468
+
+0.5322
+
+EBU 13
+
+Dark Blue
+
+336
+
+562
+
+507
+
+12.2
+
+0.060
+
+0.1822
+
+0.3423
+
+EBU 14
+
+Medium Yellow Red
+
+492
+
+455
+
+544
+
+88.2
+
+0.434
+
+0.2736
+
+0.5274
+
+EBU 15
+
+Medium Purple
+
+429
+
+542
+
+533
+
+40.6
+
+0.200
+
+0.2343
+
+0.4045
+
+Sample
+
+HDR-colours @ PQ1000nits. narrow-range (Lref = 1000 cd/m²) → provided as test pattern
+EBU_5-16_BT2100PQ1000nit_narrow to EBU_5-31_BT2100PQ1000nit_narrow
+EBU 16
+
+White point
+
+723
+
+512
+
+512
+
+1004
+
+1.004
+
+0.1978
+
+0.4683
+
+Luminous Bright Orange
+
+530
+
+408
+
+563
+
+150
+
+0.150
+
+0.3176
+
+0.5410
+
+55
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+EBU 17
+
+Carnation Pink
+
+621
+
+510
+
+527
+
+345
+
+0.345
+
+0.2264
+
+0.4689
+
+EBU 18
+
+Canary
+
+602
+
+401
+
+535
+
+306
+
+0.306
+
+0.2406
+
+0.5509
+
+EBU 19
+
+Lush Green
+
+453
+
+486
+
+463
+
+59
+
+0.059
+
+0.1174
+
+0.5237
+
+EBU 20
+
+Luminous Bright Red
+
+432
+
+443
+
+604
+
+66
+
+0.066
+
+0.4341
+
+0.5215
+
+EBU 21
+
+Luminous Green
+
+532
+
+438
+
+449
+
+161
+
+0.161
+
+0.1001
+
+0.5617
+
+EBU 22
+
+Blueish Purple
+
+382
+
+610
+
+606
+
+45
+
+0.045
+
+0.3001
+
+0.300
+
+EBU 23
+
+Reddish Purple
+
+423
+
+558
+
+609
+
+65
+
+0.065
+
+0.3802
+
+0.4102
+
+EBU 24
+
+Anchusa
+
+431
+
+553
+
+466
+
+44
+
+0.044
+
+0.1364
+
+0.3939
+
+EBU 25
+
+True Blue
+
+346
+
+632
+
+497
+
+21
+
+0.021
+
+0.1649
+
+0.1997
+
+EBU 26
+
+Bright Saturated Red
+
+486
+
+283
+
+657
+
+228
+
+0.228
+
+0.4959
+
+0.5250
+
+EBU 27
+
+Bright Saturated Green
+
+658
+
+354
+
+452
+
+693
+
+0.693
+
+0.0989
+
+0.5776
+
+EBU 28
+
+Bright Saturated Blue
+
+392
+
+691
+
+549
+
+79
+
+0.079
+
+0.1753
+
+0.1579
+
+EBU 29
+
+Bright Saturated Cyan
+
+684
+
+520
+
+445
+
+770
+
+0.770
+
+0.1168
+
+0.4767
+
+EBU 30
+
+Bright Saturated Magenta
+
+542
+
+584
+
+629
+
+308
+
+0.308
+
+0.3726
+
+0.3842
+
+EBU 31
+
+Bright Saturated Yellow
+
+698
+
+324
+
+538
+
+919
+
+0.919
+
+0.2337
+
+0.5600
+
+Measurement point: 1
+Measurement equipment: Tristimulus meter or spectroradiometer equipment
+
+3.6.2
+
+Presentation of the measurement results
+
+Figure 39: Red primary measurement result (example)
+
+56
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Figure 40: Green primary measurement result (example)
+
+Figure 41: Blue primary measurement result (example)
+
+57
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 42: Colour gamut and Colour reproduction representation
+EBU Test Colours 1-15 (example)
+
+Figure 43: Colour gamut and Colour reproduction representation
+EBU Test Colours 16-25 (example)
+The following table shows an example of measured values for the 15 EBU-Colour patches. The
+luminance is related to the 100% white level.
+
+58
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+Table 23: Example of the measured Yc and the calculated
+u*, v*, and E* for the test colours EBU 1 – EBU 15
+
+EBU
+
+EBU Reference values
+
+Colour Yexp
+
+u’exp
+
+Measured
+
+Lc/w*
+
+L*
+
+u*
+
+v*
+
+E*
+
+1
+
+19.5 0.2530 0.5015 0.095965 37.11 0.0008 -0.0041 19.9 0.098150 37.51
+
+0.40
+
+0.39
+
+-2.00
+
+2.08
+
+2
+
+76.6 0.2366 0.4931 0.376969 67.80 -0.0001 -0.0044 78.1 0.384532 68.35
+
+0.56
+
+-0.09
+
+-3.91
+
+3.95
+
+3
+
+60.5 0.2364 0.4848 0.297736 61.46 -0.0006 -0.0045 61.6 0.303248 61.93
+
+0.48
+
+-0.48
+
+-3.62
+
+3.69
+
+4
+
+60.7 0.1807 0.5452 0.298720 61.54 0.0004 -0.0020 61.7 0.303489 61.95
+
+0.41
+
+0.32
+
+-1.61
+
+1.69
+
+5
+
+60.5 0.1629 0.4552 0.297736 61.46 0.0005 -0.0070 61.8 0.303888 61.99
+
+0.53
+
+0.40
+
+-5.64
+
+5.68
+
+6
+
+61.2 0.2087 0.4157 0.301181 61.76 -0.0009 -0.0083 62.6 0.308297 62.36
+
+0.61
+
+-0.73
+
+-6.73
+
+6.80
+
+7
+
+27.2 0.1813 0.5207 0.133858 43.34 -0.0004 -0.0033 27.6 0.135753 43.62
+
+0.28
+
+-0.23
+
+-1.87
+
+1.91
+
+8
+
+39.4 0.3248 0.4974 0.193898 51.14 -0.0002 -0.0033 40.3 0.198337 51.65
+
+0.51
+
+-0.13
+
+-2.22
+
+2.28
+
+9
+
+88.6 0.1505 0.5329 0.436024 71.96 0.0000 -0.0032 90.0 0.442849 72.42
+
+0.46
+
+0.00
+
+-3.01
+
+3.05
+
+10
+
+35
+
+0.1791 0.3706 0.172244 48.54 -0.0007 -0.0092 35.8 0.175960 49.00
+
+0.46
+
+-0.45
+
+-5.86
+
+5.90
+
+11
+
+13.2 0.3046 0.4895 0.064961 30.63 -0.0021 -0.0041 13.5 0.066373 30.97
+
+0.34
+
+-0.85
+
+-1.65
+
+1.88
+
+12
+
+40.4 0.1462 0.5321 0.198819 51.70 0.0003 -0.0032 40.9 0.201304 51.98
+
+0.28
+
+0.20
+
+-2.16
+
+2.19
+
+13
+
+12.2 0.1825 0.3422 0.060039 29.42 -0.0014 -0.0085 12.6 0.062023 29.92
+
+0.49
+
+-0.54
+
+-3.31
+
+3.39
+
+14
+
+88.4 0.2726 0.5273 0.435039 71.90 0.0015 -0.0022 89.9 0.442347 72.39
+
+0.49
+
+1.41
+
+-2.07
+
+2.55
+
+15
+
+40.6 0.2349 0.4034 0.199803 51.81 -0.0014 -0.0073 41.8 0.205635 52.47
+
+0.65
+
+-0.95
+
+-4.98
+
+5.11
+
+v’exp Yexp/Yw Lexp/w*
+
+u’
+
+v’
+
+Calculated CIE Luv
+Yc
+
+Yc/Yw
+
+Table 24: Example of the measured Yc and the calculated
+u*, v* and E* for the test colours EBU 16 – EBU 25
+EBU
+
+EBU Reference values
+
+Measured
+
+Lc/w*
+
+L*
+
+u*
+
+v*
+
+E*
+
+0.0052 -0.0031 151
+
+0.151000 45.77
+
+0.14
+
+3.09
+
+-1.84
+
+3.60
+
+65.44
+
+0.0044 -0.0059 346
+
+0.346000 65.44
+
+0.00
+
+3.74
+
+-5.02
+
+6.26
+
+62.25
+
+0.0016 -0.0027 306
+
+0.306000 62.17 -0.09
+
+1.29
+
+-2.18
+
+2.54
+
+0.08
+
+-0.99 -1.90
+
+2.14
+
+0.14
+
+2.82
+
+-1.25
+
+3.09
+
+0.161000 47.11
+
+0.13
+
+-3.06 -2.33
+
+3.85
+
+25.26
+
+0.0117 -0.0082 45.4 0.045400 25.38
+
+0.12
+
+3.86
+
+-2.71
+
+4.72
+
+65.0 0.3802 0.4102 0.065000
+
+30.64
+
+0.0101 -0.0050 64.8 0.064800 30.59 -0.05
+
+4.02
+
+-1.99
+
+4.48
+
+24
+
+44.0 0.1364 0.3939 0.044000
+
+24.95
+
+0.0026 -0.0085 43.6 0.043600 24.83 -0.12
+
+0.84
+
+-2.74
+
+2.87
+
+25
+
+21.0 0.1649 0.1997 0.021000
+
+16.00
+
+0.0123 -0.0220 21.1 0.021100 16.05
+
+0.05
+
+2.57
+
+-4.59
+
+5.26
+
+26
+
+228
+
+0.4959 0.5250 0.228000
+
+54.87
+
+0.0049 -0.0013 230
+
+0.230000 55.07
+
+0.21
+
+3.51
+
+-0.93
+
+3.64
+
+27
+
+689
+
+0.0989 0.5776 0.689000
+
+86.45
+
+0.0024 0.0037
+
+0.683000 86.16 -0.30
+
+2.69
+
+4.14
+
+4.95
+
+28
+
+56.0 0.1753 0.1579 0.056000
+
+28.38 -0.0054 -0.0169 56.5 0.056500 28.51
+
+0.13
+
+-2.00 -6.26
+
+6.58
+
+29
+
+755
+
+0.1168 0.4767 0.755000
+
+89.63
+
+0.05
+
+2.68
+
+1.05
+
+2.88
+
+30
+
+289
+
+0.3726 0.3842 0.289000
+
+60.69 -0.0049 -0.0023 286
+
+0.286000 60.43 -0.27 -3.85 -1.81
+
+4.26
+
+31
+
+874
+
+0.2337 0.5600 0.874000
+
+94.91
+
+0.876000 94.99
+
+4.22
+
+v’exp
+
+u’
+
+v’
+
+Calculated CIE Luv
+
+Colour
+
+Yexp
+
+u’exp
+
+Yexp/Yw
+
+Lexp/w*
+
+16
+
+150
+
+0.3176 0.5410 0.150000
+
+45.63
+
+17
+
+346
+
+0.2264 0.4689 0.346000
+
+18
+
+307
+
+0.2406 0.5509 0.307000
+
+19
+
+59.0 0.1174 0.5237 0.059000
+
+29.16 -0.0026 -0.0050 59.3 0.059300 29.24
+
+20
+
+66.0 0.4341 0.5215 0.066000
+
+30.88
+
+21
+
+160
+
+46.97 -0.0050 -0.0038 161
+
+22
+
+45.0 0.3001 0.3000 0.045000
+
+23
+
+0.1001 0.5617 0.160000
+
+Yc
+
+Yc/Yw
+
+0.0070 -0.0031 66.6 0.066600 31.02
+
+0.0023 0.0009
+
+0.0012 0.0032
+
+59
+
+683
+
+756
+
+876
+
+0.756000 89.67
+
+0.08
+
+1.48
+
+3.95
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Figure 44: Deviation from the standard EBU test colours 1-15 (example)
+
+60
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Figure 45: Deviation from the standard EBU test colours 16-25 (example)
+
+3.7
+
+Colour temperature and uniformity
+
+3.7.1
+
+Definition of uniformity
+
+Uniformity is defined as the evenness of light output and chromaticity over the picture area.
+
+3.7.2
+
+Measurement conditions – colour temperature
+
+The input test signal is a test pattern having an HDR-reference white frame (at 203.15 cd/m2). Test
+patterns EBU_3-1 to EBU_3-13 in the correct measurement mode HLG or PQ, where only one patch
+at a time is illuminated, may be used. All measurements are made parallel to a line perpendicular to
+the centre of the display.
+Measurement points: 1 to 13.
+Measurement equipment: Tristimulus meter or spectroradiometer equipment.
+61
+
+Performance Measurement of Studio Monitors
+
+3.7.3
+
+Tech 3325 v2.0
+
+Presentation of the Measurement results for colour temperature
+
+Figure 46: Colour Temperature measurement results presentation (Example)
+
+3.7.4
+
+Measurement procedure: Luminance large area uniformity
+
+Measurements are to be carried out at all thirteen standardised positions within the screen area and
+may be made at the same time as the chrominance measurements. The display should be driven with
+HDR reference white video signal across the whole frame. Suitable signals are Test pattern EBU_3-1
+to EBU_3-13 in the correct measurement mode HLG or PQ.
+Measurement points: 1 to 13.
+Measurement equipment: Tristimulus meter or spectroradiometer equipment.
+
+62
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Presentation of results: Luminance (Y).
+Table 25: Luminance large area uniformity measurement results (example)
+
+centre
+
+Luminance (Y)
+Test point
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+cd/m2
+203.785
+195.266
+191.150
+194.819
+194.411
+197.875
+203.786
+185.852
+186.667
+187.278
+190.335
+196.449
+184.629
+
+% of point 1
+100
+95.8
+93.8
+95.6
+95.4
+97.1
+100.00
+91.2
+91.6
+91.9
+93.4
+96.4
+90.6
+
+BT.2100 HLG
+
+Tolerance of mean luminance (%)
+
+±5
+
+Reference
+
+Maximum Luminance Deviation (%)
+
+-9.4
+
+Measured
+
+Figure 47: Uniformity
+(centre of the tolerance circles: measurement point 1)
+
+63
+
+Performance Measurement of Studio Monitors
+
+3.7.5
+
+Tech 3325 v2.0
+
+Measurement procedure: Luminance small area uniformity
+
+This measurement is done using an array light measurement device (LMD) over the entire display
+screen. The output is a pseudo-colour image showing the relative luminance level of small areas. The
+visual analysis of this image can provide information about the localisation of non-uniformity areas,
+rate of luminance variations, and presence of periodic and fixed patterns. The uniformity score is
+computed using the standard deviation as in:
+𝑁
+
+𝜎
+1
+Uniformity (%) = 100 ∗ (1 − ) , with 𝜎 = √ ∑(𝑥𝑖 − 𝑥¯)
+𝑥¯
+𝑁
+𝑖=1
+
+and where {x1, x2, …, xN} are the luminance samples, 𝑥¯ is the mean value of the luminance samples
+and N is the number of luminance samples.
+Measurement points: over the entire display screen.
+Measurement equipment: Array LMD or DLSR camera using a method proposed by the CBC [14].
+
+Figure 48: Uniformity measurement result presentation (example)
+
+3.8
+
+Viewing-angle dependency
+
+See § 2.8.
+
+3.9
+
+Motion artefacts
+
+See § 2.9
+
+64
+
+Tech 3325 v2.0
+
+3.10
+
+Performance Measurement of Studio Monitors
+
+Screen resolution
+
+Whilst the manufacturers’ data should indicate conformance with the requirement, a visual check of
+conformance can be performed by conducting a set of tests using (e.g.) Test pattern EBU_7 in
+1920x1080 and, for UHD monitors, 3840x2160 versions.
+Presentation of results:
+Table 26: Screen resolution visual check results presentation (example)
+Resolution:
+
+3.11
+
+Manufacturers Data:
+
+‘x’
+
+Confirmed: Yes
+
+, No
+
+Image scaling and overscan
+
+Test pattern EBU_7 will also enable the visual confirmation of the scaling quality or overscan.
+A valid conclusion of this test might be that the monitor is not suitable for monitoring signals that
+have a pixel structure that does not scale well to the native resolution of the display.
+
+3.12
+
+Delay time
+
+A variety of methods can be used to measure the delay between the arrival of the electrical signal
+and its appearance on the screen. A scanning display will have a different characteristic from a
+display that reads a whole frame before displaying it.
+For the following measurements, test signals EBU_9-top and EBU_9-centre are used. These contain
+nine lines in 1080p (18 lines in 2160p) of nominal peak white in a single frame (i.e., a white flash in
+an otherwise black signal). The transition between black and white is at the top of the screen (EBU_9top) for the first measurement and at the middle of the centre line (EBU_9-centre) for the second
+measurement.
+Manufacturers are requested to explicitly state the delay time relating to the top line of the screen,
+and so the delay at this point on the screen should be measured:
+Note:
+
+The delay reported should be the time between the arrival of the timing transition
+in the serial electrical signal at the monitor input and the moment at which the light
+output from the screen has risen to 50% of its final value.
+
+The most important issue is that of lip-sync and to assess this, a second test position at the centre
+(both vertically and horizontally), of the screen is used.
+Note:
+
+The delay reported should be the time between the arrival of the timing transition
+in the serial electrical signal representing the middle line of the image at the
+monitor input and the moment at which the light output from the screen has risen
+to 50% of its final value.
+
+Any variation between these two measurements is interesting as part of the understanding of the
+delay characteristic of the screen.
+The usual test method to detect the light output from the screen will involve the use of a photodiode
+that only covers a few display lines. The time delay between the electrical and optical signals is
+determined on an oscilloscope. Since the delays concerned are of the order of ms, the ramp-up of
+the photo diode detector (of the order of hundreds of μs) as the 5 lines are illuminated in sequence
+
+65
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+is not significant. Any A-to-D or D-to-A converters that are included in the test arrangement should
+be tested to confirm that they have negligible delay, or that their delay is accounted for.
+A block diagram showing the possible arrangement of the equipment is shown below. For systems
+that utilise quad-3G-SDI, a single 3G-SDI link may be used in the measurement process.
+
+Figure 49: Arrangement of equipment for measurement of a/v delay
+
+Table 27: Delay measurement results presentation (example)
+Test signal:
+
+1920x1080p/50
+
+3840x2160p/50
+
+Short delay display mode:
+
+Top: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Top: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Centre: delay: . . . . ms
+
+Normal display mode:
+
+3.13
+
+Mura (imperfections in LCD, LED and OLED panels)
+
+See § 2.13.
+Note: ‘Mura’ is a defect that looks like a small-scale crack with very small changes in luminance or
+colour. ‘Mura’ is likely to be noticeable in the flat portions of images even if the size of the Mura is
+very small. Mura will be revealed in a small area uniformity test.
+
+3.14
+
+Stability
+
+Stability of black level, white level and colour temperature should be measured regularly over the
+first 30 minutes. Results for black and white levels should be normalised to 100% and plotted against
+time. Colour temperature variations with time should be plotted on a diagram like Figure 46. Any
+variation in black level visible using PLUGE should be reported.
+
+3.15
+
+Pixel defects
+
+A high-resolution photograph (or a series of photographs covering the whole the screen area) on
+which it is possible to resolve the individual sub-pixels, should be taken on 10% and 50% signal level
+grey frames, to check for both bright and dark stuck or dead pixels. Pixel defects, classified according
+to ISO 13406 2 [15], should be reported.
+
+66
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Pixels that are stuck on or that are stuck at a high luminance level are detected by displaying a black
+frame. Pixels that are stuck off or that are stuck at a low luminance level can be detected using 75%
+level red, green and blue frames.
+
+3.16
+
+Ringing and handling of under- and over-shoots
+
+A visual check at a viewing distance of 1H is made using Test pattern EBU_10. Any visible ringing or
+overshoots generated by the display should be reported.
+If sub-black and super-white patches of a test signal (for example PLUGE) are not reproduced, this
+should be reported, since it indicates that overshoots present in the signal may be disguised.
+
+3.17
+
+Treatment of illegal signals
+
+Hyperbolic zone plates such as those in test pattern EBU_7 provide a useful indication of the
+behaviour of a display in handling frequency components beyond the theoretical channel limit.
+A test pattern that includes illegal colours should be used to check how the display handles such
+colours.
+Note that signals can be within the range standardised for YCbCr but when matrixed to RGB do not
+fall within the 10-bit code value range – these are defined as out-of-range colours.
+
+3.18
+
+Image sticking (long-term after-image)
+
+The luminance levels are measured on a mid- grey frame (test pattern EBU_12-grey) at measurement
+locations 9 and 12. A test pattern having light grey on the left-hand side of the screen and dark grey
+on the right (and with a gentle transition at the join – Test pattern EBU_12-burn) is displayed for 1
+hour. Then the mid grey frame is displayed for 1 hour. At the end of that time the measurements are
+repeated, and the results tabulated.
+Warning: Users should seek confirmation from manufacturers that they consent to this test
+being applied to their products. The EBU accepts no responsibility should any test
+cause damage to equipment!
+If image sticking or burn-in appears to be an issue, the user might, in consultation with the
+manufacturer, consider conducting a test such as that specified in VESA FPDM2 [4], section 305-2.
+Problems with image retention are discussed in EBU R 129 [16].
+
+3.19
+
+Signal interfaces
+
+Measurements of conformance to interface standards may be undertaken as specified in the relevant
+interface standards documents.
+
+3.20
+
+Acoustic Noise
+
+See § 2.20.
+
+3.21
+
+Crosstalk and Streaking
+
+Flat panel display devices can exhibit crosstalk between line or column circuitry, between power
+supply and line or column circuitry or from induced current in circuitry by external influences such
+as Electro-Magnetic Interference. The perceived visual artefact caused by crosstalk is known as
+streaking.
+The UHD Crosstalk Test pattern (EBU_13) is used for this test, see Figure 50. For each location, 1 to
+9, the luminance is measured. The mean average of positions 2 - 9 is calculated and shall be within
+the tolerance given in Table 28. This test shall be graded as a Pass or Fail.
+67
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Table 28: Crosstalk tolerances
+Monitor Lw
+
+HLG
+
+PQ
+
+Min Grey L
+
+Max Grey L
+
+Min Grey L
+
+Max Grey L
+
+600
+
+19.36
+
+22.53
+
+24.32
+
+28.31
+
+1000
+
+24.32
+
+28.31
+
+24.32
+
+28.31
+
+1500
+
+29.15
+
+33.93
+
+24.32
+
+28.31
+
+2000
+
+33.15
+
+28.58
+
+24.32
+
+28.31
+
+3000
+
+39.73
+
+46.23
+
+24.32
+
+28.31
+
+4000
+
+45.17
+
+52.57
+
+24.32
+
+28.31
+
+Figure 50: Crosstalk test pattern with areas 1 to 9 to measure
+
+68
+
+Tech 3325 v2.0
+
+4.
+
+Performance Measurement of Studio Monitors
+
+References
+
+For references to a specific version of a document, the reader is encouraged to investigate the
+availability of the most recent edition9.
+[1]
+
+EBU Tech 3320 v4.1, User requirements for Video Monitors in Television Production,
+EBU, September 2019, tech.ebu.ch/publications/tech3320
+
+[2]
+
+EBU R 103 v2.0, Video Signal Tolerance in Digital Television Systems,
+EBU, May 2020, tech.ebu.ch/publications/r103
+
+[3]
+
+EBU Tech 3373, Colour Bars for use in the Production of Hybrid-Log Gamma (HDR) UHDTV,
+EBU, March 2020, tech.ebu.ch/publications/tech3373
+
+[4]
+
+Information Display Measurements Standard (IDMS) v1.03, SID/VESA, International Committee for
+Display Metrology, June 2021, sidfiles.egnyte.com/dl/sk85eRizaG/20120522_IDMSv1p03.pdf_
+
+[5]
+
+ITU-R BT.2035, A reference viewing environment for evaluation of HDTV program material or
+completed programmes, ITU, July 2012, https://www.itu.int/rec/R-REC-BT.2035-0-201307-I
+
+[6]
+
+ITU-R BT.2100-2, Image parameter values for high dynamic range television for use in production
+and international programme exchange, ITU, July 2018, www.itu.int/rec/R-REC-BT.2100
+
+[7]
+
+ITU-R BT.814-4, Specifications of PLUGE test signals and alignment procedures for setting of
+brightness and contrast of displays, ITU, July 2018, www.itu.int/rec/R-REC-BT.814
+
+[8]
+
+ITU-R BT.815-1, Specification of a signal for measurement of the contrast ratio of displays,
+ITU, July 1994, www.itu.int/rec/R-REC-BT.815
+
+[9]
+
+IEC 60107-1:1997, Methods of measurement on receivers for television broadcast transmission
+– Part 1: General considerations - Measurements at radio and video frequencies, IEC, April 1994
+
+[10] ITU-R BT.709-5, Parameter values for the HDTV standards for production and international
+programme exchange, ITU, April 2014, www.itu.int/rec/R-REC-BT.709
+
+[11] ITU-R BT.1120, Digital interfaces for HDTV studio signals, ITU, www.itu.int/rec/R-REC-BT.1120
+[12] EBU Tech 3237, Methods of measurement of the colorimetric fidelity of television cameras,
+EBU, May 1983, tech.ebu.ch/publications/tech3237
+
+[13] EBU Tech 3237s1, Methods of measurement of the colorimetric fidelity of television cameras
+- Supplement 1, EBU, November 1989, tech.ebu.ch/publications/tech3237s1
+
+[14] Display measurement - a simple approach to small-area luminance uniformity testing, Poulin,
+F., Caron, M., EBU Technical Review, 2009 Q2, EBU, tech.ebu.ch/docs/techreview/trev_2009Q2.pdf
+
+[15] ISO 13406-2, Ergonomic requirements for work with visual displays based on flat panels
+-- Part 2: Ergonomic requirements for flat panel displays, ISO, January 2001
+
+[16] EBU R 129 v2.0, Advice on avoiding ‘image retention’ on displays, EBU, November 2018,
+tech.ebu.ch/publications/r129
+
+[17] Community reaction criteria for external noises, Kosten and Van Os, National Physical Laboratory
+Symposium, No. 12, 1962, p. 377, London H.M.S.O.
+
+[18] EBU Tech 3325s2, EOTF tolerances for HLG and PQ measurements using EBU Tech 3325, EBU,
+July 2021, tech.ebu.ch/publications/tech3325s2
+
+[19] Measuring Colour, Hunt and Pointer, 4th Edition, Wiley IS&T Series in Imaging Science and
+Technology, Wiley, Chichester UK, 2011
+
+[20] ISO/CIE 11664-5:2016, Colorimetry-Part 5: CIE 1976 L*u*v* colour space and u', v' uniform
+chromaticity scale diagram, ISO, September 2016
+
+[21] SMPTE RP 177:1993, Derivation of Basic Television Color Equations, SMPTE, Nov 1993
+[22] ITU-R BT.2020, Parameter values for ultra-high-definition television systems for production and
+international programme exchange, ITU, October 2015, https://www.itu.int/rec/R-REC-BT.2020
+9 Links to EBU publications normally point to the related web page, which provides links to all available versions of the
+
+publication (e.g.: tech.ebu.ch/publications/tech3320). Links to the publication files themselves, may either be to the latest
+publication (e.g.: tech.ebu.ch/docs/tech/tech3320.pdf), or to a specific version
+(e.g.: tech.ebu.ch/docs/tech/tech3320v1_0.pdf). Note the inclusion of version information in the URL in the second case.
+
+69
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Annex 1: Calculation procedures for Electro-Optical Transfer Function
+For SDR:
+L = Screen luminance in cd/m²
+LW = Screen luminance for white (measurement: luminance at CV 940 or V = 1)
+LB = Screen luminance for black (measurement: luminance at CV 64 or V = 0)
+V = Input video signal (normalized, black at V = 0, to white at V = 1. For ITU-R BT.709, 10-bit digital
+code value “CV”: V = (CV-64)/(940-64)
+ Measured EOTF =
+
+log( 𝐿−𝐿𝐵 ) − log (𝐿𝑊)
+log 𝑉
+
+For HDR (HLG and PQ):
+As the transfer functions for HDR are complex and cannot be represented by a single numerical figure,
+a supplement to this document in the form of an Excel spreadsheet [18] is provided to calculate the
+applicable tolerance in transfer function for HLG and PQ.
+To use this Excel spreadsheet, enter the peak luminance and black level measurements and a plot of
+code value vs. expected luminance is created with acceptable tolerances. Please plot your recorded
+values on the relevant HLG or PQ plot and ensure they lie within the displayed tolerance limits.
+
+70
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Annex 2: Calculation procedures for Chromaticities
+Chromaticity coordinates in the CIE 1931 colour space can be obtained for each primary from the
+tristimulus values:
+𝑥=
+
+𝑋
+𝑋+𝑌+𝑍
+
+𝑦=
+
+𝑌
+𝑋+𝑌+𝑍
+
+𝑧=
+
+𝑍
+𝑋+𝑌+𝑍
+
+The third coordinate, z, is not required since x + y + z = 1. For television purposes, it is more
+customary to use coordinates in the CIE 1976 colour space, derived either by transformation from x
+and y or, more-directly, from the tristimulus values:
+𝑢′ =
+
+4𝑥
+4𝑋
+=
+−2𝑥 + 12𝑦 + 3 𝑋 + 15𝑌 + 3𝑍
+
+𝑣′ =
+
+9𝑦
+9𝑌
+=
+−2𝑥 + 12𝑦 + 3 𝑋 + 15𝑌 + 3𝑍
+
+For the calculation of colour reproduction errors and the presentation of white-uniformity results,
+these coordinates should also be transformed into CIELuv units. This system is preferred because it
+more-closely relates objective measurements to subjective experience. The units are:
+General formula:
+La/n* = 116(Ya/Yn)1/3 – 16
+for Ya/Yn > 0.008856
+La/n* = 903.3 (Ya/Yn)
+for Ya/Yn ≤ 0.008856
+ua* = 13 La/n* (u'a – u'n)
+va* = 13 La/n* (v'a – v'n)
+Yn, u'n and v'n are the luminance and chromacities of the reference white.
+The a index is for the desired calculation point (can be substituted by m, w, D65 or ref in function
+of which L*, u* or v* is desired)
+Δum* = um* - uref*
+Δum* = um* - uref*
+Δum* = 13 Lm/n* (u'm – u'n) - 13 Lref/n* (u'ref – u'n)
+Δvm* is calculated in the same way,
+where m is for the measured chromaticity, and ref is the reference from which Δum* is calculated.
+For tolerances to be applied to the white point:
+-
+
+ref is D65 with chromaticity coordinates u'D65 = 0.1978 and v'D65 = 0.4683.
+
+-
+
+m becomes w for measured white
+
+-
+
+n is D65
+
+-
+
+For Grade 1 monitors Yn is taken as 100 cd/m², for Grade 2, 200 cd/m², and for Grade 3
+as 250 cd/m².
+
+-
+
+For Grade 1 HDR monitors Yn is taken as 1000 cd/m², for Grade 2 HDR, 600 cd/m², and
+for Grade 3 HDR as 500 cd/m².
+
+-
+
+The generalized formula
+Δuw* = uw* - uD65* = 13 Lw/D65* (u'w – u'D65) - 13 LD65/D65* (u'D65 – u'D65)
+→ Δuw* = 13 Lw/D65* (u'w – u'D65) – 0
+can therefore be simplified as:
+Δuw* = 13 Lw/D65 * (u'w – u'D65)
+and similarly:
+Δvw* = 13 Lw/D65 * (v'w – v'D65)
+
+71
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+For grey-scale tracking calculations:
+-
+
+ref is the measured white point and becomes w
+
+-
+
+m becomes g for grey scale
+
+-
+
+n is the measured white point, w
+
+-
+
+The generalized formula
+Δug* = ug* - uw* = 13 Lg/w* (u'g – u'w) - 13 Lw/w* (u'w – u'w)
+→ Δug* = ug* - uw* = 13 Lg/w* (u'g – u'w) – 0
+can therefore be simplified as:
+Δug* = 13 Lg/w * (u'g – u'w)
+and similarly:
+Δvg* = 13 Lg/w * (v'g – v'w)
+
+For test colour and primary reproduction calculations:
+-
+
+ref is the expected test colour and becomes ex
+
+-
+
+m becomes c for colour
+
+-
+
+n is the measured white point, w
+
+-
+
+The generalized formula is
+Δuc* = uc* - uex* = 13 Lc/w* (u'c – u'w) - 13 Lex/w* (u'ex – u'w)
+
+-
+
+To remove the effect of EOTF error of the display
+Lex/w* could be replaced by Lc/w* (not useable for calculating ΔE*uv because then ∆L* = 0
+as per definition!) the generalized formula
+Δuc* = 13 Lc/w* (u'c – u'w) - 13 Lex/w* (u'ex – u'w)
+→ Lex/w* replaced by Lc/w
+→ Δuc* = 13 Lc/w* (u'c – u'w) - 13 Lc/w* (u'ex – u'w)
+→ Δuc* = 13 Lc/w* [(u'c – u'w) - (u'ex – u'w)]
+→ Δuc* = 13 Lc/w* (u'c – u'ex)
+and can therefore be simplified (when ignoring the error in L*) as:
+Δuc* = 13 Lc/w* (u'c – u'ex)
+and similarly:
+Δvc* = 13 Lc/w* (vc' – vex')
+
+Deltas:
+Δu*v* = √(Δu*² + Δv*²)
+ΔE*uv = √(ΔL*² + Δu*² + Δv*²)
+For further information, please refer to §§ 3.8 - 3.10 in [19] and to [20].
+
+72
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Annex 3: How the Code Values for test patterns were calculated
+General
+•
+
+Lref = Reference White
+=> At E' = HLG OETF-1 = 0.75 -> FD = OOTF = 203.152145937545 cd/m²
+=> At E' = HLG OETF-1 = 0.99999999506613 ≈ 1 -> FD = OOTF = 1000 cd/m²
+
+•
+
+Lref for PQ is the same as for HLG75 (203.152145937545 cd/m²)!
+The resulting Code Value is 594 which correlates with E’ [0:1] = 0.5806452
+
+•
+
+Lw = Nominal Peak Luminance
+
+•
+
+Yexp = Y = L ∙ Lref = Expected Luminance in cd/m²
+
+•
+
+PQ SDI full range:
+PQ is intended to be used in full range (e.g., code value 0 to 1023 in a 10-bit system). But in an
+SDI-based infrastructure the Time Reference Signals (TRC) use CV 0 to 3 and 1020 to 1023 (10
+bit) and thus no active video shall be used in these ranges (protected values).
+Therefore, only the "permitted range" as described in SMPTE RP 2077:2013 is used where the
+transfer function below CV 4 and above CV 1019 is cut off, but the curve shape in the range of
+CV 4 and 1019 remains unchanged compared to CVFull. See also EBU R 103 [2].
+
+•
+
+The PQ narrow range is defined between Code Values 64 (Black) and 940 (White). The curve in
+PQ narrow range is thus compressed into the smaller Code Value range of narrow range
+compared to PQ full range.
+
+Matrices
+Two versions of the matrices are provided below: the “long-version” with all 16 decimals, and a
+“short-version” with 4 decimals. Using the “short-version” may lead to small inaccuracies in the code
+value calculations. For the calculation of the values in this document the long versions have been
+used, unless otherwise stated.
+Attention! Never use the “short-version” of one matrix and let Excel or Matlab calculate its
+inverse Matrix. This will cause major inaccuracies. If you would like to let your
+programme calculate the Inverse, always use the “long-version”.
+NPM709
+709-Matrix
+XR =
+
+0.4123907992659590
+
+XG =
+
+0.3575843393838780
+
+XB =
+
+0.1804807884018340
+
+YR =
+
+0.2126390058715100
+
+YG =
+
+0.7151686787677560
+
+YB =
+
+0.0721923153607337
+
+ZR =
+
+0.0193308187155919
+
+ZG =
+
+0.1191947797946260
+
+ZB =
+
+0.9505321522496610
+
+709-Matrix (calculated with high precision and then rounded to four decimals)
+XR =
+
+0.4124
+
+XG =
+
+0.3576
+
+XB =
+
+0.1805
+
+YR =
+
+0.2126
+
+YG =
+
+0.7152
+
+YB =
+
+0.0722
+
+ZR =
+
+0.0193
+
+ZG =
+
+0.1192
+
+ZB =
+
+0.9505
+
+73
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Inverse NPM709 or NPM709-1
+Inverse 709-Matrix
+RX =
+
+3.2409699419045200
+
+RY =
+
+-1.5373831775700900
+
+RZ =
+
+-0.4986107602930030
+
+GX =
+
+-0.9692436362808800
+
+GY =
+
+1.8759675015077200
+
+GZ =
+
+0.0415550574071756
+
+BX =
+
+0.0556300796969936
+
+BY =
+
+-0.2039769588889770
+
+BZ =
+
+1.0569715142428800
+
+Inverse 709-Matrix (calculated with high precision and then rounded to four decimals)
+RX =
+
+3.2410
+
+RY =
+
+-1.5374
+
+RZ =
+
+-0.4986
+
+GX =
+
+-0.9692
+
+GY =
+
+1.8760
+
+GZ =
+
+0.0416
+
+BX =
+
+0.0556
+
+BY =
+
+-0.2040
+
+BZ =
+
+1.0570
+
+XR =
+
+0.6369580483012910
+
+XG =
+
+0.1446169035862080
+
+XB =
+
+0.1688809751641720
+
+YR =
+
+0.2627002120112670
+
+YG =
+
+0.6779980715188710
+
+YB =
+
+0.0593017164698620
+
+ZR =
+
+0.0000000000000000
+
+ZG =
+
+0.0280726930490874
+
+ZB =
+
+1.0609850577107900
+
+NPM2020
+2020-Matrix
+
+2020-Matrix (calculated with high precision and then rounded to four decimals)
+XR =
+
+0.6370
+
+XG =
+
+0.1446
+
+XB =
+
+0.1689
+
+YR =
+
+0.2627
+
+YG =
+
+0.6780
+
+YB =
+
+0.0593
+
+ZR =
+
+0
+
+ZG =
+
+0.0281
+
+ZB =
+
+1.0610
+
+Inverse NPM2020 or NPM2020-1
+Inverse 020-Matrix
+RX =
+
+1.7166511879712700
+
+RY =
+
+-0.3556707837763930
+
+RZ =
+
+-0.2533662813736600
+
+GX =
+
+-0.6666843518324890
+
+GY =
+
+1.6164812366349400
+
+GZ =
+
+0.0157685458139111
+
+BX =
+
+0.0176398574453109
+
+BY =
+
+-0.0427706132578085
+
+BZ =
+
+0.9421031212354740
+
+Inverse 2020-Matrix (calculated with high precision and then rounded to four decimals)
+RX =
+
+1.7167
+
+RY =
+
+-0.3557
+
+RZ =
+
+-0.2534
+
+GX =
+
+-0.6667
+
+GY =
+
+1.6165
+
+GZ =
+
+0.0158
+
+BX =
+
+0.0176
+
+BY =
+
+-0.0428
+
+BZ =
+
+0.9421
+
+74
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+BT.709 SDR (Tech 3325)
+709-SDR
+
+with EOTF 2.35 according to Tech 3325;
+Lref = 100 cd/m²; Lw = 100 cd/m²
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+
+y = 4v' / (6u' - 16v' + 12)
+z=1-x-y
+
+ISO 11664-5, Annex A, Equation A.7
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.8
+
+Y = L ∙ Lref = Yexp
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+xyz
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw)
+Z[norm] = Z / Lw
+
+R = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+RGB
+
+range [0:1]
+
+G = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+B = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+Cut R G B below 0 and above 1
+
+R' = R(1/2.35)
+G' = G(1/2.35)
+
+R' G' B'
+
+Y' C'B C'R
+
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+Inverse NPM709 (16-digit version)
+
+ITU-R BT.2087, M2
+E' = E(1/γ) with γ=2.35
+
+B' = B(1/2.35)
+
+Y' = 0.2126 ∙ R' + 0.7152 ∙ G' + 0.0722 ∙ B'
+C'B =
+
+𝐵′ −𝑌′
+1.8556
+
+C'R =
+
+𝑅 ′ −𝑌′
+
+ITU-R BT.709-6, chapter 3.3
+(use four-digit version, not NPM709)
+
+1.5748
+
+cvY' = Round (876 ∙ Y' + 64)
+cvC'B = Round (896 ∙ C'B + 512)
+cvC'R' = Round (896 ∙ C'R + 512)
+
+75
+
+ITU-R BT.2100-2, table 9
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+BT.2020 SDR
+2020-SDR
+
+with EOTF 2.4;
+Lref = 100 cd/m²; Lw = 100 cd/m²
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+y = 4v' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+ISO 11664-5, Annex A, Equation A.7
+
+z=1-x-y
+
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+u' v' L
+
+xyz
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+RGB
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw)
+Z[norm] = Z / Lw
+
+R = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+G = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+B = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+range [0:1]
+
+Cut R G B below 0 and above 1
+
+R' G' B'
+
+R' = R(1/2.4)
+G' = G(1/2.4)
+
+ITU-R BT.2087, M2
+E' = E(1/γ) with γ=2.4
+
+B' = B(1/2.4)
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+Y' C'B C'R
+
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+𝐵′ −𝑌′
+C'B =
+1.8814
+
+𝑅 ′ −𝑌′
+C'R =
+1.4746
+
+cvY' = Round (876 ∙ Y' + 64)
+cvC'B = Round (896 ∙ C'B + 512)
+cvC'R' = Round (896 ∙ C'R + 512)
+
+76
+
+ITU BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+ITU-R BT.2100-2, table 9
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+BT.2100 HLG
+HLG
+
+Lref = 1000 cd/m²; Lw = 1000 cd/m²;
+γ = 1.2
+
+u' v' L
+
+xyz
+
+XYZ
+
+ITU-R BT.2100, Note 5f, Footnote 2:
+𝛾 = 1.2 ∙ 𝜅
+
+𝐿
+𝑙𝑜𝑔2 ( 𝑤 )
+1000 𝑤ℎ𝑒𝑟𝑒 𝜅 = 1.111
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+
+y = 4v' / (6u' - 16v' + 12)
+z=1-x-y
+
+ISO 11664-5, Annex A, Equation A.7
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.8
+
+Y = L ∙ Lref = Yexp
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+X[norm] = X / Lw
+
+X[norm], Y[norm],
+Z [norm]
+
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+RD GD BD
+
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+RS = (𝑌𝐷 )(1−𝛾)/𝛾 * RD
+RS GS BS
+
+ITU-R BT.2100-2, note 5i
+
+GS = (𝑌𝐷 )(1−𝛾)/𝛾 * GD
+
+with α set to 1.0 cd/m²
+
+BS = (𝑌𝐷 )(1−𝛾)/𝛾 * BD
+
+range [0:1]
+
+Inverse NPM2020 (16-digit version)
+
+Cut RS GS BS below 0 and above 1
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OOTF
+
+NPM2020
+YS
+
+R' G' B'
+
+range [0:1]
+
+YS = YR ∙ RS + YG ∙ GS + YB ∙ BS
+
+E' = OETF [E] =
+0 ≤ 𝐸 ≤ 1⁄12
+{
+1⁄
+𝑎 ∙ ln(12 ∙ 𝐸 − 𝑏) + 𝑐
+12 < 𝐸 ≤ 1
+√3𝐸
+
+Cut R' G' B' below 0 and above 1
+
+77
+
+Ys is useful for the inverse calculation
+Also note that: 𝑌𝐷 = (𝑌𝑆 )𝛾
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OETF
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OETF
+
+Performance Measurement of Studio Monitors
+
+Y' C'B C' R
+
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+Tech 3325 v2.0
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+𝐵′ −𝑌′
+C'B =
+1.8814
+
+𝑅 ′ −𝑌′
+C'R =
+1.4746
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+cvY' = Round (876 ∙ Y' + 64)
+cvC'B = Round (896 ∙ C'B + 512)
+cvC'R' = Round (896 ∙ C'R + 512)
+
+ITU-R BT.2100-2, table 9
+
+Lref = 203.1521 cd/m²; Lw = 1000 cd/m²;
+γ = 1.2
+
+ITU-R BT.2100, Note 5f, Footnote 2:
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+xyz
+
+x = 9u' / (6u' - 16v' + 12)
+y = 4v' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+ISO 11664-5, Annex A, Equation A.7
+
+z=1-x-y
+
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+BT.2100 HLG 75%
+HLG75
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+RD GD BD
+
+𝛾 = 1.2 ∙ 𝜅
+
+𝐿
+𝑙𝑜𝑔2 ( 𝑤 )
+1000
+
+𝑤ℎ𝑒𝑟𝑒 𝜅 = 1.111
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+RS = (𝑌𝐷 )(1−𝛾)/𝛾 * RD
+RS GS BS
+
+ITU-R BT.2100-2, note 5i
+with α set to 1.0 cd/m²
+
+GS = (𝑌𝐷 )(1−𝛾)/𝛾 * GD
+BS = (𝑌𝐷 )(1−𝛾)/𝛾 * BD
+
+range [0:1]
+
+Cut RS GS BS below 0 and above 1
+
+78
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OOTF
+
+Tech 3325 v2.0
+
+YS
+
+R' G' B'
+
+range [0:1]
+
+Y' C'B C'R
+
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+Performance Measurement of Studio Monitors
+
+YS = YR ∙ RS + YG ∙ GS + YB ∙ BS
+
+E' = OETF [E] =
+0 ≤ 𝐸 ≤ 1⁄12
+√3𝐸
+{
+1⁄
+𝑎 ∙ ln(12 ∙ 𝐸 − 𝑏) + 𝑐
+12 < 𝐸 ≤ 1
+
+NPM2020
+Ys is useful for the inverse calculation
+Also note that: 𝑌𝐷 = (𝑌𝑆 )𝛾
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OETF
+
+Cut R' G' B' below 0 and above 1
+
+ITU-R BT.2100-2, table 5,
+HLG Reference OETF
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+
+ITU-R BT.2100, table 6 (use four-digit version,
+not NPM2020)
+
+C'B =
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (876 ∙ Y' + 64)
+cvC'B = Round (896 ∙ C'B + 512)
+cvC'R' = Round (896 ∙ C'R + 512)
+
+ITU-R BT.2100-2, table 9
+
+BT.2100 PQ (permitted range)
+PQ 100
+
+Lref = 10.000 cd/m²; Lw = 10.000 cd/m²;
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+xyz
+
+x = 9u' / (6u' - 16v' + 12)
+y = 4v' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+ISO 11664-5, Annex A, Equation A.7
+
+z=1-x-y
+
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+79
+
+Performance Measurement of Studio Monitors
+
+RD GD BD
+
+Tech 3325 v2.0
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+range [0:1]
+
+R' G' B'
+
+Cut Rd Gd Bd below 0 and above 1
+
+E' = OETF [E] = EOTF-1[OOTF[E]]
+= EOTF-1[FD] = (
+
+𝑐1+ 𝑐2 ∗ 𝑌 𝑚1
+1+𝑐3 ∗ 𝑌 𝑚1
+
+𝑚2
+
+)
+
+range [0:1]
+
+Cut R' G' B' below 0 and above 1
+
+Y' C'B C'R
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+C'B =
+
+CVfull
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (1023 * Y')
+cvC'B = Round (1023 * C'B + 512)
+cvC'R' = Round (1023 * C'R + 512)
+
+ITU-R BT.2100-2, table 9
+Full-range (CVfull)
+
+cvY = Clamp(4, 1019, cvY)
+c C'B = Clamp(4, 1019, cvC'B)
+c C'R = Clamp(4, 1019, cvC'R)
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+with:
+SMPTE RP 2077:2013, equation 1
+Permitted range
+
+Clamp(4, 1019, x) =
+SDI full range
+| 4, if x e [4,1019]
+| 4, if x < 4
+| 1019, if x > 1019
+
+80
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+BT.2100 PQ 58% (permitted range)
+PQ-58
+
+Lref = 203.1521 cd/m²; Lw = 10.000 cd/m²;
+
+Lref is the same as for HLG75!
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+
+y = 4v' / (6u' - 16v' + 12)
+z=1-x-y
+
+ISO 11664-5, Annex A, Equation A.7
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.8
+
+Y = L ∙ Lref = Yexp
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+xyz
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+RD GD BD
+
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+range [0:1]
+Cut Rd Gd Bd below 0 and above 1
+
+R' G' B'
+
+range [0:1]
+
+Y' C'B C' R
+
+CVfull
+
+E' = OETF [E] = EOTF-1[OOTF[E]]
+𝑐1+ 𝑐2 ∗ 𝑌 𝑚1
+
+= EOTF-1[FD] = (
+
+1+𝑐3 ∗ 𝑌 𝑚1
+
+𝑚2
+
+)
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+Cut R’ G’ B’ below 0 and above 1
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+C'B =
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (1023 * Y')
+cvC'B = Round (1023 * C'B + 512)
+cvC'R' = Round (1023 * C'R + 512)
+
+81
+
+ITU-R BT.2100-2, table 9
+Full range (CVfull)
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+cvY = Clamp(4, 1019, cvY)
+c C'B = Clamp(4, 1019, cvC'B)
+c C'R = Clamp(4, 1019, cvC'R)
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+SDI full range
+
+with:
+SMPTE RP 2077:2013, equation 1
+Permitted range
+
+Clamp(4, 1019, x) =
+| 4, if x e [4,1019]
+| 4, if x < 4
+| 1019, if x > 1019
+
+BT.2100 PQ 1000nit (permitted range)
+
+PQ @1000nits
+
+Lref = 1000 cd/m²; Lw = 10.000 cd/m²;
+
+Lref = 1000 cd/m² for being visually comparable
+to HLG with the same max. luminance of
+1000 cd/m² (used for the new EBU-colours
+EBU-16 to EBU-25)
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+
+xyz
+
+y = 4v' / (6u' - 16v' + 12)
+z=1-x-y
+
+ISO 11664-5, Annex A, Equation A.7
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.8
+
+XYZ
+
+Y = L ∙ Lref = Yexp
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+X[norm], Y[norm],
+Z [norm]
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+RD GD BD
+
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+range [0:1]
+Cut Rd Gd Bd below 0 and above 1
+
+R' G' B'
+
+E' = OETF [E] = EOTF-1[OOTF[E]]
+= EOTF-1[FD] = (
+
+𝑐1+ 𝑐2 ∗ 𝑌 𝑚1
+1+𝑐3 ∗ 𝑌 𝑚1
+
+𝑚2
+
+)
+
+82
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+Tech 3325 v2.0
+
+range [0:1]
+
+Y' C'B C'R
+
+CVfull
+
+Performance Measurement of Studio Monitors
+
+Cut R' G' B' below 0 and above 1
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+C'B =
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (1023 * Y')
+cvC'B = Round (1023 * C'B + 512)
+cvC'R' = Round (1023 * C'R + 512)
+
+ITU-R BT.2100-2, table 9
+Full-range (CVfull)
+
+cvY = Clamp(4, 1019, cvY)
+c C'B = Clamp(4, 1019, cvC'B)
+c C'R = Clamp(4, 1019, cvC'R)
+cvY' cvC'B cvC'R
+(Code Value
+for 10 bit)
+
+with:
+SMPTE RP 2077:2013, equation 1
+Permitted range
+
+Clamp(4, 1019, x) =
+
+SDI full range
+| 4, if x e [4,1019]
+| 4, if x < 4
+| 1019, if x > 1019
+
+BT.2100 PQ (narrow range)
+PQ @1000nits
+
+Lref = 10000 cd/m²; Lw = 10000 cd/m²;
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+xyz
+
+x = 9u' / (6u' - 16v' + 12)
+y = 4v' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+ISO 11664-5, Annex A, Equation A.7
+
+z=1-x-y
+
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+XYZ
+
+83
+
+Performance Measurement of Studio Monitors
+X[norm], Y[norm],
+Z [norm]
+
+RD GD BD
+
+Tech 3325 v2.0
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+range [0:1]
+Cut Rd Gd Bd below 0 and above 1
+E' = OETF [E] = EOTF-1[OOTF[E]]
+R' G' B'
+
+range [0:1]
+
+Y' C'B C'R
+
+CVnarrow
+
+(Code Value
+for 10 bit)
+
+𝑚1
+
+𝑚2
+
+𝑐1+ 𝑐2 ∗ 𝑌
+= EOTF-1[FD] = (
+)
+𝑚1
+1+𝑐3 ∗ 𝑌
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+Cut R' G' B' below 0 and above 1
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+C'B =
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (876 * Y' + 64)
+cvC'B = Round (896 * C'B + 512)
+cvC'R' = Round (896 * C'R + 512)
+
+ITU-R BT.2100-2, table 9
+Narrow-range (CVnarrow)
+
+BT.2100 PQ 58% (narrow range)
+Lref = 203.1521 cd/m²; Lw = 10.000 cd/m²;
+
+Lref is the same as for HLG 75!
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+y = 4v' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+ISO 11664-5, Annex A, Equation A.7
+
+z=1-x-y
+
+ISO 11664-3, Equation 9
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+PQ-58narrow
+
+u' v' L
+
+xyz
+
+XYZ
+
+84
+
+Tech 3325 v2.0
+
+X[norm], Y[norm],
+Z [norm]
+
+RD GD BD
+
+Performance Measurement of Studio Monitors
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+range [0:1]
+
+Cut Rd Gd Bd below 0 and above 1
+
+E' = OETF [E] = EOTF-1[OOTF[E]]
+R' G' B'
+
+range [0:1]
+
+𝑚2
+𝑐1+ 𝑐2 ∗ 𝑌 𝑚1
+= EOTF-1[FD] = (
+)
+𝑚1
+1+𝑐3 ∗ 𝑌
+
+Cut R' G' B' below 0 and above 1
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+Y' C'B C'R
+
+CVnarrow
+
+(Code Value
+for 10 bit)
+
+𝐵′ −𝑌′
+C'B =
+1.8814
+
+𝑅 ′ −𝑌′
+C'R =
+1.4746
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+cvY' = Round (876 * Y' + 64)
+
+ITU-R BT.2100-2, table 9
+
+cvC'B = Round (896 * C'B + 512)
+cvC'R' = Round (896 * C'R + 512)
+
+Narrow-range (CVnarrow)
+
+BT.2100 PQ1000nit (narrow range)
+PQ @1000nits
+
+Lref = 1000 cd/m²; Lw = 10.000 cd/m²;
+
+Lref = 1000 cd/m² for being visually comparable
+to HLG with the same max. luminance of
+1000 cd/m² (used for the new EBU-colours
+EBU-16 to EBU-25)
+
+u' v' L
+
+given values
+
+as defined in EBU Tech 3325
+
+x = 9u' / (6u' - 16v' + 12)
+
+ISO 11664-5, Annex A, Equation A.6
+
+y = 4v' / (6u' - 16v' + 12)
+z=1-x-y
+
+ISO 11664-5, Annex A, Equation A.7
+ISO 11664-3, Equation 9
+
+xyz
+
+85
+
+Performance Measurement of Studio Monitors
+
+XYZ
+
+X[norm], Y[norm],
+Z [norm]
+
+RD GD BD
+
+Tech 3325 v2.0
+
+X = x ∙ (Y/y)
+Y = L ∙ Lref = Yexp
+
+ISO 11664-5, Annex A, Equation A.8
+
+Z = (1-x-y) ∙ (Y/y)
+
+ISO 11664-5, Annex A, Equation A.9
+
+X[norm] = X / Lw
+Y[norm] = Y / Lw = L ∙ (Lref/Lw) = YD
+Z[norm] = Z / Lw
+
+RD = RX ∙ X[norm] + RY ∙ Y[norm] + RZ ∙ Z[norm]
+GD = GX ∙ X[norm] + GY ∙ Y[norm] + GZ ∙ Z[norm]
+
+Inverse NPM2020 (16-digit version)
+
+BD = BX ∙ X[norm] + BY ∙ Y[norm] + BZ ∙ Z[norm]
+
+range [0:1]
+Cut Rd Gd Bd below 0 and above 1
+E' = OETF [E] = EOTF-1[OOTF[E]]
+R' G' B'
+
+range [0:1]
+
+Y' C'B C'R
+
+CVnarrow
+(Code Value
+for 10 bit)
+
+𝑚2
+𝑐1+ 𝑐2 ∗ 𝑌 𝑚1
+)
+1+𝑐3 ∗ 𝑌 𝑚1
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+Note: fill in Rd, GD, BD in Y
+
+Cut R' G' B' below 0 and above 1
+
+ITU-R BT.2100-2, table 4,
+Reference PQ OETF
+
+Y' = 0.2627 ∙ R' + 0.6780 ∙ G' + 0.0593 ∙ B'
+
+ITU-R BT.2100, table 6
+(use four-digit version, not NPM2020)
+
+= EOTF-1[FD] = (
+
+C'B =
+
+𝐵′ −𝑌′
+1.8814
+
+C'R =
+
+𝑅 ′ −𝑌′
+1.4746
+
+cvY' = Round (876 * Y' + 64)
+cvC'B = Round (896 * C'B + 512)
+cvC'R' = Round (896 * C'R + 512)
+
+86
+
+ITU-R BT.2100-2, table 9
+Narrow-range (CVnarrow)
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Annex 4: Matrix to convert between BT.709 and BT.2020
+The exact matrix with high precision (all 16 digits) shall be used to get exact values or when
+calculating the inverse matrix. If you use the matrix with values rounded to four decimals as it is
+written down in some specifications, you will get an inverse matrix that is not precise enough for
+further calculations.
+There are two ways to get the exact values:
+1. Matrix calculation that follows SMPTE RP 177 [21] (there described for ITU-R BT.709-Matrix)
+2. Use of the formula given in ITU-R BT.2390-7, chapter 11, equations 6 to 14
+In Detail:
+Calculation according to SMPTE RP 177
+Mathematics for BT.2020 (for BT.709 see SMPTE RP 177)10
+Given:
+•
+
+Chromaticity’s for D65:
+xW = 0.3127
+yW = 0.3290
+zW = 1 - (xW + yW) = 0.3583
+•
+
+A set of reference primaries:
+xR = 0.708; yR = 0.292; zR = 1- (xR+yR) = 0
+xG = 0.170; yG = 0.797; zG = 1- (xG+yG) = 0.033
+xB = 0.131; yB = 0.046; zB = 1- (xB+yB) = 0.823
+
+Calculate primary-matrix and white-vector:
+𝑥𝑅
+𝑃 = [𝑦𝑅
+𝑧𝑅
+
+𝑥𝐺
+𝑦𝐺
+𝑧𝐺
+
+𝑥𝐵
+0.708
+𝑦𝐵 ] = [0.292
+𝑧𝐵
+0
+
+0.170
+0.797
+0.033
+
+𝑥𝑊
+⁄𝑦𝑊
+0.131
+0.950455927051672
+]
+0.046] ; 𝑊 = [ 1 ] = [
+1
+𝑧𝑊
+0.823
+1.08905775075988
+⁄𝑦
+𝑊
+
+Compute the coefficients Ci:
+𝐶𝑅
+0.899658260312558
+[𝐶𝐺 ] = 𝑃−1 ∙ 𝑊 = [0.850687668154167]
+𝐶𝐵
+1.28916774934483
+Build diagonal-matrix from the coefficients Ci:
+𝐶𝑅
+𝐶=[0
+0
+
+0
+𝐶𝐺
+0
+
+0
+0.899658260312558
+0]=⌈
+0
+𝐶𝐵
+0
+
+0
+0.850687668154167
+0
+
+0
+⌉
+0
+1.28916774934483
+
+10 ITU-R BT.709 [10] specifies primaries for a single worldwide HDTV system, whilst. ITU-R BT.2020 [22] specifies primaries
+
+for a single worldwide UHDTV system. Neither specifies any tolerances.
+
+87
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Compute the final normalized primary matrix NPM:
+𝑋𝑅
+𝑁𝑃𝑀 = [ 𝑌𝑅
+𝑍𝑅
+
+𝑋𝐺
+𝑌𝐺
+𝑍𝐺
+
+𝑥𝑅
+𝑋𝐵
+𝑌𝐵 ] = 𝑃 ∙ 𝐶 = [𝑦𝑅
+𝑧𝑅
+𝑍𝐵
+
+𝑥𝐺
+𝑦𝐺
+𝑧𝐺
+
+𝑥𝐵
+𝐶𝑅
+𝑦𝐵 ] ∙ [ 0
+𝑧𝐵
+0
+
+0
+𝐶𝐺
+0
+
+0
+0]
+𝐶𝐵
+
+NPM relates television linear RGB signals to CIE XYZ tristimulus values:
+𝑋𝑅
+𝑋
+[𝑌 ] = [ 𝑌𝑅
+𝑍𝑅
+𝑍
+
+𝑋𝐺
+𝑌𝐺
+𝑍𝐺
+
+𝑋𝐵
+𝑅
+𝑌𝐵 ] ∙ [𝐺 ]
+𝑍𝐵
+𝐵
+
+0.636958048301291
+= [0.262700212011267
+0.000000000000000
+
+0.1446169035862080
+0.6779980715188710
+0.0280726930490874
+
+𝑅
+0.168880975164172
+0.059301716469862] ∙ [𝐺 ]
+𝐵
+1.060985057710790
+
+Calculation according to BT.2390-7, chapter 11
+
+Matrix and Inverse Matrix (Informative)
+NPM709
+709-Matrix
+XR =
+
+0.4123907992659590
+
+XG =
+
+0.3575843393838780
+
+XB =
+
+0.1804807884018340
+
+YR =
+
+0.2126390058715100
+
+YG =
+
+0.7151686787677560
+
+YB =
+
+0.0721923153607337
+
+ZR =
+
+0.0193308187155919
+
+ZG =
+
+0.1191947797946260
+
+ZB =
+
+0.9505321522496610
+
+88
+
+Tech 3325 v2.0
+
+Performance Measurement of Studio Monitors
+
+Inverse NPM709 (NPM-1)
+Inverse 709-Matrix
+RX =
+
+3.2409699419045200
+
+RY =
+
+-1.5373831775700900
+
+RZ =
+
+-0.4986107602930030
+
+GX =
+
+-0.9692436362808800
+
+GY =
+
+1.8759675015077200
+
+GZ =
+
+0.0415550574071756
+
+BX =
+
+0.0556300796969936
+
+BY =
+
+-0.2039769588889770
+
+BZ =
+
+1.0569715142428800
+
+NPM2020
+2020-Matrix
+XR =
+
+0.6369580483012910
+
+XG =
+
+0.1446169035862080 XB =
+
+0.1688809751641720
+
+YR =
+
+0.2627002120112670
+
+YG =
+
+0.6779980715188710 YB =
+
+0.0593017164698620
+
+ZR =
+
+0.0000000000000000
+
+ZG =
+
+0.0280726930490874 ZB =
+
+1.0609850577107900
+
+Inverse NPM2020 (NPM-1)
+Inverse 2020-Matrix
+RX =
+
+1.7166511879712700
+
+RY =
+
+-0.3556707837763930
+
+RZ =
+
+-0.2533662813736600
+
+GX =
+
+-0.6666843518324890
+
+GY =
+
+1.6164812366349400
+
+GZ =
+
+0.0157685458139111
+
+BX =
+
+0.0176398574453109
+
+BY =
+
+-0.0427706132578085
+
+BZ =
+
+0.9421031212354740
+
+89
+
+Performance Measurement of Studio Monitors
+
+Tech 3325 v2.0
+
+Annex 5: Optional HDR test colours
+More possible HDR test colours derived from a real production by the RAI in 2020.
+These test colours are more “extreme” than some of the other HDR colours described in this
+document. The use of these test colours is optional.
+10-bit code values
+at monitor input
+
+Expected monitor output
+
+HDR-colours @ HLG (Lref = 1000 cd/m²)
+Description
+
+D'Y
+
+D'CB
+
+D'CR
+
+Yexp [cd/m²]
+(= L ∙ Lref)
+
+L [0:1]
+
+u'
+
+v'
+
+White point
+
+940
+
+512
+
+512
+
+1000
+
+1
+
+0.1978
+
+0.4683
+
+RAI 1
+
+Yellow Front Face
+
+410
+
+349
+
+503
+
+31
+
+0.031
+
+0.1835
+
+0.5668
+
+RAI 2
+
+Green leaves 1
+
+482
+
+339
+
+448
+
+50
+
+0.050
+
+0.1387
+
+0.5688
+
+RAI 3
+
+Green leaves 2
+
+695
+
+254
+
+473
+
+206
+
+0.206
+
+0.1468
+
+0.5693
+
+RAI 4
+
+Yellow Venice Dark
+
+510
+
+297
+
+577
+
+59
+
+0.059
+
+0.2629
+
+0.5563
+
+RAI 5
+
+Yellow Venice High
+
+681
+
+234
+
+568
+
+183
+
+0.183
+
+0.2528
+
+0.5568
+
+RAI 6
+
+Skirt green WS
+
+378
+
+488
+
+335
+
+30
+
+0.030
+
+0.0744
+
+0.5195
+
+RAI 7
+
+Skirt Azure WS
+
+233
+
+630
+
+419
+
+7
+
+0.007
+
+0.1200
+
+0.3120
+
+RAI 8
+
+Florence Column Orange
+
+559
+
+261
+
+663
+
+108
+
+0.108
+
+0.3794
+
+0.5410
+
+RAI 9
+
+Azure Girl WS
+
+569
+
+606
+
+392
+
+89
+
+0.089
+
+0.1345
+
+0.3905
+
+RAI 10
+
+Blue Score Table
+
+631
+
+680
+
+368
+
+162
+
+0.162
+
+0.1401
+
+0.2937
+
+RAI 11
+
+RAI Green Wall
+
+404
+
+524
+
+338
+
+34
+
+0.034
+
+0.0852
+
+0.4858
+
+RAI 12
+
+Red Promo Venice
+
+176
+
+500
+
+684
+
+7
+
+0.007
+
+0.5324
+
+0.4956
+
+RAI 13
+
+Green leaves3
+
+211
+
+436
+
+455
+
+5
+
+0.005
+
+0.0798
+
+0.5832
+
+RAI 14
+
+Dark Skin
+
+439
+
+614
+
+718
+
+65
+
+0.065
+
+0.3805
+
+0.4103
+
+Sample
+
+90
+
+

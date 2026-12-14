@@ -1,0 +1,613 @@
+Effects of workspace wall colors on productivity and emotion via immersive VR and physiological data | Scientific Reports
+
+    Skip to main content
+
+        Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+            and JavaScript.
+
+            Advertisement
+
+                                View all journals
+
+                                Saved research
+
+                                Search
+
+    Account
+
+    Log in
+
+                                        Content
+                                        Explore content
+
+                                        About the journal
+
+                                            Publish with us
+
+                                        Sign up for alerts
+
+                                            RSS feed
+
+                    nature
+
+                                scientific reports
+
+                                articles
+
+                                    article
+
+                            Effects of workspace wall colors on productivity and emotion via immersive VR and physiological data
+
+                Download PDF
+
+                Download PDF
+
+        Article
+
+            Open access
+
+                            Published: 25 January 2026
+
+                        Effects of workspace wall colors on productivity and emotion via immersive VR and physiological data
+                        Ting Li1 na1, Yimeng Zhang1 na1, Jean-Marc Pondo1, Zihan Li1 & …Xiaobo Wang1 Show authors
+
+                            Scientific Reports
+                            volume 16,  Article number: 5502 (2026) Cite this article
+
+                    Save article
+
+                View saved research
+
+                        6792 Accesses
+
+                        4 Citations
+
+                        Metrics details
+
+                    AbstractAlthough the environmental color of a workspace is recognized as a critical factor influencing the psychological well-being of its occupants, empirical findings remain inconsistent. To bridge this gap and enhance ecological validity, this study utilized Immersive Virtual Reality (IVR) to simulate controlled yet realistic workspace environments. High levels of realism and user involvement in the IVR simulations were validated. This study employed a within-subjects design. Sixty participants of Asian and African descent experienced all four differently colored IVR-simulated workspace environments (red, blue, green, yellow), with the order of experimental conditions balanced using a Latin square design. Productivity was objectively measured using a proofreading task. Emotional state was assessed using subjective reports (Positive and Negative Affect Schedule, PANAS) and physiological measures (skin conductance, SC; heart rate, HR; heart rate variability, HRV). The study compared four color conditions and found: (i) productivity was significantly lowest under green condition compared to red, blue, and yellow; (ii) positive affect (PA) was higher in yellow and blue than in red and green conditions, while negative affect (NA) was highest under red condition. However, color condition had no significant effect on physiological indicators. Furthermore, the findings preliminarily suggested a weak but statistically significant negative correlation between productivity and PA in yellow and blue conditions. Though the effects may reflect both hue and luminance influences, this study provides robust evidence that chromatic wall schemes in workspaces can significantly influence occupants’ productivity and emotional states. The research enriches the empirical data in the existing literature and offers new evidence to support related discussions. These findings offer concrete practical implications for designing workspaces that optimize occupant performance and well-being.
+
+                Similar content being viewed by others
+
+                                        Impact of visual preferences for indoor green walls on emotion and brain activity of college students
+
+                                        Article
+                                         Open access
+                                         09 October 2025
+
+                                        Graph-based analysis of work-from-home layouts and affective responses in virtual reality
+
+                                        Article
+                                         Open access
+                                         29 June 2026
+
+                                        Virtual reality to enhance risk management and safety in electrical substations
+
+                                        Article
+                                         Open access
+                                         03 March 2026
+
+        Explore related subjects
+        Discover the latest articles and news in related subjects.
+
+                        Neuroscience
+
+                        Psychology
+
+                        Urban Green Spaces and Public Health Outcomes
+
+                             Most of the world’s population lives in urban areas and works in a workspace. A good working environment is crucial for improving the mental health of occupants. To understand the effects of indoor workspace environments on people’s mental well-being, researchers have mainly conducted research on both productivity and emotional states: (ⅰ) in the research on productivity in workspaces, most of the research has focused on indoor thermal comfort and indoor air quality1,2,3,4, and some have focused on indoor elements such as furniture, cleanliness, lighting, and greenery dose5,6,7; (ⅱ) in studies on the effects of indoor environments on human emotional states, most research has focused on visual elements such as the color temperature of office lighting8,9,10,11,12, green coverage ratios13, and window view14. Although wall color has proven to be an important variable affecting the productivity and emotional state of occupants, there is still little research on this visual perception factor15. Few scientifically rigorous and methodically controlled empirical studies have supported theories on the psychological effects of color; thus, the findings are often inconsistent or unclear16.To understand how different colors in indoor environments affect users’ psychology, early research mainly used laboratory research methods, whether to change physical wall colors by replacing curtains, wood boards, or wallpapers17,18,19,20, or to generate color variables by using a 2D visual display21. To measure participants’ psychological responses to color, methods of subjective emotional state and task performance have been widely adopted in previous studies. For example, in learning spaces, researchers have found that reading performance significantly decreased in red conditions compared to blue and white19, office environments with chromatic color schemes were found more pleasant, attractive, satisfied, and dynamic than those with achromatic color schemes18, and blue spaces were considered more positive on emotional state20,22. Biometric technology is often used in environmental psychology experiments to measure emotional responses more objectively and accurately. Because physiological reactions are derived from psychological processes, they can be transformed into representations of psychological states by extracting certain characteristics23. Early studies using Galvanic Skin Response (GSR) measurements found that red has a stronger arousing effect than colors such as green, blue, or yellow24. Some studies have also found similar conclusions through heart rate (HR) measurements, with red and yellow speeding up the heart rate and blue slowing down it17. Later studies have further demonstrated a gradual increase in arousal from blue, green, and red, and that achromatic colors resulted in a short-term slowing of the heart rate, whereas chromatic colors caused its acceleration25. In addition, recent studies have used statistical analysis methods to prove the correlation between subjective emotional state scores and objective physiological data26,27,28.To eliminate the influence of external factors such as natural light and material texture and enable researchers to study the effects of colors in a more controllable way29, virtual reality experimental environments have been increasingly adopted for simulating color variations in indoor spaces. A substantial body of research, through comparisons between real and virtual environments, has confirmed a high degree of consistency in eliciting comparable emotional, cognitive, and sensory responses in occupants. This provides crucial evidence for the validity of employing Immersive virtual environment (IVE) as a substitute for real-world environments in experimental settings. Maffei et al30.demonstrated that there is no difference in the perceived global quality (primarily visual and acoustic) between real and virtual environments. From a neuroscientific perspective, Peñate et al.31found that virtual reality stimuli can effectively elicit emotional responses similar to those triggered by real phobic images (RI) stimuli. Furthermore, the study by Heydarian et al32.demonstrated that there was no significant difference in participants’ task performance (e.g., text reading and object recognition) between the immersive virtual office environment and the benchmarked physical environment. IVE allow real-time first-person perspective viewing and interaction, enhancing users’ spatial perception and sense of presence33, thereby more significantly affecting people’s perceived vitality, stress34,and emotional state35,36. When comparing real environments (RE) and IVE office settings, Latini et al.37demonstrated the suitability of Virtual reality (VR) for evaluating user productivity and comfort; however, their study failed to detect statistically significant effects of red, blue, or white colors. Similarly, Cha et al.38 employed IVE to test the impact of interior colors on emotion and task performance and observed decreased HR values across blue, white, green, and red environments. In contrast, a Cave Automatic Virtual Environment (CAVE) study utilizing physiological signals (electrocardiography, ECG; electroencephalography, EEG) revealed higher emotional arousal and stress levels in blue environments than in white settings39.In summary, research on the effects of environmental color in workspaces has identified hues such as red, blue, green, yellow, and white as critical independent variables influencing occupant psychology and performance. While emotional states are typically assessed using psychological questionnaires and physiological metrics, productivity is conventionally measured via task performance. Immersive virtual reality offers a methodologically robust experimental platform owing to its controllability, replicability, and cost-efficiency, enabling simultaneous collection of physiological, subjective, and behavioral data. This approach enhances ecological validity and precision in quantifying the impact of workspace on mental health compared to traditional methods. However, current Immersive Virtual Reality (IVR) studies often simulate monochromatic wall schemes, which are incongruent with real-world workplaces where neutral and chromatic colors are strategically combined to create softer spatial palettes. Moreover, cultural background plays a significant role in shaping color perception through symbolic associations40; however, current research seldom includes cross-cultural participants to address this variability.In addition to the unresolved question of which color influences emotional states, the link between productivity and emotional state remains ambiguous. Yerkes-Dodson’s law suggests a curvilinear relationship between arousal and performance, in which a certain level of increased arousal can enhance performance. However, surpassing this optimal arousal level results in a decline in performance41. Some studies have speculated that red office spaces may enhance task performance due to higher subjective and physiological arousal42, and improved job performance might also be linked to an individual’s positive emotional state43and well-being44,45. Research utilizing biofeedback technology has further discovered that activation of the sympathetic nervous system (LF indicator in heart rate variability, HRV) is associated with errors in attention tasks46, while parasympathetic activation (HF in HRV) reduces psychological stress, thereby boosting short-term productivity47, and β waves in the human brain have a positive effect on productivity48. To validate these inferences, further statistical analysis is required to correlate work task performance with subjective and objective psychological data from participants.This study sought to explore how the visual perception of colors in indoor workspaces impacts mental health. Based on the aforementioned literature, the following hypotheses were developed for this study:FormalPara
+              Hypothesis 1
+              Workspace wall color schemes have varying effects on occupants’ productivity task performance.
+            FormalPara
+              Hypothesis 2
+              Workspace wall color schemes have varying effects on occupants’ psychophysiological emotion.
+              To further investigate the complex relationship between productivity and emotional state, and to provide insights for future research, we propose the following exploratory hypotheses.
+            FormalPara
+              Hypothesis 3
+              How is productivity in the workspace associated with occupants’ emotional states?
+            Therefore, this study simulated four color schemes (red, blue, yellow, and green) in an IVE. Productivity was measured by the accuracy of proofreading tasks. Emotional state was assessed using PANAS scores, skin conductance (SC), HR, and HRV. A cohort of 61 participants from Asian and African backgrounds was recruited to evaluate the cross-cultural effects. Immersion fidelity and cybersickness were controlled using post-test questionnaires.Methods and materialsExperimental environmentAs illustrated in Figs. 1 and 2, the virtual workspace utilized the BIM software Revit (Version 20230308_1635; https://www.autodesk.com.cn/) for scene construction and Enscape software (Version 4.1.0 Preview3; https://www.chaos.com/cn/enscape) for IVR scene rendering and panorama exportation. The researchers edited the exported panoramic image for Steam VR (Version 01.00.00.02; https://www.steamvr.com/zh-cn) display using Pano2VR (Version 7.1.6.20966; https://ggnome.com/pano2vr/), a tool for processing panoramic images. Four wall colors were employed: red (RGB = 164,44,45), blue (RGB = 70,115,183), green (RGB = 112,193,100), and yellow (RGB = 225,241,202). All RGB color values reported and used in this study are based on the sRGB color space. These colors were paired with white walls in the IVR scenarios to create a softer and more comfortable overall tone. The lighting system integrated both artificial and natural light sources, with a maintained illuminance of 500 lx and correlated color temperature (CCT) of 4500 K. These parameters comply with standards recommended for office-related environments. Researchers rigorously controlled these parameters across all experimental conditions. To ensure color presentation consistency, the VR headset was restored to its factory default color settings, with automatic brightness adjustment disabled and the screen brightness manually fixed at a uniform level; meanwhile, the color space of the VR application (Steam VR) was set to “Gamma” mode to align with the sRGB standard of the input images. It should be noted that the above calibration is based solely on the headset’s built-in software settings. We did not employ external physical measurement devices (such as photometers or colorimeters) to quantitatively verify the actual light output of the headset. To enhance ecological validity, colleague avatars and first-person perspectives were integrated into the IVR workspace environment, simulating authentic workspace dynamics. Participants performed proofreading tasks while seated, viewing text displayed on a calibrated virtual monitor. The virtual seat height was standardized at 45 cm, matching the laboratory chair’s physical dimensions. While maintaining a seated position throughout trials, participants retained full rotational freedom (yaw/pitch/roll head movement) to observe the virtual environment, thereby increasing situational presence (Fig. 3).The IVE was demonstrated using an HTC VIVE PRO 2 model headset (binocular resolution 4896 × 2448, 120 Hz refresh rate, field of view: 120°). Before wearing the headset, the researchers used a ruler to estimate the pupil spacing of the participants to further adjust the distance between the lenses, making the headset more comfortable and improving the sharpness of the image37. The experiment was conducted in the spring of 2025 at the VR Laboratory of the School of Architecture and Arts of the North China University of Technology. During the experiment, the researchers ensured that the temperature and humidity of the laboratory remained constant, with the indoor temperature varying between 20 °C and 23 °C and the humidity varying between 40% and 51%. Simultaneously, during the formal experiment, the laboratory was kept quiet and no other noise interference was present.Fig. 1Full size imagePlane Graph.Fig. 2Full size imageThe four virtual experimental conditions. (a) Red, (b) Blue, (c) Green, (d) Yellow.Fig. 3Full size imageIVR simulation of physical workspace to increase situational presence.AssessmentsThree types of measurement methods were adopted: proofreading task, subjective questionnaires, and objective physiological data. The subjective questionnaires mainly included pre-experimental questionnaires (demographic information and usage information about VR headset), PANAS, and post-test questionnaires about the IVR experience. Objective physiological data were measured using electrodermal activity (EDA), HRV, and HR indicators of skin electrical signals. (ⅰ) The effects of productivity were measured using a proofreading performance task. (ⅱ) The effects of emotional state were measured by combining PANAS with physiological data. The PANAS reflects emotional valence by calculating the proportion of positive and negative emotional states, whereas physiological measurements use skin conductance signals to reflect emotional arousal levels and stress recovery. Therefore, the subjective-objective combined emotional indicators comprehensively define the two dimensions of emotional valence and arousal.Proofreading task.In this study, the proofreading task was chosen as a test of productivity, which is a commonly used method to measure a user’s performance at work or study and is easily reproducible in a virtual environment37,49,50.Each text used in the productivity test contained 10 linguistic errors. Participants were asked to identify all errors in the texts at their own pace. To enable a fair comparison of performance independent of individual differences in speed, productivity was operationalized as processing efficiency. In each 3-minute experimental scenario, different readings were presented, but the number and type of errors remained the same to ensure a consistent level of difficulty. The texts used in the experiment were available in both Chinese and English, with identical content. They were formatted in Microsoft Word (version 16.0.14334.20116; https://www.office.com/) as follows: the English text used the “Times New Roman” font (11-point size, 1.0 line spacing), while the Chinese text used the “Microsoft YaHei” font (11-point size, 1.0 line spacing).PANAS.The PANAS has been used in many studies of emotional state in the workspace.11,51,52,53,54 To measure the participants’ positive affect (PA) and negative affect (NA), six adjectives that may be associated with the workspace were selected from the original 20-item PANAS based on their relevance to workspace contexts in prior studies37: “happy,” “excited,” “calm,” “annoyed,” “anxious,” and “sad.” Each adjective was scored on a five-point Likert scale (1 = “Very slightly” to 5 = “Extremely”). The adapted scale showed high reliability (Cronbach’s α = 0.794).This study includes participants from diverse cultural backgrounds. It should be noted that the PANAS may not exhibit full measurement invariance across cultures56,57. Cultural background can systematically influence how individuals perceive and rate emotion words—for instance, collectivist cultures may value high-arousal positive emotions (e.g., “excited”) differently than individualistic cultures do58,59. Such differences limit the direct comparability of PANAS scores across groups60,61. To address this, our analysis focuses on within-subject comparisons of emotional responses across color conditions. By modeling participants as random effects, each person serves as his or her own control. This approach controls for stable individual and cultural response biases, allowing us to examine the effect of color on emotion without relying on cross-cultural measurement invariance of the PANAS.IVR experience questionnaire.The post-experimental questionnaire for the IVR experience included the Igroup Presence Questionnaire (IPQ) and Virtual Reality Sickness Questionnaire (VRSQ). The IPQ measured presence across four dimensions: General Presence (GP), Spatial Presence (SP), Involvement (INV), and Realism (REAL), assessed on a 5-point scale (1 = “Not at all” to 5 = “Very much”)62,63. The VRSQ assessed cybersickness severity through nine symptoms (Nausea, Dizziness, Headache, Eyestrain, Fatigue, Difficulty Focusing, Blurred Vision, General Discomfort, and Difficulty Concentrating). Each symptom was rated on a 5-point scale (1 = “Not at all,” 2 = “Slightly,” 3 = “Moderately,” 4 = “Very,” 5 = “Extremely”)64.Measurement of the physiological responses.The emotional state scale survey method has a certain degree of subjectivity, and it is not accurate to obtain the real emotional state of participants in a certain environment. However, the physiological measurement method is relatively objective because physiological signals are regulated by the nervous system, which can reflect the activity of human autonomic nerves (composed of sympathetic and parasympathetic nerves) and then reflect people’s emotional state, cognitive load, and other conditions. The sympathetic nervous system is activated when a person is active, nervous, or excited, whereas the parasympathetic nervous system is activated when a person is relaxed and recovering. Because the measured physiological signals are minimally affected by the subjective emotional state, they can objectively reflect the real emotional state of the subjects, thereby facilitating accurate judgments.This experiment measured EDA, HRV, and HR. They were assessed using the ErgoLAB synchronization platforms (Kingfar Inc., Beijing, China). This system integrates wearable wireless sensors with a computer-based platform, connected via a wireless receiver, and has been validated by researchers in relevant fields65,66. This wearable sensor supports data acquisition via wrist-worn and external sensor attachments, enabling synchronous collection of EDA, photoplethysmogram (PPG), and HR. The acquisition, playback, data preprocessing, and export of physiological signals were performed using the ErgoLAB software (version 3.17.21.0).Sampling rateEDA is captured through an external sensor equipped with two silver/silver chloride (Ag/AgCl) non-polarizing electrodes, each with a diameter of 8 mm. The sensor has a measurement range of 0–30 microsiemens (µS), an accuracy of 0.01 µS, and a sampling frequency of 64 Hz. During the experiment, the electrodes were placed on the distal phalanges of the index and middle fingers of the participant’s non-dominant hand.The PPG signal was acquired via a wrist-worn device, with a measurement range of 0–100%, a resolution of 1%, delivering high-fidelity waveforms to enable precise pulse peak detection and subsequent Heart Rate Variability (HRV) analysis. The PPG signal was recorded at a sampling rate of 64 Hz.Filter specificationsEDA. The raw electrodermal signal underwent a two-step preprocessing procedure: first, Gaussian smooth denoising (window width: 5 samples) was applied for initial noise reduction; subsequently, a low-pass filter (cutoff frequency: 5 µS) was used to remove high-frequency noise components, thereby obtaining a signal suitable for subsequent analysis.HRV. The process of extracting HRV from the high-resolution PPG signal is implemented through the ErgoLAB synchronization platform. The raw PPG signal undergoes a standardized processing pipeline to derive the interbeat interval (IBI) series. First, the signal passes through a series of preprocessing filters: wavelet filtering and amplitude normalization are applied to suppress baseline drift and standardize signal amplitude. This is followed by high-pass filtering (cutoff frequency: 1%), band-stop filtering (set at: 50%), and low-pass filtering (cutoff frequency: 100%) to remove noise.Artifact removal thresholdsPulse wave peak detection is performed with a detection threshold set at 70% and constrained by a maximum heart rate of 120 bpm. The resulting preliminary IBI series undergoes rigorous artifact correction: a median-based method (window: 4 heartbeats) is applied for ectopic beat detection, and identified artifacts are corrected using median interpolation (window: 5 heartbeats).Criteria for HRV segment selectionTo ensure data reliability, only data segments with an ectopic beat correction ratio below 5% are retained for subsequent HRV analysis.SummaryThe physiological indicators used in this study are explained in detail below.(ⅰ) EDA: Electrodermal activity is closely related to an individual’s emotional state, arousal, and attention. In this study, skin conductance (SC), a commonly used time-domain indicator for EDA65,67, was used. SC values have a positive linear relationship with the degree of emotional arousal68 and are therefore often used in research on psychological and emotional state69.(ⅱ) HRV: Heart rate variability refers to the variation in individual beat-by-beat cycle differences, and the data series used in the HRV analysis in this study were the time series of pulse intervals extracted from the 3-minute PPG pulse signal, and the data indicators extracted by calculating the conversion of IBI points. We selected the time-domain metric RMSSD and frequency-domain metric LF/HF. This window was chosen to evaluate acute physiological responses induced by the task. Although this duration is shorter than the recommendations for steady-state recordings in international guidelines70, evidence suggests that such ultrashort-term analyses are valid for controlled short-term paradigms, particularly for our primary outcome—the RMSSD71,72. LF/HF is reported as a secondary exploratory metric. RMSSD reflects the variation in heartbeats over a short period and indicates the level of parasympathetic (vagal) activity on the heart73. An increase in RMSSD signifies a reduction in stress levels28. LF/HF is a commonly used index for frequency-domain analysis in related studies74,75, showing a balance of sympathetic and parasympathetic activity, with smaller ratios leading to a more balanced emotional state76. Low ratios indicate parasympathetic predominance, whereas high ratios indicate sympathetic predominance77. Previous studies correlated a high LF/HF ratio with stress78.(ⅲ) HR: Heart rate refers to the number of heartbeats per minute in a normal person in a quiet state, and dynamic changes in heart rate can describe the interaction between sympathetic and parasympathetic activation79. HR is also frequently used in studies analyzing the effects of color on human emotional state17,25,38. In this study, the HR was also calculated from PPG data.Baseline correctionTo account for inter-individual differences in baseline physiological levels, the physiological data from all task periods were subjected to baseline correction. Specifically, a 4-minute eyes-closed resting period recorded at the beginning of the experiment was used to calculate the mean values of SC, RMSSD, LF/HF, and HR for each participant, which served as individualized baselines. All subsequent task-period data were subtracted from their corresponding baseline values.The 4-minute resting period was evenly divided into four consecutive 1-minute segments, and the mean values of each metric were calculated for each segment. Following normality testing, the Friedman test was applied to the three non-normally distributed metrics (SC, RMSSD, and LF/HF), while a one-way repeated-measures ANOVA was used for the normally distributed HR metric. The statistical analysis results indicated no significant differences across the four-time segments for all four physiological metrics (all p > 0.05). This suggested that the signals remained stable throughout the 4-minute resting period, without exhibiting significant systematic drift. Therefore, using the mean value of this period as the baseline for the entire experiment is both reasonable and reliable.Experimental designThis study employed a within-subjects (repeated-measures) design in which all participants were exposed to all four experimental conditions defined by the workspace wall colors: red, blue, green, and yellow. Each participant experienced all four chromatic environments in an IVR setting to control for individual differences, with only one trial completed per color condition. A Latin square design was employed to counterbalance the presentation order between participants, resulting in a total of eight distinct sequences. Participants were randomly assigned to one of these sequences to mitigate order effects. The experiment adopted a multi-block structure comprising four independent blocks, with each block presenting one color stimulus. A 3-minute rest period was implemented after each of the first three blocks, and the subsequent block commenced immediately following each rest period. No rest period was provided following the final block. All experimental sessions were conducted between 9:00 and 12:00 daily to control for potential circadian influences on performance.Participants were assigned to either the Chinese or English group based on their native language or primary working language. Specifically, the Chinese group comprised native Chinese speakers, while the English group included native English speakers or those whose primary working language was English. Each participant was restricted to reading materials in only one language, i.e. Chinese texts for the Chinese group and English texts for the English group. It is necessary to note that the variable “language” (Chinese vs. English) encompasses distinct orthographic systems, linguistic structures, and participant backgrounds, which may differentially affect cognitive load during proofreading. Although text meaning was equivalent, inherent features such as character/word complexity and error salience varied. Therefore, in statistical analysis, it is not regarded as an experimental factor but rather as a covariate that needs to be statistically controlled.Participants.This study received approval from the Science and Technology Ethics Committee of North China University of Technology (Project identification code: ARCHI2025-03006) on 5 March 2025 and was conducted in accordance with the Declaration of Helsinki. The approved protocol included IVR exposure, emotional assessment, and physiological data acquisition (EDA, HR, and HRV).A total of 61 participants were initially recruited through purposive sampling, comprising undergraduate students from multiple disciplines at the North China University of Technology, graduate students in architecture, international students, and professionally employed individuals from diverse geographic backgrounds. Exclusion criteria were rigorously applied including failure in Ishihara color vision assessment; history of ophthalmic, neurological, or psychiatric disorders; self-reported sleep quality below “adequate” on the previous night; and consumption of caffeine, alcohol, or tobacco within 24 h pre-experiment. 63% of the participants had prior experience with VR headset. After providing written informed consent (including permission for open-access publication of visual data), participants underwent VR headset familiarization. One participant withdrew due to motion sickness, yielding a final sample of N = 60 (22 male, 38 female). The participant demographics are detailed in Table 1.Table 1 Demographic information of subjects.Full size tableExperimental procedureParticipants were blind to the specific experimental hypotheses and were only provided with the basic task requirements. Furthermore, due to the automated presentation of conditions controlled by the computer script, the experimenter was also blind to the condition assignment during data collection. The task instructions and procedures were identical across all experimental conditions. The sole difference between conditions was the manipulation of the independent variable—specifically, the color of the workspace. This color was configured by the experimenter during the block intervals according to a standardized protocol and the pre-defined sequence.Figure 4. shows the experimental procedure of this study: (ⅰ) preparation procedure, (ⅱ) experimental procedure, and (ⅲ) end of the experiment.Step 1. Preparation procedure (8 min): Participants first completed a demographic questionnaire. They were then equipped with a VR headset and wrist-mounted biosensor (Fig. 3). Finally, experimenters provided standardized instructions on VR headset operation, task procedures, and safety precautions. Step 2. Experimental procedure (25 min): Participants began with a 4-minute eye-closed baseline period for physiological calibration (EDA, PPG). They then experienced four counterbalanced IVR color conditions, with each being viewed for 3-minute. During this period, participants also needed to complete the proofreading task and PANAS, except for observing the environment. This duration is designed to align with classical paradigms that investigate the initial stages of short-term color adaptation80,81. Physiological data were continuously recorded while experimenters documented behaviors and IVR scenes. After each session, a 3-minute eye-closed recovery period preceded the next condition. Step 3. End of the experiment (10 min): Participants completed the IPQ and VRSQ to evaluate their IVR experience.Fig. 4Full size imageExperimental procedure.Statistical analysisGiven that this study involved the measurement of multiple dependent variables, we pre-specified the following primary endpoints: productivity, PA, NA, SC and RMSSD. The remaining measured indicators—individual PANAS items, HR, and LF/HF—are treated as secondary or exploratory endpoints. All data for the metrics employed in the study (SC, RMSSD, HR, and LF/HF) were derived by subtracting their respective baseline measurements.This research protocol primarily comprises pairwise comparisons across all possible combinations of the four-color conditions. It should be noted that the cross-factorial multivariate design adopted in this study inherently involves multiple statistical comparisons. To strictly control the error rate arising from multiple testing, the following correction strategies were implemented: for the primary endpoints (PA, NA, RMSSD, and Productivity) and all secondary endpoints, post-hoc pairwise comparisons were treated as non-directional, exploratory hypotheses. All were tested using two-tailed tests, with the Benjamini–Hochberg procedure applied to control the false discovery rate (FDR). However, for SC, based on existing literature25,82,83, the comparisons red > green, red > blue, green > blue, and red > yellow were specified as directional, confirmatory hypotheses and were tested using one-tailed tests with Holm correction. All other pairwise comparisons for SC remained non-directional and exploratory. Additionally, we plan to incorporate language as a covariate in the statistical model to more precisely estimate the independent effect of wall color conditions on productivity. It should be emphasized that all significant pairwise comparison results discussed as focal points in the text remained significant after applying the corresponding correction procedures, which ensures the statistical robustness of the reported findings.On the analysis of productivity data, we employed a Generalized Linear Mixed Model (GLMM) for modeling. Based on the fact that productivity is a continuous variable, we ultimately selected a gamma-distribution GLMM. The model included fixed effects of color, incorporated Order and Language as covariates, and included a random intercept for participant ID. The overall explanatory power of the models was evaluated using Nakagawa’s marginal R² (for fixed effects) and conditional R² (for the combined fixed and random effects). Following the detection of significant main effects, we performed post-hoc pairwise comparisons. For these specific comparisons, Cohen’s d along with its 95% confidence interval are reported to quantify the magnitude of between-group differences.For PA, NA, and physiological data, we employed robust linear mixed models (rLMM) for our analysis. We conducted tests for residual normality, homogeneity of variance, and outlier detection on all data. Initially, results for PA were reported using standard linear mixed models (LMM), while NA, SC, RMSSD, HR, and LF/HF were reported using rLMM. This approach, however, could introduce unnecessary complexity and potentially confuse readers. Therefore, we have uniformly applied rLMM to ensure complete consistency in the presentation of results throughout the study. Furthermore, we reported effect sizes (Cohen’s f for main effects and Cohen’s d for pairwise comparisons) along with their 95% confidence intervals (95% CI) for all primary effects and comparisons.For the scores of individual PANAS items, given that they represent bounded ordinal data which violate the normality assumptions of linear models, and due to the repeated-measures design of the PANAS assessments in this study, analysis was conducted using mixed-effects ordinal regression within the framework of cumulative link mixed models (CLMM). Upon detecting significant main effects, we conducted post-hoc pairwise comparisons. For these specific comparisons, this paper reported OR (odds ratio) along with its 95% confidence intervals to quantify the magnitude of between-group differences.All the aforementioned analyses were conducted in R (version 4.23.18444.0; http://www.r-project.org).For the analysis of effect sizes, Cohen’s f was selected to quantify the main effects, while Cohen’s d was employed for post hoc pairwise comparisons. The magnitudes of these effects were interpreted in accordance with Cohen’s conventional thresholds84: specifically, |f| < 0.10 was considered small, 0.10 ≤ |f| < 0.25 medium, and |f| ≥ 0.40 large; for |d|, values < 0.20 were considered small, 0.20 ≤ |d| < 0.50 medium, and |d| ≥ 0.80 large. According to Ferguson’s suggestion85, the magnitude of OR effects is categorized as follows: 2.0 ≤ OR < 3.0 indicates a small effect, 3.0 ≤ OR < 4.0 a medium effect, and OR ≥ 4.0 a large effect.Spearman correlations between productivity and physiological/psychological measures were computed, with effect sizes interpreted following Ferguson’s suggestion85: |rho|<0.2: Negligible; 0.2≤|rho|<0.5: Weak; 0.5≤|rho|<0.8: Moderate; |rho|≥0.8: Strong. These analyses were run in SPSS (version 23.0.0.0.320; https://www.ibm.com/cn-zh/products/spss).Results and discussionEcological validity of the IVRThe assessment of ecological validity is crucial to ensure that the virtual environment adequately represents a real setting, which is a prerequisite for the validity of experimental results. The presence and immersivity of the IVR were assessed using the IPQ with four dimensions: GP, SP, INV, and REAL. The IPQ scores (on a 5-point Likert scale) obtained in this study were: GP = 3.36, SP = 3.82, INV = 3.69, and REAL = 3.83. All scores are above the moderate level (i.e., 3 on a 5-point scale), indicating that participants generally experienced a reasonable sense of presence. Specifically, the scores suggested that participants felt spatially present in the environment (SP), were involved in the virtual tasks (INV), and perceived the environment as realistic (REAL).To contextualize these results, we compared our scores with those from three previous studies38,62,86 that applied the IPQ in similar VR-based experiments. The comparison (Table 2) shows that the sense of presence in this study was moderate and comparable to or better than some previous studies in certain dimensions (notably INV and REAL compared to Cha et al. and Ma et al.). However, the scores were lower than those reported by Latini et al.86 in SP, INV, and REAL, suggesting room for improvement in these aspects.Regarding cybersickness, the VRSQ statistics showed that 95% of the participants did not or slightly experienced nausea. Additionally, 90% of the participants had no or slight difficulty concentrating and eyestrain, suggesting that the IVR experience in this study was generally well tolerated and had minimal impact on cognitive function and concentration for the majority of participants. Furthermore, most participants did not experience eyestrain, demonstrating the comfort of IVR. Other disorders (headache, dizziness, general discomfort) can be evaluated as not significant due to a rate (85%−87%) assigned by participants to score “0 = not at all” and “1 = a little bit.” On the other side, at least 21% of the participants reported significant difficulty focusing, with scores of “+3” and “+4,” attributed to blurred images and fatigue. These findings align with previous studies86,87, confirming that the IVR was generally well-tolerated.Table 2 Comparison of mean scores on a 5-point scale of the IPQ for the four factors investigated: general presence (GP), Spatial presence (SP), involvement (INV), realism (REAL).Full size tableProductivityThe results showed that, after controlling for language as a covariate to account for potential confounding effects, the core variable color still exhibited a statistically significant effect on productivity (χ² (3) = 13.54, p = 0.004), indicating significant statistical differences in productivity across different color conditions. The model effect sizes indicated that the fixed effects collectively explain 55.8% of the variance in productivity (marginal R² = 0.588), while the fixed effects and random effects together explain 76% of the variance (conditional R² = 0.760), indicating that individual differences (ID) account for an additional 17.2% of the variance.Regarding color, Table 3; Fig. 5 presented that compared to green workspaces, productivity was significantly higher in both red workspaces (Ratio = 1.200, p = 0.008, Cohen’s d = 0.521), blue workspaces (Ratio = 1.153, p = 0.036, Cohen’s d = 0.407), and yellow workspaces (Ratio = 1.223, p = 0.005, Cohen’s d = 0.576). According to the conventional benchmarks proposed by Cohen84, the effect sizes of red versus green and yellow versus green (0.5< d<0.8) can be considered medium to large. However, the effect sizes of blue versus green (0.20 ≤ d < 0.50) can be considered medium. This meant that under the specific experimental conditions of this study, the green workspace demonstrated relatively lower productivity compared to the red, blue, and yellow workspaces. It should be noted that although the observed effect sizes were statistically significant and fell within the medium-to-large range according to conventional benchmarks, this does not imply a deterministic or universal disadvantage of green.Furthermore, Language exhibited a highly significant statistical association (χ² (1) = 25.50, p < 0.001), with the English group demonstrating significantly lower productivity than the Chinese group (β = −1.034, SE = 0.205, p < 0.001). However, this result is an exploratory finding and not a primary focus of the study. It should not be attributed to language per se, as its observed association may be influenced by unmeasured confounding factors such as reading proficiency and text complexity.Table 3 Proofreading results for workspaces. P values were adjusted using the Benjamini-Hochberg (FDR) correction. ** indicates p < 0.01, i.e., significant correlation at the 0.01 level; *** indicates p < 0.001, i.e., significant correlation at the 0.001 level.Full size tableFig. 5Full size imageProductivity in the workspace.Psychological dataComparing statistical output.Regarding PA, the conventional LMM revealed similar results as the rLMM (Supplementary Tables 1, 2 and 3).Primary Endpoints: PA and NA.Results showed that a main effect of color was found on PA (χ² (3) = 25.776, p < 0.001, Cohen’s f = 0.328, 95% CI [0.298, 0.357]), with the effect size ranging from medium to large. Consistently, color also exhibited a statistically significant main effect on NA (χ² (3) = 44.624, p < 0.001, Cohen’s f = 0.431, 95% CI [0.392, 0.470]), indicating a large effect size. Table 4; Fig. 6 present peak PA occurred in yellow and blue workspaces (Yellow > Red; Yellow > Green; Blue > Red; Blue > Green). Peak NA occurred in red workspaces (Red > Green > Yellow; Red > Blue). These results are consistent with previous studies that showing yellow, blue, and green are associated with positive affect, while red is associated with negative affect20,88.Table 4 Comparison results of the two pairs of colors. P values were adjusted using the Benjamini-Hochberg (FDR) correction. *: statistically significant at p < 0.05; **: statistically significant at p < 0.01; ***: statistically significant at p < 0.001.Full size tableFig. 6Full size imagePositive affect and negative affect in the workspace.Exploratory analysis: individual PANAS items.To deconstruct the constituent dimensions of emotional state, we conducted item-level analysis of the six PANAS adjectives. A main effect of color was found on happy (χ² (3) = 19.2, p < 0.001), excited (χ² (3) = 12.5, p = 0.006), calm (χ² (3) = 46.6, p < 0.001), annoyed (χ² (3) = 40.1, p < 0.001), and anxious (χ² (3) = 45.4, p < 0.001). However, no significant main effect of color was observed for sad (χ² (3) = 6.52, p = 0.089). Table 5; Fig. 7 present a yellow workspace was perceived as happier (Yellow > Red; Yellow > Blue; Yellow > Green), and calm (Yellow > Green > Red). Similarly, the blue workspace was perceived as calmer (Blue > Green > Red). Furthermore, the red workspace elicited more excitement than the blue and green workspaces, while significantly higher annoyance (Red > Blue; Red > Green > Yellow) and anxiety (Red > Green > Yellow; Red > Blue). These results validate previous studies indicating red as more stimulating, blue and green as more calming17,89, and the higher average anxiety induced in a red workspace90.Table 5 P values were adjusted using the Benjamini-Hochberg (FDR) correction. OR = odds ratio. Comparison results of the two pairs of colors. ** indicates p < 0.01, i.e., significant correlation at the 0.01 level; *** indicates p < 0.001, i.e., significant correlation at the 0.001 level.Full size tableFig. 7Full size imageThe PANAS score in the workspace.Physiological dataThis study recruited a total of 60 participants. A post-hoc statistical power analysis was conducted using G*Power 3.1.9.7. Sensitivity analysis revealed that, with α = 0.05 and 80% statistical power, the minimum detectable effect size under the current design was 0.15, which falls within the small-to-medium range. This indicates that the present sample size provides sufficient sensitivity to detect minor effects of the color manipulation.Primary endpoint: SC and RMSSD.There was no significant main effect of color was observed for SC (χ² (3) = 4.025, p = 0.259, Cohen’s f = 0.145, 95% CI [0.130, 0.159]) and RMSSD (χ² (3) = 0.958, p = 0.811, Cohen’s f = 0.063, 95% CI [0.057, 0.069]), as shown in Fig. 8. All effect sizes were below 0.15, indicating that if any effect of color exists on these physiological measures, it is likely very small or negligible within the detectable range of this study. This finding is not consistent with previous research25,82,83, which suggested that red elicited higher arousal compared to blue, green, and yellow. The discrepancy may be explained by fundamental attributes of color perception. Luminance, rather than hue, is a stronger predictor of arousal as indicated by Wilms & Oberfeld25. To investigate this further, we converted the sRGB values used in the experiment into the perceptually more uniform CIE L*a*b* color space for analysis. The conversion was performed using the colorspace package in R (v4.2.3), assuming standard sRGB color profiles and display conditions. The analysis results (see Supplementary Material, Tables 4 and 5) revealed that the selected colors were perceptually distinct (with ΔE > 43.9 for all color pairs), but they also exhibited significant luminance mismatches (e.g., yellow L*=93.08 vs. red L*=37.78). Therefore, uncontrolled luminance differences across color conditions may account for the lack of observed effects in this study.Fig. 8Full size imageSC and RMSSD.Exploratory analysis: HR and LF/HF.There was no significant main effect of color was observed for HR (χ² (3) = 4.278, p = 0.233, Cohen’s f = 0.134, 95% CI [0.121, 0.146]) and LF/HF (χ² (3) = 1.899, p = 0.594, Cohen’s f = 0.089, 95% CI [0.081, 0.097]). All effect sizes were below 0.15, indicating that any potential influence of color on HR or LF/HF is most likely minimal or negligible within the detectable range of this study.The 3-minute physiological data collection period was insufficient for stable LF/HF analysis, potentially masking true effects. PPG signals remained susceptible to residual motion artifacts post-filtering. Thus, the null findings regarding color’s influence on HR and LF/HF require cautious interpretation, and the noted limitations should be considered when generalizing the conclusions.Correlation analysis on productivity and emotional stateThe correlation analysis between productivity and physiological indexes revealed no statistically significant correlation between productivity and NA, SC, RMSSD, HR, and LF/HF values across various colors.However, in both the blue and yellow workspaces, a statistically significant weak negative correlation was observed between productivity and PA (blue: rho = −0.363, p = 0.004; yellow: rho = −0.301, p = 0.019) (Table 6). These preliminary findings should be regarded as exploratory, suggesting that there may be a subtle negative association between productivity and PA in specific color conditions, though their practical implications and underlying mechanisms require further investigation.Previous findings of this study indicated that blue conditions significantly enhance participants’ “calm” emotional state compared to red and green conditions but show no significant difference when compared to yellow condition. Similarly, yellow condition elicited a significantly higher degree of “happiness” than red, blue and green condition. Compared to blue, green, and yellow conditions, red conditions induced greater annoyance and anxiety. However, no significant correlation was found between NA and productivity.Exploratory analyses on the correlation between productivity and both PA and NA in workspaces yielded preliminary yet noteworthy insights. Specifically, in workspace, the increased calmness associated with blue condition and the enhanced happiness linked to yellow condition were both tentatively correlated with reduced productivity. Additionally, exposure to red condition increased annoyance and anxiety; however, these negative affects did not significantly correlate with variations in productivity. This phenomenon can be explained by the Yerkes-Dodson’s law: proofreading tasks require stable and sustained moderate alertness. Blue and yellow conditions may induce relaxed PA with low arousal, leading to an under-aroused state, while red condition might elicit high-arousal emotions but its distracting nature (e.g., anxiety consuming cognitive resources) could push arousal beyond the task-optimal range. Both paths deviate from the optimal arousal zone for the task, thus failing to enhance performance. This suggests that the influence of environmental design on cognitive work must consider whether the emotional dimensions and their implicit arousal characteristics align with the specific cognitive demands of the task. Given the exploratory nature of these analyses, the results should be interpreted with caution.Table 6 Results of correlation of productivity with PA, NA, SC, RMSSD, HR, and LF/HF. *Indicates p < 0.05, i.e., significant correlation at the 0.05 level; ** indicates p < 0.01, i.e., significant correlation at the 0.01 level.Full size tableIt is important to note that, as the luminance attribute of colors was not fully controlled in this study, the results and discussions regarding colors presented earlier should be interpreted with consideration of luminance as a potential confounding variable. To assess the confounding effects of luminance, we calculated the correlation coefficients between the individual-level luminance values and the dependent variable under four colors for each participant. Subsequently, a one-sample t-test was employed to evaluate the significance of these correlation coefficients at the group level. All operations were conducted using Excel (version 16.0.14334.20116; https://www.office.com/). The relevant statistical analysis results are presented in Supplementary Material 3 (“Individual-Level Correlations Between Luminance and Dependent Variables”). Based on the results, it is not possible to definitively conclude that color has an independent effect on the dependent variable, distinct from the influence of luminance. Therefore, the observed “color” effect in this study is more accurately interpreted as a joint effect of the combination of hue and luminance, rather than being attributed to hue alone.ConclusionThis study systematically investigated the psychophysiological effects of workspace wall colors (red, blue, green, yellow) through an integrated approach combining immersive virtual reality technology with multimodal physiological monitoring. We established a comprehensive evaluation framework incorporating behavioral performance, subjective emotions, and objective biomarkers, aiming to provide a new explanatory perspective on color schemes effects. We employed:Immersive virtual reality (IVR) simulations of four workspace environments varying exclusively in chromatic wall schemes. High levels of realism and user involvement in the IVR simulations were validated. Ecological validity of the IVE was validated through the IPQ(GP = 3.36, SP = 3.82, INV = 3.69, and REAL = 3.83), notably improved involvement and realism compared to previous studies38,62, attributable to ecological design features: colleague avatars, first-person perspective, and task-embedded interaction (seated, proofreading tasks displayed on a calibrated virtual monitor). Environmental controls included standardized virtual seat height (45 cm, matching physical chairs) and rotational freedom to enhance situational presence.Multimodal affective assessment combining the objective biomarkers (SC; HR; HRV) with subjective reports (PANAS) to capture valence-arousal dimensions of emotion.Cross-cultural sampling of 60 participants (Asian/African descent) provides new cross-cultural perspectives for environmental psychology research.The main qualitative and statistical results allowed the authors to conclude that chromatic wall schemes of workspace significantly influenced occupants’ productivity and emotional state, as follows:The analysis of productivity, the primary endpoint, revealed significant main effects of chromatic schemes. Specifically, the finding that green chromatic wall scheme was associated with lower productivity compared to red, blue, and yellow is consistent with hypothesis H1 (workspace wall color schemes have varying effects on occupants’ productivity task performance) under the conditions of this study. Furthermore, Spearman’s analysis revealed a statistically weak negative correlation between productivity and positive affect (PA) in both the blue and yellow chromatic wall schemes. This statistical pattern suggested that lower productivity may be related to higher levels of PA though the exploratory nature of the finding precludes any causal inference.Regarding emotion, we followed Russell’s circumplex model of affect, represented emotions in a two-dimensional space defined by valence (pleasant–unpleasant) and arousal (high–low activation)91. (ⅰ) In terms of valence, analysis of the primary endpoint, which examined overall ratings of PA and negative affect (NA), confirmed that chromatic wall schemes significantly influenced participants’ emotional states. Workspaces in yellow and blue chromatic wall schemes elicited higher levels of PA compared to those in red and green, while red chromatic wall scheme was associated with the highest levels of NA. A more nuanced analysis of the secondary endpoint—specific emotions measured by the PANAS scale—precisely identified the nature of these chromatic wall scheme effects: the increase in PA in yellow chromatic wall scheme was primarily driven by enhanced feelings of happiness and calmness, whereas in blue chromatic wall scheme, PA was mainly attributed to a sense of calm. In contrast, the pronounced NA in red chromatic wall scheme was largely manifested as increased annoyance and anxiety. (ii) In terms of emotional arousal, the impact of color on both primary endpoints—SC and RMSSD—and secondary endpoints—HR and LF/HF—did not reach statistical significance. Based on prior power analysis, this study was sufficiently powered to detect small-to-medium effect sizes. Therefore, these results suggested that the influence of chromatic wall schemes on these measures is likely minimal or negligible. However, this conclusion should be interpreted within the methodological constraints of the present study.These findings provide actionable insights for designing workspaces that enhance occupants’ performance and well-being. Specifically, from the perspective of enhancing productivity, green chromatic wall scheme may be less effective than red, blue, or yellow chromatic schemes. In terms of improving occupants’ emotion, yellow and blue chromatic wall schemes can maintain a positive emotional state. The extensive application of red chromatic wall scheme should be avoided to mitigate the potential induction of negative emotional responses among occupants. In this experiment, given the collinearity between hue and luminance in this experiment, it was not possible to isolate the independent effects of hue or luminance. All observed effects likely reflect the contribution of luminance variation as well. Therefore, the findings were accurately interpreted as the impact of chromatic schemes—that is, the combined conditions of hue and luminance—on emotion and productivity.The systematic IVR design framework adopted in this study authentically captures core user experiences within current technological constraints, demonstrating a degree of transferability and replicability that can inform and extend subsequent research. Furthermore, the experimental results provide a scalable technical framework prototype for future human factors engineering in intelligent workspace environments. It should be noted that the ecological validity of the framework remains limited by current IVR characteristics, such as the absence of somatosensory feedback and a restricted field of view. Therefore, caution is warranted when generalizing the findings to real physical settings, and future work may integrate multisensory technologies to further validate and refine the approach. The proofreading task employed in this experiment corresponds to the error verification work for reports, contracts, and data documents in real-world office settings. Its productivity evaluation method, which focuses on processing speed, aligns with the assessment principles applied in practical work environments. This approach clarifies the pathway for translating VR tasks into actual office scenarios and enhances the ecological validity of the study.Limitation and recommendationsThere are aspects for improvement in this study:First, the physical precision of the experimental stimuli was limited. Significant luminance differences existed between different hues (e.g., ΔL* > 55 between yellow and red). Therefore, the effects observed in the current experimental design are likely influenced by the uneven luminance of the stimulus materials and cannot be entirely distinguished from hue effects. Furthermore, due to the lack of professional equipment for physical verification, we were unable to ensure that the illuminance and color temperature output by the head-mounted display precisely matched the set values, nor to verify the actual light conditions at the eye position. Notably, the inherent display characteristics of HMD itself—such as its gamma response and luminance output—may introduce minor deviations between the intended RGB values and the light ultimately emitted from the screen. This is an inherent aspect of immersive display research. These issues present challenges for the physical fidelity of the experimental stimuli. Consequently, future studies should prioritize rigorous luminance matching (e.g., standardizing L* values in the CIELAB color space) and use professional equipment to calibrate the head-mounted display’s output, with validation at the eye position. Additionally, luminance could be manipulated as an independent variable to isolate its unique effects.Furthermore, based on classical short-term color adaptation experiments81, the exposure duration for each color condition in this study was fixed at 3-minute, aiming to provide a standardized initial adaptation phase for all participants. At the same time, we note that recent research suggests that the development of full color adaptation in immersive visual environments may extend beyond 5 minutes92,93. Therefore, the findings of this study are best interpreted as reflecting the early-to-intermediate effects of color under a limited adaptation period. The limited stimulus exposure and recording duration of HRV may jointly constrain our ability to capture longer-term color adaptation processes and corresponding stable physiological states. Future research should extend both the duration of color stimulus exposure and physiological recording to verify the preliminary findings. Given that color exposure in real workspaces is typically prolonged, follow-up experiments could extend the duration to several hours or even days. This will facilitate an in-depth investigation into the long-term mechanisms by which chromatic wall scheme affects productivity and emotional states. Furthermore, future studies adopt virtual workspaces with more complex textures and multi-color combinations to validate and extend the current research findings, thereby facilitating broader generalization to real-world workspaces.Although language was controlled as a covariate, the confounding relationships among dimensions such as the type of script condition, other linguistic features, sociocultural factors, and the inherent differences between Chinese and English experimental materials (such as orthographic complexity, salience of errors, and objective differences in text readability between the two languages) represent an acknowledged complexity of this study. Future research needs to disentangle the effects of these factors through more refined experimental designs.
+
+                        Data availability
+
+              The datasets used and analyzed in the current study are available from the corresponding author upon reasonable request.
+            ReferencesFelgueiras, F., Mourão, Z., Moreira, A. & Gabriel, M. F. Indoor environmental quality in offices and risk of health and productivity complaints at work: A literature review. J. Hazard. Mater. Adv. 10, 100314 (2023).CAS
+
+                    Google Scholar
+                Gupta, R., Howard, A. & Zahiri, S. Defining the link between indoor environment and workplace productivity in a modern UK office Building. Architectural Sci. Rev. 63, 248–261 (2020).Article
+
+                    Google Scholar
+                Kaushik, A., Arif, M., Tumula, P. & Ebohon, O. J. Effect of thermal comfort on occupant productivity in office buildings: response surface analysis. Build. Environ. 180, 107021 (2020).Article
+
+                    Google Scholar
+                Kawakubo, S., Sugiuchi, M. & Arata, S. Office thermal environment that maximizes workers’ thermal comfort and productivity. Build. Environ. 233, 110092 (2023).Article
+
+                    Google Scholar
+                Arata, S. et al. Economic benefits of the effects of office environment on perceived work efficiency and presenteeism. Build. Environ. 243, 110712 (2023).Article
+
+                    Google Scholar
+                Lei, Q., Yuan, C. & Lau, S. S. Y. A quantitative study for indoor workplace biophilic design to improve health and productivity performance. J. Clean. Prod. 324, 129168 (2021).Article
+
+                    Google Scholar
+                Liu, F., Chang-Richards, A. & Wang, K. I. K. Dirks K. N. Effects of indoor environment factors on productivity of university workplaces: A structural equation model. Build. Environ. 233, 110098 (2023).Article
+
+                    Google Scholar
+                Lan, L., Hadji, S., Xia, L. & Lian, Z. The effects of light illuminance and correlated color temperature on mood and creativity. Build. Simul. 14, 463–475 (2021).Article
+
+                    Google Scholar
+                Lu, M. et al. Research on work efficiency and light comfort based on EEG evaluation method. Build. Environ. 183, 107122 (2020).Article
+
+                    Google Scholar
+                Shahidi, R., Golmohammadi, R., Babamiri, M., Faradmal, J. & Aliabadi, M. Effect of warm/cool white lights on visual perception and mood in warm/cool color environments. EXCLI J. 20, 1379–1393 (2021).PubMed
+    PubMed Central
+
+                    Google Scholar
+                Zeng, Y., Sun, H., Yu, J. & Lin, B. Effects of correlated color temperature of office light on subjective perception, mood and task performance. Build. Environ. 224, 109508 (2022).Article
+
+                    Google Scholar
+                Li, Y. et al. Effects of illuminance and correlated color temperature of indoor light on emotion perception. Sci. Rep. 11, 14351 (2021).Article
+    ADS
+    CAS
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Mihara, K., Hii, D. J. C., Takasuna, H. & Sakata, K. How does green coverage ratio and spaciousness affect self-reported performance and mood? Build. Environ. 245, 110939 (2023).Article
+
+                    Google Scholar
+                Ko, W. H. et al. The impact of a view from a window on thermal comfort, emotion, and cognitive performance. Build. Environ. 175, 106779 (2020).Article
+
+                    Google Scholar
+                Zhang, X., Du, J. & Chow, D. Association between perceived indoor environmental characteristics and occupants’ mental well-being, cognitive performance, productivity, satisfaction in workplaces: A systematic review. Building Environment 246, 110985 (2023).St-Jean, P., Clark, O. G. & Jemtrud, M. A review of the effects of architectural stimuli on human psychology and physiology. Build. Environ. 219, 109182–109182 (2022).Article
+
+                    Google Scholar
+                AL-Ayash, A., Kane, R. T., Smith, D. & Green‐Armytage, P. The influence of color on student emotion, heart rate, and performance in learning environments. Color. Res. Application. 41, 196–205 (2016).Article
+
+                    Google Scholar
+                Öztürk, E., Yılmazer, S. & Ural, S. E. The effects of achromatic and chromatic color schemes on participants’ task performance in and appraisals of an office environment. Color. Res. Application. 37, 359–366 (2012).Article
+
+                    Google Scholar
+                Stone, N. J. Designing effective study environments. J. Environ. Psychol. 21, 179–190 (2001).Article
+
+                    Google Scholar
+                Yildirim, K., Cagatay, K. & Ayalp, N. Effect of wall colour on the perception of classrooms. Indoor Built Environ. 24, 607–616 (2015).Article
+
+                    Google Scholar
+                Savavibool, N. effects of color schemes on aesthetic response of the work environment. KJSS (2020). https://doi.org/10.34044/j.kjss.2020.41.3.20 doi:10.34044/j.kjss.2020.41.3.20.Zhang, Y. et al. Affective response dataset for virtual workspaces: based on color stimuli and multimodal physiological signals. Sensors 25, 7461 (2025).Article
+    ADS
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Picard, R. W. Affective Computing. (1997).Kwallek, N., Lewis, C. M. & Robbins, A. S. Effects of office interior color on workers’ mood and productivity. Percept. Mot Skills. 66, 123–128 (1988).Article
+
+                    Google Scholar
+                Wilms, L. & Oberfeld, D. Color and emotion: effects of hue, saturation, and brightness. Psychol. Res. 82, 896–914 (2018).Article
+    PubMed
+
+                    Google Scholar
+                Chamilothori, K. et al. Subjective and physiological responses to façade and sunlight pattern geometry in virtual reality. Build. Environ. 150, 144–155 (2019).Article
+
+                    Google Scholar
+                Sato, W., Kochiyama, T. & Yoshikawa, S. Physiological correlates of subjective emotional Valence and arousal dynamics while viewing films. Biol. Psychol. 157, 107974 (2020).Article
+    PubMed
+
+                    Google Scholar
+                Yeom, S., Kim, H. & Hong, T. Psychological and physiological effects of a green wall on occupants: A cross-over study in virtual reality. Build. Environ. 204, 108134 (2021).Article
+
+                    Google Scholar
+                Aufegger, L., Elliott-Deflo, N. & Nichols, T. Workspace and productivity: guidelines for virtual reality workplace design and optimization. Appl. Sci. 12, 7393 (2022).Article
+    CAS
+
+                    Google Scholar
+                Maffei, L., Masullo, M., Pascale, A., Ruggiero, G. & Romero, V. P. Immersive virtual reality in community planning: acoustic and visual congruence of simulated vs real world. Sustainable Cities Soc. 27, 338–345 (2016).Article
+
+                    Google Scholar
+                Peñate, W. et al. The equivalence between virtual and real feared stimuli in a phobic adult sample: A neuroimaging study. J. Clin. Med. 8, 2139 (2019).Article
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Heydarian, A. et al. Immersive virtual environments versus physical built environments: A benchmarking study for Building design and user-built environment explorations. Autom. Constr. 54, 116–126 (2015).Article
+
+                    Google Scholar
+                Niu, S., Pan, W. & Zhao, Y. A virtual reality integrated design approach to improving occupancy information integrity for closing the Building energy performance gap. Sustainable Cities Soc. 27, 275–286 (2016).Article
+
+                    Google Scholar
+                Arora, S. & Mahapatra, M. Virtual reality as a solution for workplace stress. Int J. Indian Psychol. 10, 674–690 (2022). https://doi.org/10.25215/1001.068Adhyaru, J. S. & Kemp, C. Virtual reality as a tool to promote wellbeing in the workplace. Digit. HEALTH. 8, 205520762210844 (2022).Article
+
+                    Google Scholar
+                Mattila, O. et al. Restoration in a virtual reality forest environment. Comput. Hum. Behav. 107, 106295 (2020).Article
+
+                    Google Scholar
+                Latini, A., Di Giuseppe, E., D’Orazio, M. & Di Perna, C. Exploring the use of immersive virtual reality to assess occupants’ productivity and comfort in workplaces: an experimental study on the role of walls colour. Energy Build. 253, 111508 (2021).Article
+
+                    Google Scholar
+                Cha, S. H., Zhang, S. & Kim, T. W. Effects of interior color schemes on emotion, task performance, and heart rate in immersive virtual environments. J. Interior Des. 45, 51–65 (2020).Article
+
+                    Google Scholar
+                Bower, I. S. et al. Built environment color modulates autonomic and EEG indices of emotional response. Psychophysiology 59, e14121 (2022).Article
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Chebat, J. C. & Morrin, M. Colors and cultures: exploring the effects of mall décor on consumer perceptions. J. Bus. Res. 60, 189–196 (2007).Article
+
+                    Google Scholar
+                Yerkes, R. M. & Dodson, J. D. The relation of strength of stimulus to rapidity of habit-formation. J. Comp. Neurol. Psychol. 18, 459–482 (1908).Article
+
+                    Google Scholar
+                Kwallek, N. & Lewis, C. M. Effects of environmental colour on males and females: A red or white or green office. Appl. Ergon. 21, 275–278 (1990).Article
+    CAS
+    PubMed
+
+                    Google Scholar
+                Liu, W. Effects of positive mood and job complexity on employee creativity and performance. soc. behav. pers. 44, 865–880 (2016).Article
+
+                    Google Scholar
+                Al Jassmi, H., Ahmed, S., Philip, B. & Al Mughairbi, F. Al Ahmad, M. E-happiness physiological indicators of construction workers’ productivity: A machine learning approach. J. Asian Archit. Building Eng. 18, 517–526 (2019).Article
+
+                    Google Scholar
+                Kadoya, Y., Khan, M. S. R., Watanapongvanich, S. & Binnagan, P. Emotional status and productivity: evidence from the special economic zone in Laos. Sustainability 12, 1544 (2020).Article
+    ADS
+
+                    Google Scholar
+                Llinares, C., Higuera-Trujillo, J. L. & Montañana, A. A comparative study of real and virtual environment via psychological and physiological responses. Appl. Sci. 14, 232 (2023).Article
+
+                    Google Scholar
+                Lee, K. T. & Kim, J. H. Relationship between psycho-physiological indicators and task performance under various indoor space designs for telecommuting environment by introducing mixed-reality. Sci. Rep. 14, 1977 (2024).Article
+    ADS
+    CAS
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Li, J. et al. Building environment information and human perceptual feedback collected through a combined virtual reality (VR) and electroencephalogram (EEG) method. Energy Build. 224, 110259 (2020).Article
+
+                    Google Scholar
+                Mahmoudzadeh, P., Afacan, Y. & Adi, M. N. Analyzing occupants’ control over lighting systems in office settings using immersive virtual environments. Build. Environ. 196, 107823 (2021).Article
+
+                    Google Scholar
+                Munafo, J., Diedrick, M. & Stoffregen, T. A. The virtual reality head-mounted display oculus rift induces motion sickness and is sexist in its effects. Exp. Brain Res. 235, 889–901 (2017).Article
+    PubMed
+
+                    Google Scholar
+                Bergefurt, L., Weijs-Perrée, M., Appel-Meulenbroek, R. & Arentze, T. The physical office workplace as a resource for mental health – a systematic scoping review. Build. Environ. 207, 108505 (2022).Article
+
+                    Google Scholar
+                Hawes, B. K., Brunyé, T. T., Mahoney, C. R., Sullivan, J. M. & Aall, C. D. Effects of four workplace lighting technologies on perception, cognition and affective state. Int. J. Ind. Ergon. 42, 122–128 (2012).Article
+
+                    Google Scholar
+                Ru, T., De Kort, Y. A. W., Smolders, K. C. H. J., Chen, Q. & Zhou, G. Non-image forming effects of illuminance and correlated color temperature of office light on alertness, mood, and performance across cognitive domains. Build. Environ. 149, 253–263 (2019).Article
+
+                    Google Scholar
+                Smolders, K. C. H. J. & De Kort, Y. A. W. Investigating daytime effects of correlated colour temperature on experiences, performance, and arousal. J. Environ. Psychol. 50, 80–93 (2017).Article
+
+                    Google Scholar
+                Watson, D., Clark, L. A. & Tellegen, A. Development and validation of brief measures of positive and negative affect: the PANAS scales. J. Personal. Soc. Psychol. 54, 1063–1070 (1988).Article
+    CAS
+
+                    Google Scholar
+                Gaudreau, P., Sanchez, X. & Blondin, J. P. Positive and negative affective States in a performance-related setting: testing the factorial structure of the PANAS across two samples of french-canadian participants. Eur. J. Psychol. Assess. 22, 240–249 (2006).Article
+
+                    Google Scholar
+                Lee, S. T. H., Hartanto, A., Yong, J. C., Koh, B. & Leung, A. K. -y. Examining the cross‐cultural validity of the positive affect and negative affect schedule between an Asian (singaporean) sample and a Western (American) sample. Asian J. Social Psycho. 23, 109–116 (2020).Article
+
+                    Google Scholar
+                Van Kleef, G. A., Anastasopoulou, C. & Nijstad, B. A. Can expressions of anger enhance creativity? A test of the emotions as social information (EASI) model. J. Exp. Soc. Psychol. 46, 1042–1048 (2010).Article
+
+                    Google Scholar
+                Tsai, J. L. Ideal affect: cultural causes and behavioral consequences. Perspect. Psychol. Sci. 2, 242–259 (2007).Article
+    PubMed
+
+                    Google Scholar
+                Boiger, M., Deyne, S. D. & Mesquita, B. Emotions in ‘the world’: cultural practices, products, and meanings of anger and shame in two individualist cultures. Front. Psychol. 4, 867 (2013).Article
+    PubMed Central
+
+                    Google Scholar
+                Boiger, M., Mesquita, B. & Uchida, Y. Feldman Barrett, L. Condoned or condemned: the situational affordance of anger and shame in the united States and Japan. Pers. Soc. Psychol. Bull. 39, 540–553 (2013).Article
+    PubMed
+
+                    Google Scholar
+                Ma, J. H., Erdogmus, E., Kangisser, S. & Yang, E. A comparative analysis of the effectiveness of immersive virtual reality on end-user design review. Build. Environ. 267, 112237 (2025).Article
+
+                    Google Scholar
+                Schubert, T., Friedmann, F. & Regenbrecht, H. The experience of presence: factor analytic insights. Presence: Teleoperators Virtual Environ. 10, 266–281 (2001).Article
+
+                    Google Scholar
+                Kim, H. K., Park, J., Choi, Y. & Choe, M. Virtual reality sickness questionnaire (VRSQ): motion sickness measurement index in a virtual reality environment. Appl. Ergon. 69, 66–73 (2018).Article
+    PubMed
+
+                    Google Scholar
+                Elsadek, M. & Liu, B. Effects of viewing flowering plants on employees’ wellbeing in an office-like environment. Indoor Built Environ. 30, 1429–1440 (2021).Article
+
+                    Google Scholar
+                Zou, H., Li, N. & Cao, L. Emotional response–based approach for assessing the sense of presence of subjects in virtual Building evacuation studies. J. Comput. Civ. Eng. 31, 04017028 (2017).Article
+
+                    Google Scholar
+                Yang, L., Zhu, Y., Chatzimichailidou, M. & Liu, X. Assessing human emotional responses to the design of public spaces around subway stations: A human factors research. Urban Des. Int. 28, 285–303 (2023).Article
+
+                    Google Scholar
+                Lang, P. J., Greenwald, M. K., Bradley, M. M. & Hamm, A. O. Looking at pictures: Affective, facial, visceral, and behavioral reactions. Psychophysiology 30, 261–273 (1993).Article
+    CAS
+    PubMed
+
+                    Google Scholar
+                Park, B. Psychophysiology as a tool for HCI research: promises and pitfalls. In Human-Computer Interaction. New Trends (ed. Jacko, J. A.) 141–148 (Springer, 2009). https://doi.org/10.1007/978-3-642-02574-7_16.Chapter
+
+                    Google Scholar
+                Task Force of The European Society of Cardiology and The North American society of Pacing and Electrophysiology. Heart rate variability: standards of measurement, physiological interpretation and clinical use. Eur Heart J 17, 354–381 (1996).Bourdillon, N., Schmitt, L., Yazdani, S. & Vesin, J. M. Millet, G. P. Minimal window duration for accurate HRV recording in athletes. Front. Neurosci. 11, 456 (2017).Article
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Castaldo, R., Montesinos, L., Melillo, P., James, C. & Pecchia, L. Ultra-short term HRV features as surrogates of short term HRV: A case study on mental stress detection in real life. BMC Med. Inf. Decis. Mak. 19, 12 (2019).Article
+    CAS
+
+                    Google Scholar
+                Yoon, S. Y. & Wise, K. Reading emotion of color environments: computer simulations with self-reports and physiological signals. In Industrial Applications of Affective Engineering (eds Watada, J. et al.) 219–232 (Springer International Publishing, 2014). https://doi.org/10.1007/978-3-319-04798-0_17.Chapter
+
+                    Google Scholar
+                Pei, W., Guo, X. & Lo, T. Biofeedback in the dynamic VR environments: A method to evaluate the influence of architectural elements on human Spatial perception. In 2021 Workshop on Algorithm and Big Data 27–33 (ACM, 2021). https://doi.org/10.1145/3456389.3456400.Chapter
+
+                    Google Scholar
+                Yin, J. et al. Effects of biophilic indoor environment on stress and anxiety recovery: A between-subjects experiment in virtual reality. Environ. Int. 136, 105427 (2020).Article
+    PubMed
+
+                    Google Scholar
+                Zhu, H. et al. Experimental study on the human thermal comfort based on the heart rate variability (HRV) analysis under different environments. Sci. Total Environ. 616–617, 1124–1133 (2018).Article
+    ADS
+    PubMed
+
+                    Google Scholar
+                Shaffer, F. & Ginsberg, J. P. An overview of heart rate variability metrics and norms. Front. Public. Health. 5, 258 (2017).Article
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Skibniewski, F. W. et al. Preliminary results of the LF/HF ratio as an indicator for estimating difficulty level of flight tasks. aerosp. med. hum. perform. 86, 518–523 (2015).Article
+    PubMed
+
+                    Google Scholar
+                Weijs, M. L., Jonauskaite, D., Reutimann, R., Mohr, C. & Lenggenhager, B. Effects of environmental colours in virtual reality: physiological arousal affected by lightness and Hue. R Soc. open. sci. 10, 230432 (2023).Article
+    ADS
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Rinner, O. & Gegenfurtner, K. R. Time course of chromatic adaptation for color appearance and discrimination. Vis. Res. 40, 1813–1826 (2000).Article
+    CAS
+    PubMed
+
+                    Google Scholar
+                Fairchild, M. D. & Reniff, L. Time course of chromatic adaptation for color-appearance judgments. J. Opt. Soc. Amer A. 12, 824 (1995).Article
+    ADS
+    CAS
+
+                    Google Scholar
+                Jacobs, K. W. & Suess, J. F. Effects of four psychological primary colors on anxiety state. Percept. Mot Skills. 41, 207–210 (1975).Article
+    CAS
+    PubMed
+
+                    Google Scholar
+                Suk, H. & Irtel, H. Emotional response to color across media. Color. Res. Application. 35, 64–77 (2010).Article
+
+                    Google Scholar
+                Cohen, J. Statistical Power Analysis for the Behavioral Sciences (Psychology, 2009).Ferguson, C. J. An effect size primer: A guide for clinicians and researchers. Prof. Psychology: Res. Pract. 40, 532–538 (2009).Article
+
+                    Google Scholar
+                Latini, A., Di Giuseppe, E. & D’Orazio, M. Development and application of an experimental framework for the use of virtual reality to assess Building users’ productivity, comfort, and adaptive-behaviour. J. Build. Eng. 70, 106280 (2023).Article
+
+                    Google Scholar
+                Abd-Alhamid, F., Kent, M., Calautit, J. & Wu, Y. Evaluating the impact of viewing location on view perception using a virtual environment. Build. Environ. 180, 106932 (2020).Article
+
+                    Google Scholar
+                Jonauskaite, D. & Mohr, C. Do we feel colours? A systematic review of 128 years of psychological research linking colours and emotions. Psychon Bull. Rev. https://doi.org/10.3758/s13423-024-02615-z (2025).Article
+    PubMed
+    PubMed Central
+
+                    Google Scholar
+                Clarke, T. & Costall, A. The emotional connotations of color: A qualitative investigation. Color. Res. Application. 33, 406–410 (2008).Article
+
+                    Google Scholar
+                Kwallek, N, Lewis, C. M. & Robbins, A. S. Effects of office interior color O N workers’ mood and productivity. Perceptual and Motor Skills 66, 123–128 (1988).Russell, J. A. A circumplex model of affect. J. Personal. Soc. Psychol. 39, 1161–1178 (1980).Article
+
+                    Google Scholar
+                Shevell, S. K. The time course of chromatic adaptation. Color. Res. Appl. 26, S170–S173 (2001).Article
+
+                    Google Scholar
+                Gupta, G., Gross, N., Pastilha, R. & Hurlbert, A. The time course of chromatic adaptation under immersive illumination. Preprint at. https://doi.org/10.1101/2020.03.10.984567 (2020).Article
+
+                    Google Scholar
+                Download referencesAcknowledgementsThe author expresses gratitude to Associate Professor Xiaobo Wang of North China University of Technology for guidance in data analysis and review of the original draft, to Associate Professor Lei Wang of North China University of Technology for guidance in review of the original draft, as well as to Associate Professor Guimei Zhao of North China University of Technology for guidance in data analysis. The authors also thank the VR Lab at the College of Architecture and Art, North China University of Technology, for their assistance with the equipment and experimental sites. FundingThis research was funded by the National Natural Science Foundation of China, “Visual perception based natural intervention for patients in HSCT wards” (52278045), and sponsored by the Youth Research Special Project of NCUT (2025NCUTYRSP028).Author informationAuthor notesTing Li and Yimeng Zhang are co-first authors. Authors and AffiliationsDepartment of Architecture, School of Architecture and Arts, North China University of Technology, Beijing, ChinaTing Li, Yimeng Zhang, Jean-Marc Pondo, Zihan Li & Xiaobo WangAuthorsTing LiView author publicationsSearch author on:PubMed Google ScholarYimeng ZhangView author publicationsSearch author on:PubMed Google ScholarJean-Marc PondoView author publicationsSearch author on:PubMed Google ScholarZihan LiView author publicationsSearch author on:PubMed Google ScholarXiaobo WangView author publicationsSearch author on:PubMed Google ScholarContributionsConceptualization, methodology, data validation, Y.Z.; experimental scenario construction, questionnaire design, Y.Z., J-M.P.; experimental design, T.L., Z.L, J-M.P.; data collation, data analysis, T.L., Z.L; writing-original draft preparation, writing-review and editing, Y.Z., X.W., T.L.; image production, graphic creation, T.L.; funding acquisition, Y.Z., X.W. All the authors have reviewed the manuscript. Authors Yimeng Zhang and Ting Li contributed equally to this work and should be considered co-first authors.Corresponding authorCorrespondence to
+                Yimeng Zhang.Ethics declarations
+
+                Competing interests
+                The authors declare no competing interests.
+
+            Additional informationPublisher’s noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Supplementary InformationBelow is the link to the electronic supplementary material.Supplementary Material 1 (download DOC )Rights and permissions
+                Open Access  This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+              Reprints and permissionsAbout this articleCite this articleLi, T., Zhang, Y., Pondo, JM. et al. Effects of workspace wall colors on productivity and emotion via immersive VR and physiological data.
+                    Sci Rep 16, 5502 (2026). https://doi.org/10.1038/s41598-026-35133-0Download citationReceived: 28 July 2025Accepted: 02 January 2026Published: 25 January 2026Version of record: 09 February 2026DOI: https://doi.org/10.1038/s41598-026-35133-0Share this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy shareable link to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsIndoor workspaceImmersive virtual environmentVirtual realityPhysiological responseProductivityEmotional state
+
+                Download PDF
+
+            Advertisement
+
+                Explore content
+
+                                    Research articles
+
+                                    News & Comment
+
+                                    Collections
+
+                                    Subjects
+
+                            Follow us on Facebook
+
+                            Follow us on X
+
+                            Sign up for alerts
+
+                                RSS feed
+
+                    About the journal
+
+                                    About Scientific Reports
+
+                                    Contact
+
+                                    Editors
+
+                                    Journal policies
+
+                                    Guide to referees
+
+                                    Calls for Papers
+
+                                    Editor's Choice
+
+                                    Journal highlights
+
+                                    Open Access Fees and Funding
+
+                    Publish with us
+
+                                    For authors
+
+                                    Language editing services
+
+                                Open access funding
+
+                                Submit manuscript
+
+        Search
+
+            Search articles by subject, keyword or author
+
+                        Show results from
+
+                                    All journals
+                                    This journal
+
+                        Search
+
+                Advanced search
+
+        Quick links
+
+            Explore articles by subject
+            Find a job
+            Guide to authors
+            Editorial policies
+
+                        Scientific Reports
+
+                    (Sci Rep)
+
+            ISSN 2045-2322 (online)
+
+    nature.com footer links
+
+                About Nature Portfolio
+
+                    About us
+                    Press releases
+                    Press office
+                    Contact us
+
+                Discover content
+
+                    Journals A-Z
+                    Articles by subject
+                    protocols.io
+                    Nature Index
+
+                Publishing policies
+
+                    Nature portfolio policies
+                    Open access
+
+                Author & Researcher services
+
+                    Reprints & permissions
+                    Research data
+                    Language editing
+                    Scientific editing
+                    Nature Masterclasses
+                    Research Solutions
+
+                Libraries & institutions
+
+                    Librarian service & tools
+                    Librarian portal
+                    Open research
+                    Recommend to library
+
+                Advertising & partnerships
+
+                    Advertising
+                    Partnerships & Services
+                    Media kits
+
+                    Branded
+                        content
+
+                Professional development
+
+                    Nature Awards
+                    Nature Careers
+                    Nature
+                        Conferences
+
+                Regional websites
+
+                    Nature Africa
+                    Nature China
+                    Nature India
+                    Nature Japan
+                    Nature Middle East
+
+            Privacy
+                Policy
+            Use
+                of cookies
+
+                Your privacy choices/Manage cookies
+
+            Legal
+                notice
+            Accessibility
+                statement
+            Terms & Conditions
+            Your US state privacy rights
+
+                Cancel
+                    contracts here
+
+                Withdrawal from contracts here
+
+    © 2026 Springer Nature Limited
+
+            Close banner
+
+        Close
+
+                    Sign up for the Nature Briefing newsletter — what matters in science, free to your inbox daily.
+
+                        Email address
+
+                            Sign up
+
+                            I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy.
+
+            Close banner
+
+        Close
+
+            Get the most important science stories of the day, free in your inbox.
+            Sign up for Nature Briefing
