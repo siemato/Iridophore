@@ -1,0 +1,16 @@
+{
+  "title": "ANSI slot anchors (delivery encodings, not identity)",
+  "colors": [
+    { "name": "red", "value": "#ff0000", "note": "chromatic slot" },
+    { "name": "orange", "value": "#ff8000", "note": "chromatic slot" },
+    { "name": "yellow", "value": "#ffff00", "note": "chromatic slot" },
+    { "name": "green", "value": "#00ff00", "note": "chromatic slot" },
+    { "name": "cyan", "value": "#00ffff", "note": "chromatic slot" },
+    { "name": "blue", "value": "#0000ff", "note": "chromatic slot" },
+    { "name": "violet", "value": "#8000ff", "note": "chromatic slot" },
+    { "name": "magenta", "value": "#ff00ff", "note": "chromatic slot" },
+    { "name": "black", "value": "#000000", "note": "achromatic axis" },
+    { "name": "gray", "value": "#808080", "note": "achromatic axis" },
+    { "name": "white", "value": "#ffffff", "note": "achromatic axis" }
+  ]
+}

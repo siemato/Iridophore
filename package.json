@@ -12,6 +12,9 @@
     "process": "node src/cli.ts process",
     "tools": "node src/cli.ts tools",
     "new-tool": "node scripts/new-tool.ts",
+    "visualize": "node scripts/visualize.ts",
+    "audit": "node scripts/audit.ts",
+    "corpus": "node scripts/build-corpus.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --test",
     "check": "npm run typecheck && npm test"

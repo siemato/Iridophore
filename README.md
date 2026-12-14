@@ -21,6 +21,9 @@ npm run new-tool -- word-count   # scaffolds src/tools/word-count.tool.ts
 npm run tools -- list
 npm run tools -- run word-count -- hello world
 
+npm run visualize -- examples/ansi-slots.json   # writes data/visualizations/ansi-slots.html
+npm run audit                                   # writes data/visualizations/color-audit.html
+
 npm test
 npm run typecheck
 ```
@@ -36,7 +39,11 @@ src/
   math/              exact and high precision numeric helpers
   research/          collection and processing pipeline
   tools/             scripted tools and their registry
+  viz/               palette JSON validation and HTML rendering
+  audit/             deterministic audit-set generation and interactive HTML
 scripts/new-tool.ts  tool scaffolder
+scripts/visualize.ts palette JSON -> HTML visualization
+scripts/audit.ts     color audit set -> interactive HTML
 test/                node:test suites
 ```
 
@@ -61,3 +68,5 @@ accumulates or compares values goes through one of:
 - `npm run process` - read the manifest and write chunked documents to `data/processed/`
 - `npm run tools -- list` / `run <name> [args...]` - list or run tools (use `--` before negative numbers)
 - `npm run new-tool -- <name>` - scaffold a new tool
+- `npm run visualize -- <palette.json> [output.html]` - render a JSON color list to a self-contained HTML page (light and dark grounds); defaults to `data/visualizations/<name>.html`
+- `npm run audit -- [--seed N] [--per-family N] [--swatches N] [--controls N] [--variant-groups N] [--variants N] [--out FILE]` - generate an interactive OKLCH audit page with scheme-level family-fit/harmony ratings and context variants; click colors to mark failures and download the marks as JSON
